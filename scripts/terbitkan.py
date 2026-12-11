@@ -1,0 +1,102 @@
+"""Gabungkan peraturan di inbox yang berstatus "setuju" ke data/db_dasar.json,
+lalu buat paket untuk aplikasi: dist/db.json (format impor aplikasi) dan dist/versi.json."""
+import datetime as dt, hashlib, json, os, re, shutil, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DB = os.path.join(ROOT, 'data', 'db_dasar.json'); INBOX = os.path.join(ROOT, 'inbox'); ARSIP = os.path.join(ROOT, 'arsip'); DIST = os.path.join(ROOT, 'dist')
+INSTANSI = {'UU': 1, 'PERPPU': 2, 'PP': 2, 'PERPRES': 2, 'PMK': 3, 'KMK': 3}
+
+def kode_ke_kunci(k):
+    k = k.upper().strip()
+    m = re.match(r'^([A-Z]+) (\d+[A-Z]?) TAHUN (\d{4})$', k)
+    if m: return m.group(1), m.group(2), int(m.group(3)), None
+    m = re.match(r'^(\d+)/PMK\.\d+/(\d{4})$', k)
+    if m: return 'PMK', m.group(1), int(m.group(2)), k
+    m = re.match(r'^PER-(\d+)/PJ/(\d{4})$', k)
+    if m: return 'PER', m.group(1), int(m.group(2)), k
+    return None
+
+def main():
+    db = json.load(open(DB, encoding='utf8'))
+    jenis = {j['kode']: j['id'] for j in db['jenis_peraturan']}; jkode = {v: k for k, v in jenis.items()}
+    def cari(kode, nomor, tahun):
+        for p in db['peraturan']:
+            if jkode.get(p['jenis_id']) == kode and str(p.get('nomor')) == str(nomor) and p.get('tahun') == tahun: return p
+    nid = lambda tbl: max([x.get('id', 0) for x in db.get(tbl, [])] + [0]) + 1
+    masuk = []
+    for s in sorted(os.listdir(INBOX)) if os.path.isdir(INBOX) else []:
+        f = os.path.join(INBOX, s, 'meta.json')
+        if not os.path.exists(f): continue
+        m = json.load(open(f, encoding='utf8'))
+        if m.get('status') != 'setuju': continue
+        p = cari(m['jenis_kode'], m['nomor'], m['tahun'])
+        if not p:
+            p = {'id': nid('peraturan')}; db['peraturan'].append(p)
+        p.update({'jenis_id': jenis[m['jenis_kode']], 'nomor': m['nomor'], 'tahun': m['tahun'],
+                  'nomor_lengkap': f"{m['jenis_kode']} {m['nomor']} Tahun {m['tahun']}", 'singkatan': p.get('singkatan', ''),
+                  'judul': m.get('judul') or p.get('judul', ''), 'tgl_ditetapkan': m.get('tgl_ditetapkan'), 'tgl_diundangkan': m.get('tgl_diundangkan'),
+                  'tgl_berlaku': m.get('tgl_berlaku'), 'ket_berlaku': m.get('ket_berlaku'), 'dimuat': m.get('dimuat'), 'instansi_id': INSTANSI.get(m['jenis_kode'], 3), 'wilayah_id': None,
+                  'url_sumber': m['url_sumber'], 'file_pdf': m.get('pdf'), 'sumber_id': 1, 'diperbarui': dt.date.today().isoformat(),
+                  'sumber_naskah': m.get('Sumber'), 'halaman': m.get('halaman')})
+        db['peraturan_topik'] = [x for x in db['peraturan_topik'] if x['peraturan_id'] != p['id']] + [{'peraturan_id': p['id'], 'topik_id': t} for t in m.get('topik', [])]
+        lf = os.path.join(INBOX, s, 'lampiran', 'lampiran.json')
+        if os.path.exists(lf):
+            tujuan = os.path.join(ROOT, 'lampiran', s)
+            if os.path.exists(tujuan): shutil.rmtree(tujuan)
+            shutil.copytree(os.path.join(INBOX, s, 'lampiran'), tujuan)
+            db['lampiran'] = [x for x in db.get('lampiran', []) if x['peraturan_id'] != p['id']] + \
+                [dict(x, peraturan_id=p['id'], file=f"lampiran/{s}/{os.path.basename(x['file'])}") for x in json.load(open(lf, encoding='utf8'))]
+        pf = os.path.join(INBOX, s, 'pasal.json')
+        if os.path.exists(pf):
+            db['pasal'] = [x for x in db['pasal'] if x['peraturan_id'] != p['id']] + [dict(x, peraturan_id=p['id']) for x in json.load(open(pf, encoding='utf8'))]
+        for r in m.get('relasi', []):
+            k = kode_ke_kunci(r['kode'])
+            if not k: continue
+            kd, no, th, asli = k
+            q = cari(kd, no, th)
+            if not q and kd in jenis:
+                q = {'id': nid('peraturan'), 'jenis_id': jenis[kd], 'nomor': int(no) if no.isdigit() else no, 'tahun': th,
+                     'nomor_lengkap': asli or f'{kd} {no} Tahun {th}', 'singkatan': '', 'judul': r.get('judul', ''), 'instansi_id': INSTANSI.get(kd, 3),
+                     'wilayah_id': None, 'url_sumber': 'https://jdih.kemenkeu.go.id', 'sumber_id': 1}
+                db['peraturan'].append(q)
+            if not q: continue
+            dari, ke = (p['id'], q['id']) if r['arah'] == 'keluar' else (q['id'], p['id'])
+            if not any(x['dari_id'] == dari and x['ke_id'] == ke and x['jenis_relasi'] == r['jenis_relasi'] for x in db['relasi_peraturan']):
+                db['relasi_peraturan'].append({'id': nid('relasi_peraturan'), 'dari_id': dari, 'ke_id': ke, 'jenis_relasi': r['jenis_relasi'], 'pasal_terkait': None, 'catatan': None})
+        masuk.append((s, p['nomor_lengkap']))
+    hari = dt.date.today()
+    if masuk:
+        db['info_db'] = {'versi': dt.datetime.now(dt.timezone.utc).strftime('%Y.%m.%d.%H%M'), 'diperbarui': hari.isoformat(), 'catatan': 'Ditambahkan: ' + ', '.join(x[1] for x in masuk)}
+        json.dump(db, open(DB, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+        os.makedirs(ARSIP, exist_ok=True)
+        for s, _ in masuk:
+            tujuan = os.path.join(ARSIP, s)
+            if os.path.exists(tujuan): shutil.rmtree(tujuan)
+            shutil.move(os.path.join(INBOX, s), tujuan)
+    os.makedirs(DIST, exist_ok=True)
+    data = json.dumps(db, ensure_ascii=False, separators=(',', ':')).encode('utf8')
+    open(os.path.join(DIST, 'db.json'), 'wb').write(data)
+    json.dump({'versi': db['info_db']['versi'], 'diperbarui': db['info_db']['diperbarui'], 'jumlah_peraturan': len(db['peraturan']),
+               'url_db': 'db.json', 'ukuran': len(data), 'sha256': hashlib.sha256(data).hexdigest()},
+              open(os.path.join(DIST, 'versi.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    if os.path.isdir(os.path.join(ROOT, 'lampiran')):
+        if os.path.exists(os.path.join(DIST, 'lampiran')): shutil.rmtree(os.path.join(DIST, 'lampiran'))
+        shutil.copytree(os.path.join(ROOT, 'lampiran'), os.path.join(DIST, 'lampiran'), ignore=shutil.ignore_patterns('lampiran.json'))
+    app = os.path.join(ROOT, 'app', 'index.html')
+    if os.path.exists(app):
+        html = open(app, encoding='utf8').read()
+        # Isi alamat sumber pembaruan (GitHub Pages repo ini) supaya aplikasi, termasuk APK yang dibangun
+        # dari index.html hasil terbit, tahu ke mana harus mengecek versi.json.
+        url = os.environ.get('PAGES_URL', '').strip()
+        repo = os.environ.get('GITHUB_REPOSITORY', '')
+        if not url and '/' in repo:
+            pemilik, nama = repo.split('/', 1)
+            url = f'https://{pemilik.lower()}.github.io/{nama}/'
+        if url:
+            html = html.replace("/*UPD_URL*/''", "/*UPD_URL*/" + json.dumps(url.rstrip('/') + '/'))
+            print('Sumber pembaruan aplikasi:', url)
+        open(os.path.join(DIST, 'index.html'), 'w', encoding='utf8').write(html)
+    print(f'Diterbitkan versi {db["info_db"]["versi"]}: {len(masuk)} peraturan baru, total {len(db["peraturan"])}.')
+
+if __name__ == '__main__':
+    main()

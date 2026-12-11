@@ -1,0 +1,62 @@
+name: Cek peraturan baru
+
+on:
+  schedule:
+    - cron: '7 23 * * *'   # setiap hari pukul 06.07 WIB (23.07 UTC)
+  workflow_dispatch:
+    inputs:
+      kode:
+        description: 'Ambil satu peraturan tertentu, mis. "PMK 71 TAHUN 2026" (kosongkan untuk cek rutin)'
+        required: false
+        default: ''
+      inisialisasi:
+        description: 'Pertama kali: catat nomor terakhir saja, tanpa mengisi inbox'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-peraturan
+  cancel-in-progress: false
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pasang alat PDF
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-ind
+      - run: pip install -q -r requirements.txt
+      - name: Cek JDIH Kemenkeu
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_KE: ${{ secrets.EMAIL_KE }}
+        run: |
+          ARGS=""
+          if [ ! -f data/status_cek.json ] || [ "${{ inputs.inisialisasi }}" = "true" ]; then ARGS="--inisialisasi"; fi
+          if [ -n "${{ inputs.kode }}" ]; then ARGS="--kode"; fi
+          if [ "$ARGS" = "--kode" ]; then python scripts/cek_harian.py --kode "${{ inputs.kode }}"; else python scripts/cek_harian.py $ARGS; fi
+      - name: Simpan hasil ke repositori
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data inbox
+          git diff --cached --quiet || (git commit -m "Cek JDIH $(date -u +%F)" && git push)
+      - name: Unggah HTML yang gagal dibaca (untuk diperiksa)
+        if: always() && hashFiles('.cache/**') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: html-gagal-dibaca
+          path: .cache
+          retention-days: 14

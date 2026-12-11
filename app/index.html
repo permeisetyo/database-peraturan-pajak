@@ -1514,7 +1514,7 @@ document.addEventListener('click',e=>{const it=e.target.closest('.lpi');if(!it)r
 /* ============ kartu hasil ============ */
 function card(r,q){
  const p=r.p,lc=p.status==='Berlaku (diubah)'?lastChange(p):null,h=r.h||[];
- return `<button class="itm" data-open="${p.id}"${h.length?` data-pasal="${esc(h[0].nomor_pasal)}"`:''}><div class="bd"><span class="bj">${esc(p._j.kode)}</span><span class="bs ${stCls(p.status)}">${esc(p.status)}</span>${p.ditinjau===false?'<span class="bo" title="Diambil otomatis dari JDIH, belum ditinjau">Otomatis</span>':''}<span class="tp">${esc(topLabel(p))}</span></div>
+ return `<button class="itm" data-open="${p.id}"${h.length?` data-pasal="${esc(h[0].nomor_pasal)}"`:''}><div class="bd"><span class="bj">${esc(p._j.kode)}</span><span class="bs ${stCls(p.status)}">${esc(p.status)}</span><span class="tp">${esc(topLabel(p))}</span></div>
  <h3>${esc(p.nomor_lengkap)}${p.singkatan&&p._j.kode==='UU'?` tentang ${esc(p.singkatan)}`:''}</h3><p>${esc(p.judul)}</p>
  ${lc?`<div class="chg">Terakhir diubah dengan ${esc(lc.nomor_lengkap)}${lc.singkatan?` (${esc(lc.singkatan)})`:''}</div>`:''}
  ${h.length?`<div class="hit">Cocok di ${h.length} pasal · buka ${esc(psLab(h[0].nomor_pasal))}</div>`:r.ix?'<div class="hit">Kata ini ada di isi pasalnya · ketuk untuk membuka</div>':''}</button>`;
@@ -2012,8 +2012,8 @@ function cfSumCard(i){
  ${sec('Aturan induk',tr.up.length?`<div class="tl">${tr.up.map(o=>tli(o,'Dilaksanakan dari','ref')).join('')}</div>`:'')}
  ${sec('Aturan pelaksana · '+tr.down.length,tr.down.length?`<div class="tl">${tr.down.map(o=>tli(o,o._j.nama)).join('')}</div>`:'')}
  ${sec('Lampiran · '+lp.length+(lp.some(l=>l.file)?' formulir · ketuk untuk membuka':''),lp.length?lampHTML(lp):'')}
- ${sec('Tag',tg.length?`<div class="tags">${tg.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:'')}
- <div class="lnk"><a href="${esc(p.url_sumber||'#')}" target="_blank" rel="noopener" ${p.url_sumber?'':'data-act="nosrc"'}>${ic('pdf',15)}${p.file_pdf?'PDF resmi':'Sumber resmi'} ↗</a>${k?(k.url?`<a href="${esc(k.url)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`:`<a href="#" data-act="kalk" data-k="${esc(k.nama)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`):''}</div>
+
+ ${k?`<div class="lnk">`:''}${k?(k.url?`<a href="${esc(k.url)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`:`<a href="#" data-act="kalk" data-k="${esc(k.nama)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`):''}${k?'</div>':''}
  ${np?`<p class="nn">Geser ke kiri untuk membaca pasal ›</p>`:''}</div><i class="shd"></i>`;
  $('cfs').appendChild(el);return el;
 }
@@ -2188,7 +2188,7 @@ function nativeTheme(){try{const C=window.Capacitor;if(!(C&&C.isNativePlatform&&
 /* ============ Pengaturan (struktur menu seri kalkulator) ============ */
 const DISC_KEY='dbpp.disclaimer.v1';
 const DISC=[
- ['Bukan naskah resmi','Teks yang berkekuatan hukum adalah naskah yang diundangkan dan dimuat di JDIH Kemenkeu, JDIH BPK, pajak.go.id, atau JDIH Pemda. Selalu cocokkan dengan sumber resmi lewat tombol Sumber resmi sebelum mengutip atau mengambil keputusan.'],
+ ['Bukan naskah resmi','Teks yang berkekuatan hukum adalah naskah yang diundangkan dan dimuat di JDIH Kemenkeu, JDIH BPK, pajak.go.id, atau JDIH Pemda. Selalu cocokkan dengan naskah resmi di situs tersebut sebelum mengutip atau mengambil keputusan.'],
  ['Status dihitung dari relasi','Status berlaku dihitung otomatis dari relasi mengubah, mencabut, dan melaksanakan yang sudah diinput. Bila ada peraturan baru yang belum masuk database, status bisa tertinggal.'],
  ['Ringkasan bukan nasihat pajak','Ringkasan, tag, dan catatan adalah tafsiran pribadi, bukan pendapat resmi DJP dan bukan nasihat pajak. Untuk kasus yang rumit, konsultasikan dengan konsultan pajak atau DJP.'],
  ['Cakupan pajak pusat','Database ini memuat peraturan pajak pusat. Ketentuan PBB-P2 yang diatur Perda masing-masing kabupaten/kota belum dicakup.'],

@@ -50,6 +50,7 @@ html[data-theme=dark] [data-p="3"]{--acc:#f0701f;--acc-soft:#3b1f0e;--acc-ink:#f
 .slide{contain:layout paint style}
 .track.drag .slide,.track.moving .slide{pointer-events:none}
 .bo{font:600 calc(var(--u)*11) var(--body);padding:2px 7px;border-radius:99px;color:var(--mute);box-shadow:inset 0 0 0 1px var(--line)}
+.brt{margin:0;padding:10px 14px 10px 30px;border-radius:14px;background:var(--bg);font:500 calc(var(--u)*13)/1.45 var(--body);color:var(--ink)}.brt li+li{margin-top:6px}
 </style>
 </head>
 <body>
@@ -1406,9 +1407,10 @@ function countHits(txt,re){if(!re)return 0;const a=txt.match(re.ph);return a?a.l
 /* indeks isi pasal (dari pipeline): kata -> id peraturan. Disimpan di HP, jadi pencarian isi pasal
    mencakup semua peraturan walau teks pasalnya belum diunduh. */
 let IDX=null;const IDXC=new Map();
-function idxPasang(j){if(!j||!j.p)return;IDX={v:j.v,p:j.p,k:Object.keys(j.p).sort()};IDXC.clear()}
+function idxPasang(j){if(!j||!j.p)return;IDX={v:j.v,p:j.p,k:null};IDXC.clear()}
+const idxKunci=()=>IDX.k||(IDX.k=Object.keys(IDX.p).sort()); /* diurutkan saat pertama kali mencari, bukan saat aplikasi dibuka */
 function idxDek(s){const o=[];let a=0;for(const x of s.split(',')){a+=parseInt(x,16);o.push(a)}return o}
-function idxCari(t){if(IDXC.has(t))return IDXC.get(t);const K=IDX.k;let lo=0,hi=K.length;while(lo<hi){const m=lo+hi>>1;K[m]<t?lo=m+1:hi=m}
+function idxCari(t){if(IDXC.has(t))return IDXC.get(t);const K=idxKunci();let lo=0,hi=K.length;while(lo<hi){const m=lo+hi>>1;K[m]<t?lo=m+1:hi=m}
  const s=new Set();for(let i=lo,n=0;i<K.length&&K[i].startsWith(t)&&n<300;i++,n++)idxDek(IDX.p[K[i]]).forEach(x=>s.add(x));if(IDXC.size>200)IDXC.clear();IDXC.set(t,s);return s}
 function idxHits(sets){if(!IDX||!sets.length)return null;const all=new Set();
  sets.forEach(ts=>{let acc=null;for(const t of ts){if(!t||t.length<2&&!/\d/.test(t))continue;const s=idxCari(t);acc=acc?new Set([...acc].filter(x=>s.has(x))):new Set(s);if(!acc.size)break}if(acc)acc.forEach(x=>all.add(x))});return all}
@@ -1547,7 +1549,7 @@ const tglP=p=>p.tgl_diundangkan||p.tgl_ditetapkan||p.tgl_berlaku||(p.tahun?p.tah
 function renderNw(){const l=DB.peraturan.slice().sort((a,b)=>tglP(b).localeCompare(tglP(a))||sortN(a,b)),p=l[0];if(!p)return;
  $('nwBig').innerHTML=`${esc(short(p))}<small class="nwj">${esc(p.judul)}</small>`;$('nwBig').onclick=()=>openPasal(p.id,null);
  const rel=(IX.rFrom[p.id]||[]).find(r=>r.jenis_relasi==='MENGUBAH'||r.jenis_relasi==='MENCABUT'),tg=per(rel?rel.ke_id:0);
- $('nwM1k').textContent=p.tgl_berlaku||p.tgl_diundangkan?'Berlaku sejak':'Ditetapkan';$('nwM1v').textContent=fmtD(p.tgl_berlaku||p.tgl_diundangkan||p.tgl_ditetapkan)||String(p.tahun||'—');$('nwM1').onclick=()=>openPasal(p.id,null);
+ const tb=tglBerlaku(p);$('nwM1k').textContent='Berlaku sejak';$('nwM1v').textContent=tb.t?fmtD(tb.t):String(p.tahun||'—');$('nwM1').onclick=()=>openPasal(p.id,null);
  if(tg){$('nwM2k').textContent=rel.jenis_relasi==='MENCABUT'?'Mencabut':'Mengubah';$('nwM2v').textContent=short(tg);$('nwM2').onclick=()=>openPasal(tg.id,null)}
  else{$('nwM2k').textContent='Database';$('nwM2v').textContent=`${DB.peraturan.length} peraturan · v${DB.info_db.versi}`;$('nwM2').onclick=null}}
 /* kartu pencarian */
@@ -1983,11 +1985,19 @@ const bmP=(pid,ps)=>BM.some(b=>b.id===pid&&b.ps===ps);
 /* tahun pajak: dari data (tahun_pajak) atau diturunkan dari tanggal berlaku & peraturan pencabutnya */
 function tpOf(p){if(p.tahun_pajak)return p.tahun_pajak;if(TP[p.id])return TP[p.id];const y=d=>d?+String(d).slice(0,4):null;
  const a=y(p.tgl_berlaku)||y(p.tgl_ditetapkan)||p.tahun;let b=null;if(p.status==='Dicabut'){const r=(IX.rTo[p.id]||[]).find(r=>r.jenis_relasi==='MENCABUT'),q=r&&per(r.dari_id);if(q)b=y(q.tgl_berlaku)||y(q.tgl_ditetapkan)||q.tahun}return[a,b]}
+/* tanggal mulai berlaku saja yang ditampilkan; ditetapkan & diundangkan tetap disimpan dan dipakai untuk menghitungnya */
+function tglBerlaku(p){const k=(p.ket_berlaku||'').toLowerCase(),du=p.tgl_diundangkan,dt=p.tgl_ditetapkan;
+ if(p.tgl_berlaku)return{t:p.tgl_berlaku};
+ const h=k.match(/(\d+)\s*(?:\([a-z ]+\)\s*)?hari/);
+ if(h&&/diundangkan/.test(k)&&du){const d=new Date(du+'T00:00');d.setDate(d.getDate()+ +h[1]);return{t:d.toISOString().slice(0,10)}}
+ if(/diundangkan/.test(k))return du?{t:du}:{n:'sejak diundangkan, tanggal belum tercatat'};
+ if(/ditetapkan/.test(k)&&dt)return{t:dt};
+ if(du)return{t:du};if(dt)return{t:dt,n:'perkiraan'};return{}}
 function tpLabel(p){const[a,b]=tpOf(p);if(!a)return'—';const st=p.status==='Belum berlaku';return st?`mulai ${a}`:`${a} – ${b?b:'sekarang'}`}
 function cfSumCard(i){
  const p=per(CF.pid),r=IX.ring[p.id],tg=IX.tags[p.id]||[],inst=(DB.instansi.find(x=>x.id===p.instansi_id)||{}).nama||'—',ps=CF.a.slice(1),np=ps.length,on=BM.some(b=>b.id===p.id&&!b.ps);
  const rw=riwayat(p),tr=turunan(p),lp=(DB.lampiran||[]).filter(l=>l.peraturan_id===p.id),k=kalkFor(p),re=CF.re;
- const info=[['Status',p.status],['Tahun pajak',tpLabel(p)],['Ditetapkan',p.tgl_ditetapkan?fmtD(p.tgl_ditetapkan):'—'],['Diundangkan',p.tgl_diundangkan?fmtD(p.tgl_diundangkan):'—'],['Berlaku',p.tgl_berlaku?fmtD(p.tgl_berlaku)+(p.ket_berlaku&&/diundangkan/i.test(p.ket_berlaku)?' (saat diundangkan)':''):p.ket_berlaku?(/diundangkan/i.test(p.ket_berlaku)&&p.tgl_diundangkan?fmtD(p.tgl_diundangkan)+' (saat diundangkan)':p.ket_berlaku+(/diundangkan/i.test(p.ket_berlaku)?' — tanggal belum tercatat':'')):'—']];
+ const tb=tglBerlaku(p),info=[['Status',p.status],['Tahun pajak',tpLabel(p)],['Berlaku',(tb.t?fmtD(tb.t)+(tb.n?' ('+tb.n+')':''):tb.n||'—')+(p.berlaku_rinci&&p.berlaku_rinci.length?' · bertahap':'')]];
  const hits=re?ps.map((x,j)=>[j+1,countHits(x.isi,re)]).filter(h=>h[1]):[];
  const sec=(t,h)=>h?`<div class="sec">${t}</div>${h}`:'';
  const el=document.createElement('section');el.className='cf sum';el.dataset.i=i;el.setAttribute('aria-roledescription','slide');el.setAttribute('aria-label','Ringkasan '+p.nomor_lengkap);
@@ -1995,6 +2005,7 @@ function cfSumCard(i){
  <div class="txt"><p class="sj">${esc(p.judul)}</p>
  ${hits.length?`<div class="mb" data-gops="${hits[0][0]}"><span>"${esc(dQ)}" cocok di ${hits.length} pasal</span><i>Ke Pasal ${esc(CF.a[hits[0][0]].nomor_pasal)} ›</i></div>`:''}
  <div class="sgl">${info.map(x=>`<div class="ir"><span>${x[0]}</span><span>${esc(x[1])}</span></div>`).join('')}</div>
+ ${p.berlaku_rinci&&p.berlaku_rinci.length?sec('Mulai berlaku bertahap',`<ul class="brt">${p.berlaku_rinci.map(x=>`<li>${esc(x.replace(/^[a-z0-9]{1,3}[.)]\s+/i,''))}</li>`).join('')}</ul>`):''}
  ${sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>`:'<p class="nn">Belum ada ringkasan untuk peraturan ini.</p>')}
  ${sec('Riwayat aturan ini',rw.a.length?`<div class="tl">${rw.a.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan ini terhadap aturan lain',rw.b.length?`<div class="tl">${rw.b.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
@@ -2217,7 +2228,7 @@ const FX=[['slide','Geser','Halaman bergeser ke samping (bawaan)'],['fade','Puda
 const VIEW={
  menu:()=>`<div class="sgrp">${sItem('pref','gear','Preferensi','Tampilan, suara, haptic, dan transisi')}${sItem('data','db','Data & database','Versi database, impor, cadangan, hapus data')}${sItem('glos','book','Glosarium','Istilah status dan relasi peraturan')}${sItem('faq','help','FAQ','Pertanyaan yang sering diajukan')}${sItem('about','info','About App','Versi, sumber data, changelog, disclaimer, kontak')}</div><p class="sfoot">${APP_INFO.name} · v${APP_INFO.version}</p>`,
  pref:()=>swRow('theme','moon','Mode gelap','Tampilan gelap untuk kenyamanan mata',S.theme==='dark')+swRow('snd','vol','Suara ketik','Bunyi klik saat menyentuh tombol',Snd.on)+swRow('hap','hap','Haptic feedback','Getaran halus saat menyentuh dan menggeser',hap.on)+`<div class="sec">Transisi halaman</div><div class="sgrp" role="radiogroup">${FX.map(f=>`<button class="sitem" role="radio" aria-checked="${S.fx===f[0]}" data-fx="${f[0]}"><span class="stx"><b>${f[1]}</b><small>${f[2]}</small></span><span class="rad" aria-hidden="true"></span></button>`).join('')}</div>`,
- data:()=>{const imp=!!(lsGet('dbpp.db')||lsGet('dbpp.dbsrc'));return `<div class="sec">Database peraturan</div><div class="sgrp"><div class="ir"><span>Versi</span><span>${esc(DB.info_db.versi)}${imp?' · impor':' · bawaan'}</span></div><div class="ir"><span>Diperbarui</span><span>${esc(fmtD(DB.info_db.diperbarui))}</span></div><div class="ir"><span>Peraturan</span><span>${DB.peraturan.length}</span></div><div class="ir"><span>Pasal</span><span>${DB.pasal.length}</span></div><div class="ir"><span>Relasi</span><span>${DB.relasi_peraturan.length}</span></div></div><div class="sec">Penyimpanan offline</div><div class="sgrp"><div class="ir"><span>Indeks cari isi pasal</span><span>${IDX?'Siap · '+IDX.k.length.toLocaleString('id-ID')+' kata':'Belum diunduh'}</span></div><div class="ir"><span>Teks pasal di perangkat</span><span id="offSt">${OFF?`Menyimpan ${OFF.n} dari ${OFF.t}…`:`${PSV.size} dari ${DB.peraturan.filter(p=>p.n_pasal).length} peraturan`}</span></div></div><button class="fbtn" data-sact="offall">Simpan semua teks pasal untuk offline</button><p class="fn">Sekitar 90 MB. Pencarian isi pasal sudah mencakup semua peraturan lewat indeks; ini hanya agar teksnya bisa dibaca tanpa sinyal. Boleh ditinggal, proses berjalan di latar.</p>
+ data:()=>{const imp=!!(lsGet('dbpp.db')||lsGet('dbpp.dbsrc'));return `<div class="sec">Database peraturan</div><div class="sgrp"><div class="ir"><span>Versi</span><span>${esc(DB.info_db.versi)}${imp?' · impor':' · bawaan'}</span></div><div class="ir"><span>Diperbarui</span><span>${esc(fmtD(DB.info_db.diperbarui))}</span></div><div class="ir"><span>Peraturan</span><span>${DB.peraturan.length}</span></div><div class="ir"><span>Pasal</span><span>${DB.pasal.length}</span></div><div class="ir"><span>Relasi</span><span>${DB.relasi_peraturan.length}</span></div></div><div class="sec">Penyimpanan offline</div><div class="sgrp"><div class="ir"><span>Indeks cari isi pasal</span><span>${IDX?'Siap · '+Object.keys(IDX.p).length.toLocaleString('id-ID')+' kata':'Belum diunduh'}</span></div><div class="ir"><span>Teks pasal di perangkat</span><span id="offSt">${OFF?`Menyimpan ${OFF.n} dari ${OFF.t}…`:`${PSV.size} dari ${DB.peraturan.filter(p=>p.n_pasal).length} peraturan`}</span></div></div><button class="fbtn" data-sact="offall">Simpan semua teks pasal untuk offline</button><p class="fn">Sekitar 90 MB. Pencarian isi pasal sudah mencakup semua peraturan lewat indeks; ini hanya agar teksnya bisa dibaca tanpa sinyal. Boleh ditinggal, proses berjalan di latar.</p>
  <button class="fbtn" data-sact="imp">Impor database versi baru (.json)</button><p class="fn">Berkas JSON berisi tabel dengan nama yang sama seperti skema: peraturan, pasal, relasi_peraturan, peraturan_topik, topik, jenis_peraturan, instansi, wilayah, sumber, ringkasan, tag, peraturan_tag, lampiran, dan info_db. Tabel yang tidak ada di berkas memakai data bawaan.</p>
  ${imp?'<button class="fbtn ghost" style="color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)" data-sact="unimp">Kembali ke database bawaan</button>':''}
  <button class="fbtn ghost" style="color:var(--acc-ink);box-shadow:inset 0 0 0 1.5px var(--acc)" data-sact="tpl">Salin contoh format JSON</button>

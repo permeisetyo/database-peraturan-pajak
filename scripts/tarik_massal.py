@@ -44,10 +44,36 @@ def lewati_djp(db, k):
     # dari pajak.go.id dan sudah dibaca dengan pembaca terbaru (atau sudah punya teks pasal)
     return bool(p.get('sumber_id') == 3 and p.get('diperbarui') and (p.get('n_pasal') or p.get('pembaca', 1) >= djp.PEMBACA))
 
+def dari_pdf(m):
+    import subprocess, tempfile
+    from pecah_pasal import pecah
+    import naskah_meta
+    try:
+        r = djp.ambil(m['pdf']); r.raise_for_status()
+        if not r.content.startswith(b'%PDF'): return []
+        with tempfile.TemporaryDirectory() as td:
+            pdf = os.path.join(td, 'n.pdf'); open(pdf, 'wb').write(r.content)
+            txt = subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True).stdout
+            try:
+                nm = naskah_meta.baca(pdf)
+                for k in ('tgl_ditetapkan', 'tgl_diundangkan', 'tgl_berlaku', 'ket_berlaku'):
+                    if nm.get(k) and not m.get(k): m[k] = nm[k]
+            except Exception: pass
+        if len(txt.strip()) < 200: return []
+        try: ps = pecah(txt)
+        except SystemExit: return []
+        m['dari_pdf'] = True
+        return [{'bab': x.get('bab'), 'nomor_pasal': x['nomor_pasal'], 'urutan': x['urutan'], 'isi': x['isi']} for x in ps]
+    except Exception as e:
+        print('  ! PDF gagal', m.get('kode'), e); return []
+
 def simpan_djp(db, m, hasil):
     s = re.sub(r'[^a-z0-9]+', '-', f"{m['jenis_kode']}-{m['nomor']}-{m['tahun']}".lower()).strip('-')
     folder = os.path.join(INBOX, s); os.makedirs(folder, exist_ok=True)
     pasal = m.pop('_pasal', [])
+    if not pasal and m.get('pdf'):
+        pasal = dari_pdf(m)  # halaman tanpa naskah HTML: baca PDF naskah asli
+        if pasal and not m.get('berlaku_rinci'): m['berlaku_rinci'] = djp.berlaku_rinci(pasal)
     m['topik'] = topik.usul(m.get('judul') or ''); m['status'] = 'setuju'; m['otomatis'] = True
     m['diambil'] = dt.date.today().isoformat(); m['pasal_terbaca'] = len(pasal)
     if pasal: simpan(os.path.join(folder, 'pasal.json'), [dict(x, peraturan_id=None) for x in pasal])

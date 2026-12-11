@@ -78,7 +78,7 @@ def baris(naskah):
 PASAL = re.compile(r'^Pasal\s+(\d+[A-Z]?|[IVXLC]+)$')
 # diktum keputusan (KMK, KEP, Keppres): KESATU, KEDUA, ... KEDUA PULUH SATU
 DIKTUM = re.compile(r'^(KE(?:SATU|DUA|TIGA|EMPAT|LIMA|ENAM|TUJUH|DELAPAN|SEMBILAN|SEPULUH|SEBELAS)(?:\s+(?:BELAS|PULUH(?:\s+(?:SATU|DUA|TIGA|EMPAT|LIMA|ENAM|TUJUH|DELAPAN|SEMBILAN))?))?)\s*:?\s*(.*)$')
-PEMBACA = 2  # naikkan bila cara membaca naskah berubah, supaya hasil lama dibaca ulang
+PEMBACA = 3  # naikkan bila cara membaca naskah berubah, supaya hasil lama dibaca ulang
 BAB = re.compile(r'^(BAB\s+[IVXLC]+[A-Z]?)\b\s*(.*)$')
 
 def pasal_dari_baris(rows):
@@ -141,6 +141,17 @@ def berlaku(pasal):
             return tanggal(ket), ket
     return None, None
 
+def berlaku_rinci(pasal):
+    """Ketentuan mulai berlaku yang berbeda-beda per bagian (mis. UU HPP: klaster PPN berlaku 1 April 2022).
+    Diambil dari pasal penutup: kalimat/butir yang memuat 'berlaku' beserta tanggal atau tahun pajak."""
+    out = []
+    for p in pasal[-3:]:
+        for baris in p['isi'].split('\n'):
+            b = baris.strip().lstrip('@#').strip()
+            if re.search(r'berlaku', b, re.I) and re.search(r'\d{4}|tahun pajak|diundangkan|ditetapkan', b, re.I) and len(b) < 600:
+                if b not in out: out.append(b)
+    return out if len(out) > 1 else []
+
 def pencabutan_dari_teks(pasal):
     """Rujukan yang 'dicabut dan dinyatakan tidak berlaku' di pasal penutup, bila riwayat situs kosong."""
     out = []
@@ -198,4 +209,4 @@ def baca(href):
     return {'kode': lengkap, 'jenis_kode': jenis, 'nomor': nomor, 'tahun': tahun, 'nomor_lengkap': lengkap,
             'judul': kalimat(tentang), 'tgl_ditetapkan': tgl, 'tgl_berlaku': tb, 'ket_berlaku': ket,
             'url_sumber': url, 'pdf': naskah_pdf, 'lampiran_url': lampiran, 'relasi': relasi, 'terkait': terkait,
-            'sumber': 'pajak.go.id', 'pembaca': PEMBACA, '_pasal': pasal, 'baris_naskah': len(rows)}
+            'sumber': 'pajak.go.id', 'pembaca': PEMBACA, '_pasal': pasal, 'berlaku_rinci': berlaku_rinci(pasal), 'baris_naskah': len(rows)}

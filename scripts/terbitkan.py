@@ -90,7 +90,7 @@ def main():
                   'tgl_berlaku': m.get('tgl_berlaku'), 'ket_berlaku': m.get('ket_berlaku'), 'dimuat': m.get('dimuat'), 'instansi_id': KODE.instansi(m['jenis_kode'], m['nomor']), 'wilayah_id': None,
                   'url_sumber': m['url_sumber'], 'file_pdf': m.get('pdf'), 'sumber_id': 3 if m.get('sumber') == 'pajak.go.id' else 1, 'diperbarui': dt.date.today().isoformat(),
                   'sumber_naskah': m.get('Sumber'), 'halaman': m.get('halaman'),
-                  'ditinjau': not m.get('otomatis'), 'status_jdih': m.get('Status'), 'pembaca': m.get('pembaca')})
+                  'ditinjau': not m.get('otomatis'), 'status_jdih': m.get('Status'), 'pembaca': m.get('pembaca'), 'berlaku_rinci': m.get('berlaku_rinci') or None})
         db['peraturan_topik'] = [x for x in db['peraturan_topik'] if x['peraturan_id'] != p['id']] + [{'peraturan_id': p['id'], 'topik_id': t} for t in m.get('topik', [])]
         lf = os.path.join(INBOX, s, 'lampiran', 'lampiran.json')
         if os.path.exists(lf):

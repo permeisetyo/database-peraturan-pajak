@@ -1,0 +1,66 @@
+name: Tarik massal dari JDIH
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      menit:
+        description: 'Lama satu jalan (menit, maks 330)'
+        default: '330'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: data-peraturan
+  cancel-in-progress: false
+
+jobs:
+  tarik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sudah selesai?
+        id: cek
+        run: |
+          if [ -f data/status_massal.json ] && python3 -c "import json,sys;sys.exit(0 if json.load(open('data/status_massal.json')).get('selesai') else 1)"; then
+            echo "selesai=1" >> $GITHUB_OUTPUT; echo "Pengambilan massal sudah selesai."
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.cek.outputs.selesai != '1'
+        with:
+          python-version: '3.12'
+      - name: Pasang alat PDF
+        if: steps.cek.outputs.selesai != '1'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-ind
+      - if: steps.cek.outputs.selesai != '1'
+        run: pip install -q -r requirements.txt
+      - name: Sisir JDIH
+        if: steps.cek.outputs.selesai != '1'
+        run: python scripts/tarik_massal.py --menit "${{ inputs.menit || '330' }}"
+      - name: Masukkan ke database
+        if: steps.cek.outputs.selesai != '1'
+        run: python scripts/terbitkan.py
+      - name: Simpan ke repositori
+        if: steps.cek.outputs.selesai != '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data inbox arsip
+          git diff --cached --quiet || (git commit -q -m "Tarik massal JDIH $(date -u +%F\ %H:%M)" && git push)
+      - uses: actions/configure-pages@v5
+        if: steps.cek.outputs.selesai != '1'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.cek.outputs.selesai != '1'
+        with:
+          path: dist
+      - id: deploy
+        if: steps.cek.outputs.selesai != '1'
+        uses: actions/deploy-pages@v4

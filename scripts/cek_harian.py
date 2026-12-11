@@ -38,7 +38,7 @@ def sudah_ada(db, kode, nomor, tahun):
     j = {x['id']: x['kode'] for x in db['jenis_peraturan']}
     return any(j.get(p['jenis_id']) == kode and str(p.get('nomor')) == str(nomor) and p.get('tahun') == tahun for p in db['peraturan'])
 
-def slug(kode, nomor, tahun): return f'{kode.lower()}-{nomor}-{tahun}'
+def slug(kode, nomor, tahun): return re.sub(r'[^a-z0-9]+', '-', f'{kode}-{nomor}-{tahun}'.lower()).strip('-')
 
 def proses(meta, db, catatan, lampiran=True):
     """Unduh PDF, pecah per pasal, tulis ke inbox. Kembalikan ringkasan satu baris."""

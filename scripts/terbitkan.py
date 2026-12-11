@@ -1,20 +1,26 @@
 """Gabungkan peraturan di inbox yang berstatus "setuju" ke data/db_dasar.json,
 lalu buat paket untuk aplikasi: dist/db.json (format impor aplikasi) dan dist/versi.json."""
 import datetime as dt, hashlib, json, os, re, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kode as KODE
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'data', 'db_dasar.json'); INBOX = os.path.join(ROOT, 'inbox'); ARSIP = os.path.join(ROOT, 'arsip'); DIST = os.path.join(ROOT, 'dist'); PASAL = os.path.join(ROOT, 'data', 'pasal')
 INSTANSI = {'UU': 1, 'PERPPU': 2, 'PP': 2, 'PERPRES': 2, 'PMK': 3, 'KMK': 3}
 
 def kode_ke_kunci(k):
-    k = k.upper().strip()
-    m = re.match(r'^([A-Z]+) (\d+[A-Z]?) TAHUN (\d{4})$', k)
-    if m: return m.group(1), m.group(2), int(m.group(3)), None
-    m = re.match(r'^(\d+)/PMK\.\d+/(\d{4})$', k)
-    if m: return 'PMK', m.group(1), int(m.group(2)), k
-    m = re.match(r'^PER-(\d+)/PJ/(\d{4})$', k)
-    if m: return 'PER', m.group(1), int(m.group(2)), k
-    return None
+    r = KODE.normalisasi(k)
+    if not r: return None
+    j, no, th, lengkap = r
+    return j, no, th, lengkap
+
+NAMA_JENIS = {'KEPPRES': ('Keputusan Presiden', 4)}
+def tambah_jenis(db, jenis, jkode, kd):
+    if kd in jenis: return
+    nid = max(j['id'] for j in db['jenis_peraturan']) + 1
+    nama, tingkat = NAMA_JENIS.get(kd, (kd, 99))
+    db['jenis_peraturan'].append({'id': nid, 'kode': kd, 'nama': nama, 'tingkat_hierarki': tingkat})
+    jenis[kd] = nid; jkode[nid] = kd
 
 def tetapkan_status(db):
     """Status peraturan yang belum ditinjau diturunkan dari relasi: dicabut > diubah > berlaku.
@@ -44,11 +50,12 @@ def main():
         p = cari(m['jenis_kode'], m['nomor'], m['tahun'])
         if not p:
             p = {'id': nid('peraturan')}; db['peraturan'].append(p)
+        tambah_jenis(db, jenis, jkode, m['jenis_kode'])
         p.update({'jenis_id': jenis[m['jenis_kode']], 'nomor': m['nomor'], 'tahun': m['tahun'],
-                  'nomor_lengkap': f"{m['jenis_kode']} {m['nomor']} Tahun {m['tahun']}", 'singkatan': p.get('singkatan', ''),
+                  'nomor_lengkap': m.get('nomor_lengkap') or f"{m['jenis_kode']} {m['nomor']} Tahun {m['tahun']}", 'singkatan': p.get('singkatan', ''),
                   'judul': m.get('judul') or p.get('judul', ''), 'tgl_ditetapkan': m.get('tgl_ditetapkan'), 'tgl_diundangkan': m.get('tgl_diundangkan'),
-                  'tgl_berlaku': m.get('tgl_berlaku'), 'ket_berlaku': m.get('ket_berlaku'), 'dimuat': m.get('dimuat'), 'instansi_id': INSTANSI.get(m['jenis_kode'], 3), 'wilayah_id': None,
-                  'url_sumber': m['url_sumber'], 'file_pdf': m.get('pdf'), 'sumber_id': 1, 'diperbarui': dt.date.today().isoformat(),
+                  'tgl_berlaku': m.get('tgl_berlaku'), 'ket_berlaku': m.get('ket_berlaku'), 'dimuat': m.get('dimuat'), 'instansi_id': KODE.instansi(m['jenis_kode'], m['nomor']), 'wilayah_id': None,
+                  'url_sumber': m['url_sumber'], 'file_pdf': m.get('pdf'), 'sumber_id': 3 if m.get('sumber') == 'pajak.go.id' else 1, 'diperbarui': dt.date.today().isoformat(),
                   'sumber_naskah': m.get('Sumber'), 'halaman': m.get('halaman'),
                   'ditinjau': not m.get('otomatis'), 'status_jdih': m.get('Status')})
         db['peraturan_topik'] = [x for x in db['peraturan_topik'] if x['peraturan_id'] != p['id']] + [{'peraturan_id': p['id'], 'topik_id': t} for t in m.get('topik', [])]
@@ -72,10 +79,11 @@ def main():
             if not k: continue
             kd, no, th, asli = k
             q = cari(kd, no, th)
-            if not q and kd in jenis:
+            if not q:
+                tambah_jenis(db, jenis, jkode, kd)
                 q = {'id': nid('peraturan'), 'jenis_id': jenis[kd], 'nomor': int(no) if no.isdigit() else no, 'tahun': th,
-                     'nomor_lengkap': asli or f'{kd} {no} Tahun {th}', 'singkatan': '', 'judul': r.get('judul', ''), 'instansi_id': INSTANSI.get(kd, 3),
-                     'wilayah_id': None, 'url_sumber': 'https://jdih.kemenkeu.go.id', 'sumber_id': 1}
+                     'nomor_lengkap': asli or f'{kd} {no} Tahun {th}', 'singkatan': '', 'judul': r.get('judul', ''), 'instansi_id': KODE.instansi(kd, no),
+                     'wilayah_id': None, 'url_sumber': ('https://www.pajak.go.id' + r['href']) if r.get('href') else 'https://jdih.kemenkeu.go.id', 'sumber_id': 3 if r.get('href') else 1}
                 db['peraturan'].append(q)
             if not q: continue
             dari, ke = (p['id'], q['id']) if r['arah'] == 'keluar' else (q['id'], p['id'])

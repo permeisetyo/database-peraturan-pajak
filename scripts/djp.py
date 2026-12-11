@@ -76,6 +76,9 @@ def baris(naskah):
     return out
 
 PASAL = re.compile(r'^Pasal\s+(\d+[A-Z]?|[IVXLC]+)$')
+# diktum keputusan (KMK, KEP, Keppres): KESATU, KEDUA, ... KEDUA PULUH SATU
+DIKTUM = re.compile(r'^(KE(?:SATU|DUA|TIGA|EMPAT|LIMA|ENAM|TUJUH|DELAPAN|SEMBILAN|SEPULUH|SEBELAS)(?:\s+(?:BELAS|PULUH(?:\s+(?:SATU|DUA|TIGA|EMPAT|LIMA|ENAM|TUJUH|DELAPAN|SEMBILAN))?))?)\s*:?\s*(.*)$')
+PEMBACA = 2  # naikkan bila cara membaca naskah berubah, supaya hasil lama dibaca ulang
 BAB = re.compile(r'^(BAB\s+[IVXLC]+[A-Z]?)\b\s*(.*)$')
 
 def pasal_dari_baris(rows):
@@ -88,6 +91,12 @@ def pasal_dari_baris(rows):
         mb = BAB.match(s) if not label else None
         if mb and (cur is None or not re.match(r'^[IVXLC]+$', cur['nomor_pasal'])):
             bab = (mb.group(1) + (' ' + mb.group(2) if mb.group(2) else '')).strip(); continue
+        md = DIKTUM.match(s) if not label else None
+        if md and (cur is None or re.match(r'^KE[A-Z]', cur['nomor_pasal'])):
+            cur = {'bab': None, 'nomor_pasal': md.group(1), 'urutan': len(hasil) + 1, '_l': [], '_g': None}
+            hasil.append(cur); dasar = None
+            if md.group(2).strip(): cur['_l'].append(md.group(2).strip())
+            continue
         mp = PASAL.match(s) if not label else None
         if mp:
             no = mp.group(1)
@@ -189,4 +198,4 @@ def baca(href):
     return {'kode': lengkap, 'jenis_kode': jenis, 'nomor': nomor, 'tahun': tahun, 'nomor_lengkap': lengkap,
             'judul': kalimat(tentang), 'tgl_ditetapkan': tgl, 'tgl_berlaku': tb, 'ket_berlaku': ket,
             'url_sumber': url, 'pdf': naskah_pdf, 'lampiran_url': lampiran, 'relasi': relasi, 'terkait': terkait,
-            'sumber': 'pajak.go.id', '_pasal': pasal, 'baris_naskah': len(rows)}
+            'sumber': 'pajak.go.id', 'pembaca': PEMBACA, '_pasal': pasal, 'baris_naskah': len(rows)}

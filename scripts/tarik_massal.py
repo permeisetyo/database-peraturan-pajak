@@ -39,7 +39,10 @@ def sudah_lengkap(db, kode, nomor, tahun):
 def lewati_djp(db, k):
     """Teks dari pajak.go.id lebih rapi: hanya dilewati bila sudah dari pajak.go.id atau sudah ditinjau manual."""
     p = cari_db(db, k[0], k[1], k[2])
-    return bool(p and (p.get('sumber_id') == 3 and p.get('diperbarui') or p.get('ditinjau') is True))
+    if not p: return False
+    if p.get('ditinjau') is True: return True
+    # dari pajak.go.id dan sudah dibaca dengan pembaca terbaru (atau sudah punya teks pasal)
+    return bool(p.get('sumber_id') == 3 and p.get('diperbarui') and (p.get('n_pasal') or p.get('pembaca', 1) >= djp.PEMBACA))
 
 def simpan_djp(db, m, hasil):
     s = re.sub(r'[^a-z0-9]+', '-', f"{m['jenis_kode']}-{m['nomor']}-{m['tahun']}".lower()).strip('-')
@@ -53,6 +56,10 @@ def simpan_djp(db, m, hasil):
 
 def tarik_djp(db, st, habis, hasil):
     """Tahap 1: semua peraturan di pajak.go.id (UU, PP, Perpres, PMK, KMK, PER Dirjen Pajak), terbaru dulu."""
+    if st.get('djp_pembaca', 1) < djp.PEMBACA:
+        # pembaca naskah diperbarui: sisir ulang daftar pajak.go.id; yang sudah lengkap tetap dilewati
+        st['djp'] = {}; st['djp_pembaca'] = djp.PEMBACA; st['selesai'] = False
+        print(f'Pembaca pajak.go.id versi {djp.PEMBACA}: daftar disisir ulang', flush=True)
     for tipe in djp.TIPE:
         s = st.setdefault('djp', {}).setdefault(tipe, {'cursor': None, 'selesai': False, 'dibaca': 0})
         if s['selesai']: continue
@@ -63,6 +70,7 @@ def tarik_djp(db, st, habis, hasil):
             putus = False
             for it in items:
                 if habis(): putus = True; break
+                if re.search(r'nilai kurs|kurs sebagai dasar', (it.get('description') or '').lower()): continue  # KMK kurs mingguan
                 k = KODE.normalisasi(it.get('title', '')) or KODE.normalisasi(it.get('slug', '').replace('-', ' '))
                 if k and (lewati_djp(db, k) or os.path.exists(os.path.join(INBOX, re.sub(r'[^a-z0-9]+', '-', f'{k[0]}-{k[1]}-{k[2]}'.lower()).strip('-'), 'meta.json'))): continue
                 try:

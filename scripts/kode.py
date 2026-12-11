@@ -40,6 +40,17 @@ def normalisasi(teks):
     if m:
         no, unit, th = _n(m.group(1)), m.group(2).upper(), int(m.group(3))
         return 'KMK', f'{no}/MK/{unit}', th, f'{no}/MK/{unit}/{th}'
+    # bentuk lain nomor KMK/KEP: 12/KM.10/2025, 13/KM.10/KF.4/2025, KEP-5/KM.1/2003, 61/MK.3/2010, 9/KMK.03/UP.4/2001
+    m = re.search(r'(?:\b(?:KEP|KMK|PMK)\s*-?\s*)?\b0*(\d+[A-Za-z]?)\s*[-/]\s*((?:KMK|KM|MK|PMK|PJ)\b[A-Z0-9./ ]*?)\s*[/.]\s*((?:19|20)\d{2})\b', t, re.I)
+    if m:
+        no, unit, th = _n(m.group(1)), re.sub(r'[\s/]+', '/', m.group(2).upper()).strip('/.'), int(m.group(3))
+        depan = t[:m.start()].lower()
+        if 'peraturan menteri' in depan or unit.startswith('PMK'): j = 'PMK'
+        elif 'keputusan menteri' in depan: j = 'KMK'
+        elif 'direktur jenderal' in depan or unit.startswith('PJ'): j = 'KEP'
+        else: j = 'KMK'
+        if re.fullmatch(r'(KMK|PMK)\.\d+', unit): return j, no, th, f'{no}/{unit}/{th}'
+        return j, f'{no}/{unit}', th, f'{no}/{unit}/{th}'
     # "PMK 8 TAHUN 2026" / "Undang-Undang Nomor 6 Tahun 1983"
     m = re.search(r'(?:nomor|no\.)?\s*0*(\d+[A-Z]?)\s+tahun\s+(\d{4})', t, re.I)
     if m:

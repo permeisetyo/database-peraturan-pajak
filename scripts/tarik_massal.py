@@ -54,6 +54,31 @@ def simpan_djp(db, m, hasil):
     simpan(os.path.join(folder, 'meta.json'), m)
     hasil.append(m['kode']); print('  +', m['kode'], f'({len(pasal)} pasal) —', (m.get('judul') or '')[:80], flush=True)
 
+def proses_item_djp(db, it, hasil):
+    if re.search(r'nilai kurs|kurs sebagai dasar', (it.get('description') or '').lower()): return
+    k = KODE.normalisasi(it.get('title', '')) or KODE.normalisasi(it.get('slug', '').replace('-', ' '))
+    if k and (lewati_djp(db, k) or os.path.exists(os.path.join(INBOX, re.sub(r'[^a-z0-9]+', '-', f'{k[0]}-{k[1]}-{k[2]}'.lower()).strip('-'), 'meta.json'))): return
+    try:
+        m = djp.baca(it['href'])
+        if m and not m.get('gagal'): simpan_djp(db, m, hasil)
+        elif m: print('  !', m['gagal'])
+    except Exception as e: print('  ! gagal', it.get('href'), e)
+
+def pantau(db, st, habis, hasil):
+    """Setelah penyisiran selesai: tiap jalan cukup periksa halaman terbaru tiap jenis di pajak.go.id
+    dan dua halaman pertama JDIH tahun berjalan, untuk peraturan yang baru terbit."""
+    print('Mode pantau: memeriksa peraturan terbaru', flush=True)
+    for tipe in djp.TIPE:
+        if habis(): return
+        try: items, _ = djp.daftar(tipe)
+        except Exception as e: print('  ! daftar gagal', tipe, e); continue
+        for it in items: proses_item_djp(db, it, hasil)
+    th = dt.date.today().year
+    for hal in (1, 2):
+        try: kartu, _ = jdih.daftar_tahun(th, hal)
+        except Exception as e: print('  ! JDIH gagal', e); break
+        for slug_, teks in kartu: proses_jdih(db, slug_, teks, hasil)
+
 def tarik_djp(db, st, habis, hasil):
     """Tahap 1: semua peraturan di pajak.go.id (UU, PP, Perpres, PMK, KMK, PER Dirjen Pajak), terbaru dulu."""
     if st.get('djp_pembaca', 1) < djp.PEMBACA:
@@ -70,14 +95,7 @@ def tarik_djp(db, st, habis, hasil):
             putus = False
             for it in items:
                 if habis(): putus = True; break
-                if re.search(r'nilai kurs|kurs sebagai dasar', (it.get('description') or '').lower()): continue  # KMK kurs mingguan
-                k = KODE.normalisasi(it.get('title', '')) or KODE.normalisasi(it.get('slug', '').replace('-', ' '))
-                if k and (lewati_djp(db, k) or os.path.exists(os.path.join(INBOX, re.sub(r'[^a-z0-9]+', '-', f'{k[0]}-{k[1]}-{k[2]}'.lower()).strip('-'), 'meta.json'))): continue
-                try:
-                    m = djp.baca(it['href'])
-                    if m and not m.get('gagal'): simpan_djp(db, m, hasil)
-                    elif m: print('  !', m['gagal'])
-                except Exception as e: print('  ! gagal', it.get('href'), e)
+                proses_item_djp(db, it, hasil)
                 s['dibaca'] += 1
             if putus: break  # halaman ini diulang pada jalan berikutnya; yang sudah masuk inbox dilewati
             s['cursor'] = nxt
@@ -95,6 +113,8 @@ def main():
     db = muat(DB, None); st = muat(STATUS, {'jumlah': 0})
     hasil = []
     def habis(): return time.time() > batas or (a.maks and len(hasil) >= a.maks)
+    if st.get('tahap') == 'pantau' and st.get('djp_pembaca', 1) >= djp.PEMBACA and not a.jenis:
+        pantau(db, st, habis, hasil); return selesai_jalan(st, hasil)
     if not a.jenis or a.jenis.lower() == 'djp':
         tarik_djp(db, st, habis, hasil); simpan(STATUS, st)
         if a.jenis.lower() == 'djp': return selesai_jalan(st, hasil)
@@ -111,19 +131,7 @@ def main():
             except Exception as e: print('  ! daftar gagal', th, e); time.sleep(30); break
             for slug_, teks in kartu:
                 if habis(): break
-                if not perlu({'judul': teks}): continue
-                k = KODE.normalisasi(teks) or KODE.normalisasi(slug_.replace('-', ' '))
-                if k and (sudah_lengkap(db, k[0], k[1], k[2]) or os.path.exists(os.path.join(INBOX, slug(k[0], k[1], k[2]), 'meta.json'))): continue
-                try:
-                    meta = jdih.baca_slug(slug_)
-                    if meta and perlu(meta) and not sudah_lengkap(db, meta['jenis_kode'], meta['nomor'], meta['tahun']):
-                        proses(meta, db, [], lampiran=False)
-                        f = os.path.join(INBOX, slug(meta['jenis_kode'], meta['nomor'], meta['tahun']), 'meta.json')
-                        m = muat(f, None)
-                        if m:
-                            m['status'] = 'setuju'; m['otomatis'] = True; m['sumber'] = 'jdih'; simpan(f, m)
-                            hasil.append(meta['kode']); print('  +', meta['kode'], '—', (meta.get('judul') or '')[:80], flush=True)
-                except Exception as e: print('  ! gagal', slug_, e)
+                proses_jdih(db, slug_, teks, hasil)
             if habis(): break
             if berikut: s['halaman'] += 1
             else: s['selesai'] = True; print(f'JDIH {th}: selesai', flush=True)
@@ -132,15 +140,31 @@ def main():
         if habis(): break
     return selesai_jalan(st, hasil)
 
+def proses_jdih(db, slug_, teks, hasil):
+    if not perlu({'judul': teks}): return
+    k = KODE.normalisasi(teks) or KODE.normalisasi(slug_.replace('-', ' '))
+    if k and (sudah_lengkap(db, k[0], k[1], k[2]) or os.path.exists(os.path.join(INBOX, slug(k[0], k[1], k[2]), 'meta.json'))): return
+    try:
+        meta = jdih.baca_slug(slug_)
+        if meta and perlu(meta) and not sudah_lengkap(db, meta['jenis_kode'], meta['nomor'], meta['tahun']):
+            proses(meta, db, [], lampiran=False)
+            f = os.path.join(INBOX, slug(meta['jenis_kode'], meta['nomor'], meta['tahun']), 'meta.json')
+            m = muat(f, None)
+            if m:
+                m['status'] = 'setuju'; m['otomatis'] = True; m['sumber'] = 'jdih'; simpan(f, m)
+                hasil.append(meta['kode']); print('  +', meta['kode'], '—', (meta.get('judul') or '')[:80], flush=True)
+    except Exception as e: print('  ! gagal', slug_, e)
+
 def selesai_jalan(st, hasil):
     tahun_ini = dt.date.today().year
     st['jumlah'] = st.get('jumlah', 0) + len(hasil); st['terakhir_jalan'] = dt.datetime.now(dt.timezone.utc).isoformat(timespec='minutes')
     djp_ok = all(st.get('djp', {}).get(t, {}).get('selesai') for t in djp.TIPE)
     jdih_ok = all(st.get('jdih', {}).get(str(t), {}).get('selesai') for t in range(TAHUN_AWAL, tahun_ini + 1))
-    st['selesai'] = bool(djp_ok and jdih_ok)
+    st['tahap'] = 'pantau' if djp_ok and jdih_ok else 'sisir'
+    st['selesai'] = False  # workflow tetap berjalan tiap 6 jam untuk memantau peraturan baru
     sisa = [t for t in djp.TIPE if not st.get('djp', {}).get(t, {}).get('selesai')] + [str(t) for t in range(TAHUN_AWAL, tahun_ini + 1) if not st.get('jdih', {}).get(str(t), {}).get('selesai')]
     simpan(STATUS, st)
-    print(f'Jalan ini: {len(hasil)} peraturan diambil. Total sejauh ini: {st["jumlah"]}. ' + ('SEMUA SELESAI.' if st['selesai'] else f'Belum selesai, masih tersisa: {", ".join(sisa[:12])}{" …" if len(sisa) > 12 else ""}'))
+    print(f'Jalan ini: {len(hasil)} peraturan diambil. Total sejauh ini: {st["jumlah"]}. ' + ('Penyisiran selesai, mode pantau.' if st.get('tahap') == 'pantau' else f'Belum selesai, masih tersisa: {", ".join(sisa[:12])}{" …" if len(sisa) > 12 else ""}'))
 
 if __name__ == '__main__':
     main()

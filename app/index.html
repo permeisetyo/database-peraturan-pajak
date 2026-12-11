@@ -1403,19 +1403,31 @@ function hlRe(q){const sets=qSets(q);if(!sets.length)return null;const E=x=>x.re
  const ph=sets.map(s=>s.map(E).join('[\\s\\W]*(?:pasal[\\s\\W]*)?')).join('|'),wd=[...new Set(sets.flat())].map(E).join('|');
  return{ph:new RegExp('('+ph+')','gi'),wd:new RegExp('(?<![a-z0-9])('+wd+')','gi')}}
 function countHits(txt,re){if(!re)return 0;const a=txt.match(re.ph);return a?a.length:(txt.match(re.wd)||[]).length}
+/* indeks isi pasal (dari pipeline): kata -> id peraturan. Disimpan di HP, jadi pencarian isi pasal
+   mencakup semua peraturan walau teks pasalnya belum diunduh. */
+let IDX=null;const IDXC=new Map();
+function idxPasang(j){if(!j||!j.p)return;IDX={v:j.v,p:j.p,k:Object.keys(j.p).sort()};IDXC.clear()}
+function idxDek(s){const o=[];let a=0;for(const x of s.split(',')){a+=parseInt(x,16);o.push(a)}return o}
+function idxCari(t){if(IDXC.has(t))return IDXC.get(t);const K=IDX.k;let lo=0,hi=K.length;while(lo<hi){const m=lo+hi>>1;K[m]<t?lo=m+1:hi=m}
+ const s=new Set();for(let i=lo,n=0;i<K.length&&K[i].startsWith(t)&&n<300;i++,n++)idxDek(IDX.p[K[i]]).forEach(x=>s.add(x));if(IDXC.size>200)IDXC.clear();IDXC.set(t,s);return s}
+function idxHits(sets){if(!IDX||!sets.length)return null;const all=new Set();
+ sets.forEach(ts=>{let acc=null;for(const t of ts){if(!t||t.length<2&&!/\d/.test(t))continue;const s=idxCari(t);acc=acc?new Set([...acc].filter(x=>s.has(x))):new Set(s);if(!acc.size)break}if(acc)acc.forEach(x=>all.add(x))});return all}
+async function cekIndeks(v,manual){if(!v||!v.indeks||IDX&&IDX.v===v.indeks)return;
+ try{const j=await fetch(new URL(v.url_indeks||'indeks.json',UPD_BASE).href,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject());if(!j||!j.p)return;
+  idxPasang(j);IDB.put('idx',j).catch(()=>{});if(S.q)renderCari();if(manual)toast('Indeks pencarian isi pasal diperbarui')}catch(_){}}
 function pasalHits(p,sets){const ps=IX.pas[p.id]||[];return ps.filter(x=>sets.some(s=>hasAll(' '+x._n+' ',s)))}
 function search(q,f){
- const sets=qSets(q);let out=[];
+ const sets=qSets(q);let out=[];const IH=idxHits(sets);
  DB.peraturan.forEach(p=>{
   if(f.top&&!p._root.includes(f.top))return;
   if(f.st==='berlaku'&&(p.status==='Dicabut'||p.status==='Belum berlaku'))return;
   if(f.jn.length&&!f.jn.includes(p._j.kode))return;
   if(f.yr&&yr(p)!==f.yr)return;
   if(!sets.length){out.push({p,s:0,h:[]});return}
-  const t=sets.some(s=>hasAll(p._doc,s)),h=pasalHits(p,sets);
-  if(!t&&!h.length)return;
+  const t=sets.some(s=>hasAll(p._doc,s)),h=pasalHits(p,sets),ix=!h.length&&!!IH&&IH.has(p.id);
+  if(!t&&!h.length&&!ix)return;
   const tk=norm(q).split(' '),exact=tk.includes(String(p.nomor))&&(tk.includes(p._j.kode.toLowerCase())||!!p.tahun)&&(!p.tahun||tk.includes(String(p.tahun)))?25:0;
-  out.push({p,s:(t?10:0)+exact+Math.min(h.length,10)+(12-p._j.tingkat_hierarki)*.05,h});
+  out.push({p,s:(t?10:0)+exact+Math.min(h.length,10)+(ix?4:0)+(12-p._j.tingkat_hierarki)*.05,h,ix});
  });
  if(f.sort==='terbaru'||(!sets.length&&f.sort==='relevansi'))out.sort((a,b)=>tglP(b.p).localeCompare(tglP(a.p))||sortN(a.p,b.p));else if(f.sort==='hierarki')out.sort((a,b)=>sortH(a.p,b.p));else out.sort((a,b)=>b.s-a.s||sortH(a.p,b.p));
  return out;
@@ -1439,9 +1451,16 @@ function dbSimpan(j){IDB.put('dbpp.db',j).catch(()=>{});try{localStorage.removeI
 /* teks pasal peraturan hasil pengambilan massal tidak ikut di db.json: diunduh saat dibuka, lalu disimpan di perangkat */
 function pasangPasal(pid,arr){const a=arr.map(x=>Object.assign({},x,{peraturan_id:pid,_n:norm(x.isi)})).sort((a,b)=>a.urutan-b.urutan);DB.pasal=DB.pasal.filter(x=>x.peraturan_id!==pid).concat(a);IX.pas[pid]=a}
 async function muatPasal(pid){if(IX.pas[pid])return true;const k='pasal/'+pid;
- try{const c=await IDB.get(k);if(Array.isArray(c)){pasangPasal(pid,c);return true}}catch(_){}
+ try{const c=await IDB.get(k);if(Array.isArray(c)){pasangPasal(pid,c);PSV.add(pid);return true}}catch(_){}
  if(typeof UPD_BASE==='undefined'||!UPD_BASE)return false;
- try{const r=await fetch(UPD_BASE+k+'.json');if(!r.ok)return false;const a=await r.json();if(!Array.isArray(a))return false;pasangPasal(pid,a);IDB.put(k,a).catch(()=>{});return true}catch(_){return false}}
+ try{const r=await fetch(UPD_BASE+k+'.json');if(!r.ok)return false;const a=await r.json();if(!Array.isArray(a))return false;pasangPasal(pid,a);IDB.put(k,a).then(()=>{PSV.add(pid);savePSV()}).catch(()=>{});return true}catch(_){return false}}
+const PSV=new Set(lsJ('dbpp.psv',[]));let psvT;const savePSV=()=>{clearTimeout(psvT);psvT=setTimeout(()=>lsSet('dbpp.psv',JSON.stringify([...PSV])),400)};
+let OFF=null;
+async function simpanSemua(){if(OFF)return;if(typeof UPD_BASE==='undefined'||!UPD_BASE){toast('Sumber pembaruan belum diatur');return}
+ const ids=DB.peraturan.filter(p=>p.n_pasal&&!PSV.has(p.id)).map(p=>p.id);if(!ids.length){toast('Semua teks pasal sudah tersimpan di perangkat');return}
+ OFF={n:0,t:ids.length,gagal:0};const upd=()=>{const e=document.getElementById('offSt');if(e)e.textContent=OFF?`Menyimpan ${OFF.n} dari ${OFF.t}…`:`${PSV.size} dari ${DB.peraturan.filter(p=>p.n_pasal).length} peraturan`};
+ let i=0;const kerja=async()=>{while(i<ids.length&&OFF){const pid=ids[i++];try{const r=await fetch(UPD_BASE+'pasal/'+pid+'.json');if(r.ok){const a=await r.json();await IDB.put('pasal/'+pid,a);PSV.add(pid)}else OFF.gagal++}catch(_){OFF.gagal++}OFF.n++;if(OFF.n%25===0){savePSV();upd()}}};
+ upd();await Promise.all([kerja(),kerja(),kerja(),kerja()]);const g=OFF?OFF.gagal:0;OFF=null;savePSV();upd();toast(g?`Selesai, ${g} gagal · coba lagi saat sinyal bagus`:'Semua teks pasal tersimpan untuk offline')}
 /* diktum keputusan (KESATU, KEDUA, …) bukan pasal */
 const psLab=n=>/^KE[A-Z]/.test(String(n))?'Diktum '+n:'Pasal '+n;
 const kb=n=>n?(n<1024*1024?Math.max(1,Math.round(n/1024))+' KB':(n/1048576).toFixed(1)+' MB'):'';
@@ -1496,7 +1515,7 @@ function card(r,q){
  return `<button class="itm" data-open="${p.id}"${h.length?` data-pasal="${esc(h[0].nomor_pasal)}"`:''}><div class="bd"><span class="bj">${esc(p._j.kode)}</span><span class="bs ${stCls(p.status)}">${esc(p.status)}</span>${p.ditinjau===false?'<span class="bo" title="Diambil otomatis dari JDIH, belum ditinjau">Otomatis</span>':''}<span class="tp">${esc(topLabel(p))}</span></div>
  <h3>${esc(p.nomor_lengkap)}${p.singkatan&&p._j.kode==='UU'?` tentang ${esc(p.singkatan)}`:''}</h3><p>${esc(p.judul)}</p>
  ${lc?`<div class="chg">Terakhir diubah dengan ${esc(lc.nomor_lengkap)}${lc.singkatan?` (${esc(lc.singkatan)})`:''}</div>`:''}
- ${h.length?`<div class="hit">Cocok di ${h.length} pasal · buka ${esc(psLab(h[0].nomor_pasal))}</div>`:''}</button>`;
+ ${h.length?`<div class="hit">Cocok di ${h.length} pasal · buka ${esc(psLab(h[0].nomor_pasal))}</div>`:r.ix?'<div class="hit">Kata ini ada di isi pasalnya · ketuk untuk membuka</div>':''}</button>`;
 }
 const empty=(t,s,btn)=>`<div class="empty"><b>${t}</b>${s}${btn||''}</div>`;
 
@@ -2198,7 +2217,7 @@ const FX=[['slide','Geser','Halaman bergeser ke samping (bawaan)'],['fade','Puda
 const VIEW={
  menu:()=>`<div class="sgrp">${sItem('pref','gear','Preferensi','Tampilan, suara, haptic, dan transisi')}${sItem('data','db','Data & database','Versi database, impor, cadangan, hapus data')}${sItem('glos','book','Glosarium','Istilah status dan relasi peraturan')}${sItem('faq','help','FAQ','Pertanyaan yang sering diajukan')}${sItem('about','info','About App','Versi, sumber data, changelog, disclaimer, kontak')}</div><p class="sfoot">${APP_INFO.name} · v${APP_INFO.version}</p>`,
  pref:()=>swRow('theme','moon','Mode gelap','Tampilan gelap untuk kenyamanan mata',S.theme==='dark')+swRow('snd','vol','Suara ketik','Bunyi klik saat menyentuh tombol',Snd.on)+swRow('hap','hap','Haptic feedback','Getaran halus saat menyentuh dan menggeser',hap.on)+`<div class="sec">Transisi halaman</div><div class="sgrp" role="radiogroup">${FX.map(f=>`<button class="sitem" role="radio" aria-checked="${S.fx===f[0]}" data-fx="${f[0]}"><span class="stx"><b>${f[1]}</b><small>${f[2]}</small></span><span class="rad" aria-hidden="true"></span></button>`).join('')}</div>`,
- data:()=>{const imp=!!(lsGet('dbpp.db')||lsGet('dbpp.dbsrc'));return `<div class="sec">Database peraturan</div><div class="sgrp"><div class="ir"><span>Versi</span><span>${esc(DB.info_db.versi)}${imp?' · impor':' · bawaan'}</span></div><div class="ir"><span>Diperbarui</span><span>${esc(fmtD(DB.info_db.diperbarui))}</span></div><div class="ir"><span>Peraturan</span><span>${DB.peraturan.length}</span></div><div class="ir"><span>Pasal</span><span>${DB.pasal.length}</span></div><div class="ir"><span>Relasi</span><span>${DB.relasi_peraturan.length}</span></div></div>
+ data:()=>{const imp=!!(lsGet('dbpp.db')||lsGet('dbpp.dbsrc'));return `<div class="sec">Database peraturan</div><div class="sgrp"><div class="ir"><span>Versi</span><span>${esc(DB.info_db.versi)}${imp?' · impor':' · bawaan'}</span></div><div class="ir"><span>Diperbarui</span><span>${esc(fmtD(DB.info_db.diperbarui))}</span></div><div class="ir"><span>Peraturan</span><span>${DB.peraturan.length}</span></div><div class="ir"><span>Pasal</span><span>${DB.pasal.length}</span></div><div class="ir"><span>Relasi</span><span>${DB.relasi_peraturan.length}</span></div></div><div class="sec">Penyimpanan offline</div><div class="sgrp"><div class="ir"><span>Indeks cari isi pasal</span><span>${IDX?'Siap · '+IDX.k.length.toLocaleString('id-ID')+' kata':'Belum diunduh'}</span></div><div class="ir"><span>Teks pasal di perangkat</span><span id="offSt">${OFF?`Menyimpan ${OFF.n} dari ${OFF.t}…`:`${PSV.size} dari ${DB.peraturan.filter(p=>p.n_pasal).length} peraturan`}</span></div></div><button class="fbtn" data-sact="offall">Simpan semua teks pasal untuk offline</button><p class="fn">Sekitar 90 MB. Pencarian isi pasal sudah mencakup semua peraturan lewat indeks; ini hanya agar teksnya bisa dibaca tanpa sinyal. Boleh ditinggal, proses berjalan di latar.</p>
  <button class="fbtn" data-sact="imp">Impor database versi baru (.json)</button><p class="fn">Berkas JSON berisi tabel dengan nama yang sama seperti skema: peraturan, pasal, relasi_peraturan, peraturan_topik, topik, jenis_peraturan, instansi, wilayah, sumber, ringkasan, tag, peraturan_tag, lampiran, dan info_db. Tabel yang tidak ada di berkas memakai data bawaan.</p>
  ${imp?'<button class="fbtn ghost" style="color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)" data-sact="unimp">Kembali ke database bawaan</button>':''}
  <button class="fbtn ghost" style="color:var(--acc-ink);box-shadow:inset 0 0 0 1.5px var(--acc)" data-sact="tpl">Salin contoh format JSON</button>
@@ -2228,6 +2247,7 @@ $('setB').addEventListener('click',e=>{
   sw.setAttribute('aria-checked',k==='theme'?S.theme==='dark':k==='snd'?Snd.on:hap.on);return}
  const fx=e.target.closest('[data-fx]');if(fx){S.fx=fx.dataset.fx;applyFx();persist();$('setB').querySelectorAll('[data-fx]').forEach(b=>b.setAttribute('aria-checked',b===fx));return}
  const a=e.target.closest('[data-sact]');if(!a)return;const t=a.dataset.sact;
+ if(t==='offall'){simpanSemua();return}
  if(t==='imp')$('impF').click();
  else if(t==='unimp'){try{localStorage.removeItem('dbpp.db');localStorage.removeItem('dbpp.dbsrc')}catch(_){}IDB.del('dbpp.db').catch(()=>{});build(SEED);renderAll();renderSet(0);toast('Kembali ke database bawaan')}
  else if(t==='tpl')copy(JSON.stringify(exportDB(),null,1),'Format JSON database disalin');
@@ -2277,6 +2297,7 @@ let UPD_BUSY=0;
 async function cekUpdate(manual){if(UPD_BUSY)return;if(!UPD_BASE){if(manual)toast('Sumber pembaruan belum diatur');return}
  UPD_BUSY=1;if(manual)$('dbVer').textContent='Memeriksa…';
  try{const v=await fetch(UPD_BASE+'versi.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject());lsSet('dbpp.updT',String(Date.now()));
+  cekIndeks(v,manual);
   if(!v||!v.versi||v.versi<=(DB.info_db.versi||'')){if(manual)toast('Database sudah yang terbaru');return}
   const j=await fetch(new URL(v.url_db||'db.json',UPD_BASE).href,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject());if(!j||!Array.isArray(j.peraturan))return;
   const old=new Set(DB.peraturan.map(p=>p.id));build(Object.assign({},SEED,j));dbSimpan(j);renderAll();
@@ -2284,6 +2305,7 @@ async function cekUpdate(manual){if(UPD_BUSY)return;if(!UPD_BASE){if(manual)toas
   toast(baru.length?`${baru.length} peraturan baru: ${baru.slice(0,2).map(short).join(', ')}${baru.length>2?', …':''}`:`Database diperbarui ke v${DB.info_db.versi}`)}
  catch(e){if(manual)toast('Tidak bisa memeriksa · cek koneksi internet')}
  finally{UPD_BUSY=0;$('dbVer').textContent=DB.info_db.diperbarui?'Data '+fmtD(DB.info_db.diperbarui):'Offline'}}
+IDB.get('idx').then(idxPasang).catch(()=>{});
 IDB.get('dbpp.db').then(j=>{if(j&&Array.isArray(j.peraturan)&&String(j.info_db&&j.info_db.versi||'')>String(DB.info_db.versi||'')){build(Object.assign({},SEED,j));renderAll()}}).catch(()=>{}).finally(()=>cekUpdate(false));
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-(+lsGet('dbpp.updT')||0)>6*36e5)cekUpdate(false)});
 $('dbVer').addEventListener('click',e=>{e.stopPropagation();haptic('light');cekUpdate(true)});

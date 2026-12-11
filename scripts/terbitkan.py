@@ -1,6 +1,6 @@
 """Gabungkan peraturan di inbox yang berstatus "setuju" ke data/db_dasar.json,
 lalu buat paket untuk aplikasi: dist/db.json (format impor aplikasi) dan dist/versi.json."""
-import datetime as dt, hashlib, json, os, re, shutil, sys
+import datetime as dt, hashlib, json, os, re, shutil, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kode as KODE
 
@@ -21,6 +21,39 @@ def tambah_jenis(db, jenis, jkode, kd):
     nama, tingkat = NAMA_JENIS.get(kd, (kd, 99))
     db['jenis_peraturan'].append({'id': nid, 'kode': kd, 'nama': nama, 'tingkat_hierarki': tingkat})
     jenis[kd] = nid; jkode[nid] = kd
+
+def kata(teks):
+    """Sama dengan norm() di aplikasi: huruf kecil, aksen dibuang, selain huruf/angka jadi spasi."""
+    t = unicodedata.normalize('NFD', (teks or '').lower())
+    t = ''.join(c for c in t if not unicodedata.combining(c))
+    return set(w for w in re.sub(r'[^a-z0-9]+', ' ', t).split() if len(w) >= 2 or w.isdigit())
+
+def buat_indeks(db):
+    """Indeks isi pasal untuk pencarian di aplikasi tanpa mengunduh seluruh teks:
+    {"v": versi, "p": {kata: id peraturan bertambah, ditulis selisih heksadesimal dipisah koma}}."""
+    dok = {}
+    for x in db['pasal']:
+        dok.setdefault(x['peraturan_id'], set()).update(kata(x.get('isi')))
+    if os.path.isdir(PASAL):
+        for f in os.listdir(PASAL):
+            if not f.endswith('.json'): continue
+            try: ps = json.load(open(os.path.join(PASAL, f), encoding='utf8'))
+            except Exception: continue
+            s = dok.setdefault(int(f[:-5]), set())
+            for x in ps: s.update(kata(x.get('isi')))
+    post = {}
+    for pid in sorted(dok):
+        for w in dok[pid]: post.setdefault(w, []).append(pid)
+    def enc(ids):
+        out, prev = [], 0
+        for i in ids: out.append(format(i - prev, 'x')); prev = i
+        return ','.join(out)
+    p = {w: enc(v) for w, v in sorted(post.items())}
+    raw = json.dumps(p, separators=(',', ':')).encode('utf8')
+    v = hashlib.sha256(raw).hexdigest()[:12]
+    open(os.path.join(DIST, 'indeks.json'), 'wb').write(json.dumps({'v': v, 'p': p}, separators=(',', ':')).encode('utf8'))
+    print(f'Indeks pencarian: {len(dok)} peraturan, {len(p)} kata, {len(raw) // 1024} KB')
+    return v, len(raw)
 
 def tetapkan_status(db):
     """Status peraturan yang belum ditinjau diturunkan dari relasi: dicabut > diubah > berlaku.
@@ -105,8 +138,10 @@ def main():
     os.makedirs(DIST, exist_ok=True)
     data = json.dumps(db, ensure_ascii=False, separators=(',', ':')).encode('utf8')
     open(os.path.join(DIST, 'db.json'), 'wb').write(data)
+    iv, iu = buat_indeks(db)
     json.dump({'versi': db['info_db']['versi'], 'diperbarui': db['info_db']['diperbarui'], 'jumlah_peraturan': len(db['peraturan']),
-               'url_db': 'db.json', 'ukuran': len(data), 'sha256': hashlib.sha256(data).hexdigest()},
+               'url_db': 'db.json', 'ukuran': len(data), 'sha256': hashlib.sha256(data).hexdigest(),
+               'url_indeks': 'indeks.json', 'indeks': iv, 'ukuran_indeks': iu},
               open(os.path.join(DIST, 'versi.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     if os.path.isdir(PASAL):
         if os.path.exists(os.path.join(DIST, 'pasal')): shutil.rmtree(os.path.join(DIST, 'pasal'))

@@ -3,7 +3,7 @@ lalu buat paket untuk aplikasi: dist/db.json (format impor aplikasi) dan dist/ve
 import datetime as dt, hashlib, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DB = os.path.join(ROOT, 'data', 'db_dasar.json'); INBOX = os.path.join(ROOT, 'inbox'); ARSIP = os.path.join(ROOT, 'arsip'); DIST = os.path.join(ROOT, 'dist')
+DB = os.path.join(ROOT, 'data', 'db_dasar.json'); INBOX = os.path.join(ROOT, 'inbox'); ARSIP = os.path.join(ROOT, 'arsip'); DIST = os.path.join(ROOT, 'dist'); PASAL = os.path.join(ROOT, 'data', 'pasal')
 INSTANSI = {'UU': 1, 'PERPPU': 2, 'PP': 2, 'PERPRES': 2, 'PMK': 3, 'KMK': 3}
 
 def kode_ke_kunci(k):
@@ -15,6 +15,18 @@ def kode_ke_kunci(k):
     m = re.match(r'^PER-(\d+)/PJ/(\d{4})$', k)
     if m: return 'PER', m.group(1), int(m.group(2)), k
     return None
+
+def tetapkan_status(db):
+    """Status peraturan yang belum ditinjau diturunkan dari relasi: dicabut > diubah > berlaku.
+    Peraturan yang sudah ditinjau manual tidak disentuh."""
+    dicabut = {r['ke_id'] for r in db['relasi_peraturan'] if r['jenis_relasi'] == 'MENCABUT'}
+    diubah = {r['ke_id'] for r in db['relasi_peraturan'] if r['jenis_relasi'] in ('MENGUBAH', 'MENCABUT_SEBAGIAN')}
+    for p in db['peraturan']:
+        if p.get('ditinjau', True) and p.get('status'): continue
+        sj = (p.get('status_jdih') or '').lower()
+        if p['id'] in dicabut or 'tidak berlaku' in sj or 'dicabut' in sj: p['status'] = 'Dicabut'
+        elif p['id'] in diubah or 'diubah' in sj: p['status'] = 'Berlaku (diubah)'
+        else: p['status'] = 'Berlaku'
 
 def main():
     db = json.load(open(DB, encoding='utf8'))
@@ -37,7 +49,8 @@ def main():
                   'judul': m.get('judul') or p.get('judul', ''), 'tgl_ditetapkan': m.get('tgl_ditetapkan'), 'tgl_diundangkan': m.get('tgl_diundangkan'),
                   'tgl_berlaku': m.get('tgl_berlaku'), 'ket_berlaku': m.get('ket_berlaku'), 'dimuat': m.get('dimuat'), 'instansi_id': INSTANSI.get(m['jenis_kode'], 3), 'wilayah_id': None,
                   'url_sumber': m['url_sumber'], 'file_pdf': m.get('pdf'), 'sumber_id': 1, 'diperbarui': dt.date.today().isoformat(),
-                  'sumber_naskah': m.get('Sumber'), 'halaman': m.get('halaman')})
+                  'sumber_naskah': m.get('Sumber'), 'halaman': m.get('halaman'),
+                  'ditinjau': not m.get('otomatis'), 'status_jdih': m.get('Status')})
         db['peraturan_topik'] = [x for x in db['peraturan_topik'] if x['peraturan_id'] != p['id']] + [{'peraturan_id': p['id'], 'topik_id': t} for t in m.get('topik', [])]
         lf = os.path.join(INBOX, s, 'lampiran', 'lampiran.json')
         if os.path.exists(lf):
@@ -48,7 +61,12 @@ def main():
                 [dict(x, peraturan_id=p['id'], file=f"lampiran/{s}/{os.path.basename(x['file'])}") for x in json.load(open(lf, encoding='utf8'))]
         pf = os.path.join(INBOX, s, 'pasal.json')
         if os.path.exists(pf):
-            db['pasal'] = [x for x in db['pasal'] if x['peraturan_id'] != p['id']] + [dict(x, peraturan_id=p['id']) for x in json.load(open(pf, encoding='utf8'))]
+            # teks pasal disimpan satu berkas per peraturan (data/pasal/<id>.json) supaya db.json tetap kecil
+            ps = [dict(x, peraturan_id=p['id']) for x in json.load(open(pf, encoding='utf8'))]
+            os.makedirs(PASAL, exist_ok=True)
+            json.dump(ps, open(os.path.join(PASAL, f"{p['id']}.json"), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+            db['pasal'] = [x for x in db['pasal'] if x['peraturan_id'] != p['id']]
+            p['n_pasal'] = len(ps)
         for r in m.get('relasi', []):
             k = kode_ke_kunci(r['kode'])
             if not k: continue
@@ -63,13 +81,16 @@ def main():
             dari, ke = (p['id'], q['id']) if r['arah'] == 'keluar' else (q['id'], p['id'])
             if not any(x['dari_id'] == dari and x['ke_id'] == ke and x['jenis_relasi'] == r['jenis_relasi'] for x in db['relasi_peraturan']):
                 db['relasi_peraturan'].append({'id': nid('relasi_peraturan'), 'dari_id': dari, 'ke_id': ke, 'jenis_relasi': r['jenis_relasi'], 'pasal_terkait': None, 'catatan': None})
-        masuk.append((s, p['nomor_lengkap']))
+        masuk.append((s, p['nomor_lengkap'], bool(m.get('otomatis'))))
     hari = dt.date.today()
+    tetapkan_status(db)
     if masuk:
-        db['info_db'] = {'versi': dt.datetime.now(dt.timezone.utc).strftime('%Y.%m.%d.%H%M'), 'diperbarui': hari.isoformat(), 'catatan': 'Ditambahkan: ' + ', '.join(x[1] for x in masuk)}
+        db['info_db'] = {'versi': dt.datetime.now(dt.timezone.utc).strftime('%Y.%m.%d.%H%M'), 'diperbarui': hari.isoformat(), 'catatan': f'Ditambahkan {len(masuk)} peraturan: ' + ', '.join(x[1] for x in masuk[:20]) + (' …' if len(masuk) > 20 else '')}
         json.dump(db, open(DB, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
         os.makedirs(ARSIP, exist_ok=True)
-        for s, _ in masuk:
+        for s, _, oto in masuk:
+            if oto:  # pengambilan massal: isinya sudah ada di database & data/pasal, folder inbox tidak perlu diarsip
+                shutil.rmtree(os.path.join(INBOX, s), ignore_errors=True); continue
             tujuan = os.path.join(ARSIP, s)
             if os.path.exists(tujuan): shutil.rmtree(tujuan)
             shutil.move(os.path.join(INBOX, s), tujuan)
@@ -79,6 +100,9 @@ def main():
     json.dump({'versi': db['info_db']['versi'], 'diperbarui': db['info_db']['diperbarui'], 'jumlah_peraturan': len(db['peraturan']),
                'url_db': 'db.json', 'ukuran': len(data), 'sha256': hashlib.sha256(data).hexdigest()},
               open(os.path.join(DIST, 'versi.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    if os.path.isdir(PASAL):
+        if os.path.exists(os.path.join(DIST, 'pasal')): shutil.rmtree(os.path.join(DIST, 'pasal'))
+        shutil.copytree(PASAL, os.path.join(DIST, 'pasal'))
     if os.path.isdir(os.path.join(ROOT, 'lampiran')):
         if os.path.exists(os.path.join(DIST, 'lampiran')): shutil.rmtree(os.path.join(DIST, 'lampiran'))
         shutil.copytree(os.path.join(ROOT, 'lampiran'), os.path.join(DIST, 'lampiran'), ignore=shutil.ignore_patterns('lampiran.json'))

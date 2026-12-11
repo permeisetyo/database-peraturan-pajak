@@ -42,6 +42,14 @@ html[data-theme=dark] [data-p="3"]{--acc:#f0701f;--acc-soft:#3b1f0e;--acc-ink:#f
 #tpBig .nwj{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #tpM1 small,#tpM2 small,#kM1 small,#kM2 small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #dbVer{cursor:pointer}
+/* performa: lapisan blur hanya ada saat lembar terbuka; jalur geser di GPU */
+.kp:not(.on){visibility:hidden;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;transition:opacity .28s var(--ease),visibility 0s linear .28s}
+.kp.on{visibility:visible}
+.dsc:not(.on){-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.track{will-change:transform;transform:translateZ(0);backface-visibility:hidden}
+.slide{contain:layout paint style}
+.track.drag .slide,.track.moving .slide{pointer-events:none}
+.bo{font:600 calc(var(--u)*11) var(--body);padding:2px 7px;border-radius:99px;color:var(--mute);box-shadow:inset 0 0 0 1px var(--line)}
 </style>
 </head>
 <body>
@@ -1426,6 +1434,14 @@ let FILES=lsJ('dbpp.files',{});const saveFiles=()=>lsSet('dbpp.files',JSON.strin
 const IDB=(()=>{let db=null;const open=()=>db||(db=new Promise((ok,no)=>{try{const r=indexedDB.open('dbpp',1);r.onupgradeneeded=()=>r.result.createObjectStore('files');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}catch(e){no(e)}}));
  const tx=(m,f)=>open().then(d=>new Promise((ok,no)=>{const t=d.transaction('files',m),q=f(t.objectStore('files'));t.oncomplete=()=>ok(q&&q.result);t.onerror=()=>no(t.error)}));
  return{get:k=>tx('readonly',s=>s.get(k)),put:(k,v)=>tx('readwrite',s=>s.put(v,k)),del:k=>tx('readwrite',s=>s.delete(k))}})();
+/* database besar (ribuan peraturan) disimpan di IndexedDB, bukan localStorage (batas ±5 MB) */
+function dbSimpan(j){IDB.put('dbpp.db',j).catch(()=>{});try{localStorage.removeItem('dbpp.db')}catch(_){}lsSet('dbpp.dbsrc','1')}
+/* teks pasal peraturan hasil pengambilan massal tidak ikut di db.json: diunduh saat dibuka, lalu disimpan di perangkat */
+function pasangPasal(pid,arr){const a=arr.map(x=>Object.assign({},x,{peraturan_id:pid,_n:norm(x.isi)})).sort((a,b)=>a.urutan-b.urutan);DB.pasal=DB.pasal.filter(x=>x.peraturan_id!==pid).concat(a);IX.pas[pid]=a}
+async function muatPasal(pid){if(IX.pas[pid])return true;const k='pasal/'+pid;
+ try{const c=await IDB.get(k);if(Array.isArray(c)){pasangPasal(pid,c);return true}}catch(_){}
+ if(typeof UPD_BASE==='undefined'||!UPD_BASE)return false;
+ try{const r=await fetch(UPD_BASE+k+'.json');if(!r.ok)return false;const a=await r.json();if(!Array.isArray(a))return false;pasangPasal(pid,a);IDB.put(k,a).catch(()=>{});return true}catch(_){return false}}
 const kb=n=>n?(n<1024*1024?Math.max(1,Math.round(n/1024))+' KB':(n/1048576).toFixed(1)+' MB'):'';
 const fname=l=>((per(l.pid||l.peraturan_id)||{}).nomor_lengkap||'Lampiran').replace(/\s+/g,'_')+'_'+(l.kelompok?l.kelompok+'-':'')+(l.nomor_form||l.file.split('/').pop().replace('.pdf',''))+'.pdf';
 const kodeF=l=>l.kelompok?l.kelompok+(l.nomor_form?' - '+l.nomor_form:''):'';
@@ -1475,7 +1491,7 @@ document.addEventListener('click',e=>{const it=e.target.closest('.lpi');if(!it)r
 /* ============ kartu hasil ============ */
 function card(r,q){
  const p=r.p,lc=p.status==='Berlaku (diubah)'?lastChange(p):null,h=r.h||[];
- return `<button class="itm" data-open="${p.id}"${h.length?` data-pasal="${esc(h[0].nomor_pasal)}"`:''}><div class="bd"><span class="bj">${esc(p._j.kode)}</span><span class="bs ${stCls(p.status)}">${esc(p.status)}</span><span class="tp">${esc(topLabel(p))}</span></div>
+ return `<button class="itm" data-open="${p.id}"${h.length?` data-pasal="${esc(h[0].nomor_pasal)}"`:''}><div class="bd"><span class="bj">${esc(p._j.kode)}</span><span class="bs ${stCls(p.status)}">${esc(p.status)}</span>${p.ditinjau===false?'<span class="bo" title="Diambil otomatis dari JDIH, belum ditinjau">Otomatis</span>':''}<span class="tp">${esc(topLabel(p))}</span></div>
  <h3>${esc(p.nomor_lengkap)}${p.singkatan&&p._j.kode==='UU'?` tentang ${esc(p.singkatan)}`:''}</h3><p>${esc(p.judul)}</p>
  ${lc?`<div class="chg">Terakhir diubah dengan ${esc(lc.nomor_lengkap)}${lc.singkatan?` (${esc(lc.singkatan)})`:''}</div>`:''}
  ${h.length?`<div class="hit">Cocok di ${h.length} pasal · buka Pasal ${esc(h[0].nomor_pasal)}</div>`:''}</button>`;
@@ -1484,6 +1500,12 @@ const empty=(t,s,btn)=>`<div class="empty"><b>${t}</b>${s}${btn||''}</div>`;
 
 /* ============ Tab Cari ============ */
 const ROOTS=()=>DB.topik.filter(t=>!t.induk_id);
+/* daftar panjang (ribuan peraturan) ditampilkan bertahap: 40 dulu, sisanya menyusul saat digulir mendekati bawah */
+const BT=new WeakMap();
+function bertahap(box,items,fn,n=40){const st={items,fn,i:Math.min(n,items.length)};BT.set(box,st);
+ const sc=box.closest('.scr')||box.parentElement;if(sc&&!sc._bt){sc._bt=1;sc.addEventListener('scroll',()=>{const z=BT.get(box);if(!z||z.i>=z.items.length)return;
+  if(sc.scrollTop+sc.clientHeight>sc.scrollHeight-900){const j=Math.min(z.i+40,z.items.length);box.insertAdjacentHTML('beforeend',z.items.slice(z.i,j).map(z.fn).join(''));z.i=j}},{passive:true})}
+ return items.slice(0,st.i).map(fn).join('')}
 function renderCari(){
  $('qClr').hidden=!S.q;
  renderSc();
@@ -1491,7 +1513,7 @@ function renderCari(){
 
  const r=search(S.q,S);
  $('resT').textContent=S.q?`Hasil pencarian · ${r.length}`:`Semua peraturan · ${r.length}`;
- $('res').innerHTML=r.length?r.map(x=>card(x,S.q)).join(''):empty('Tidak ditemukan','Coba kata lain, misalnya "pajak gaji", "PER 11 2025", atau ubah filter Status dan Jenis.',S.st==='berlaku'||S.jn.length||S.top?'<button data-act="reset-f">Hapus semua filter</button>':'');
+ $('res').innerHTML=r.length?bertahap($('res'),r,x=>card(x,S.q)):empty('Tidak ditemukan','Coba kata lain, misalnya "pajak gaji", "PER 11 2025", atau ubah filter Status dan Jenis.',S.st==='berlaku'||S.jn.length||S.top?'<button data-act="reset-f">Hapus semua filter</button>':'');
 }
 let qT;
 $('q').value=S.q;
@@ -1796,9 +1818,7 @@ function go(i,silent){
  if(S.fx==='fade'&&prev!==i&&!silent){const s=track.querySelectorAll(":scope>.slide")[i];s&&s.animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'})}
  for(let j=0;j<N;j++){$('tab'+j).setAttribute('aria-selected',j===i);const sl=track.querySelectorAll(":scope>.slide")[j];if(sl)sl.inert=j!==i}
  $('thumb').style.transform=`translateX(${i*100}%)`;
- if(i===2)kalIntro();
- if(i===3)renderSimpan();
- persist();
+ clearTimeout(go.t);go.t=setTimeout(()=>{if(S.slide===2)kalIntro();if(S.slide===3)renderSimpan();persist()},silent?0:440);
 }
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)});
 /* seret jari di atas tab: pilihan mengikuti jari */
@@ -1914,7 +1934,10 @@ function fmtIsi(t,re){
  c1();return h;
 }
 /* kartu pertama selalu Ringkasan peraturan, lalu pasal-pasalnya. nomor=null → mulai dari Ringkasan */
-function openPasal(pid,nomor,acc){
+function openPasal(pid,nomor,acc){const p=per(pid);
+ if(p&&p.n_pasal&&!IX.pas[pid]){toast('Mengunduh teks pasal…');muatPasal(pid).then(ok=>{if(!ok)toast('Teks pasal belum bisa diunduh · cek koneksi');openPasal0(pid,nomor,acc)});return}
+ return openPasal0(pid,nomor,acc)}
+function openPasal0(pid,nomor,acc){
  const a=[{_sum:true,nomor_pasal:''},...(IX.pas[pid]||[])],i=nomor==null?0:a.findIndex(x=>!x._sum&&x.nomor_pasal===String(nomor));if(i<0)return;
  CF.els.forEach(e=>e.remove());CF={pid,a,pos:i,cur:-1,els:new Map(),re:hlRe(dQ),noting:null};
  $('cfs').dataset.p=acc!=null?acc:curAcc();$('cfBk').hidden=!CFS.length;if(CFS.length){const z=CFS[CFS.length-1];$('cfBk').textContent='‹ Kembali ke '+(z.deck?(z.deck==='ingat'?'Pengingat pajak':'Tahukah kamu?'):z.guide?'panduan '+IX.top[z.guide].nama:per(z.pid).nomor_lengkap)}openKp('ps');cfSize();cfLayout();
@@ -2173,7 +2196,7 @@ const FX=[['slide','Geser','Halaman bergeser ke samping (bawaan)'],['fade','Puda
 const VIEW={
  menu:()=>`<div class="sgrp">${sItem('pref','gear','Preferensi','Tampilan, suara, haptic, dan transisi')}${sItem('data','db','Data & database','Versi database, impor, cadangan, hapus data')}${sItem('glos','book','Glosarium','Istilah status dan relasi peraturan')}${sItem('faq','help','FAQ','Pertanyaan yang sering diajukan')}${sItem('about','info','About App','Versi, sumber data, changelog, disclaimer, kontak')}</div><p class="sfoot">${APP_INFO.name} · v${APP_INFO.version}</p>`,
  pref:()=>swRow('theme','moon','Mode gelap','Tampilan gelap untuk kenyamanan mata',S.theme==='dark')+swRow('snd','vol','Suara ketik','Bunyi klik saat menyentuh tombol',Snd.on)+swRow('hap','hap','Haptic feedback','Getaran halus saat menyentuh dan menggeser',hap.on)+`<div class="sec">Transisi halaman</div><div class="sgrp" role="radiogroup">${FX.map(f=>`<button class="sitem" role="radio" aria-checked="${S.fx===f[0]}" data-fx="${f[0]}"><span class="stx"><b>${f[1]}</b><small>${f[2]}</small></span><span class="rad" aria-hidden="true"></span></button>`).join('')}</div>`,
- data:()=>{const imp=!!lsGet('dbpp.db');return `<div class="sec">Database peraturan</div><div class="sgrp"><div class="ir"><span>Versi</span><span>${esc(DB.info_db.versi)}${imp?' · impor':' · bawaan'}</span></div><div class="ir"><span>Diperbarui</span><span>${esc(fmtD(DB.info_db.diperbarui))}</span></div><div class="ir"><span>Peraturan</span><span>${DB.peraturan.length}</span></div><div class="ir"><span>Pasal</span><span>${DB.pasal.length}</span></div><div class="ir"><span>Relasi</span><span>${DB.relasi_peraturan.length}</span></div></div>
+ data:()=>{const imp=!!(lsGet('dbpp.db')||lsGet('dbpp.dbsrc'));return `<div class="sec">Database peraturan</div><div class="sgrp"><div class="ir"><span>Versi</span><span>${esc(DB.info_db.versi)}${imp?' · impor':' · bawaan'}</span></div><div class="ir"><span>Diperbarui</span><span>${esc(fmtD(DB.info_db.diperbarui))}</span></div><div class="ir"><span>Peraturan</span><span>${DB.peraturan.length}</span></div><div class="ir"><span>Pasal</span><span>${DB.pasal.length}</span></div><div class="ir"><span>Relasi</span><span>${DB.relasi_peraturan.length}</span></div></div>
  <button class="fbtn" data-sact="imp">Impor database versi baru (.json)</button><p class="fn">Berkas JSON berisi tabel dengan nama yang sama seperti skema: peraturan, pasal, relasi_peraturan, peraturan_topik, topik, jenis_peraturan, instansi, wilayah, sumber, ringkasan, tag, peraturan_tag, lampiran, dan info_db. Tabel yang tidak ada di berkas memakai data bawaan.</p>
  ${imp?'<button class="fbtn ghost" style="color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)" data-sact="unimp">Kembali ke database bawaan</button>':''}
  <button class="fbtn ghost" style="color:var(--acc-ink);box-shadow:inset 0 0 0 1.5px var(--acc)" data-sact="tpl">Salin contoh format JSON</button>
@@ -2204,7 +2227,7 @@ $('setB').addEventListener('click',e=>{
  const fx=e.target.closest('[data-fx]');if(fx){S.fx=fx.dataset.fx;applyFx();persist();$('setB').querySelectorAll('[data-fx]').forEach(b=>b.setAttribute('aria-checked',b===fx));return}
  const a=e.target.closest('[data-sact]');if(!a)return;const t=a.dataset.sact;
  if(t==='imp')$('impF').click();
- else if(t==='unimp'){try{localStorage.removeItem('dbpp.db')}catch(_){}build(SEED);renderAll();renderSet(0);toast('Kembali ke database bawaan')}
+ else if(t==='unimp'){try{localStorage.removeItem('dbpp.db');localStorage.removeItem('dbpp.dbsrc')}catch(_){}IDB.del('dbpp.db').catch(()=>{});build(SEED);renderAll();renderSet(0);toast('Kembali ke database bawaan')}
  else if(t==='tpl')copy(JSON.stringify(exportDB(),null,1),'Format JSON database disalin');
  else if(t==='bak')copy(JSON.stringify({bookmark:BM,catatan:NOTES}),'Cadangan disalin');
  else if(t==='mail')copy(CONTACT_EMAIL,'Alamat email disalin');
@@ -2212,7 +2235,7 @@ $('setB').addEventListener('click',e=>{
 });
 function exportDB(){const p=DB.peraturan.map(x=>{const o={};['id','jenis_id','nomor','tahun','nomor_lengkap','singkatan','judul','tgl_ditetapkan','tgl_diundangkan','tgl_berlaku','instansi_id','wilayah_id','status','url_sumber','file_pdf','sumber_id','diperbarui','ket_berlaku','sumber_naskah','penandatangan','halaman'].forEach(k=>o[k]=x[k]??null);return o});
  return{info_db:DB.info_db,jenis_peraturan:DB.jenis_peraturan,instansi:DB.instansi,wilayah:DB.wilayah,topik:DB.topik,sumber:DB.sumber,peraturan:p,pasal:DB.pasal.map(({_n,...x})=>x),relasi_peraturan:DB.relasi_peraturan,peraturan_topik:DB.peraturan_topik,ringkasan:DB.ringkasan,lampiran:DB.lampiran,tag:DB.tag,peraturan_tag:DB.peraturan_tag,panduan:DB.panduan||[]}}
-$('impF').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result);if(!Array.isArray(j.peraturan))throw 0;const m=Object.assign({},SEED,j);if(!j.peraturan_topik)m.peraturan_topik=j.peraturan.some(p=>p._topik)?undefined:[];build(m);lsSet('dbpp.db',JSON.stringify(j));renderAll();renderSet(0);toast(`Database v${DB.info_db.versi} dimuat · ${DB.peraturan.length} peraturan`)}catch(err){toast('Berkas tidak dikenali sebagai database peraturan')}};r.readAsText(f)});
+$('impF').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result);if(!Array.isArray(j.peraturan))throw 0;const m=Object.assign({},SEED,j);if(!j.peraturan_topik)m.peraturan_topik=j.peraturan.some(p=>p._topik)?undefined:[];build(m);dbSimpan(j);renderAll();renderSet(0);toast(`Database v${DB.info_db.versi} dimuat · ${DB.peraturan.length} peraturan`)}catch(err){toast('Berkas tidak dikenali sebagai database peraturan')}};r.readAsText(f)});
 
 /* ============ disclaimer ============ */
 function openDsc(){const d=$('dsc');$('dscB').innerHTML=discList();d.classList.add('on');lockBase();const b=$('dscB'),ok=$('dscOk'),chk=()=>{if(b.scrollTop+b.clientHeight>=b.scrollHeight-8){ok.disabled=false;$('dscH').textContent='Terima kasih telah membaca'}};b.addEventListener('scroll',chk);setTimeout(chk,60)}
@@ -2254,12 +2277,12 @@ async function cekUpdate(manual){if(UPD_BUSY)return;if(!UPD_BASE){if(manual)toas
  try{const v=await fetch(UPD_BASE+'versi.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject());lsSet('dbpp.updT',String(Date.now()));
   if(!v||!v.versi||v.versi<=(DB.info_db.versi||'')){if(manual)toast('Database sudah yang terbaru');return}
   const j=await fetch(new URL(v.url_db||'db.json',UPD_BASE).href,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject());if(!j||!Array.isArray(j.peraturan))return;
-  const old=new Set(DB.peraturan.map(p=>p.id));build(Object.assign({},SEED,j));lsSet('dbpp.db',JSON.stringify(j));renderAll();
+  const old=new Set(DB.peraturan.map(p=>p.id));build(Object.assign({},SEED,j));dbSimpan(j);renderAll();
   const baru=DB.peraturan.filter(p=>!old.has(p.id));
   toast(baru.length?`${baru.length} peraturan baru: ${baru.slice(0,2).map(short).join(', ')}${baru.length>2?', …':''}`:`Database diperbarui ke v${DB.info_db.versi}`)}
  catch(e){if(manual)toast('Tidak bisa memeriksa · cek koneksi internet')}
  finally{UPD_BUSY=0;$('dbVer').textContent=DB.info_db.diperbarui?'Data '+fmtD(DB.info_db.diperbarui):'Offline'}}
-cekUpdate(false);
+IDB.get('dbpp.db').then(j=>{if(j&&Array.isArray(j.peraturan)&&String(j.info_db&&j.info_db.versi||'')>String(DB.info_db.versi||'')){build(Object.assign({},SEED,j));renderAll()}}).catch(()=>{}).finally(()=>cekUpdate(false));
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-(+lsGet('dbpp.updT')||0)>6*36e5)cekUpdate(false)});
 $('dbVer').addEventListener('click',e=>{e.stopPropagation();haptic('light');cekUpdate(true)});
 addEventListener('resize',()=>{document.querySelectorAll('.seg').forEach(placeSth)});

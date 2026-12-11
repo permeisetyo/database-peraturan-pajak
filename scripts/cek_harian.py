@@ -40,7 +40,7 @@ def sudah_ada(db, kode, nomor, tahun):
 
 def slug(kode, nomor, tahun): return f'{kode.lower()}-{nomor}-{tahun}'
 
-def proses(meta, db, catatan):
+def proses(meta, db, catatan, lampiran=True):
     """Unduh PDF, pecah per pasal, tulis ke inbox. Kembalikan ringkasan satu baris."""
     s = slug(meta['jenis_kode'], meta['nomor'], meta['tahun']); folder = os.path.join(INBOX, s)
     if os.path.exists(os.path.join(folder, 'meta.json')): return None
@@ -59,7 +59,7 @@ def proses(meta, db, catatan):
                 txt = subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True, check=True).stdout
                 hal = subprocess.run(['pdfinfo', pdf], capture_output=True, text=True).stdout
                 try:
-                    lp = pecah_lampiran.pecah(pdf, os.path.join(folder, 'lampiran'))
+                    lp = pecah_lampiran.pecah(pdf, os.path.join(folder, 'lampiran')) if lampiran else []
                     meta['formulir_terbaca'] = len(lp)
                     if not lp: shutil.rmtree(os.path.join(folder, 'lampiran'), ignore_errors=True)
                 except Exception as e:
@@ -98,11 +98,18 @@ def main():
     db = muat(DB, None); st = muat(STATUS, {'terakhir': {}, 'lubang': [], 'riwayat': []})
     hari = dt.date.today(); baru, lain, catat = [], 0, []
     if a.kode.strip():
-        m = re.match(r'^\s*([A-Z]+)\s+(\d+)\s+TAHUN\s+(\d{4})\s*$', a.kode.upper())
-        if not m: sys.exit('Format kode: "PMK 71 TAHUN 2026"')
-        meta = jdih.baca(m.group(1), int(m.group(2)), int(m.group(3)))
-        if not meta: sys.exit(f'{a.kode} tidak ditemukan di JDIH Kemenkeu.')
-        r = proses(meta, db, catat); baru += [r] if r else []
+        # Satu atau banyak kode, dipisah koma / titik koma / baris baru.
+        # Format yang diterima: "PMK 71 TAHUN 2026", "PMK 71/2026", "PP 55 2022".
+        kosong = []
+        for k in [x for x in re.split(r'[,;\n]+', a.kode) if x.strip()]:
+            m = re.match(r'^\s*([A-Z]+)\s*(?:NOMOR\s*)?(\d+)\s*(?:TAHUN|/|\s)\s*(\d{4})\s*$', k.upper())
+            if not m: print(f'Lewati, format tidak dikenali: {k.strip()}'); continue
+            jk, no, th = m.group(1), int(m.group(2)), int(m.group(3))
+            if sudah_ada(db, jk, no, th): print(f'Sudah ada di database: {jk} {no}/{th}'); continue
+            meta = jdih.baca(jk, no, th)
+            if not meta: kosong.append(f'{jk} {no}/{th}'); continue
+            r = proses(meta, db, catat); baru += [r] if r else []
+        if kosong: catat.append('Tidak ditemukan di JDIH Kemenkeu: ' + ', '.join(kosong))
     else:
         tahun_list = [hari.year] + ([hari.year - 1] if hari.month == 1 else [])
         # 1) cek ulang lubang
@@ -134,8 +141,11 @@ def main():
     if a.inisialisasi:
         print('Inisialisasi selesai:', json.dumps(st['terakhir'])); notifikasi.kirim('Database Peraturan Pajak: pemantauan aktif', 'Nomor terakhir yang tercatat: ' + json.dumps(st['terakhir']) + '\nMulai besok, peraturan baru di atas nomor ini akan dilaporkan.')
         return
+    tambahan = ''.join(f'\n\n{c}' for c in catat if isinstance(c, str))
     if baru:
-        notifikasi.kirim(f'{len(baru)} peraturan baru siap ditinjau', '\n\n'.join(baru) + f'\n\nTinjau di {REPO_URL}/tree/main/inbox lalu ubah "status": "setuju" di meta.json.')
+        notifikasi.kirim(f'{len(baru)} peraturan baru siap ditinjau', '\n\n'.join(baru) + f'\n\nTinjau di {REPO_URL}/tree/main/inbox lalu ubah "status": "setuju" di meta.json.' + tambahan)
+    elif tambahan:
+        notifikasi.kirim('Pengambilan peraturan: tidak ada yang baru', tambahan.strip())
     print(f'Selesai. Baru relevan: {len(baru)}, tidak relevan: {lain}')
 
 if __name__ == '__main__':

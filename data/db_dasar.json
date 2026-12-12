@@ -1,8 +1,8 @@
 {
  "info_db": {
-  "versi": "2026.12.12.1628",
+  "versi": "2026.12.12.2123",
   "diperbarui": "2026-12-12",
-  "catatan": "Perbaikan data dan teks pasal"
+  "catatan": "Ditambahkan 1 peraturan: UU 123 Tahun 2021"
  },
  "jenis_peraturan": [
   {
@@ -1171,13 +1171,15 @@
    "wilayah_id": null,
    "status": "Berlaku (diubah)",
    "url_sumber": "https://jdih.kemenkeu.go.id",
-   "file_pdf": null,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/637047be-3dba-4347-aba1-98fa7fd5ab3f/2024pmkeuangan081.pdf",
    "sumber_id": 1,
    "diperbarui": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "ditetapkan",
    "sumber_naskah": null,
    "penandatangan": null,
-   "halaman": null
+   "halaman": null,
+   "n_pasal": 470,
+   "berlaku_rinci": null
   },
   {
    "id": 21,
@@ -1281,13 +1283,15 @@
    "wilayah_id": null,
    "status": "Berlaku",
    "url_sumber": "https://jdih.kemenkeu.go.id",
-   "file_pdf": null,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/15fe4400-1f93-47ca-9a81-d8c24bb29a0e/2023pmkeuangan061.pdf",
    "sumber_id": 1,
    "diperbarui": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "sumber_naskah": null,
    "penandatangan": null,
-   "halaman": null
+   "halaman": null,
+   "n_pasal": 141,
+   "berlaku_rinci": null
   },
   {
    "id": 25,
@@ -1304,13 +1308,15 @@
    "wilayah_id": null,
    "status": "Berlaku",
    "url_sumber": "https://jdih.kemenkeu.go.id",
-   "file_pdf": null,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/06195e1e-c66b-4254-b3b0-877cfa443aa3/35TAHUN2023PP.pdf",
    "sumber_id": 1,
    "diperbarui": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "sumber_naskah": null,
    "penandatangan": null,
-   "halaman": null
+   "halaman": null,
+   "n_pasal": 135,
+   "berlaku_rinci": null
   },
   {
    "id": 26,
@@ -1641,7 +1647,9 @@
    "halaman": 4,
    "ditinjau": false,
    "status_jdih": "Berlaku",
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 10,
+   "berlaku_rinci": null
   },
   {
    "id": 38,
@@ -1666,7 +1674,9 @@
    "halaman": 512,
    "ditinjau": false,
    "status_jdih": "Berlaku",
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 2,
+   "berlaku_rinci": null
   },
   {
    "id": 39,
@@ -1691,7 +1701,9 @@
    "halaman": 4,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 4,
+   "berlaku_rinci": null
   },
   {
    "id": 40,
@@ -1843,7 +1855,9 @@
    "halaman": 3,
    "ditinjau": false,
    "status_jdih": "Berlaku",
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 8,
+   "berlaku_rinci": null
   },
   {
    "id": 46,
@@ -1945,7 +1959,9 @@
    "halaman": 8,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 2,
+   "berlaku_rinci": null
   },
   {
    "id": 50,
@@ -2302,8 +2318,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 7 januari 2026 sampai dengan 13 januari 2026",
    "tgl_ditetapkan": "2026-01-06",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-01-07",
+   "ket_berlaku": "7 Januari 2026 sampai dengan 13 Januari 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -2315,7 +2331,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 64,
@@ -2492,8 +2510,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 6 agustus 2025 sampai dengan 12 agustus 2025",
    "tgl_ditetapkan": "2025-08-05",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-08-06",
+   "ket_berlaku": "6 Agustus 2025 sampai dengan 12 Agustus 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -2505,7 +2523,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 71,
@@ -3655,8 +3675,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 13 agustus 2025 sampai dengan 19 agustus 2025",
    "tgl_ditetapkan": "2025-08-11",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-08-13",
+   "ket_berlaku": "13 Agustus 2025 sampai dengan 19 Agustus 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -3668,7 +3688,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 114,
@@ -3680,8 +3702,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 11 maret 2026 sampai dengan 17 maret 2026",
    "tgl_ditetapkan": "2026-03-10",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-03-11",
+   "ket_berlaku": "11 Maret 2026 sampai dengan 17 Maret 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -3693,7 +3715,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 115,
@@ -4792,8 +4816,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 20 agustus 2025 sampai dengan 26 agustus 2025",
    "tgl_ditetapkan": "2025-08-19",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-08-20",
+   "ket_berlaku": "20 Agustus 2025 sampai dengan 26 Agustus 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -4805,7 +4829,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 156,
@@ -4817,8 +4843,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 18 maret 2026 sampai dengan 31 maret 2026",
    "tgl_ditetapkan": "2026-03-17",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-03-18",
+   "ket_berlaku": "18 Maret 2026 sampai dengan 31 Maret 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -4830,7 +4856,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 157,
@@ -6147,8 +6175,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 27 agustus 2025 sampai dengan 2 september 2025",
    "tgl_ditetapkan": "2025-08-26",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-08-27",
+   "ket_berlaku": "27 Agustus 2025 sampai dengan 2 September 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -6160,7 +6188,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 206,
@@ -6172,8 +6202,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 1 april 2026 sampai dengan 7 april 2026",
    "tgl_ditetapkan": "2026-03-30",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-04-01",
+   "ket_berlaku": "1 April 2026 sampai dengan 7 April 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -6185,7 +6215,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 207,
@@ -7532,8 +7564,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 3 september 2025 sampai dengan 9 september 2025",
    "tgl_ditetapkan": "2025-09-02",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-09-03",
+   "ket_berlaku": "3 September 2025 sampai dengan 9 September 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -7545,7 +7577,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 257,
@@ -7585,8 +7619,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 16 april 2025 sampai dengan 22 april 2025",
    "tgl_ditetapkan": "2025-04-15",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-04-16",
+   "ket_berlaku": "16 April 2025 sampai dengan 22 April 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -7598,7 +7632,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 259,
@@ -8614,8 +8650,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 10 september 2025 sampai dengan 16 september 2025",
    "tgl_ditetapkan": "2025-09-09",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-09-10",
+   "ket_berlaku": "10 September 2025 sampai dengan 16 September 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -8627,7 +8663,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 297,
@@ -8639,8 +8677,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 8 april 2026 sampai dengan 14 april 2026",
    "tgl_ditetapkan": "2026-04-07",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-04-08",
+   "ket_berlaku": "8 April 2026 sampai dengan 14 April 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -8652,7 +8690,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 298,
@@ -8664,8 +8704,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 23 april 2025 sampai dengan 29 april 2025",
    "tgl_ditetapkan": "2025-04-21",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-04-23",
+   "ket_berlaku": "23 April 2025 sampai dengan 29 April 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -8677,7 +8717,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 299,
@@ -9290,8 +9332,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 17 september 2025 sampai dengan 23 september 2025",
    "tgl_ditetapkan": "2025-09-16",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-09-17",
+   "ket_berlaku": "17 September 2025 sampai dengan 23 September 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -9303,7 +9345,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 322,
@@ -9315,8 +9359,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 15 april 2026 sampai dengan 21 april 2026",
    "tgl_ditetapkan": "2026-04-14",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-04-15",
+   "ket_berlaku": "15 April 2026 sampai dengan 21 April 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -9328,7 +9372,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 323,
@@ -9340,8 +9386,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 30 april 2025 sampai dengan 6 mei 2025",
    "tgl_ditetapkan": "2025-04-29",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-04-30",
+   "ket_berlaku": "30 April 2025 sampai dengan 6 Mei 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -9353,7 +9399,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 324,
@@ -9885,8 +9933,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 24 september 2025 sampai dengan 30 september 2025",
    "tgl_ditetapkan": "2025-09-23",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-09-24",
+   "ket_berlaku": "24 September 2025 sampai dengan 30 September 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -9898,7 +9946,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 344,
@@ -9910,8 +9960,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 22 april 2026 sampai dengan 28 april 2026",
    "tgl_ditetapkan": "2026-04-22",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-04-22",
+   "ket_berlaku": "22 April 2026 sampai dengan 28 April 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -9923,7 +9973,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 345,
@@ -9935,8 +9987,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 7 mei 2025 sampai dengan 13 mei 2025",
    "tgl_ditetapkan": "2025-05-06",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-05-07",
+   "ket_berlaku": "7 Mei 2025 sampai dengan 13 Mei 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -9948,7 +10000,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 346,
@@ -10540,8 +10594,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 1 oktober 2025 sampai dengan 7 oktober 2025",
    "tgl_ditetapkan": "2025-09-30",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-10-01",
+   "ket_berlaku": "1 Oktober 2025 sampai dengan 7 Oktober 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -10553,7 +10607,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 368,
@@ -10565,8 +10621,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 29 april 2026 sampai dengan 5 mei 2026",
    "tgl_ditetapkan": "2026-04-28",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-04-29",
+   "ket_berlaku": "29 April 2026 sampai dengan 5 Mei 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -10578,7 +10634,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 369,
@@ -10590,8 +10648,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 14 mei 2025 sampai dengan 20 mei 2025",
    "tgl_ditetapkan": "2025-05-13",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-05-14",
+   "ket_berlaku": "14 Mei 2025 sampai dengan 20 Mei 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -10603,7 +10661,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 370,
@@ -11787,7 +11847,14 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": [
+    "Keputusan Menteri Keuangan ini berlaku untuk tanggal 10 April 2013 sampai dengan 16 April 2013.",
+    "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Keputusan Menteri Keuangan tentang Nilai Kurs sebagai Dasar Pelunasan Bea Masuk, Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah, Bea Keluar , dan Pajak Penghasilan yang berlaku untuk tanggal 10 April 2013 sampai dengan 16 April 2013;.",
+    "Menetapkan KEPUTUSAN MENTERI KEUANGAN TENTANG NILAI KURS SEBAGAI DASAR PELUNASAN BEA MASUK, PAJAK PERTAMBAHAN NILAI BARANG DAN JASA DAN PAJAK PENJUALAN ATAS BARANG MEWAH, BEA KELUAR, DAN PAJAK PENGHASILAN YANG BERLAKU UNTUK TANGGAL 10 APRIL 2013 SAMP AI DENGAN 16 APRIL 2013.",
+    "PERTAMA : Menetapkan Nilai Kurs sebagai Dasar Pelunasan Bea Masuk, Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah, Bea Keluar, dan Pajak Penghasilan yang berlaku untuk tanggal 10 April 2013 sampai dengan 16 April 2013 sebagai berikut :."
+   ]
   },
   {
    "id": 413,
@@ -11799,8 +11866,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 8 oktober 2025 sampai dengan 14 oktober 2025",
    "tgl_ditetapkan": "2025-10-07",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-10-08",
+   "ket_berlaku": "8 Oktober 2025 sampai dengan 14 Oktober 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -11812,7 +11879,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 414,
@@ -12507,8 +12576,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 11 juni 2025 sampai dengan 17 juni 2025",
    "tgl_ditetapkan": "2025-06-10",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-06-11",
+   "ket_berlaku": "11 Juni 2025 sampai dengan 17 Juni 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -12520,7 +12589,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 440,
@@ -12532,8 +12603,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 14 januari 2026 sampai dengan 20 januari 2026",
    "tgl_ditetapkan": "2026-01-13",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-01-14",
+   "ket_berlaku": "14 Januari 2026 sampai dengan 20 Januari 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -12545,7 +12616,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 441,
@@ -12667,8 +12740,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 15 oktober 2025 sampai dengan 21 oktober 2025",
    "tgl_ditetapkan": "2025-10-14",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-10-15",
+   "ket_berlaku": "15 Oktober 2025 sampai dengan 21 Oktober 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -12680,7 +12753,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 446,
@@ -12692,8 +12767,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 28 mei 2025 sampai dengan 3 juni 2025",
    "tgl_ditetapkan": "2025-05-27",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-05-28",
+   "ket_berlaku": "28 Mei 2025 sampai dengan 3 Juni 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -12705,7 +12780,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 447,
@@ -13424,8 +13501,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 22 oktober 2025 sampai dengan 28 oktober 2025",
    "tgl_ditetapkan": "2025-11-21",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-10-22",
+   "ket_berlaku": "22 Oktober 2025 sampai dengan 28 Oktober 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -13437,7 +13514,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 474,
@@ -13449,8 +13528,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 13 mei 2026 sampai dengan 19 mei 2026",
    "tgl_ditetapkan": "2026-05-12",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-05-13",
+   "ket_berlaku": "13 Mei 2026 sampai dengan 19 Mei 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -13462,7 +13541,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 475,
@@ -13474,8 +13555,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 4 juni 2025 sampai dengan 10 juni 2025",
    "tgl_ditetapkan": "2025-06-02",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-06-04",
+   "ket_berlaku": "4 Juni 2025 sampai dengan 10 Juni 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -13487,7 +13568,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 476,
@@ -13881,8 +13964,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 29 oktober 2025 sampai dengan 4 november 2025",
    "tgl_ditetapkan": "2025-10-28",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-10-29",
+   "ket_berlaku": "29 Oktober 2025 sampai dengan 4 November 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -13894,7 +13977,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 491,
@@ -13906,8 +13991,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 20 mei 2026 sampai dengan 26 mei 2026",
    "tgl_ditetapkan": "2026-05-19",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-05-20",
+   "ket_berlaku": "20 Mei 2026 sampai dengan 26 Mei 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -13919,7 +14004,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 492,
@@ -14367,8 +14454,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 27 mei 2026 sampai dengan 2 juni 2026",
    "tgl_ditetapkan": "2026-05-26",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-05-27",
+   "ket_berlaku": "27 Mei 2026 sampai dengan 2 Juni 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -14380,7 +14467,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 509,
@@ -14992,8 +15081,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 12 november 2025 sampai dengan 18 november 2025",
    "tgl_ditetapkan": "2025-11-10",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-11-12",
+   "ket_berlaku": "12 November 2025 sampai dengan 18 November 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -15005,7 +15094,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 532,
@@ -15599,7 +15690,14 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": [
+    "Keputusan Menteri Keuangan ini berlaku untuk tanggal 20 Mei 2015 sampai dengan 26 Mei 2015.",
+    "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Keputusan Menteri Keuangan tentang Nilai Kurs sebagai Dasar Pelunasan Bea Masuk, Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah, Bea Keluar , dan Pajak Penghasilan yang berlaku untuk tanggal 20 Mei 2015 sampai dengan 26 Mei 2015;.",
+    "Menetapkan KEPUTUSAN MENTERI KEUANGAN TENTANG NILAI KURS SEBAGAI DASAR PELUNASAN BEA MASUK, PAJAK PERTAMBAHAN NILAI BARANG DAN JASA DAN PAJAK PENJUALAN ATAS BARANG MEWAH, BEA KELUAR, DAN PAJAK PENGHASILAN YANG BERLAKU UNTUK TANGGAL 20 MEI 2015 SAMPAI DENGAN 26 MEI 2015.",
+    "PERTAMA : Menetapkan Nilai Kurs sebagai Dasar Pelunasan Bea Masuk, Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah, Bea Keluar, dan Pajak Penghasilan yang berlaku untuk tanggal 20 Mei 2015 sampai dengan 26 Mei 2015, ditetapkan sebagai berikut:."
+   ]
   },
   {
    "id": 554,
@@ -15611,8 +15709,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk TANGGAL19 november 2025 sampai dengan 25 november 2025",
    "tgl_ditetapkan": "2025-11-17",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-11-19",
+   "ket_berlaku": "19 November 2025 sampai dengan 25 November 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -15624,7 +15722,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 555,
@@ -15636,8 +15736,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 3 juni 2026 sampai dengan 9 juni 2026",
    "tgl_ditetapkan": "2026-06-02",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-06-03",
+   "ket_berlaku": "3 Juni 2026 sampai dengan 9 Juni 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -15649,7 +15749,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 556,
@@ -16184,8 +16286,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 26 november 2025 sampai dengan 2 desember 2025",
    "tgl_ditetapkan": "2025-11-25",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-11-26",
+   "ket_berlaku": "26 November 2025 sampai dengan 2 Desember 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -16197,7 +16299,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 576,
@@ -16209,8 +16313,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 10 juni 2026 sampai dengan 16 juni 2026",
    "tgl_ditetapkan": "2026-06-09",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-06-10",
+   "ket_berlaku": "10 Juni 2026 sampai dengan 16 Juni 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -16222,7 +16326,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 577,
@@ -16510,8 +16616,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 3 desember 2025 sampai dengan 9 desember 2025",
    "tgl_ditetapkan": "2025-12-02",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-12-03",
+   "ket_berlaku": "3 Desember 2025 sampai dengan 9 Desember 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -16523,7 +16629,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 588,
@@ -16535,8 +16643,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 17 juni 2026 sampai dengan 23 juni 2026",
    "tgl_ditetapkan": "2026-06-16",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-06-17",
+   "ket_berlaku": "17 Juni 2026 sampai dengan 23 Juni 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -16548,7 +16656,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 589,
@@ -16914,8 +17024,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 10 desember 2025 sampai dengan 16 desember 2025",
    "tgl_ditetapkan": "2025-12-09",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-12-10",
+   "ket_berlaku": "10 Desember 2025 sampai dengan 16 Desember 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -16927,7 +17037,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 603,
@@ -16939,8 +17051,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 24 juni 2026 sampai dengan 30 juni 2026",
    "tgl_ditetapkan": "2026-06-23",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-06-24",
+   "ket_berlaku": "24 Juni 2026 sampai dengan 30 Juni 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -16952,7 +17064,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 604,
@@ -17533,8 +17647,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 17 desember 2025 sampai dengan 23 desember 2025",
    "tgl_ditetapkan": "2025-12-16",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-12-17",
+   "ket_berlaku": "17 Desember 2025 sampai dengan 23 Desember 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -17546,7 +17660,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 626,
@@ -18400,8 +18516,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 18 juni 2025 sampai dengan 24 juni 2025",
    "tgl_ditetapkan": "2025-06-17",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-06-18",
+   "ket_berlaku": "18 Juni 2025 sampai dengan 24 Juni 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -18413,7 +18529,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 658,
@@ -18425,8 +18543,8 @@
    "judul": "NILAI KURS SEBAGAI DASAR PELUNASAN BEA MASUK, PAJAK PERTAMBAHAN NILAI BARANG DAN JASA DAN PAJAK PENJUALAN ATAS BARANG MEWAH, BEA KELUAR, DAN PAJAK PENGHASILAN YANG BERLAKU UNTUK TANGGAL 21 JANUARI 2026 SAMPAI DENGAN 27 JANUARI 2026 ditetapkan tanggal 20 Januari 2026",
    "tgl_ditetapkan": "2026-01-20",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-01-21",
+   "ket_berlaku": "21 Januari 2026 sampai dengan 27 Januari 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -18438,7 +18556,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 659,
@@ -18614,8 +18734,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 24 desember 2025 sampai dengan 30 desember 2025",
    "tgl_ditetapkan": "2025-12-23",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-12-24",
+   "ket_berlaku": "24 Desember 2025 sampai dengan 30 Desember 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -18627,7 +18747,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 666,
@@ -19075,8 +19197,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 31 desember 2025 sampai dengan 6 januari 2026",
    "tgl_ditetapkan": "2025-12-29",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-12-31",
+   "ket_berlaku": "31 Desember 2025 sampai dengan 6 Januari 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -19088,7 +19210,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 683,
@@ -19100,8 +19224,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 8 juli 2026 sampai dengan 14 juli 2026",
    "tgl_ditetapkan": "2026-07-07",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-07-08",
+   "ket_berlaku": "8 Juli 2026 sampai dengan 14 Juli 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -19113,7 +19237,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 684,
@@ -20642,8 +20768,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 29 juli 2026 sampai dengan 4 agustus 2026",
    "tgl_ditetapkan": "2026-07-28",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-07-29",
+   "ket_berlaku": "29 Juli 2026 sampai dengan 4 Agustus 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -20655,7 +20781,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 741,
@@ -22133,8 +22261,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 5 agustus 2026 sampai dengan 11 agustus 2026",
    "tgl_ditetapkan": "2026-08-04",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-08-11",
+   "ket_berlaku": "5 Agustus sampai dengan 11 Agustus 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -22146,7 +22274,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 796,
@@ -22730,8 +22860,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 12 agustus 2026 sampai dengan 18 agustus 2026",
    "tgl_ditetapkan": "2026-08-10",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-08-18",
+   "ket_berlaku": "12 Agustus sampai dengan 18 Agustus 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -22743,7 +22873,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 818,
@@ -23327,8 +23459,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 19 agustus 2026 sampai dengan 25 agustus 2026",
    "tgl_ditetapkan": "2026-08-18",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-08-25",
+   "ket_berlaku": "19 Agustus sampai dengan 25 Agustus 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -23340,7 +23472,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 840,
@@ -24205,7 +24339,14 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": [
+    "Keputusan Menteri Keuangan ini berlaku untuk tanggal 2 September 2015 sampai dengan 8 September 2015.",
+    "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Keputusan Menteri Keuangan tentang Nilai Kurs sebagai Dasar Pelunasan Bea Masuk, Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah, Bea Keluar , dan Pajak Penghasilan yang berlaku untuk tanggal 2 September 2015 sampai dengan 8 September 2015;.",
+    "Menetapkan KEPUTUSAN MENTERI KEUANGAN TENTANG NILAI KURS SEBAGAI DASAR PELUNASAN BEA MASUK, PAJAK PERTAMBAHAN NILAI BARANG DAN JASA DAN PAJAK PENJUALAN ATAS BARANG MEWAH, BEA KELUAR, DAN PAJAK PENGHASILAN YANG BERLAKU UNTUK TANGGAL 2 SEPTEMBER 2015 SAMPAI DENGAN 8 SEPTEMBER 2015.",
+    "PERTAMA Menetapkan Nilai Kurs sebagai Dasar Pelunasan Bea Masuk, Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah, Bea Keluar, dan Pajak Penghasilan yang berlaku untuk tanggal 2 September 2015 sampai dengan 8 September 2015, ditetapkan sebagai berikut:."
+   ]
   },
   {
    "id": 872,
@@ -24217,8 +24358,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 18 september 2024 sampai dengan 24 september 2024",
    "tgl_ditetapkan": "2024-09-17",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2024-09-18",
+   "ket_berlaku": "18 September 2024 sampai dengan 24 September 2024\nSalinan Keputusan Menteri ini disampaika",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -24230,7 +24371,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 873,
@@ -24242,8 +24385,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 26 agustus 2026 sampai dengan 1 september 2026",
    "tgl_ditetapkan": "2026-08-25",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-08-26",
+   "ket_berlaku": "26 Agustus 2026 sampai dengan 1 September 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -24255,7 +24398,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 874,
@@ -25246,8 +25391,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 25 juni 2025 sampai dengan 1 juli 2025",
    "tgl_ditetapkan": "2025-06-25",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-06-25",
+   "ket_berlaku": "25 Juni 2025 sampai dengan 1 Juli 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -25259,7 +25404,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 911,
@@ -25271,8 +25418,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 28 januari 2026 sampai dengan 3 februari 2026",
    "tgl_ditetapkan": "2026-01-27",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-01-28",
+   "ket_berlaku": "28 Januari 2026 sampai dengan 3 Februari 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -25284,7 +25431,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 912,
@@ -26033,8 +26182,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 2 september 2026 sampai dengan 8 september 202",
    "tgl_ditetapkan": "2026-09-01",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-09-02",
+   "ket_berlaku": "2 September 2026 sampai dengan 8 September 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -26046,7 +26195,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 940,
@@ -26708,8 +26859,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 9 september 2026 sampai dengan 15 september 2026",
    "tgl_ditetapkan": "2026-09-08",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-09-15",
+   "ket_berlaku": "9 September sampai dengan 15 September 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -26721,7 +26872,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 966,
@@ -28066,8 +28219,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 16 september 2026 sampai dengan 22 september 2026",
    "tgl_ditetapkan": "2026-09-15",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-09-22",
+   "ket_berlaku": "16 September sampai dengan 22 September 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -28079,7 +28232,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1016,
@@ -28724,8 +28879,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 23 september 2026 sampai dengan 29 september 2026",
    "tgl_ditetapkan": "2026-09-21",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-09-29",
+   "ket_berlaku": "23 September sampai dengan 29 September 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -28737,7 +28892,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1040,
@@ -29896,8 +30053,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 30 september 2026 sampai dengan 6 oktober 2026",
    "tgl_ditetapkan": "2026-09-29",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-10-06",
+   "ket_berlaku": "30 September sampai dengan 6 Oktober 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -29909,7 +30066,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1083,
@@ -31359,8 +31518,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 7 oktober 2026 sampai dengan 13 oktober 2026",
    "tgl_ditetapkan": "2026-10-06",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-10-13",
+   "ket_berlaku": "7 Oktober sampai dengan 13 Oktober 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -31372,7 +31531,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1137,
@@ -32119,8 +32280,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 14 oktober 2026 sampai dengan 20 oktober 2026",
    "tgl_ditetapkan": "2026-10-13",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-10-20",
+   "ket_berlaku": "14 Oktober sampai dengan 20 Oktober 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -32132,7 +32293,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1165,
@@ -32867,7 +33030,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 2,
+   "berlaku_rinci": null
   },
   {
    "id": 1192,
@@ -32879,8 +33044,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 2 juli 2025 sampai dengan 8 juli 2025",
    "tgl_ditetapkan": "2025-07-01",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-07-02",
+   "ket_berlaku": "2 Juli 2025 sampai dengan 8 Juli 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -32892,7 +33057,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1193,
@@ -32904,8 +33071,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 4 februari 2026 sampai dengan 10 februari 2026",
    "tgl_ditetapkan": "2026-02-03",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-02-04",
+   "ket_berlaku": "4 Februari 2026 sampai dengan 10 Februari 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -32917,7 +33084,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1194,
@@ -33011,8 +33180,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 21 oktober 2026 sampai dengan 27 oktober 2026",
    "tgl_ditetapkan": "2026-10-19",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-10-27",
+   "ket_berlaku": "21 Oktober sampai dengan 27 Oktober 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -33024,7 +33193,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1198,
@@ -33666,8 +33837,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 28 oktober 2026 sampai dengan 3 november 2026",
    "tgl_ditetapkan": "2026-10-27",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-10-28",
+   "ket_berlaku": "28 Oktober 2026 sampai dengan 3 November 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -33679,7 +33850,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1222,
@@ -35030,8 +35203,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 4 november 2026 sampai dengan 10 november 2026",
    "tgl_ditetapkan": "2026-11-02",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-11-04",
+   "ket_berlaku": "4 November 2026 sampai dengan 10 November 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -35043,7 +35216,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1272,
@@ -36737,8 +36912,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan pajak pertambahan nilai, pajak penjualan atas barang mewah, pajak penghasilan, BEA masuk, dan BEA keluar periode 18 november 2026 sampai dengan 24 november 2026",
    "tgl_ditetapkan": "2026-11-17",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-11-18",
+   "ket_berlaku": "18 November 2026 sampai dengan 24 November 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -36750,7 +36925,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1335,
@@ -37438,8 +37615,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan pajak pertambahan nilai, pajak penjualan atas barang mewah, pajak penghasilan, BEA masuk, dan BEA keluar periode 25 november 2026 sampai dengan 1 desember 2026",
    "tgl_ditetapkan": "2026-11-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-11-25",
+   "ket_berlaku": "25 November 2026 sampai dengan 1 Desember 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -37451,7 +37628,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1361,
@@ -40107,8 +40286,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 9 juli 2025 sampai dengan 15 juli 2025",
    "tgl_ditetapkan": "2025-07-08",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-07-09",
+   "ket_berlaku": "9 Juli 2025 sampai dengan 15 Juli 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -40120,7 +40299,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1459,
@@ -40132,8 +40313,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 11 februari 2026 sampai dengan 17 februari 2026",
    "tgl_ditetapkan": "2026-02-10",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-02-11",
+   "ket_berlaku": "11 Februari 2026 sampai dengan 17 Februari 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -40145,7 +40326,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1460,
@@ -42402,7 +42585,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 2,
+   "berlaku_rinci": null
   },
   {
    "id": 1543,
@@ -44177,8 +44362,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 16 juli 2025 sampai dengan 22 juli 2025",
    "tgl_ditetapkan": "2025-07-15",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-07-16",
+   "ket_berlaku": "16 Juli 2025 sampai dengan 22 Juli 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -44190,7 +44375,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1609,
@@ -44202,8 +44389,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 18 februari 2026 sampai dengan 24 februari 2026",
    "tgl_ditetapkan": "2026-02-17",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-02-18",
+   "ket_berlaku": "18 Februari 2026 sampai dengan 24 Februari 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -44215,7 +44402,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1610,
@@ -45244,7 +45433,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 2,
+   "berlaku_rinci": null
   },
   {
    "id": 1648,
@@ -45256,8 +45447,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 23 juli 2025 sampai dengan 29 juli 2025",
    "tgl_ditetapkan": "2025-07-21",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-07-23",
+   "ket_berlaku": "23 Juli 2025 sampai dengan 29 Juli 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -45269,7 +45460,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1649,
@@ -45281,8 +45474,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 25 februari 2026 sampai dengan 3 maret 2026",
    "tgl_ditetapkan": "2026-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2026-02-25",
+   "ket_berlaku": "25 Februari 2026 sampai dengan 3 Maret 2026",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -45294,7 +45487,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1650,
@@ -47686,8 +47881,8 @@
    "judul": "Nilai kurs sebagai dasar pelunasan BEA masuk, pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah, BEA keluar, dan pajak penghasilan yang berlaku untuk tanggal 30 juli 2025 sampai dengan 5 agustus 2025",
    "tgl_ditetapkan": "2025-07-29",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2025-07-30",
+   "ket_berlaku": "30 Juli 2025 sampai dengan 5 Agustus 2025",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -47699,7 +47894,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 1738,
@@ -51999,8 +52196,8 @@
    "judul": "Tata cara pengajuan permohonan dan pengadministrasian penilaian kembali aktiva tetap perusahaan untuk tujuan perpajakan",
    "tgl_ditetapkan": "2009-02-23",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-02-23",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -52014,7 +52211,12 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "Permohonan persetujuan penilaian kembali aktiva tetap perusahaan untuk tujuan perpajakan yang diajukan sebelum berlakunya Peraturan Direktur Jenderal Pajak ini dilaksanakan dan diproses sesuai dengan Keputusan Direktur Jenderal Pajak Nomor KEP-519/PJ./2002 tentang Tata Cara dan Prosedur Pelaksanaan Penilaian Kembali Aktiva Tetap Perusahaan Untuk Tujuan Perpajakan.",
+    "Pada saat Peraturan Direktur Jenderal Pajak ini mulai berlaku, Keputusan Direktur Jenderal Pajak Nomor KEP-519/PJ./2002 tentang Tata Cara dan Prosedur Pelaksanaan Penilaian Kembali Aktiva Tetap Perusahaan Untuk Tujuan Perpajakan dicabut dan dinyatakan tidak berlaku."
+   ],
+   "n_pasal": 10,
+   "teks_ocr": true
   },
   {
    "id": 1901,
@@ -59829,7 +60031,9 @@
    "halaman": 127,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Dicabut"
+   "status": "Dicabut",
+   "n_pasal": 3,
+   "berlaku_rinci": null
   },
   {
    "id": 2206,
@@ -63448,8 +63652,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2022-04-06",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2022-04-06",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/A03ROQ41O9/naskah",
    "diperbarui": "2026-12-12",
@@ -63459,7 +63663,9 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 3,
+   "teks_ocr": true
   },
   {
    "id": 2356,
@@ -67273,14 +67479,16 @@
    "instansi_id": 2,
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id/dok/perpres-128-tahun-2018",
-   "file_pdf": null,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2018/128TAHUN2018PERPRES.pdf",
    "sumber_id": 1,
    "diperbarui": "2026-12-11",
    "sumber_naskah": "LN 2018 (226)",
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 2,
+   "berlaku_rinci": null
   },
   {
    "id": 2507,
@@ -73366,7 +73574,15 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 10,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/320b5ba8-1a9b-4a89-89dd-19dc6ae365da/2025pmkeuangan093.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 45 (empat puluh lima) hari terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": [
+    "Transaksi yang telah dilakukan oleh usaha mikro, kecil, dan koperasi berdasarkan Peraturan Menteri Keuangan Nomor 117 Tahun 2023 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak Kebutuhan Mendesak yang Berlaku Pada Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah, diperhitungkan sebagai jumlah nilai akumulasi transaksi dalam 1 (satu) tahun anggaran sebagaimana dimaksud dalam Pasal 2.",
+    "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 117 Tahun 2023 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak Kebutuhan Mendesak yang Berlaku pada Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (Berita Negara Republik Indonesia Tahun 2023 Nomor 896), dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 2742,
@@ -76668,7 +76884,9 @@
    "halaman": 11,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Dicabut"
+   "status": "Dicabut",
+   "n_pasal": 1,
+   "berlaku_rinci": null
   },
   {
    "id": 2868,
@@ -77094,7 +77312,12 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 24,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/866a8901-2c46-4831-8164-62e5b822cfc4/2023pmkeuangan132.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "diundangkan",
+   "berlaku_rinci": null
   },
   {
    "id": 2885,
@@ -83189,7 +83412,12 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 26,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/8d41ff70-6f24-4d7d-b479-320ab04fd7a6/2024pmkeuangan063.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 15 (lima belas) hari kalender terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": null
   },
   {
    "id": 3112,
@@ -87727,7 +87955,17 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 39,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/1381fe0b-7822-4295-88c4-fb158729d2a1/2024pmkeuangan139.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "diundangkan",
+   "berlaku_rinci": [
+    "a.",
+    "b.",
+    "c.",
+    "d."
+   ]
   },
   {
    "id": 3282,
@@ -96522,7 +96760,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 7,
+   "berlaku_rinci": null
   },
   {
    "id": 3619,
@@ -98508,7 +98748,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 9,
+   "berlaku_rinci": null
   },
   {
    "id": 3697,
@@ -102184,7 +102426,15 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 62,
+   "berlaku_rinci": [
+    "a.",
+    "b.",
+    "d.",
+    "f.",
+    "2."
+   ]
   },
   {
    "id": 3838,
@@ -103520,7 +103770,12 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 5,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/19b9991c-04d3-4155-a424-a2bffc173609/2023pmkeuangan115.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "diundangkan",
+   "berlaku_rinci": null
   },
   {
    "id": 3890,
@@ -106662,7 +106917,9 @@
    "halaman": 9,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 1,
+   "berlaku_rinci": null
   },
   {
    "id": 4010,
@@ -108110,7 +108367,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 4,
+   "berlaku_rinci": null
   },
   {
    "id": 4064,
@@ -110799,7 +111058,15 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 10,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2018/3TAHUN2018PP.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 30 (tiga puluh) hari terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": [
+    "a. huruf A, huruf B, huruf G, huruf I, dan huruf J yang permohonan layanannya telah diajukan oleh Wajib Bayar dan dinyatakan telah diterima oleh Direktorat Jenderal Kekayaan Negara sebelum Peraturan Pemerintah ini mulai berlaku, berlaku ketentuan Peraturan Pemerintah Nomor I Tahun 2013 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Keuangan; dan.",
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor I Tahun 2013 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Keuangan (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 1, Tambahan Lembaran Negara Republik Indonesia Nomor 5386), dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 4165,
@@ -110985,14 +111252,16 @@
    "instansi_id": 2,
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id/dok/pp-11-tahun-2012",
-   "file_pdf": null,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2012/11TAHUN2012PP.pdf",
    "sumber_id": 1,
    "diperbarui": "2026-12-11",
    "sumber_naskah": "TLN 2012 (5278), LN 2012 (18)",
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 10,
+   "berlaku_rinci": null
   },
   {
    "id": 4172,
@@ -112032,14 +112301,16 @@
    "instansi_id": 2,
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id/dok/pp-15-tahun-2016",
-   "file_pdf": null,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2016/15TAHUN20016PP.pdf",
    "sumber_id": 1,
    "diperbarui": "2026-12-11",
    "sumber_naskah": "LN 2016 (102), TLN 2016 (5884)",
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 30,
+   "berlaku_rinci": null
   },
   {
    "id": 4211,
@@ -112053,7 +112324,10 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Dicabut"
+   "status": "Dicabut",
+   "n_pasal": 28,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2015/11TAHUN2015PP.pdf",
+   "berlaku_rinci": null
   },
   {
    "id": 4212,
@@ -113526,7 +113800,15 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Dicabut"
+   "status": "Dicabut",
+   "n_pasal": 20,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/a40733db-7c9d-4a14-a77f-793c19c80344/81TAHUN2019PP.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 30 (tiga puluh) hari terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": [
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 9 Tahun 2012 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Energi dan Sumber Daya Mineral (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 52761, dinyatakan masih berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.",
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 9 Tahun 2012 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Energi dan Sumber Daya Mineral (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 5276), dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 4267,
@@ -114019,13 +114301,18 @@
    "tgl_berlaku": "2019-02-26",
    "ket_berlaku": "diundangkan",
    "dimuat": null,
-   "file_pdf": null,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2019/8TAHUN2019PP.pdf",
    "diperbarui": "2026-12-11",
    "sumber_naskah": "TLN 2019 (6318), LN 2019 (36)",
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Dicabut"
+   "status": "Dicabut",
+   "n_pasal": 10,
+   "berlaku_rinci": [
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajah yang berlaku pada Badan Tenaga Nuklir Nasional yang permohonan layanannya telah diajukan oleh Wajib Bayar dan telah dinyatakan diterima oleh Badan Tenaga Nuklir Nasional sebelum Peraturan Pemerintah ini mulai berlaku, berlaku ketentuan tarif sebagaimana diatur dalam Peraturan Pemerintah Nomor 29 Tahun 2011 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Tenaga Nuklir Nasional.",
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, peraturan pelaksanaan Peraturan Pemerintah Nomor 29 Tahun 2OLL tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Tenaga Nuklir Nasional (l,embaran Negara Republik Indonesia Tahun 2OLL Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5218) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini."
+   ]
   },
   {
    "id": 4285,
@@ -114269,7 +114556,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 19,
+   "berlaku_rinci": null
   },
   {
    "id": 4294,
@@ -115751,7 +116040,10 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 14,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2015/9TAHUN2015PP.pdf",
+   "berlaku_rinci": null
   },
   {
    "id": 4350,
@@ -115985,14 +116277,19 @@
    "instansi_id": 2,
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id/dok/pp-42-tahun-2018",
-   "file_pdf": null,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2018/42TAHUN2018PP.pdf",
    "sumber_id": 1,
    "diperbarui": "2026-12-11",
    "sumber_naskah": "TLN 2018 (6249), LN 2018 (154)",
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku (diubah)"
+   "status": "Berlaku (diubah)",
+   "n_pasal": 10,
+   "berlaku_rinci": [
+    "(1) huruf c, yang permohonannya telah diajukan sebelum Peraturan Pemerintah ini mulai berlaku, berlaku ketentuan tarif sebagaimana dimaksud dalam Peraturan Pemerintah Nomor 65 Tahun 2012 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Tenaga Kerja dan Transmigrasi.",
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak di bidang tenaga kerja sebagaimana diatur dalam Peraturan Pemerintah Nomor 65 Tahun 2012 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Tenaga Kerja dan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 154, Tambahan Lembaran Negara Republik Indonesia Nomor 4009), dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 4359,
@@ -116006,7 +116303,10 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Dicabut"
+   "status": "Dicabut",
+   "n_pasal": 17,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2012/65TAHUN2012PP.pdf",
+   "berlaku_rinci": null
   },
   {
    "id": 4360,
@@ -116921,7 +117221,15 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 9,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2017/32TAHUN2017PP.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 30 (tiga puluh) hari terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": [
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis Penerimaan Negara Bukan Pajak yang permohonannya telah diajukan sebelum Peraturan Pemerintah ini mulai berlaku, berlaku ketentuan tarif sebagaimana diatur dalam Peraturan Pemerintah Nomor 48 Tahun 2010 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pengawas Obat dan Makanan.",
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 48 Tahun 2010 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pengawas Obat dan Makanan (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor 5131) dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 4395,
@@ -117221,14 +117529,19 @@
    "instansi_id": 2,
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id/dok/pp-5-tahun-2019",
-   "file_pdf": null,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2019/5TAHUN2019PP.pdf",
    "sumber_id": 1,
    "diperbarui": "2026-12-11",
    "sumber_naskah": "TLN 2019 (6307), LN 2019 (13)",
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 7,
+   "berlaku_rinci": [
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Mahkamah Agung dan Badan Peradilan yang berada di bawahnya yang perkaranya telah terdaftar sebelum Peraturan Pemerintah ini mulai berlaku, berlaku ketentuan tarif sebagaimana diatur dalam Peraturan Pemerintah Nomor 53 Tahun 2008 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Mahkamah Agung dan Badan Peradilan yang Berada di Bawahnya.",
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 53 Tahun 2003 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Mahkamah Agung dan Badan Peradilan yang Berada di Bawahnya (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 111, Tambahan Lembaran Negara Republik Indonesia Nomor 4883), dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 4407,
@@ -117335,7 +117648,12 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 9,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2016/60TAHUN2016PP.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 30 (tiga puluh) hari terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": null
   },
   {
    "id": 4412,
@@ -117828,7 +118146,10 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 210,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fb1d5192-342d-41e9-b058-9903c851521f/2025PP044.pdf",
+   "berlaku_rinci": null
   },
   {
    "id": 4431,
@@ -118272,7 +118593,12 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 8,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2019/53TAHUN2019PP.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 30 (tiga puluh) hari terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": null
   },
   {
    "id": 4448,
@@ -118417,7 +118743,15 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 9,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2019/49TAHUN2019PP.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 30 (tiga puluh) hari terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": [
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan pelaksanaan dari Peraturan Pemerintah Nomor 64 Tahun2OL4 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 176, Tambahan Lembaran Negara Republik Indonesia Nomor 5566), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.",
+    "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 64 Tahun2Ol4 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2014 Nomor L76, Tambahan Lembaran Negara Republik Indonesia Nomor 5566), dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 4454,
@@ -119593,7 +119927,10 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 17,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/e6904dff-230d-4004-a3b1-4fc9a8375198/2026pp013.pdf",
+   "berlaku_rinci": null
   },
   {
    "id": 4500,
@@ -133019,7 +133356,12 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 11,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2019/14TAHUN2019PP.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 30 (tiga puluh) hari terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": null
   },
   {
    "id": 5029,
@@ -133155,7 +133497,12 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 10,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2015/6TAHUN2015PP.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "diundangkan",
+   "berlaku_rinci": null
   },
   {
    "id": 5035,
@@ -133332,7 +133679,10 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 63,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2016/55TAHUN2016PP.pdf",
+   "berlaku_rinci": null
   },
   {
    "id": 5043,

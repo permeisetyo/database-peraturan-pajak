@@ -1,15 +1,15 @@
 {
- "jumlah": 4327,
+ "jumlah": 5380,
  "djp": {
   "UU": {
    "cursor": null,
    "selesai": true,
-   "dibaca": 74
+   "dibaca": 75
   },
   "PP": {
    "cursor": null,
    "selesai": true,
-   "dibaca": 322
+   "dibaca": 326
   },
   "PERPRES": {
    "cursor": null,
@@ -19,17 +19,17 @@
   "PMK": {
    "cursor": null,
    "selesai": true,
-   "dibaca": 1206
+   "dibaca": 1237
   },
   "KMK": {
    "cursor": null,
    "selesai": true,
-   "dibaca": 2867
+   "dibaca": 2892
   },
   "PER-DJP": {
    "cursor": null,
    "selesai": true,
-   "dibaca": 653
+   "dibaca": 668
   }
  },
  "jdih": {
@@ -98,10 +98,120 @@
    "selesai": true
   },
   "2010": {
-   "halaman": 22,
-   "selesai": false
+   "halaman": 35,
+   "selesai": true
+  },
+  "2009": {
+   "halaman": 38,
+   "selesai": true
+  },
+  "2008": {
+   "halaman": 39,
+   "selesai": true
+  },
+  "2007": {
+   "halaman": 28,
+   "selesai": true
+  },
+  "2006": {
+   "halaman": 20,
+   "selesai": true
+  },
+  "2005": {
+   "halaman": 23,
+   "selesai": true
+  },
+  "2004": {
+   "halaman": 13,
+   "selesai": true
+  },
+  "2003": {
+   "halaman": 10,
+   "selesai": true
+  },
+  "2002": {
+   "halaman": 7,
+   "selesai": true
+  },
+  "2001": {
+   "halaman": 9,
+   "selesai": true
+  },
+  "2000": {
+   "halaman": 24,
+   "selesai": true
+  },
+  "1999": {
+   "halaman": 12,
+   "selesai": true
+  },
+  "1998": {
+   "halaman": 17,
+   "selesai": true
+  },
+  "1997": {
+   "halaman": 8,
+   "selesai": true
+  },
+  "1996": {
+   "halaman": 10,
+   "selesai": true
+  },
+  "1995": {
+   "halaman": 16,
+   "selesai": true
+  },
+  "1994": {
+   "halaman": 13,
+   "selesai": true
+  },
+  "1993": {
+   "halaman": 3,
+   "selesai": true
+  },
+  "1992": {
+   "halaman": 3,
+   "selesai": true
+  },
+  "1991": {
+   "halaman": 1,
+   "selesai": true
+  },
+  "1990": {
+   "halaman": 1,
+   "selesai": true
+  },
+  "1989": {
+   "halaman": 2,
+   "selesai": true
+  },
+  "1988": {
+   "halaman": 1,
+   "selesai": true
+  },
+  "1987": {
+   "halaman": 1,
+   "selesai": true
+  },
+  "1986": {
+   "halaman": 2,
+   "selesai": true
+  },
+  "1985": {
+   "halaman": 2,
+   "selesai": true
+  },
+  "1984": {
+   "halaman": 1,
+   "selesai": true
+  },
+  "1983": {
+   "halaman": 2,
+   "selesai": true
   }
  },
- "terakhir_jalan": "2026-12-11T20:43+00:00",
- "selesai": false
+ "terakhir_jalan": "2026-12-12T08:56+00:00",
+ "selesai": false,
+ "djp_pembaca": 3,
+ "tahap": "pantau"
 }

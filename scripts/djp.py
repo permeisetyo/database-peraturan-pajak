@@ -4,6 +4,7 @@
 - baca(href): halaman detail -> metadata, teks per pasal (dari naskah HTML yang rapi), lampiran,
   riwayat (Mengubah / Diubah oleh / Mencabut / Dicabut oleh) dan peraturan terkait.
 """
+import teks
 import json, re, time, requests
 from bs4 import BeautifulSoup
 import kode
@@ -140,24 +141,12 @@ def kalimat(t):
     return s[:1].upper() + s[1:]
 
 def berlaku(pasal):
-    """'mulai berlaku pada tanggal diundangkan' / 'pada tanggal 1 Januari 2025' dari pasal terakhir."""
-    for p in reversed(pasal[-3:]):
-        m = re.search(r'mulai berlaku (?:pada tanggal |sejak tanggal )?([^.]{0,80})', p['isi'], re.I)
-        if m:
-            ket = m.group(1).strip().rstrip('.')
-            return tanggal(ket), ket
-    return None, None
+    """Tanggal mulai berlaku utama (kalimat penutup didahulukan) -- lihat teks.berlaku."""
+    return teks.berlaku(pasal)
 
 def berlaku_rinci(pasal):
-    """Ketentuan mulai berlaku yang berbeda-beda per bagian (mis. UU HPP: klaster PPN berlaku 1 April 2022).
-    Diambil dari pasal penutup: kalimat/butir yang memuat 'berlaku' beserta tanggal atau tahun pajak."""
-    out = []
-    for p in pasal[-3:]:
-        for baris in p['isi'].split('\n'):
-            b = baris.strip().lstrip('@#').strip()
-            if re.search(r'berlaku', b, re.I) and re.search(r'\d{4}|tahun pajak|diundangkan|ditetapkan', b, re.I) and len(b) < 600:
-                if b not in out: out.append(b)
-    return out if len(out) > 1 else []
+    """Ketentuan mulai berlaku bertahap, tanpa kalimat penutup -- lihat teks.berlaku_rinci."""
+    return teks.berlaku_rinci(pasal)
 
 def pencabutan_dari_teks(pasal):
     """Rujukan yang 'dicabut dan dinyatakan tidak berlaku' di pasal penutup, bila riwayat situs kosong."""

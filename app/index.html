@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=overlays-content">
 <title>Database Peraturan Pajak</title>
 <meta name="claude:search" content="Aplikasi database peraturan perpajakan Indonesia untuk ponsel: cari UU, PP, PMK, PER dan Perda per topik PPh, PPN, KUP, Penagihan, PBB dan Bea Masuk. Status berlaku dihitung otomatis dari relasi mengubah, mencabut dan melaksanakan, dengan isi per pasal, riwayat, aturan turunan, bookmark dan catatan pribadi. Tampilan kartu bertab dengan warna aksen per tab, mode gelap, seperti seri kalkulator pajak.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +21,7 @@
 :root{color-scheme:light;--bg:#eef1f6;--card:#fff;--tile:#f4f6fa;--line:#e4e8ef;--ink:#14171f;--mute:#6b7280;--ok:#15803d;--ok-soft:#e7f6ec;--head:'Inter Tight',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--u:min(calc(100dvh/880),calc(100vw/369),1.12px);--px:max(calc(var(--u)*14),calc((100vw - 640px)/2));--g:calc(var(--u)*8)}
 html[data-theme=dark]{color-scheme:dark;--bg:#0a0c11;--card:#11141b;--tile:#1a1e28;--line:#2a2f3c;--ink:#eef1f6;--mute:#9aa3b5;--ok:#4ade80;--ok-soft:#11311f}
 *,*::before,*::after{box-sizing:border-box}
-html,body{height:100%;height:100dvh;margin:0;overflow:hidden;background:var(--card);color:var(--ink);font:400 calc(var(--u)*14)/1.4 var(--body);-webkit-font-smoothing:antialiased;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;height:var(--apph,100dvh);margin:0;overflow:hidden;background:var(--card);color:var(--ink);font:400 calc(var(--u)*14)/1.4 var(--body);-webkit-font-smoothing:antialiased;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
 :focus-visible{outline:2px solid var(--acc,#0a6cff);outline-offset:2px}
@@ -52,6 +52,11 @@ html[data-theme=dark] [data-p="3"]{--acc:#f0701f;--acc-soft:#3b1f0e;--acc-ink:#f
 .bo{font:600 calc(var(--u)*11) var(--body);padding:2px 7px;border-radius:99px;color:var(--mute);box-shadow:inset 0 0 0 1px var(--line)}
 .brt{margin:0;padding:10px 14px 10px 30px;border-radius:14px;background:var(--bg);font:500 calc(var(--u)*13)/1.45 var(--body);color:var(--ink)}.brt li+li{margin-top:6px}
 .shh>div{min-width:0}.cf .shh b.nm{font-size:calc(var(--u)*18)!important;letter-spacing:-.02em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:calc(var(--u)*18);line-height:1.2;padding-top:4px}
+.kbup .cf.cur{translate:0 var(--ky)}.kbsh .cf.cur{height:var(--kh)!important}.kbsh .cf.cur .txt{min-height:0;flex:1 1 0}#ps.kbup #cfv .cf.cur{transition:height var(--kd,.3s) cubic-bezier(.2,.8,.2,1),top .45s var(--ease),translate var(--kd,.3s) cubic-bezier(.2,.8,.2,1)}@supports (overflow:clip){#ps{overflow:clip}}#cfv{overflow:visible}#cfv .cf{transition:height .45s var(--ease),top .45s var(--ease),translate var(--kd,.3s) cubic-bezier(.2,.8,.2,1)}
+#sc .sheet{transition:transform .38s var(--ease),opacity .25s,translate .38s cubic-bezier(.22,1,.36,1)}.kp:not(#ps):not(#sc){bottom:var(--kbh,0px);transition:opacity .28s var(--ease),bottom .26s cubic-bezier(.2,.8,.2,1)}
+.cf{-webkit-backface-visibility:hidden;backface-visibility:hidden;-webkit-font-smoothing:antialiased}
+html{height:var(--apph,100%)}#ps.kbup .cfX{opacity:0;pointer-events:none}#ps .cfX{transition:opacity .2s}
+.ocrn{margin:10px 0 0;padding:8px 10px;border-radius:10px;background:#fff7e6;color:#8a5a00;font-size:calc(var(--u)*12.5);line-height:1.45}
 </style>
 </head>
 <body>
@@ -415,13 +420,13 @@ mark{background:#fde047;color:#14171f;border-radius:3px;padding:0 1px}mark.cur{b
 [aria-checked=true]>.rad{background:var(--acc);border-color:var(--acc)}[aria-checked=true]>.rad::after{transform:scale(1)}
 .chk{border-radius:7px}.chk::after{border-radius:2px}
 /* Cover Flow pasal: kartu tengah menghadap depan, kartu samping miring bertumpuk, pantulan di lantai */
-.kp.cfx{display:flex;flex-direction:column;align-items:stretch;padding:calc(env(safe-area-inset-top,0px) + 8px) 0 calc(env(safe-area-inset-bottom,0px) + 6px);background:radial-gradient(120% 70% at 50% 40%,rgb(20 22 28/.38) 0,rgb(8 9 12/.62) 70%,rgb(0 0 0/.72) 100%);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2)}
-html[data-theme=dark] .kp.cfx{background:radial-gradient(120% 70% at 50% 40%,rgb(10 11 14/.45) 0,rgb(0 0 0/.7) 70%,rgb(0 0 0/.8) 100%)}
+.kp.cfx{display:flex;flex-direction:column;align-items:stretch;padding:calc(env(safe-area-inset-top,0px) + 8px) 0 calc(env(safe-area-inset-bottom,0px) + 6px);background:radial-gradient(120% 70% at 50% 40%,rgb(20 22 28/.30) 0,rgb(8 9 12/.52) 70%,rgb(0 0 0/.62) 100%);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+html[data-theme=dark] .kp.cfx{background:radial-gradient(120% 70% at 50% 40%,rgb(10 11 14/.42) 0,rgb(0 0 0/.62) 70%,rgb(0 0 0/.72) 100%)}
 .cfcap{text-shadow:0 1px 8px rgb(0 0 0/.5)}
 .cfX{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;z-index:5;background:rgb(255 255 255/.14)!important;color:#fff!important}
 .cfv{flex:1;min-height:0;position:relative;margin-top:46px;perspective:1100px;perspective-origin:50% 40%;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .cfs{position:absolute;inset:0;transform-style:preserve-3d}
-.cf{position:absolute;left:50%;top:max(0px,calc((100% - var(--ch) - 70px) / 2));width:var(--cw);height:var(--ch);margin-left:calc(var(--cw) / -2);display:flex;flex-direction:column;padding:14px 14px 0;background:var(--card);border-radius:22px;box-shadow:0 22px 50px rgb(0 0 0/.55);-webkit-box-reflect:below 10px linear-gradient(transparent 80%,rgb(255 255 255/.2));will-change:transform;cursor:grab}
+.cf{position:absolute;left:50%;top:max(0px,calc((100% - var(--ch) - 70px) / 2));width:var(--cw);height:var(--ch);margin-left:calc(var(--cw) / -2);display:flex;flex-direction:column;padding:14px 14px 0;background:var(--card);border-radius:22px;box-shadow:0 22px 50px rgb(0 0 0/.55);will-change:transform;cursor:grab}
 .cf .shd{position:absolute;inset:0;border-radius:inherit;background:#000;opacity:0;pointer-events:none}
 .cf:not(.cur) .txt{overflow:hidden}.cf:not(.cur) .cn,.cf:not(.cur) .mnv{pointer-events:none}
 .cf .txt{padding-bottom:16px;-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),transparent);mask-image:linear-gradient(#000 calc(100% - 22px),transparent)}
@@ -466,7 +471,7 @@ html[data-theme=dark] .fvb{background:#0b0d12}
 .csb:focus-within{box-shadow:inset 0 0 0 1.5px #7dd3fc}.cf:not(.cur) .csb{pointer-events:none}
 .nb.on{background:#0a6cff;color:#fff}
 .cf{transition:height .45s var(--ease),top .45s var(--ease)}
-.cfv{--nh:182px}
+.cfv{--nh:175px}
 .cnp{flex:none;height:0;opacity:0;overflow:hidden;margin:0 -14px;padding:0 14px;border-top:1px solid transparent;transition:height .45s var(--ease),opacity .3s ease,border-color .3s}
 .cf.noting{height:calc(var(--ch) + var(--nh));top:max(0px,calc((100% - var(--ch) - var(--nh) - 30px) / 2))}
 .cf.noting .cnp{height:var(--nh);opacity:1;border-top-color:var(--line)}
@@ -474,7 +479,7 @@ html[data-theme=dark] .fvb{background:#0b0d12}
 .cnh b{font:700 calc(var(--u)*14) var(--body)}.cnh .cns{flex:1;min-width:0;font-size:11.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cnh .cnd{font:700 12px var(--body);color:#dc2626;padding:4px 2px}
 .cnh .cnx{width:30px;height:30px;border-radius:50%;background:var(--tile);color:var(--mute);display:grid;place-items:center;flex:none}
-.cnp textarea{display:block;width:100%;height:calc(var(--nh) - 62px);border:1px solid var(--line);border-radius:14px;background:var(--tile);color:var(--ink);padding:9px 12px;font:400 16px/1.45 var(--body);resize:none;outline:0;user-select:text;-webkit-user-select:text}
+.cnp textarea{display:block;width:100%;height:calc(var(--nh) - 62px);border:1px solid var(--line);border-radius:14px;background:var(--tile);color:var(--ink);padding:9px 12px;font:400 16px/1.45 var(--body);box-sizing:border-box;resize:none;outline:0;user-select:text;-webkit-user-select:text}
 .cnp textarea:focus{border-color:#0a6cff}
 .cfcap{flex:none;text-align:center;color:#fff;padding:4px 18px 0;min-height:64px}
 .cfcap b{display:block;font:800 calc(var(--u)*19)/1.2 var(--head);letter-spacing:-.02em}
@@ -565,7 +570,7 @@ html.needdisc .dsc{opacity:1;visibility:visible;transition:none;background:var(-
 .toast.on{opacity:1;transform:translate(-50%,0)}
 #rotLock{position:fixed;inset:0;z-index:9999;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:var(--bg);color:var(--ink);font:700 15px var(--body);text-align:center;padding:24px}
 #rotLock small{font:400 13px var(--body);color:var(--mute)}
-@media (orientation:landscape) and (max-height:520px){#rotLock{display:flex}}
+.rot #rotLock{display:flex}
 </style>
 <div class="set" id="set" role="dialog" aria-modal="true" aria-labelledby="setT" aria-hidden="true" data-p="0"><header class="ph"><button class="ib" id="setBk" aria-label="Tutup pengaturan"></button><h2 id="setT" class="sh2">Pengaturan</h2></header><div class="pb" id="setB"></div></div>
 <div class="dsc" id="dsc" role="dialog" aria-modal="true" aria-labelledby="dscT" data-p="0"><div class="dsh"><div class="dst"><div class="dsi"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v4M12 16h.01"/></svg></div><div><h2 id="dscT">Disclaimer</h2><p>Mohon baca sebelum menggunakan aplikasi.</p></div></div><div class="dsb" id="dscB"></div><button class="dok" id="dscOk" disabled>Saya Mengerti</button><div class="dsf" id="dscH">Gulir sampai akhir untuk melanjutkan</div></div></div>
@@ -1582,7 +1587,13 @@ function renderSc(){const n=scCount();$('scGo').textContent=`Tampilkan ${n} pera
  const nf=(S.jn.length?1:0)+(S.yr?1:0)+(S.st==='semua'?1:0)+(S.top?1:0);$('sBarF').textContent=nf?`${nf} filter`:'';$('sBarX').hidden=!(nf||S.q);if(!$('sBarX').innerHTML)$('sBarX').innerHTML=ic('x',14)}
 $('sBarX').addEventListener('click',e=>{e.stopPropagation();haptic('light');S.q='';$('q').value='';S.jn=[];S.yr=0;S.st='berlaku';S.top=0;renderCari();persist();toast('Pencarian dihapus')});
 $('sBar').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('sBar').click()}});
-$('sBar').addEventListener('click',()=>{haptic('light');SC0={q:S.q,jn:[...S.jn],yr:S.yr,st:S.st,top:S.top};renderSc();openKp('sc');requestAnimationFrame(scBuild);setTimeout(()=>{$('q').focus();try{$('q').select()}catch(_){}},260)});
+$('sBar').addEventListener('click',()=>{haptic('light');SC0={q:S.q,jn:[...S.jn],yr:S.yr,st:S.st,top:S.top};renderSc();$('sc').querySelector('.sheet').style.translate='';openKp('sc');requestAnimationFrame(scBuild);
+ const touch=matchMedia('(pointer:coarse)').matches,fok=()=>{if(!$('sc').classList.contains('on'))return;$('q').focus({preventScroll:true});try{$('q').select()}catch(_){}};
+ if(!touch){setTimeout(fok,260);return}
+ /* seperti simpan data pegawai di kalkulator PPh 21: jendela tampil di tengah, naik dulu dengan mulus, baru keyboard dipanggil */
+ setTimeout(()=>{if(!$('sc').classList.contains('on'))return;if(window.KBM){scLift(true);setTimeout(fok,380)}else fok()},600)});
+ $('q').addEventListener('focus',()=>{if(window.KBH)scLift(true)});
+ $('q').addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement!==$('q'))scLift(false)},150));
 /* tap di luar kartu = batalkan; tombol Tampilkan / Enter = terapkan */
 let SC0=null;
 function scUndo(){if(SC0){Object.assign(S,SC0);$('q').value=S.q;SC0=null;renderCari();persist()}}
@@ -1915,7 +1926,7 @@ function tqRef(r){const T=h=>{const m=h.match(/^(<button class="gkp"[^>]*>)([\s\
  return `<button class="gref" data-open="${pid}"><small>Rujukan</small><b>${esc(lbl)}</b><span>${no?'Teks pasal belum ada di database · ':''}Buka peraturan ›</span></button>`}
 function gFit(el){const t=el.querySelector('.txt'),b=t&&t.querySelector('.gbx');if(!b)return;if(el.dataset.i==='0'&&!el.dataset.deck)return;
  const fl=b.classList.contains('fill');b.classList.remove('fill');b.style.removeProperty('--u');b.style.paddingTop='0';t.style.overflow='hidden';
- const U='min(calc(100dvh/880),calc(100vw/369),1.12px)',room=t.clientHeight-18;let k=1;
+ const U='min(calc(var(--apph,100dvh)/880),calc(100vw/369),1.12px)',room=t.clientHeight-18;let k=1;
  const zmax=b.querySelector('.gq')&&b.children.length===1?1.5:1.25;for(let z=zmax;z>.84;z=Math.round((z-.05)*100)/100){if(z===1){b.style.removeProperty('--u')}else b.style.setProperty('--u',`calc(${U} * ${z})`);k=z;if(b.scrollHeight<=room)break}
  if(k===1)b.style.removeProperty('--u');t.style.overflow='';
  if(fl){b.classList.add('fill');return}{const gap=room-b.scrollHeight;if(gap>8)b.style.paddingTop=Math.round(gap/2)+'px'}}
@@ -1931,7 +1942,7 @@ function cfGuideCard(i){const x=CF.a[i],g=CF.g,t=CF.t,k=KALK_TOPIK[t.id]?KALK[KA
  else if(x._g==='sec'){h=gSecHTML(g,x.bs)}
  else{const row=(p,ket)=>p.teks?`<div class="pgl tx"><span><b>${esc(p.teks)}</b><small>${esc(ket)}</small></span></div>`:`<button class="pgl" data-open="${p.id}"><span><b>${esc(p.nomor_lengkap)}${x.fresh.baru.some(b=>b.id===p.id)?' <em class="nw">baru</em>':''}${p.status!=='Berlaku'?` <em class="st ${stCls(p.status)}">${esc(p.status)}</em>`:''}</b><small>${esc(ket||p.judul)}</small>${ket&&x.dasar.length+x.lain.length<=4?`<i class="pjd">${esc(p.judul)}</i>`:''}</span>${ic('chev',14)}</button>`;
   h=`<div class="shh"><div><small>${esc(g?g.judul:t.nama)}</small><b>Dasar hukum</b></div></div><div class="txt">${x.dasar.map(([p,ket])=>row(p,ket)).join('')}${x.lain.length?`<div class="sec">Peraturan lain di subtopik ini</div>${x.lain.map(p=>row(p,'')).join('')}`:''}<p class="pgf">Ketuk untuk membuka ringkasan dan pasal peraturannya. Daftar ini diperbarui otomatis setiap ada peraturan baru di subtopik ${esc(t.nama)}.</p></div>`}
- el.innerHTML=h+'<i class="shd"></i>';const tx=el.querySelector('.txt');if(tx){const bx=document.createElement('div');bx.className='gbx'+'';while(tx.firstChild)bx.appendChild(tx.firstChild);tx.appendChild(bx)}$('cfs').appendChild(el);gFit(el);return el}
+ el.innerHTML=h+'';const tx=el.querySelector('.txt');if(tx){const bx=document.createElement('div');bx.className='gbx'+'';while(tx.firstChild)bx.appendChild(tx.firstChild);tx.appendChild(bx)}$('cfs').appendChild(el);gFit(el);return el}
 function openRel(id){CFS.push({pid:CF.pid,guide:CF.guide,deck:CF.deck,da:CF.deck?CF.a:null,pos:Math.round(CF.pos),acc:$('cfs').dataset.p,q:dQ});dQ='';openPasal(id,null,$('cfs').dataset.p)}
 function cfBack(){const t=CFS.pop();dQ=t.q;if(t.deck)openDeck(t.deck,0,t.acc,null,t.da);else if(t.guide)openGuide(t.guide,t.acc);else openPasal(t.pid,null,t.acc);CF.pos=t.pos;cfLayout()}
 function cite(p){return `${p.nomor_lengkap} tentang ${p.judul}${p.url_sumber?` — ${p.url_sumber}`:''}`}
@@ -1984,7 +1995,7 @@ function openPasal0(pid,nomor,acc){
  CF.els.forEach(e=>e.remove());CF={pid,a,pos:i,cur:-1,els:new Map(),re:hlRe(dQ),noting:null};
  $('cfs').dataset.p=acc!=null?acc:curAcc();$('cfBk').hidden=!CFS.length;if(CFS.length){const z=CFS[CFS.length-1];$('cfBk').textContent='‹ Kembali ke '+(z.deck?(z.deck==='ingat'?'Pengingat pajak':'Tahukah kamu?'):z.guide?'panduan '+IX.top[z.guide].nama:per(z.pid).nomor_lengkap)}openKp('ps');cfSize();cfLayout();
 }
-function cfSize(){const v=$('cfv');CF.cw=Math.min(v.clientWidth*.84,440);CF.ch=Math.round(Math.max(280,Math.min(v.clientHeight-90,innerHeight*.56,520)));if(!CF.deck&&!CF.guide)CF.ch=Math.round(Math.min(v.clientHeight-60,CF.ch+56));CF.step=CF.cw*.6;v.style.setProperty('--cw',CF.cw+'px');v.style.setProperty('--ch',CF.ch+'px')}
+function cfSize(){const v=$('cfv');CF.kw=innerWidth;CF.cw=Math.min(v.clientWidth*.84,440);CF.ch=Math.round(Math.max(280,Math.min(v.clientHeight-90,innerHeight*.56,520)));if(!CF.deck&&!CF.guide)CF.ch=Math.round(Math.min(v.clientHeight-60,CF.ch+56));CF.step=CF.cw*.6;v.style.setProperty('--cw',CF.cw+'px');v.style.setProperty('--ch',CF.ch+'px')}
 const cfUbah=x=>/^Pasal [IVXLC]+$/.test((x.bab||'').trim())||/^[IVXLC]+$/.test(x.nomor_pasal);
 const cfIsi=x=>cfUbah(x)?x.isi.replace(new RegExp('^#\\s*Pasal\\s+'+x.nomor_pasal+'\\s*$','m'),''):x.isi;
 /* kotak cari di bawah kartu: kata dari pencarian utama, atau kata baru untuk peraturan ini */
@@ -1997,7 +2008,7 @@ function cfCard(i){
  el.className='cf';el.dataset.i=i;el.setAttribute('aria-roledescription','slide');el.setAttribute('aria-label','Pasal '+x.nomor_pasal);
  const ubah=cfUbah(x),isi=cfIsi(x);
  el.innerHTML=`<div class="shh"><div><small>${esc(p.nomor_lengkap)}${x.bab&&!ubah?' · '+esc(x.bab.split('·')[0].trim()):''}</small><b>${esc(psLab(x.nomor_pasal))}</b></div><button class="cpy2 nb${bmP(CF.pid,x.nomor_pasal)?' on':''}" data-bm aria-label="Bookmark pasal" aria-pressed="${bmP(CF.pid,x.nomor_pasal)}">${ic('bm',16,bmP(CF.pid,x.nomor_pasal))}</button><button class="cpy2 nb${nt.trim()?' on':''}" data-nt aria-label="Catatan saya" aria-pressed="${!!nt.trim()}">${ic('note',16)}</button><button class="cpy2" data-cp aria-label="Salin pasal">${ic('copy',16)}</button></div>
- <div class="txt">${fmtIsi(isi,CF.re)}</div>${csbHtml()}<div class="cnp" aria-hidden="true"><div class="cnh"><b>Catatan saya</b><span class="cns">Tersimpan otomatis</span><button class="cnd" data-nd${nt.trim()?'':' hidden'}>Hapus</button><button class="cnx" data-nx aria-label="Tutup catatan">${ic('dn',16)}</button></div><textarea maxlength="3000" tabindex="-1" placeholder="Tulis catatan sambil menggulir isi pasal di atas.">${esc(nt)}</textarea></div><i class="shd"></i>`;
+ <div class="txt">${fmtIsi(isi,CF.re)}${p.teks_ocr?'<p class="ocrn">Hasil pindaian (OCR): cocokkan dengan naskah resmi.</p>':''}</div>${csbHtml()}<div class="cnp" aria-hidden="true"><div class="cnh"><b>Catatan saya</b><span class="cns">Tersimpan otomatis</span><button class="cnd" data-nd${nt.trim()?'':' hidden'}>Hapus</button><button class="cnx" data-nx aria-label="Tutup catatan">${ic('dn',16)}</button></div><textarea maxlength="3000" tabindex="-1" placeholder="Tulis catatan sambil menggulir isi pasal di atas.">${esc(nt)}</textarea></div>`;
  const ta=el.querySelector('.cnp textarea');ta.addEventListener('input',()=>{const v=ta.value;if(v.trim())NOTES[k]={t:v,at:Date.now()};else delete NOTES[k];saveNotes();noteBtn(i);el.querySelector('[data-nd]').hidden=!v.trim()});
  el._m=-1;
  csbFill(el);$('cfs').appendChild(el);return el;
@@ -2012,7 +2023,7 @@ function csbFill(el){const b=el.querySelector('.csb');if(!b)return;const h=cfHit
  b.querySelector('.csn').textContent=t}
 function csbSemua(){CF.els.forEach(e=>csbFill(e))}
 function csbSet(q){dQ=q;CF.re=hlRe(q);CF._h=null;
- CF.els.forEach((el,i)=>{const x=CF.a[i];if(!x||x._sum)return;const tx=el.querySelector('.txt');if(tx){tx.innerHTML=fmtIsi(cfIsi(x),CF.re);el._m=-1}});csbSemua()}
+ CF.els.forEach((el,i)=>{const x=CF.a[i];if(!x||x._sum)return;const tx=el.querySelector('.txt');if(tx){tx.innerHTML=fmtIsi(cfIsi(x),CF.re)+(per(CF.pid).teks_ocr?'<p class="ocrn">Hasil pindaian (OCR): cocokkan dengan naskah resmi.</p>':'');el._m=-1}});csbSemua()}
 function cfFokus(el,k){const ms=[...el.querySelectorAll('.txt mark')];if(!ms.length)return false;k=(k+ms.length)%ms.length;el._m=k;
  ms.forEach((m,j)=>m.classList.toggle('cur',j===k));const bx=el.querySelector('.txt'),m=ms[k];bx.scrollTo({top:Math.max(0,m.offsetTop-bx.offsetTop-bx.clientHeight/3),behavior:'smooth'});csbFill(el);return true}
 function cfLompat(d){const h=cfHits().a;if(!h.length){if(dQ)toast('Kata ini tidak ada di pasal peraturan ini');return}const cur=Math.round(CF.pos),el=CF.els.get(cur);
@@ -2046,6 +2057,7 @@ function cfSumCard(i){
  el.innerHTML=`<div class="shh"><div><small>${esc(p._j.nama)}</small><b>${esc(p.nomor_lengkap)}</b></div><button class="cpy2 nb${on?' on':''}" data-bm aria-label="Bookmark peraturan" aria-pressed="${on}">${ic('bm',16,on)}</button><button class="cpy2" data-cp aria-label="Salin kutipan">${ic('copy',16)}</button></div>
  <div class="txt"><p class="sj">${esc(p.judul)}</p>
   <div class="sgl">${info.map(x=>`<div class="ir"><span>${x[0]}</span><span>${esc(x[1])}</span></div>`).join('')}</div>
+ ${p.teks_ocr?'<p class="ocrn">Teks pasal peraturan ini dibaca dari naskah hasil pindaian (OCR), jadi mungkin ada salah baca. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}
  ${p.berlaku_rinci&&p.berlaku_rinci.length?sec('Mulai berlaku bertahap',`<ul class="brt">${p.berlaku_rinci.map(x=>`<li>${esc(x.replace(/^[a-z0-9]{1,3}[.)]\s+/i,''))}</li>`).join('')}</ul>`):''}
  ${sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>`:'<p class="nn">Belum ada ringkasan untuk peraturan ini.</p>')}
  ${sec('Riwayat aturan ini',rw.a.length?`<div class="tl">${rw.a.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
@@ -2055,7 +2067,7 @@ function cfSumCard(i){
  ${sec('Lampiran · '+lp.length+(lp.some(l=>l.file)?' formulir · ketuk untuk membuka':''),lp.length?lampHTML(lp):'')}
 
  ${k?`<div class="lnk">`:''}${k?(k.url?`<a href="${esc(k.url)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`:`<a href="#" data-act="kalk" data-k="${esc(k.nama)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`):''}${k?'</div>':''}
- ${np?`<p class="nn">Geser ke kiri untuk membaca pasal ›</p>`:''}</div>${np?csbHtml():''}<i class="shd"></i>`;
+ ${np?`<p class="nn">Geser ke kiri untuk membaca pasal ›</p>`:''}</div>${np?csbHtml():''}`;
  csbFill(el);$('cfs').appendChild(el);return el;
 }
 function noteKey(i){return CF.pid+':'+CF.a[i].nomor_pasal}
@@ -2065,14 +2077,13 @@ function openNote(i){const el=CF.els.get(i);if(!el)return;CF.noting=i;el.classLi
 function closeNote(){const i=CF.noting;CF.noting=null;const el=CF.els.get(i);if(!el)return;const ta=el.querySelector('.cnp textarea');ta.blur();ta.tabIndex=-1;
  el.classList.remove('noting');el.querySelector('.cnp').setAttribute('aria-hidden','true');if(ta.value.trim())toast('Catatan tersimpan di perangkat')}
 function cfLayout(){
- const n=CF.a.length,pos=CF.pos,lo=Math.max(0,Math.floor(pos)-4),hi=Math.min(n-1,Math.ceil(pos)+4);
+ const n=CF.a.length,pos=CF.pos,lo=Math.max(0,Math.floor(pos)-2),hi=Math.min(n-1,Math.ceil(pos)+2);
  CF.els.forEach((e,i)=>{if(i<lo||i>hi){e.remove();CF.els.delete(i)}});
  for(let i=lo;i<=hi;i++){if(!CF.els.has(i))CF.els.set(i,cfCard(i))}
  const c=Math.max(0,Math.min(n-1,Math.round(pos)));
  CF.els.forEach((el,i)=>{const d=i-pos,ad=Math.abs(d),a=Math.min(ad,1),sg=Math.sign(d);
   const sp=CFA.sp,ap=CFA.ap,x=sg*(a*CF.step+Math.max(ad-1,0)*CF.cw*.15)*sp,ry=-sg*a*60*sp,tz=(-a*190-Math.max(ad-1,0)*40)*sp+(-40-ad*12)*(1-sp)*(ad>.5?1:0),sc=.86+.14*ap;
-  el.style.transform=`translateX(${x}px) translateZ(${tz}px) rotateY(${ry}deg)${ap<1?` scale(${sc})`:''}`;el.style.opacity=ap<1?ap:'';el.style.zIndex=1000-Math.round(ad*100);
-  el.querySelector('.shd').style.opacity=Math.min(ad*.32,.62);el.classList.toggle('cur',i===c&&ad<.5)});
+  el.style.transform=`translateX(${x}px) translateZ(${tz}px) rotateY(${ry}deg)${ap<1?` scale(${sc})`:''}`;const dim=1-Math.min(ad*.3,.6);el.style.opacity=(ap*dim).toFixed(3);el.style.zIndex=1000-Math.round(ad*100);el.classList.toggle('cur',i===c&&ad<.5)});
  if(c!==CF.cur){const first=CF.cur<0;CF.cur=c;const x=CF.a[c],p=per(CF.pid);
   if(CF.deck){$('cfT').textContent=x._d==='rsum'?'Batas waktu terdekat':x._d==='rem'?x.x.t:(IX.top[x.x.tid]||{}).nama||'';$('cfC').textContent=`${CF.judul} · ${c+1} dari ${n}`}else
   if(CF.guide){$('cfT').textContent=x._g==='intro'?(CF.g?CF.g.judul:CF.t.nama):x._g==='dasar'?'Dasar hukum':x.bs[0].j;$('cfC').textContent=`Panduan ${CF.t.nama} · ${c+1} dari ${n}`}else
@@ -2087,8 +2098,16 @@ const CFA={sp:1,ap:1,raf:0,busy:false};
 function cfTween(k0,k1,key,dur,done){const t0=performance.now();cancelAnimationFrame(CFA.raf);
  const st=now=>{const k=Math.min(1,(now-t0)/dur),e=k<1?1-Math.pow(1-k,3):1;CFA[key]=k0+(k1-k0)*e;cfLayout();if(k<1)CFA.raf=requestAnimationFrame(st);else done&&done()};CFA.raf=requestAnimationFrame(st)}
 function cfIntro(){CFA.busy=false;CFA.sp=0;CFA.ap=0;cfLayout();cfTween(0,1,'ap',260,()=>cfTween(0,1,'sp',520))}
-function cfOutro(done){if(CFA.busy)return;CFA.busy=true;cancelAnimationFrame(cfRaf);CF.pos=Math.round(CF.pos);cfTween(CFA.sp,0,'sp',360,()=>cfTween(1,0,'ap',200,()=>{CFA.busy=false;CFA.sp=1;CFA.ap=1;done()}))}
-function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.length-1,t));const f=CF.pos,t0=performance.now();dur=dur||380;
+function cfOutro(done){if(CFA.busy)return;CFA.busy=true;cancelAnimationFrame(cfRaf);CF.pos=Math.round(CF.pos);cfTween(CFA.sp,0,'sp',260,()=>cfTween(1,0,'ap',150,()=>{CFA.busy=false;CFA.sp=1;CFA.ap=1;done()}))}
+function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.length-1,t));dur=dur||380;
+ /* pindah kartu saat catatan terbuka: catatan menutup BERSAMAAN dengan pergeseran kartu, dengan durasi & kurva yang sama
+    (kartu lama memendek sambil bergeser ke samping), dan geser kartu tidak terkunci */
+ if(CF.noting!=null&&CF.noting!==t){const el=CF.els.get(CF.noting),cv='cubic-bezier(.33,1,.68,1)';
+  if(el){const cnp=el.querySelector('.cnp');el.style.transition=`height ${dur}ms ${cv},top ${dur}ms ${cv},translate ${dur}ms ${cv}`;
+   if(cnp)cnp.style.transition=`height ${dur}ms ${cv},opacity ${Math.round(dur*.6)}ms ease,border-color ${dur}ms`;
+   setTimeout(()=>{el.style.transition='';if(cnp)cnp.style.transition=''},dur+80)}
+  $('cfv').style.setProperty('--kd',dur+'ms');$('ps').classList.remove('kbup','kbsh');closeNote()}
+ const f=CF.pos,t0=performance.now();
  const st=now=>{const k=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-k,3);CF.pos=f+(t-f)*e;cfLayout();if(k<1)cfRaf=requestAnimationFrame(st)};cfRaf=requestAnimationFrame(st)}
 (function(){const v=$('cfv');let id=null,x0=0,y0=0,p0=0,mode='',hist=[];
  v.addEventListener('pointerdown',e=>{if(CFA.busy)return;if(CFA.sp<1||CFA.ap<1){cancelAnimationFrame(CFA.raf);CFA.sp=1;CFA.ap=1}if(CF.noting!=null||e.target.closest('textarea,[data-cp],[data-nt],[data-bm],[data-nx],[data-nd],[data-gops],.csb,a,.tli,.lpi'))return;cancelAnimationFrame(cfRaf);id=e.pointerId;x0=e.clientX;y0=e.clientY;p0=CF.pos;mode='';hist=[[performance.now(),e.clientX]]});
@@ -2116,12 +2135,38 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
  let csbT;v.addEventListener('input',e=>{const inp=e.target.closest('.csb input');if(!inp)return;clearTimeout(csbT);csbT=setTimeout(()=>csbSet(inp.value.trim()),280)});
  v.addEventListener('keydown',e=>{const inp=e.target.closest('.csb input');if(!inp||e.key!=='Enter')return;e.preventDefault();clearTimeout(csbT);if(inp.value.trim()!==dQ)csbSet(inp.value.trim());cfLompat(1)});
  document.addEventListener('keydown',e=>{if(!$('ps').classList.contains('on')||e.target.closest('textarea,input')||CF.noting!=null)return;if(e.key==='ArrowRight')cfGo(Math.round(CF.pos)+1);if(e.key==='ArrowLeft')cfGo(Math.round(CF.pos)-1)});
- addEventListener('resize',()=>{if($('ps').classList.contains('on')){cfSize();cfLayout()}});
+ /* Keyboard bawaan, meniru kalkulator PPh 21:
+    1) kotak cari/catatan disentuh -> kartu langsung naik ke atas lebih dulu (dianimasikan), tidak menunggu keyboard;
+    2) baru bila keyboard (tinggi dari Android, atau layar browser yang mengecil) masih menutupi kolom, kartu dipendekkan secukupnya;
+    3) fokus lepas / keyboard ditutup (Back) -> kartu kembali ke tengah. Ukuran kartu tidak diukur ulang selama mengetik. */
+ window.KBH=0;window.KBM=+(localStorage.getItem('dbpp.kbh')||0);   /* KBM: tinggi keyboard terakhir yang diketahui */
+ const cfTxt=el=>!!(el&&el.closest&&el.closest('#ps .cf')&&/^(INPUT|TEXTAREA)$/.test(el.tagName));
+ function cfKbd(dur){const ps=$('ps'),v=$('cfv');if(!ps.classList.contains('on'))return;const a=document.activeElement;
+  const lepas=()=>ps.classList.remove('kbup','kbsh');if(!cfTxt(a)){lepas();return}
+  const vr=v.getBoundingClientRect(),vis=Math.min(vr.bottom,visBottom(true))-vr.top;           /* tinggi keyboard belum diketahui: tunggu kirimannya */
+  const card=a.closest('.cf'),h=v.clientHeight,nh=card.classList.contains('noting')?parseFloat(getComputedStyle(card).getPropertyValue('--nh'))||0:0,
+   full=CF.ch+nh,nt=Math.max(0,(h-full-(nh?30:70))/2),batas=vis-10;
+  v.style.setProperty('--kd',Math.max(200,dur||300)+'ms');
+  if(nt+full<=batas){lepas();return}                          /* tidak tertutup: kartu diam */
+  /* naik secukupnya, tapi tidak melewati batas atas layar; sisa kekurangan diambil dari tinggi teks pasal (bisa digulir) */
+  const xb=document.querySelector('#ps .cfX'),xr=xb?xb.getBoundingClientRect():null,
+   minT=Math.max(8,xr&&xr.height?xr.top:8)-vr.top,t=Math.max(batas-full,minT);   /* header kartu selalu utuh: tidak lebih tinggi dari tombol tutup */
+  v.style.setProperty('--ky',Math.round(t-nt)+'px');
+  if(t+full>batas){v.style.setProperty('--kh',Math.round(batas-t)+'px');ps.classList.add('kbsh')}else ps.classList.remove('kbsh');
+  ps.classList.add('kbup')}   /* hanya bergeser naik secukupnya, ukuran kartu tetap */
+ window.__cfKbd=cfKbd;
+
+ addEventListener('resize',()=>{if(!$('ps').classList.contains('on'))return;
+  if(cfTxt(document.activeElement)&&innerWidth===CF.kw){cfKbd(220);return}
+  CF.kw=innerWidth;$('ps').classList.remove('kbup','kbsh');cfSize();cfLayout()});
+ document.addEventListener('focusin',e=>{if(cfTxt(e.target)){window.KBTUTUP=false;cfKbd(300)}});
+ document.addEventListener('focusout',e=>{if(!cfTxt(e.target))return;setTimeout(()=>{if(cfTxt(document.activeElement))return;
+  $('ps').classList.remove('kbup','kbsh');if(!window.KBH&&innerWidth===CF.kw){cfSize();cfLayout()}},150)});
 })();
 
 /* ============ pop-up umum ============ */
-function openKp(id){const k=$(id);k.classList.add('on');lockBase();if(id==='ps'){CFA.sp=0;CFA.ap=0;cancelAnimationFrame(CFA.raf);requestAnimationFrame(cfIntro)}}
-function closeKp(id,now){if(id==='sc')scUndo();if(id==='ps'&&!now&&$('ps').classList.contains('on')){cfOutro(()=>closeKp('ps',true));return}if(id==='fv'){$('fv').classList.remove('on');closeForm();return}if(id==='ps'&&CF.noting!=null)closeNote();$(id).classList.remove('on');lockBase();if(id==='ps'){CFS=[];if(S.slide===3)renderSimpan();bzRender();tpHero()}}
+function openKp(id){const k=$(id);if(id==='sc')scMax();k.classList.add('on');lockBase();if(id==='ps'){CFA.sp=0;CFA.ap=0;cancelAnimationFrame(CFA.raf);requestAnimationFrame(cfIntro)}}
+function closeKp(id,now){if(id==='sc')scUndo();if(id==='ps'&&!now&&$('ps').classList.contains('on')){cfOutro(()=>closeKp('ps',true));return}if(id==='fv'){$('fv').classList.remove('on');closeForm();return}if(id==='ps'&&CF.noting!=null)closeNote();$(id).classList.remove('on');lockBase();if(id==='ps'){CFS=[];setTimeout(()=>{if(S.slide===3)renderSimpan();bzRender();tpHero()},480)}}
 document.querySelectorAll('.kp:not(.cfx)').forEach(k=>k.addEventListener('click',e=>{if(e.target===k)closeKp(k.id)}));
 document.querySelectorAll('[data-close]').forEach(b=>{if(b.classList.contains('x'))b.innerHTML=ic('x',16);b.addEventListener('click',()=>closeKp(b.dataset.close))});
 function lockBase(){const on=document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on');['.top','.tabs','#view'].forEach(s=>{const e=document.querySelector(s);if(on)e.setAttribute('inert','');else e.removeAttribute('inert')})}
@@ -2203,7 +2248,7 @@ function cfDeckCard(i){const x=CF.a[i],el=document.createElement('section');el.c
  if(x._d==='rsum'){h=`<div class="shh"><div><small>Pengingat pajak</small><b>Batas waktu terdekat</b></div></div><div class="txt"><div class="rml">${x.r.map((r,k)=>`<button data-gops="${k+1}"><i>${r.d.getDate()}<small>${BLN[r.d.getMonth()].slice(0,3)}</small></i><span>${esc(r.t)}<small>${esc(r.masa)}</small></span><em class="${r.hari<=3?'due':''}">${sisa(r.hari)}</em></button>`).join('')}</div><p class="pgn">Dihitung dari tanggal di perangkat. Batas yang jatuh pada Sabtu, Minggu, libur nasional, atau cuti bersama digeser ke hari kerja berikutnya (daftar libur tersedia untuk ${LIBUR_TH.join(' dan ')}).</p></div>`}
  else if(x._d==='rem'){const r=x.x;h=`<div class="shh"><div><small>${esc(r.k)} · ${esc(r.masa)}</small><b>${esc(r.t)}</b></div></div><div class="txt"><div class="rmd${r.hari<=3?' due':''}"><b>${r.hari===0?'0':r.hari}</b><span>${r.hari===0?'hari — batasnya hari ini':'hari lagi'}</span></div><div class="pgt"><div><span>Batas waktu</span><b>${fmtH(r.d)}</b></div>${r.raw&&ymd(r.raw)!==ymd(r.d)?`<div><span>Digeser dari</span><b>${r.raw.getDate()} ${BLN[r.raw.getMonth()]} (${libur(r.raw)?esc(libur(r.raw).slice(2)):HARI[r.raw.getDay()]})</b></div>`:''}</div><p class="gp" style="margin-top:12px">${esc(r.isi)}</p><div class="gx"><small>Bila terlambat</small><p>${esc(r.sank)}</p></div>${tqRef(r.ref)}</div>`}
  else{const t=IX.top[x.x.tid];h=`<div class="shh"><div><small>Tahukah kamu? · ${esc(t?IX.top[t.induk_id].nama:'')}</small><b>${esc(t?t.nama:'')}</b></div></div><div class="txt"><div class="gq"><i>${ic('info',18)}</i><p>${esc(x.x.q)}</p></div>${x.x.ref?tqRef(x.x.ref):''}<button class="gopen" data-guide="${x.x.tid}">Baca panduan ${esc(t?t.nama:'')} ›</button></div>`}
- el.innerHTML=h+'<i class="shd"></i>';const tx=el.querySelector('.txt');if(tx){const bx=document.createElement('div');bx.className='gbx';while(tx.firstChild)bx.appendChild(tx.firstChild);tx.appendChild(bx)}$('cfs').appendChild(el);gFit(el);return el}
+ el.innerHTML=h+'';const tx=el.querySelector('.txt');if(tx){const bx=document.createElement('div');bx.className='gbx';while(tx.firstChild)bx.appendChild(tx.firstChild);tx.appendChild(bx)}$('cfs').appendChild(el);gFit(el);return el}
 
 /* ===== Bezel: informasi bergilir ===== */
 const BZ={i:0,items:[],tm:0};
@@ -2227,6 +2272,26 @@ $('bzMain').addEventListener('pointerdown',e=>{bzSw={x:e.clientX,y:e.clientY,m:f
 $('bzMain').addEventListener('pointermove',e=>{if(bzSw&&Math.abs(e.clientX-bzSw.x)>28&&Math.abs(e.clientX-bzSw.x)>Math.abs(e.clientY-bzSw.y)&&!bzSw.m){bzSw.m=true;haptic('light');bzShow(BZ.i+(e.clientX<bzSw.x?1:-1),true);bzTick()}});
 $('bzMain').addEventListener('click',()=>{if(bzSw&&bzSw.m){bzSw=null;return}bzSw=null;haptic('light');const x=BZ.items[BZ.i];if(x)x.go()});
 function toggleTheme(){S.theme=S.theme==='dark'?'light':'dark';lsSet('dbpp.theme',S.theme);applyTheme(true);persist()}
+(function(){const C=window.Capacitor;if(!(C&&C.isNativePlatform&&C.isNativePlatform()))return;
+ let P;try{P=(C.Plugins&&C.Plugins.AppTheme)||(C.registerPlugin&&C.registerPlugin('AppTheme'))}catch(_){return}
+ if(!P||typeof P.addListener!=='function')return;const root=document.documentElement;let tB=0;
+ try{P.addListener('keyboard',e=>{const h=Math.max(0,Math.round(e&&e.height||0)),dur=(e&&e.duration)||250;
+  window.KBH=h;window.KBTUTUP=h===0;root.style.setProperty('--kbh',h+'px');clearTimeout(tB);if(h===0&&$('sc').classList.contains('on'))scLift(false);if(h>0&&Math.abs(h-window.KBM)>4){window.KBM=h;try{localStorage.setItem('dbpp.kbh',h)}catch(_){}}if(h>0&&$('sc').classList.contains('on')&&document.activeElement===$('q'))scLift(true);
+  if(window.__cfKbd)window.__cfKbd(dur);
+  const a=document.activeElement;
+  if(h>0){if(a&&!(a.closest&&a.closest('#ps'))&&/^(INPUT|TEXTAREA)$/.test(a.tagName))setTimeout(()=>{try{a.scrollIntoView({block:'nearest',behavior:'smooth'})}catch(_){}},dur+30)}
+  else tB=setTimeout(()=>{const x=document.activeElement;if(x&&/^(INPUT|TEXTAREA)$/.test(x.tagName))x.blur()},150)})}catch(_){}})();
+/* jendela Cari di halaman 1: ukurannya diatur sejak muncul agar tidak tertutup keyboard (bukan bergeser setelah keyboard naik) */
+function scMax(){const k=$('sc');if(!k)return;k.classList.remove('atas');k.style.removeProperty('--scmax')}
+/* jendela Cari: muncul di tengah, lalu naik halus secukupnya sampai tepat di atas keyboard */
+function scLift(on){const k=$('sc'),sh=k&&k.querySelector('.sheet');if(!sh)return;
+ if(!on){sh.style.translate='';return}
+ const r=sh.getBoundingClientRect(),cur=parseFloat((sh.style.translate||'0 0').split(' ')[1])||0,bot=r.bottom-cur,top=r.top-cur,lim=visBottom(true)-12;
+ let d=Math.max(0,bot-lim);d=Math.min(d,Math.max(0,top-12));sh.style.translate=d?`0 ${-Math.round(d)}px`:''}
+(function(){const nat=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform());if(nat||!('virtualKeyboard' in navigator))return;
+ try{navigator.virtualKeyboard.overlaysContent=true;navigator.virtualKeyboard.addEventListener('geometrychange',e=>{const h=Math.round(e.target.boundingRect.height||0);
+  window.KBH=h;document.documentElement.style.setProperty('--kbh',h+'px');if(h>0){window.KBM=h}if(window.__cfKbd)window.__cfKbd(250);
+  if($('sc').classList.contains('on')&&document.activeElement===$('q'))scLift(h>0)})}catch(_){}})();
 function nativeTheme(){try{const C=window.Capacitor;if(!(C&&C.isNativePlatform&&C.isNativePlatform()))return;const P=(C.Plugins&&C.Plugins.AppTheme)||(C.registerPlugin&&C.registerPlugin('AppTheme'));if(P&&P.set){const r=P.set({dark:S.theme==='dark',bg:S.theme==='dark'?'#11141B':'#FFFFFF'});if(r&&r.catch)r.catch(()=>{})}}catch(_){}}
 
 /* ============ Pengaturan (struktur menu seri kalkulator) ============ */
@@ -2337,6 +2402,18 @@ try{const C=window.Capacitor,A=C&&C.Plugins&&C.Plugins.App;if(A&&A.addListener)A
 /* kartu utama (hero) di semua tab dibuat sama tinggi: ikut yang tertinggi */
 function heroEq(){const hs=[...document.querySelectorAll('.slide>.hero')];hs.forEach(h=>h.style.minHeight='');const m=Math.max(...hs.map(h=>h.offsetHeight));hs.forEach(h=>h.style.minHeight=m+'px');fitSubs()}
 addEventListener('resize',()=>setTimeout(heroEq,160));
+/* kunci potret hanya kalau HP benar-benar diputar (bukan karena keyboard membuat layar tampak melebar) */
+(()=>{const cek=()=>{const o=screen.orientation&&screen.orientation.type,land=o?o.startsWith('landscape'):Math.abs(window.orientation||0)===90;
+ document.documentElement.classList.toggle('rot',land&&Math.min(screen.width,screen.height)<=520)};
+ cek();addEventListener('orientationchange',()=>setTimeout(cek,120));screen.orientation&&screen.orientation.addEventListener&&screen.orientation.addEventListener('change',cek)})();
+/* --u mengikuti tinggi layar terbesar untuk lebar ini: keyboard yang muncul tidak mengecilkan seluruh tampilan */
+(()=>{let UW=0,UH=0;const setU=()=>{const w=innerWidth,h=innerHeight;if(Math.abs(w-UW)>2){UW=w;UH=h}else UH=Math.max(UH,h);
+ document.documentElement.style.setProperty('--u',Math.min(UH/880,w/369,1.12).toFixed(4)+'px');
+ document.documentElement.style.setProperty('--apph',UH+'px');window.BASEH=UH};   /* tinggi aplikasi tetap: keyboard menimpa, bukan mengecilkan */
+ setU();addEventListener('resize',setU)})();
+/* batas bawah yang terlihat (di atas keyboard). expect=true: pakai tinggi keyboard yang diingat sebelum keyboard naik */
+function visBottom(expect){const nat=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform()),base=window.BASEH||innerHeight,vv=window.visualViewport;
+ let b=Math.min(innerHeight,vv?vv.offsetTop+vv.height:innerHeight);const kb=window.KBH||(expect&&nat&&!window.KBTUTUP?window.KBM:0);if(kb)b=Math.min(b,base-kb);return b}
 function renderAll(){$('dbVer').textContent=DB.info_db.diperbarui?'Data '+fmtD(DB.info_db.diperbarui):'Offline';renderNw();renderCari();renderTopik();renderNew();renderSimpan();bzRender();requestAnimationFrame(heroEq)}
 try{const imp=lsJ('dbpp.db',null);build(imp&&Array.isArray(imp.peraturan)?Object.assign({},SEED,imp):SEED)}catch(e){build(SEED)}
 applyFx();applyTheme();renderAll();go(S.slide,1);

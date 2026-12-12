@@ -2,6 +2,8 @@
 
 Tahap 1 - pajak.go.id: semua UU, PP, Perpres, PMK, KMK, dan Peraturan Dirjen Pajak lewat API daftar situs DJP.
           Teks pasal diambil dari naskah HTML yang rapi, riwayat (mengubah/mencabut) dari bagian Riwayat.
+Tahap 3 - setelah penyisiran (mode pantau): sisa waktu tiap jalan dipakai melengkapi teks pasal yang kosong,
+          termasuk OCR Tesseract untuk PDF hasil pindaian (lihat lengkapi.py).
 Tahap 2 - JDIH Kemenkeu: daftar dokumen per tahun (sekarang mundur sampai 1983) untuk yang belum ada,
           terutama kepabeanan/bea masuk. PDF diunduh dan dipecah per pasal.
 Semua langsung ditandai "setuju" + "otomatis" (tanpa tinjau); terbitkan.py memasukkannya dengan ditinjau=false.
@@ -140,7 +142,11 @@ def main():
     hasil = []
     def habis(): return time.time() > batas or (a.maks and len(hasil) >= a.maks)
     if st.get('tahap') == 'pantau' and st.get('djp_pembaca', 1) >= djp.PEMBACA and not a.jenis:
-        pantau(db, st, habis, hasil); return selesai_jalan(st, hasil)
+        pantau(db, st, habis, hasil)
+        # sisa waktu: lengkapi teks pasal yang belum ada (pajak.go.id, PDF, atau OCR untuk naskah pindaian)
+        import lengkapi
+        lengkapi.lengkapi(db, st, habis); simpan(STATUS, st)
+        return selesai_jalan(st, hasil)
     if not a.jenis or a.jenis.lower() == 'djp':
         tarik_djp(db, st, habis, hasil); simpan(STATUS, st)
         if a.jenis.lower() == 'djp': return selesai_jalan(st, hasil)

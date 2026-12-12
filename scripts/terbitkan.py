@@ -3,6 +3,7 @@ lalu buat paket untuk aplikasi: dist/db.json (format impor aplikasi) dan dist/ve
 import datetime as dt, hashlib, json, os, re, shutil, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kode as KODE
+import teks as TEKS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'data', 'db_dasar.json'); INBOX = os.path.join(ROOT, 'inbox'); ARSIP = os.path.join(ROOT, 'arsip'); DIST = os.path.join(ROOT, 'dist'); PASAL = os.path.join(ROOT, 'data', 'pasal')
@@ -57,6 +58,7 @@ def rapikan_semua_pasal():
     for fn in os.listdir(PASAL):
         fp = os.path.join(PASAL, fn); a = json.load(open(fp, encoding='utf8'))
         lama = json.dumps(a, ensure_ascii=False); bersih_judul(a)
+        for x in a: x['isi'] = TEKS.bersih_ocr(x.get('isi') or '')
         if json.dumps(a, ensure_ascii=False) != lama:
             json.dump(a, open(fp, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':')); n += 1
     return n
@@ -99,6 +101,58 @@ def tetapkan_status(db):
         if p['id'] in dicabut or 'tidak berlaku' in sj or 'dicabut' in sj: p['status'] = 'Dicabut'
         elif p['id'] in diubah or 'diubah' in sj: p['status'] = 'Berlaku (diubah)'
         else: p['status'] = 'Berlaku'
+
+# entri yang terbukti keliru (judul dan isi tidak cocok) -> dihapus setiap terbit
+HAPUS = {('UU', '123', 2021)}   # "UU 123 Tahun 2021": judul UU HPP, isi pasal Bea Meterai (sisa data awal)
+
+def hapus_keliru(db, jkode):
+    buang = {p['id'] for p in db['peraturan'] if (jkode.get(p['jenis_id']), str(p.get('nomor')), p.get('tahun')) in HAPUS}
+    if not buang: return 0
+    db['peraturan'] = [p for p in db['peraturan'] if p['id'] not in buang]
+    for t in ('peraturan_topik', 'ringkasan', 'lampiran', 'peraturan_tag', 'pasal'):
+        db[t] = [x for x in db.get(t, []) if x.get('peraturan_id') not in buang]
+    db['relasi_peraturan'] = [r for r in db['relasi_peraturan'] if r['dari_id'] not in buang and r['ke_id'] not in buang]
+    for i in buang:
+        f = os.path.join(PASAL, f'{i}.json')
+        if os.path.exists(f): os.remove(f)
+    return len(buang)
+
+def terapkan_tambahan(db):
+    """Teks pasal hasil tahap 'lengkapi' (tarik_massal/lengkapi.py): jumlah pasal, penanda OCR, berlaku bertahap."""
+    tamb = json.load(open(os.path.join(ROOT, 'data', 'teks_tambahan.json'), encoding='utf8')) if os.path.exists(os.path.join(ROOT, 'data', 'teks_tambahan.json')) else {}
+    by = {str(p['id']): p for p in db['peraturan']}
+    for i, info in tamb.items():
+        p = by.get(i); f = os.path.join(PASAL, f'{i}.json')
+        if not p or not os.path.exists(f): continue
+        p['n_pasal'] = len(json.load(open(f, encoding='utf8')))
+        if info.get('ocr'): p['teks_ocr'] = True
+        else: p.pop('teks_ocr', None)
+        if info.get('pdf') and not p.get('file_pdf'): p['file_pdf'] = info['pdf']
+
+def perbaiki_berlaku(db):
+    """Tanggal mulai berlaku utama dari kalimat penutup ('... ini mulai berlaku pada tanggal diundangkan'),
+    bukan dari ketentuan bertahap; ketentuan bertahap disusun ulang. Peraturan yang ditinjau manual tidak disentuh."""
+    n = 0
+    for p in db['peraturan']:
+        if p.get('ditinjau') is True: continue
+        f = os.path.join(PASAL, f"{p['id']}.json")
+        if not os.path.exists(f):
+            if p.get('tgl_berlaku') and p.get('tgl_diundangkan') and p['tgl_berlaku'] < p['tgl_diundangkan']:
+                # tanpa teks: tanggal berlaku metadata JDIH = tanggal penetapan; tidak mungkin berlaku sebelum diundangkan
+                p['tgl_berlaku'] = p['tgl_diundangkan']; p['ket_berlaku'] = p.get('ket_berlaku') or 'diundangkan'; n += 1
+            continue
+        ps = json.load(open(f, encoding='utf8'))
+        tgl, ket = TEKS.berlaku(ps)
+        lama = (p.get('tgl_berlaku'), p.get('ket_berlaku'), p.get('berlaku_rinci'))
+        aneh = p.get('tgl_berlaku') and p.get('tgl_diundangkan') and p['tgl_berlaku'] < p['tgl_diundangkan']
+        if ket and (p.get('sumber_id') == 3 or not p.get('tgl_berlaku') or aneh):
+            p['tgl_berlaku'] = tgl or TEKS.tgl_dari_ket(ket, p.get('tgl_ditetapkan'), p.get('tgl_diundangkan')) or p.get('tgl_berlaku'); p['ket_berlaku'] = ket
+        elif aneh:
+            # metadata JDIH kadang mengisi tanggal berlaku = tanggal penetapan; peraturan tidak berlaku sebelum diundangkan
+            p['tgl_berlaku'] = p['tgl_diundangkan']; p['ket_berlaku'] = p.get('ket_berlaku') or 'diundangkan'
+        p['berlaku_rinci'] = TEKS.berlaku_rinci(ps) or None
+        if (p.get('tgl_berlaku'), p.get('ket_berlaku'), p.get('berlaku_rinci')) != lama: n += 1
+    return n
 
 def main():
     db = json.load(open(DB, encoding='utf8'))
@@ -157,14 +211,21 @@ def main():
                 db['relasi_peraturan'].append({'id': nid('relasi_peraturan'), 'dari_id': dari, 'ke_id': ke, 'jenis_relasi': r['jenis_relasi'], 'pasal_terkait': None, 'catatan': None})
         masuk.append((s, p['nomor_lengkap'], bool(m.get('otomatis'))))
     hari = dt.date.today()
+    sebelum = json.dumps(db, ensure_ascii=False, sort_keys=True)
+    nh = hapus_keliru(db, jkode)
+    if nh: print(f'Entri keliru dihapus: {nh}')
+    terapkan_tambahan(db)
     tetapkan_status(db)
     n = rapikan_semua_pasal()
     grup = {}
     for x in db['pasal']: grup.setdefault(x['peraturan_id'], []).append(x)
     for g in grup.values(): bersih_judul(sorted(g, key=lambda x: x.get('urutan', 0)))
     if n: print(f'Judul BAB/Bagian terbawa dirapikan di {n} berkas pasal')
-    if masuk:
-        db['info_db'] = {'versi': dt.datetime.now(dt.timezone.utc).strftime('%Y.%m.%d.%H%M'), 'diperbarui': hari.isoformat(), 'catatan': f'Ditambahkan {len(masuk)} peraturan: ' + ', '.join(x[1] for x in masuk[:20]) + (' …' if len(masuk) > 20 else '')}
+    nb = perbaiki_berlaku(db)
+    if nb: print(f'Tanggal/ketentuan mulai berlaku diperbarui: {nb} peraturan')
+    berubah = json.dumps(db, ensure_ascii=False, sort_keys=True) != sebelum
+    if masuk or berubah or n:
+        db['info_db'] = {'versi': dt.datetime.now(dt.timezone.utc).strftime('%Y.%m.%d.%H%M'), 'diperbarui': hari.isoformat(), 'catatan': (f'Ditambahkan {len(masuk)} peraturan: ' + ', '.join(x[1] for x in masuk[:20]) + (' …' if len(masuk) > 20 else '')) if masuk else 'Perbaikan data dan teks pasal'}
         json.dump(db, open(DB, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
         os.makedirs(ARSIP, exist_ok=True)
         for s, _, oto in masuk:

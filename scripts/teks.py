@@ -1,0 +1,118 @@
+"""Alat bantu teks naskah peraturan, dipakai bersama oleh djp.py, tarik_massal.py, dan terbitkan.py.
+
+- berlaku(pasal)        : tanggal/keterangan mulai berlaku UTAMA dari kalimat penutup
+                          ("Undang-Undang ini mulai berlaku pada tanggal diundangkan"),
+                          bukan dari ketentuan bertahap (mis. PPN UU HPP 1 April 2022).
+- berlaku_rinci(pasal)  : ketentuan mulai berlaku yang berbeda per bagian (bertahap), tanpa kalimat penutup.
+- bersih_ocr(teks)      : membetulkan salah baca OCR yang umum (Rp3O,OO -> Rp30,00; INOONESIA -> INDONESIA).
+- pecah_diktum(teks)    : memecah naskah keputusan per diktum (KESATU, KEDUA, ...).
+"""
+import re
+
+BULAN = {'januari': 1, 'februari': 2, 'pebruari': 2, 'maret': 3, 'april': 4, 'mei': 5, 'juni': 6, 'juli': 7,
+         'agustus': 8, 'september': 9, 'oktober': 10, 'nopember': 11, 'november': 11, 'desember': 12}
+
+def tanggal(s):
+    m = re.search(r'(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})', s or '')
+    if not m or m.group(2).lower() not in BULAN: return None
+    return f'{int(m.group(3)):04d}-{BULAN[m.group(2).lower()]:02d}-{int(m.group(1)):02d}'
+
+# kalimat penutup: "<Jenis peraturan> ini mulai berlaku ..." (Undang-Undang / Peraturan ... / Keputusan ... ini)
+PENUTUP = re.compile(r'(?:Undang-Undang|Peraturan(?: [A-Z][\w-]*){0,5}|Keputusan(?: [A-Z][\w-]*){0,5})\s+ini\s+mulai\s+berlaku\s+'
+                     r'(?:pada\s+tanggal\s+|sejak\s+tanggal\s+|pada\s+)?([^.;]{0,90})', re.I)
+
+def berlaku(pasal):
+    """(tanggal ISO atau None, keterangan). Kalimat penutup didahulukan; kalimat 'berlaku' lain hanya cadangan."""
+    akhir = pasal[-4:]
+    for p in reversed(akhir):
+        m = PENUTUP.search(bersih_ocr(p.get('isi') or ''))
+        if m:
+            ket = m.group(1).strip().rstrip('.')
+            return tanggal(ket), ket
+    for p in reversed(pasal[-3:]):
+        m = re.search(r'mulai berlaku (?:pada tanggal |sejak tanggal )?([^.]{0,80})', p.get('isi') or '', re.I)
+        if m:
+            ket = m.group(1).strip().rstrip('.')
+            return tanggal(ket), ket
+    return None, None
+
+def berlaku_rinci(pasal):
+    """Ketentuan mulai berlaku yang berbeda-beda per bagian (mis. UU HPP: PPN 1 April 2022, PPh Tahun Pajak 2022).
+    Kalimat penutup peraturan tidak ikut; teks setelah kalimat pertama yang lengkap dipotong (sisa OCR)."""
+    out = []
+    for p in pasal[-3:]:
+        isi = bersih_ocr(p.get('isi') or '')
+        # butir ayat "(1) ... (2) ..." yang menempel dalam satu baris dipisah dulu
+        isi = re.sub(r'\s+(\(\d{1,2}[a-z]?\))\s', r'\n\1 ', isi)
+        for baris in isi.split('\n'):
+            b = baris.strip().lstrip('@#').strip()
+            if not re.search(r'berlaku', b, re.I) or not re.search(r'\d{4}|tahun pajak', b, re.I): continue
+            if PENUTUP.search(b) and not re.search(r'ketentuan', b, re.I): continue   # kalimat penutup = tanggal utama
+            b = re.split(r'(?<=[a-z0-9)])\.\s+(?=[A-Z])', b)[0].rstrip('.') + '.'   # satu kalimat saja
+            if len(b) < 600 and b not in out: out.append(b)
+    return out if len(out) > 1 else []
+
+def tgl_dari_ket(ket, tgl_ditetapkan=None, tgl_diundangkan=None):
+    """Keterangan mulai berlaku -> tanggal ISO: tanggal tertulis, 'diundangkan', 'ditetapkan', atau 'N hari sejak ...'."""
+    import datetime as dt
+    if not ket: return None
+    t = tanggal(ket)
+    if t: return t
+    k = ket.lower()
+    dasar = tgl_diundangkan if 'diundangkan' in k else tgl_ditetapkan if 'ditetapkan' in k else None
+    if not dasar: return None
+    m = re.search(r'(\d+)\s*(?:\([^)]*\))?\s*(hari|bulan)', k)
+    if m and 'selama' not in k[:m.start()] and re.search(r'sejak|setelah|terhitung', k):
+        d = dt.date.fromisoformat(dasar); n = int(m.group(1))
+        if m.group(2) == 'hari': d = d + dt.timedelta(days=n)
+        else:
+            y, mo = divmod(d.month - 1 + n, 12); d = d.replace(year=d.year + y, month=mo + 1, day=min(d.day, 28))
+        return d.isoformat()
+    return dasar
+
+# --- pembersih OCR -------------------------------------------------------------------------------
+KATA = {
+    'INOONESIA': 'INDONESIA', 'INDONES1A': 'INDONESIA', 'lNDONESIA': 'INDONESIA', 'REPUBLlK': 'REPUBLIK', 'REPUBUK': 'REPUBLIK',
+    'PRESIOEN': 'PRESIDEN', 'MENTERl': 'MENTERI', 'KEUANGAN.': 'KEUANGAN.', 'Undang-Undanq': 'Undang-Undang', 'Undanq-Undang': 'Undang-Undang',
+    'Peraturan Pemerintah': 'Peraturan Pemerintah', 'Pajak Penqhasilan': 'Pajak Penghasilan', 'Penqhasilan': 'Penghasilan',
+    'tanqqal': 'tanggal', 'tangqal': 'tanggal', 'tanggai': 'tanggal', 'dlundangkan': 'diundangkan', 'diundanqkan': 'diundangkan',
+    'Pasa1': 'Pasal', 'PasaI': 'Pasal', 'Pasai': 'Pasal', 'ayal': 'ayat', 'hurul': 'huruf',
+}
+_KATA_RE = re.compile(r'\b(' + '|'.join(re.escape(k) for k in sorted(KATA, key=len, reverse=True)) + r')\b')
+
+def _angka(m):
+    t = m.group(0)
+    return t.translate(str.maketrans({'O': '0', 'o': '0', 'l': '1', 'I': '1', 'S': '5'}))
+
+def bersih_ocr(teks):
+    if not teks: return teks
+    t = _KATA_RE.sub(lambda m: KATA[m.group(1)], teks)
+    # token angka yang tercampur huruf mirip angka: Rp3O,OO -> Rp30,00 ; 2O22 -> 2022 ; 1O.000 -> 10.000
+    t = re.sub(r'(?<=Rp)[0-9OolIS.,]+(?=\b)', _angka, t)
+    t = re.sub(r'\b(?=[0-9OolI.,]*\d)(?=[0-9.,]*[OolI])[0-9OolI][0-9OolI.,]*[0-9OolI]\b', _angka, t)
+    # "(21 Ketentuan" -> "(2) Ketentuan" : nomor ayat dengan kurung tutup terbaca angka 1
+    t = re.sub(r'\((\d)1(?=\s+[A-Z])', r'(\1)', t)
+    return t
+
+# --- diktum keputusan ------------------------------------------------------------------------------
+DIKTUM = ['KESATU', 'KEDUA', 'KETIGA', 'KEEMPAT', 'KELIMA', 'KEENAM', 'KETUJUH', 'KEDELAPAN', 'KESEMBILAN', 'KESEPULUH',
+          'KESEBELAS', 'KEDUA BELAS', 'KETIGA BELAS', 'KEEMPAT BELAS', 'KELIMA BELAS', 'KEENAM BELAS', 'KETUJUH BELAS',
+          'KEDELAPAN BELAS', 'KESEMBILAN BELAS', 'KEDUA PULUH']
+_DIK_RE = re.compile(r'^\s*(' + '|'.join(sorted(DIKTUM, key=len, reverse=True)) + r')\s*[:.]?\s*(.*)$')
+
+def pecah_diktum(teks):
+    """Naskah keputusan (KMK/KEP) tanpa 'Pasal': pecah per diktum KESATU, KEDUA, ... setelah 'MEMUTUSKAN'."""
+    baris = teks.split('\n')
+    mulai = next((i for i, b in enumerate(baris) if re.search(r'M\s*E\s*M\s*U\s*T\s*U\s*S\s*K\s*A\s*N', b)), 0)
+    out, cur = [], None
+    for b in baris[mulai:]:
+        m = _DIK_RE.match(b)
+        if m and (not out or DIKTUM.index(m.group(1)) == DIKTUM.index(out[-1]['nomor_pasal']) + 1):
+            cur = {'bab': None, 'nomor_pasal': m.group(1), 'urutan': len(out) + 1, 'isi': m.group(2).strip()}
+            out.append(cur); continue
+        if cur is None: continue
+        s = b.strip()
+        if re.match(r'^(Ditetapkan di|Salinan sesuai|a\.n\.|MENTERI KEUANGAN|DIREKTUR JENDERAL)', s): cur = None; continue
+        if s: cur['isi'] = (cur['isi'] + ' ' + s).strip() if cur['isi'] and not re.match(r'^([a-z]|\d+)\.\s', s) else (cur['isi'] + '\n' + s).strip()
+    for x in out: x['isi'] = re.sub(r'[ \t]+', ' ', x['isi']).strip()
+    return [x for x in out if x['isi']]

@@ -84,13 +84,20 @@ BAB = re.compile(r'^(BAB\s+[IVXLC]+[A-Z]?)\b\s*(.*)$')
 def pasal_dari_baris(rows):
     """Bentuk sama dengan pecah_pasal.py: isi per pasal, ayat '(1) ..', huruf 'a. ..', tingkat 2 diawali dua spasi,
     perintah perubahan '@1. ..' dan judul pasal yang diubah '#Pasal 7'."""
-    hasil, cur, bab, dasar = [], None, None, None
+    hasil, cur, bab, dasar, judul = [], None, None, None, False
     for gap, label, teks in rows:
         s = teks.strip()
         if re.match(r'^(Agar setiap orang mengetahuinya|Ditetapkan di)', s): break
         mb = BAB.match(s) if not label else None
         if mb and (cur is None or not re.match(r'^[IVXLC]+$', cur['nomor_pasal'])):
-            bab = (mb.group(1) + (' ' + mb.group(2) if mb.group(2) else '')).strip(); continue
+            bab = (mb.group(1) + (' ' + mb.group(2) if mb.group(2) else '')).strip(); judul = True; continue
+        roman_ctx = cur is not None and re.match(r'^[IVXLC]+$', cur['nomor_pasal'])
+        if not label and not roman_ctx and re.match(r'^(Bagian\s+(Ke\w+|Pertama|Umum)|Paragraf\s+\d+[A-Z]?)$', s):
+            judul = True; continue  # judul bagian/paragraf bukan isi pasal
+        if judul and not label and not PASAL.match(s) and not DIKTUM.match(s) and len(s) < 300 and not s.endswith(('.', ';', ':')):
+            if s.isupper() and bab and '·' not in bab: bab = bab + ' · ' + s
+            continue  # baris judul setelah BAB/Bagian/Paragraf
+        judul = False
         md = DIKTUM.match(s) if not label else None
         if md and (cur is None or re.match(r'^KE[A-Z]', cur['nomor_pasal'])):
             cur = {'bab': None, 'nomor_pasal': md.group(1), 'urutan': len(hasil) + 1, '_l': [], '_g': None}

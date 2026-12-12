@@ -51,6 +51,7 @@ html[data-theme=dark] [data-p="3"]{--acc:#f0701f;--acc-soft:#3b1f0e;--acc-ink:#f
 .track.drag .slide,.track.moving .slide{pointer-events:none}
 .bo{font:600 calc(var(--u)*11) var(--body);padding:2px 7px;border-radius:99px;color:var(--mute);box-shadow:inset 0 0 0 1px var(--line)}
 .brt{margin:0;padding:10px 14px 10px 30px;border-radius:14px;background:var(--bg);font:500 calc(var(--u)*13)/1.45 var(--body);color:var(--ink)}.brt li+li{margin-top:6px}
+.shh>div{min-width:0}.cf .shh b.nm{font-size:calc(var(--u)*18)!important;letter-spacing:-.02em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:calc(var(--u)*18);line-height:1.2;padding-top:4px}
 </style>
 </head>
 <body>
@@ -393,11 +394,11 @@ html[data-theme=dark] .kp{background:rgb(0 0 0/.55)}html[data-theme=dark] .kp .s
 .shh div{flex:1;min-width:0}
 .shh small{display:block;font:700 calc(var(--u)*12) var(--body);color:var(--acc-ink)}
 .shh b{display:block;font:800 calc(var(--u)*24)/1.1 var(--head);letter-spacing:-.03em}
-.mb{flex:none;display:flex;align-items:center;gap:8px;background:var(--acc-soft);color:var(--acc-ink);border-radius:14px;padding:6px 6px 6px 12px;margin-bottom:10px;font:600 calc(var(--u)*13) var(--body)}
-.mb span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mb button{width:32px;height:32px;border-radius:10px;background:var(--card);color:var(--acc-ink);display:grid;place-items:center}
+
+
+
 .kp .sheet{min-height:0}.txt{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;scrollbar-width:thin;font-size:calc(var(--u)*15);line-height:1.6;padding-right:2px}
-.txt p{margin:0 0 10px}.txt p.ins{background:var(--tile);border-radius:12px;padding:8px 12px;font-size:.88em;line-height:1.5;color:var(--mute)}.txt p.eh{text-align:center;font-weight:700;margin:14px 0 8px}.txt p.tr{padding-left:22px}.txt ol.l2{padding-left:26px;margin:2px 0 6px}.tli p.pt{color:var(--acc-ink);font-weight:600}.txt ol{margin:-4px 0 10px;padding-left:22px;list-style:none}.txt li{margin:2px 0}.txt li b{margin-left:-22px;display:inline-block;width:22px}
+.txt p{margin:0 0 10px}.txt p.ins{background:var(--tile);border-radius:12px;padding:8px 12px;font-size:.88em;line-height:1.5;color:var(--mute)}.txt p.eh{text-align:center;font-weight:700;margin:14px 0 8px}.txt .r{margin:0 0 6px}.txt .r.ay{margin-top:4px}.txt .r.li{margin:0 0 3px}.txt .r b{display:inline-block;font-weight:700}.txt .r.ay+.r.ay,.txt .r.li+.r.ay,.txt .r.tr+.r.ay{margin-top:8px}.txt ol.l2{padding-left:26px;margin:2px 0 6px}.tli p.pt{color:var(--acc-ink);font-weight:600}.txt ol{margin:-4px 0 10px;padding-left:22px;list-style:none}.txt li{margin:2px 0}.txt li b{margin-left:-22px;display:inline-block;width:22px}
 mark{background:#fde047;color:#14171f;border-radius:3px;padding:0 1px}mark.cur{background:#f97316;color:#fff}
 .cn{background:var(--tile);border-radius:16px;padding:10px 12px;margin-top:6px}
 .cn label{display:block;font:700 calc(var(--u)*13) var(--body);margin-bottom:4px}
@@ -422,7 +423,7 @@ html[data-theme=dark] .kp.cfx{background:radial-gradient(120% 70% at 50% 40%,rgb
 .cfs{position:absolute;inset:0;transform-style:preserve-3d}
 .cf{position:absolute;left:50%;top:max(0px,calc((100% - var(--ch) - 70px) / 2));width:var(--cw);height:var(--ch);margin-left:calc(var(--cw) / -2);display:flex;flex-direction:column;padding:14px 14px 0;background:var(--card);border-radius:22px;box-shadow:0 22px 50px rgb(0 0 0/.55);-webkit-box-reflect:below 10px linear-gradient(transparent 80%,rgb(255 255 255/.2));will-change:transform;cursor:grab}
 .cf .shd{position:absolute;inset:0;border-radius:inherit;background:#000;opacity:0;pointer-events:none}
-.cf:not(.cur) .txt{overflow:hidden}.cf:not(.cur) .cn,.cf:not(.cur) .mb{pointer-events:none}
+.cf:not(.cur) .txt{overflow:hidden}.cf:not(.cur) .cn,.cf:not(.cur) .mnv{pointer-events:none}
 .cf .txt{padding-bottom:16px;-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),transparent);mask-image:linear-gradient(#000 calc(100% - 22px),transparent)}
 .cf.cur .txt{user-select:text;-webkit-user-select:text}
 .kp.fvx{z-index:56;display:flex;align-items:stretch;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 10px) 10px calc(env(safe-area-inset-bottom,0px) + 10px)}
@@ -455,7 +456,14 @@ html[data-theme=dark] .fvb{background:#0b0d12}
 .cf .sj{font:600 calc(var(--u)*14.5)/1.45 var(--body);margin:0 0 10px}.cf .sgl{margin-bottom:4px}.cf .sec{padding:12px 2px 6px}.cf .rk{font-size:calc(var(--u)*13.5);padding:12px}.cf .rl div{padding:3px 0}.cf .rl small{color:var(--mute);font-weight:600}.cf .nn{color:var(--mute);font-size:13px;text-align:center;margin:12px 0}
 .cf .shh{margin-bottom:8px;align-items:center}.cf .shh small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hh b{white-space:nowrap}.hh small{overflow:hidden;text-overflow:ellipsis;min-width:0}.cf .shh b{font-size:calc(var(--u)*22)}
 .cpy2{flex:none;width:34px;height:34px;border-radius:50%;background:var(--tile);color:var(--mute);display:grid;place-items:center}
-.mb{cursor:pointer}.mb i{font-style:normal;font-weight:700;white-space:nowrap}
+.csb{flex:none;display:flex;align-items:center;gap:2px;height:44px;margin:4px -4px 12px;padding:0 4px 0 12px;border-radius:14px;background:var(--tile);color:var(--mute)}
+.csb .csi{flex:none;margin-right:6px}
+.csb input{flex:1;min-width:0;height:100%;border:0;background:none;outline:none;color:var(--ink);font:500 calc(var(--u)*15) var(--body);-webkit-appearance:none;appearance:none}
+.csb input::-webkit-search-cancel-button{display:none}.csb input::placeholder{color:var(--mute)}
+.csb .csn{flex:none;font:600 calc(var(--u)*12.5) var(--body);color:var(--mute);padding:0 4px;white-space:nowrap}
+.csb button{flex:none;width:32px;height:32px;border-radius:10px;display:none;place-items:center;color:#0ea5e9;background:none}
+.csb button[data-mx]{color:var(--mute)}.csb.on button{display:grid}.csb button:active{background:var(--card)}
+.csb:focus-within{box-shadow:inset 0 0 0 1.5px #7dd3fc}.cf:not(.cur) .csb{pointer-events:none}
 .nb.on{background:#0a6cff;color:#fff}
 .cf{transition:height .45s var(--ease),top .45s var(--ease)}
 .cfv{--nh:182px}
@@ -1373,7 +1381,7 @@ function build(src){
  d.peraturan.forEach(p=>I.per[p.id]=p);
  d.topik.forEach(t=>{I.top[t.id]=t;if(t.induk_id)(I.kids[t.induk_id]=I.kids[t.induk_id]||[]).push(t)});
  d.peraturan_topik.forEach(x=>(I.ptop[x.peraturan_id]=I.ptop[x.peraturan_id]||[]).push(x.topik_id));
- d.pasal.forEach(x=>{(I.pas[x.peraturan_id]=I.pas[x.peraturan_id]||[]).push(x);x._n=norm(x.isi)});
+ d.pasal.forEach(x=>{(I.pas[x.peraturan_id]=I.pas[x.peraturan_id]||[]).push(x);x.isi=buangJudul(x.isi);x._n=norm(x.isi)});
  Object.values(I.pas).forEach(a=>a.sort((a,b)=>a.urutan-b.urutan));
  d.relasi_peraturan.forEach(r=>{(I.rTo[r.ke_id]=I.rTo[r.ke_id]||[]).push(r);(I.rFrom[r.dari_id]=I.rFrom[r.dari_id]||[]).push(r)});
  const TG={};d.tag.forEach(t=>TG[t.id]=t.nama);d.peraturan_tag.forEach(x=>(I.tags[x.peraturan_id]=I.tags[x.peraturan_id]||[]).push(TG[x.tag_id]));
@@ -1451,7 +1459,7 @@ const IDB=(()=>{let db=null;const open=()=>db||(db=new Promise((ok,no)=>{try{con
 /* database besar (ribuan peraturan) disimpan di IndexedDB, bukan localStorage (batas ±5 MB) */
 function dbSimpan(j){IDB.put('dbpp.db',j).catch(()=>{});try{localStorage.removeItem('dbpp.db')}catch(_){}lsSet('dbpp.dbsrc','1')}
 /* teks pasal peraturan hasil pengambilan massal tidak ikut di db.json: diunduh saat dibuka, lalu disimpan di perangkat */
-function pasangPasal(pid,arr){const a=arr.map(x=>Object.assign({},x,{peraturan_id:pid,_n:norm(x.isi)})).sort((a,b)=>a.urutan-b.urutan);DB.pasal=DB.pasal.filter(x=>x.peraturan_id!==pid).concat(a);IX.pas[pid]=a}
+function pasangPasal(pid,arr){const a=arr.map(x=>Object.assign({},x,{peraturan_id:pid,isi:buangJudul(x.isi),_n:norm(buangJudul(x.isi))})).sort((a,b)=>a.urutan-b.urutan);DB.pasal=DB.pasal.filter(x=>x.peraturan_id!==pid).concat(a);IX.pas[pid]=a}
 async function muatPasal(pid){if(IX.pas[pid])return true;const k='pasal/'+pid;
  try{const c=await IDB.get(k);if(Array.isArray(c)){pasangPasal(pid,c);PSV.add(pid);return true}}catch(_){}
  if(typeof UPD_BASE==='undefined'||!UPD_BASE)return false;
@@ -1941,20 +1949,31 @@ function turunan(p){
 const tli=(o,lbl,c,sub,pt)=>`<button class="tli" data-open="${o.id}"><i class="${c||''}"></i><span><small>${esc(lbl)}</small><b>${esc(o.nomor_lengkap)}</b><p>${esc(sub||o.judul)}</p>${pt?`<p class="pt">${esc(pt)}</p>`:''}</span>${ic('chev',16)}</button>`;
 /* ============ sheet pasal ============ */
 let CF={pid:0,a:[],pos:0,cur:-1,els:new Map(),noting:null};
+/* judul BAB/Bagian/Paragraf yang terbawa ke akhir pasal sebelumnya: buang */
+function buangJudul(t){const JUDUL_RE=/^(BAB\s+[IVXLC]+[A-Z]?|Bagian\s+(Ke\w+|Pertama|Umum)|Paragraf\s+\d+[A-Z]?)\b/,L=String(t||'').replace(/\s+$/,'').split('\n');
+ const kap=s=>!/[a-z]/.test(s)&&/[A-Z]{3,}/.test(s)&&!/^[#@(]/.test(s)&&!/^\d+\./.test(s);
+ for(;;){if(L.length<2)break;const z=L[L.length-1].trim(),y=L[L.length-2].trim();
+  if((z.length>130&&!(kap(z)&&z.length<300))||/\bPasal \d+[A-Z]? [A-Z]/.test(z))break;
+  if(JUDUL_RE.test(y)&&y.length<40&&!/[.;:,]$/.test(z)){L.splice(-2);continue}
+  if(JUDUL_RE.test(z)||kap(z)){L.pop();continue}break}
+ return L.join('\n')}
+/* tata naskah: nomor ayat & huruf menggantung, huruf di bawah ayat sejajar teks ayat, angka di bawah huruf sejajar teks huruf */
 function fmtIsi(t,re){
  const usePh=re&&new RegExp(re.ph.source,'i').test(esc(t)),R=re&&new RegExp((usePh?re.ph:re.wd).source,'gi');
  const H=s=>{s=esc(s);return R?s.replace(R,'<mark>$1</mark>'):s};
- let h='',l1=false,l2=false;const c2=()=>{if(l2){h+='</ol>';l2=false}},c1=()=>{c2();if(l1){h+='</ol>';l1=false}};
- t.split('\n').forEach(l=>{
-  const sub=/^ {2}/.test(l);l=l.trim();if(!l)return;
-  const li=l.match(/^([a-z]|\d+)\.\s+(.*)$/),ay=l.match(/^\((\d+[a-z]?)\)\s*(.*)$/);
-  if(l[0]==='@'){c1();h+=`<p class="ins">${H(l.slice(1))}</p>`;return}
-  if(l[0]==='#'){c1();h+=`<p class="eh">${H(l.slice(1))}</p>`;return}
-  if(li&&sub){if(!l1){h+='<ol>';l1=true}if(!l2){h+='<ol class="l2">';l2=true}h+=`<li><b>${li[1]}.</b>${H(li[2])}</li>`;return}
-  if(li){c2();if(!l1){h+='<ol>';l1=true}h+=`<li><b>${li[1]}.</b>${H(li[2])}</li>`;return}
-  const wasList=l1;c1();
-  h+=ay?`<p><b>(${ay[1]})</b> ${H(ay[2])}</p>`:`<p${wasList?' class="tr"':''}>${H(l)}</p>`});
- c1();return h;
+ const A=2.3,Lw=1.7;let h='',inAy=false,st=[],wasList=false;
+ const row=(pad,lw,lab,txt,c)=>`<div class="r${c?' '+c:''}" style="padding-left:${+pad.toFixed(2)}em">${lab?`<b style="margin-left:-${lw}em;width:${lw}em">${lab}</b>`:''}${txt}</div>`;
+ buangJudul(t).split('\n').forEach(raw=>{
+  const ind=raw.match(/^ */)[0].length,l=raw.trim();if(!l)return;
+  if(l[0]==='@'){inAy=false;st=[];wasList=false;h+=`<p class="ins">${H(l.slice(1))}</p>`;return}
+  if(l[0]==='#'){inAy=false;st=[];wasList=false;h+=`<p class="eh">${H(l.slice(1))}</p>`;return}
+  const ay=l.match(/^\((\d+[a-z]?)\)\s*(.*)$/),li=l.match(/^([a-z]|\d+)\.\s+(.*)$/),base=inAy?A:0;
+  if(ay){inAy=true;st=[];wasList=false;h+=row(A,A,`(${ay[1]})`,H(ay[2]),'ay');return}
+  if(li){while(st.length&&st[st.length-1]>ind)st.pop();if(!st.length||st[st.length-1]<ind)st.push(ind);
+   wasList=true;h+=row(base+st.length*Lw,Lw,li[1]+'.',H(li[2]),'li');return}
+  let d=0;if(wasList){d=st.filter(x=>x<ind).length;if(!ind&&!inAy)d=1}
+  h+=row(base+d*Lw,0,'',H(l),d||inAy?'tr':'')});
+ return h;
 }
 /* kartu pertama selalu Ringkasan peraturan, lalu pasal-pasalnya. nomor=null → mulai dari Ringkasan */
 function openPasal(pid,nomor,acc){const p=per(pid);
@@ -1965,22 +1984,45 @@ function openPasal0(pid,nomor,acc){
  CF.els.forEach(e=>e.remove());CF={pid,a,pos:i,cur:-1,els:new Map(),re:hlRe(dQ),noting:null};
  $('cfs').dataset.p=acc!=null?acc:curAcc();$('cfBk').hidden=!CFS.length;if(CFS.length){const z=CFS[CFS.length-1];$('cfBk').textContent='‹ Kembali ke '+(z.deck?(z.deck==='ingat'?'Pengingat pajak':'Tahukah kamu?'):z.guide?'panduan '+IX.top[z.guide].nama:per(z.pid).nomor_lengkap)}openKp('ps');cfSize();cfLayout();
 }
-function cfSize(){const v=$('cfv');CF.cw=Math.min(v.clientWidth*.84,440);CF.ch=Math.round(Math.max(280,Math.min(v.clientHeight-90,innerHeight*.56,520)));CF.step=CF.cw*.6;v.style.setProperty('--cw',CF.cw+'px');v.style.setProperty('--ch',CF.ch+'px')}
+function cfSize(){const v=$('cfv');CF.cw=Math.min(v.clientWidth*.84,440);CF.ch=Math.round(Math.max(280,Math.min(v.clientHeight-90,innerHeight*.56,520)));if(!CF.deck&&!CF.guide)CF.ch=Math.round(Math.min(v.clientHeight-60,CF.ch+56));CF.step=CF.cw*.6;v.style.setProperty('--cw',CF.cw+'px');v.style.setProperty('--ch',CF.ch+'px')}
+const cfUbah=x=>/^Pasal [IVXLC]+$/.test((x.bab||'').trim())||/^[IVXLC]+$/.test(x.nomor_pasal);
+const cfIsi=x=>cfUbah(x)?x.isi.replace(new RegExp('^#\\s*Pasal\\s+'+x.nomor_pasal+'\\s*$','m'),''):x.isi;
+/* kotak cari di bawah kartu: kata dari pencarian utama, atau kata baru untuk peraturan ini */
+const csbHtml=()=>`<div class="csb${dQ?' on':''}"><svg class="csi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" enterkeyhint="search" placeholder="Cari di peraturan ini" value="${esc(dQ)}" aria-label="Cari kata di peraturan ini"><span class="csn"></span><button data-mp aria-label="Kata sebelumnya"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><button data-mn aria-label="Kata berikutnya"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><button data-mx aria-label="Hapus pencarian"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>`;
 function cfCard(i){
  if(CF.deck)return cfDeckCard(i);
  if(CF.guide)return cfGuideCard(i);
  if(CF.a[i]._sum)return cfSumCard(i);
  const x=CF.a[i],p=per(CF.pid),k=CF.pid+':'+x.nomor_pasal,nt=(NOTES[k]||{}).t||'',el=document.createElement('section');
  el.className='cf';el.dataset.i=i;el.setAttribute('aria-roledescription','slide');el.setAttribute('aria-label','Pasal '+x.nomor_pasal);
- el.innerHTML=`<div class="shh"><div><small>${esc(p.nomor_lengkap)}${x.bab?' · '+esc(x.bab.split('·')[0].trim()):''}</small><b>${esc(psLab(x.nomor_pasal))}</b></div><button class="cpy2 nb${bmP(CF.pid,x.nomor_pasal)?' on':''}" data-bm aria-label="Bookmark pasal" aria-pressed="${bmP(CF.pid,x.nomor_pasal)}">${ic('bm',16,bmP(CF.pid,x.nomor_pasal))}</button><button class="cpy2 nb${nt.trim()?' on':''}" data-nt aria-label="Catatan saya" aria-pressed="${!!nt.trim()}">${ic('note',16)}</button><button class="cpy2" data-cp aria-label="Salin pasal">${ic('copy',16)}</button></div>
- <div class="mb" hidden><span></span><i></i></div>
- <div class="txt">${fmtIsi(x.isi,CF.re)}</div><div class="cnp" aria-hidden="true"><div class="cnh"><b>Catatan saya</b><span class="cns">Tersimpan otomatis</span><button class="cnd" data-nd${nt.trim()?'':' hidden'}>Hapus</button><button class="cnx" data-nx aria-label="Tutup catatan">${ic('dn',16)}</button></div><textarea maxlength="3000" tabindex="-1" placeholder="Tulis catatan sambil menggulir isi pasal di atas.">${esc(nt)}</textarea></div><i class="shd"></i>`;
+ const ubah=cfUbah(x),isi=cfIsi(x);
+ el.innerHTML=`<div class="shh"><div><small>${esc(p.nomor_lengkap)}${x.bab&&!ubah?' · '+esc(x.bab.split('·')[0].trim()):''}</small><b>${esc(psLab(x.nomor_pasal))}</b></div><button class="cpy2 nb${bmP(CF.pid,x.nomor_pasal)?' on':''}" data-bm aria-label="Bookmark pasal" aria-pressed="${bmP(CF.pid,x.nomor_pasal)}">${ic('bm',16,bmP(CF.pid,x.nomor_pasal))}</button><button class="cpy2 nb${nt.trim()?' on':''}" data-nt aria-label="Catatan saya" aria-pressed="${!!nt.trim()}">${ic('note',16)}</button><button class="cpy2" data-cp aria-label="Salin pasal">${ic('copy',16)}</button></div>
+ <div class="txt">${fmtIsi(isi,CF.re)}</div>${csbHtml()}<div class="cnp" aria-hidden="true"><div class="cnh"><b>Catatan saya</b><span class="cns">Tersimpan otomatis</span><button class="cnd" data-nd${nt.trim()?'':' hidden'}>Hapus</button><button class="cnx" data-nx aria-label="Tutup catatan">${ic('dn',16)}</button></div><textarea maxlength="3000" tabindex="-1" placeholder="Tulis catatan sambil menggulir isi pasal di atas.">${esc(nt)}</textarea></div><i class="shd"></i>`;
  const ta=el.querySelector('.cnp textarea');ta.addEventListener('input',()=>{const v=ta.value;if(v.trim())NOTES[k]={t:v,at:Date.now()};else delete NOTES[k];saveNotes();noteBtn(i);el.querySelector('[data-nd]').hidden=!v.trim()});
- const ms=el.querySelectorAll('mark');el._m=-1;if(ms.length){el.querySelector('.mb').hidden=false;el.querySelector('.mb span').textContent=`"${dQ}" · ${ms.length} cocok`;el.querySelector('.mb i').textContent='Ketuk untuk lompat ›'}
- $('cfs').appendChild(el);return el;
+ el._m=-1;
+ csbFill(el);$('cfs').appendChild(el);return el;
 }
-function cfMark(el){const ms=[...el.querySelectorAll('mark')];if(!ms.length)return;el._m=(el._m+1)%ms.length;ms.forEach((m,j)=>m.classList.toggle('cur',j===el._m));
- el.querySelector('.mb i').textContent=`${el._m+1} dari ${ms.length} ›`;const bx=el.querySelector('.txt'),m=ms[el._m];bx.scrollTo({top:m.offsetTop-bx.offsetTop-bx.clientHeight/3,behavior:'smooth'})}
+/* lompat antar kata yang dicari, melintasi kartu pasal */
+function cfHits(){if(!CF.re||CF.deck||CF.guide)return{a:[],n:{},t:0};if(CF._h&&CF._h.re===CF.re)return CF._h;
+ const a=[],n={};let t=0;CF.a.forEach((x,i)=>{if(x._sum)return;const c=(fmtIsi(cfIsi(x)||'',CF.re).match(/<mark>/g)||[]).length;if(c){a.push(i);n[i]=c;t+=c}});
+ return CF._h={re:CF.re,a,n,t}}
+function csbFill(el){const b=el.querySelector('.csb');if(!b)return;const h=cfHits(),i=+el.dataset.i,inp=b.querySelector('input');
+ if(document.activeElement!==inp&&inp.value!==dQ)inp.value=dQ;b.classList.toggle('on',!!dQ);
+ let t='';if(dQ){if(!h.t)t='0 hasil';else if(el._m>=0&&h.n[i]){let k=el._m+1;for(const j of h.a){if(j>=i)break;k+=h.n[j]}t=k+'/'+h.t}else t=h.t+' hasil'}
+ b.querySelector('.csn').textContent=t}
+function csbSemua(){CF.els.forEach(e=>csbFill(e))}
+function csbSet(q){dQ=q;CF.re=hlRe(q);CF._h=null;
+ CF.els.forEach((el,i)=>{const x=CF.a[i];if(!x||x._sum)return;const tx=el.querySelector('.txt');if(tx){tx.innerHTML=fmtIsi(cfIsi(x),CF.re);el._m=-1}});csbSemua()}
+function cfFokus(el,k){const ms=[...el.querySelectorAll('.txt mark')];if(!ms.length)return false;k=(k+ms.length)%ms.length;el._m=k;
+ ms.forEach((m,j)=>m.classList.toggle('cur',j===k));const bx=el.querySelector('.txt'),m=ms[k];bx.scrollTo({top:Math.max(0,m.offsetTop-bx.offsetTop-bx.clientHeight/3),behavior:'smooth'});csbFill(el);return true}
+function cfLompat(d){const h=cfHits().a;if(!h.length){if(dQ)toast('Kata ini tidak ada di pasal peraturan ini');return}const cur=Math.round(CF.pos),el=CF.els.get(cur);
+ if(el&&!CF.a[cur]._sum){const n=el.querySelectorAll('.txt mark').length,k=el._m==null?-1:el._m;
+  if(d>0&&k+1<n){cfFokus(el,k+1);return}if(d<0&&k>0){cfFokus(el,k-1);return}
+  if(d<0&&k<0&&n){cfFokus(el,n-1);return}}
+ let t=d>0?h.find(i=>i>cur):[...h].reverse().find(i=>i<cur);
+ if(t==null){t=d>0?h[0]:h[h.length-1];toast(d>0?'Kembali ke kecocokan pertama':'Lompat ke kecocokan terakhir')}
+ if(el){el._m=-1;csbFill(el)}
+ cfGo(t);setTimeout(()=>{const e2=CF.els.get(t);if(!e2)return;e2.querySelectorAll('.txt mark').forEach(m=>m.classList.remove('cur'));cfFokus(e2,d>0?0:-1)},420)}
 const bmP=(pid,ps)=>BM.some(b=>b.id===pid&&b.ps===ps);
 /* tahun pajak: dari data (tahun_pajak) atau diturunkan dari tanggal berlaku & peraturan pencabutnya */
 function tpOf(p){if(p.tahun_pajak)return p.tahun_pajak;if(TP[p.id])return TP[p.id];const y=d=>d?+String(d).slice(0,4):null;
@@ -2003,8 +2045,7 @@ function cfSumCard(i){
  const el=document.createElement('section');el.className='cf sum';el.dataset.i=i;el.setAttribute('aria-roledescription','slide');el.setAttribute('aria-label','Ringkasan '+p.nomor_lengkap);
  el.innerHTML=`<div class="shh"><div><small>${esc(p._j.nama)}</small><b>${esc(p.nomor_lengkap)}</b></div><button class="cpy2 nb${on?' on':''}" data-bm aria-label="Bookmark peraturan" aria-pressed="${on}">${ic('bm',16,on)}</button><button class="cpy2" data-cp aria-label="Salin kutipan">${ic('copy',16)}</button></div>
  <div class="txt"><p class="sj">${esc(p.judul)}</p>
- ${hits.length?`<div class="mb" data-gops="${hits[0][0]}"><span>"${esc(dQ)}" cocok di ${hits.length} pasal</span><i>Ke Pasal ${esc(CF.a[hits[0][0]].nomor_pasal)} ›</i></div>`:''}
- <div class="sgl">${info.map(x=>`<div class="ir"><span>${x[0]}</span><span>${esc(x[1])}</span></div>`).join('')}</div>
+  <div class="sgl">${info.map(x=>`<div class="ir"><span>${x[0]}</span><span>${esc(x[1])}</span></div>`).join('')}</div>
  ${p.berlaku_rinci&&p.berlaku_rinci.length?sec('Mulai berlaku bertahap',`<ul class="brt">${p.berlaku_rinci.map(x=>`<li>${esc(x.replace(/^[a-z0-9]{1,3}[.)]\s+/i,''))}</li>`).join('')}</ul>`):''}
  ${sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>`:'<p class="nn">Belum ada ringkasan untuk peraturan ini.</p>')}
  ${sec('Riwayat aturan ini',rw.a.length?`<div class="tl">${rw.a.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
@@ -2014,8 +2055,8 @@ function cfSumCard(i){
  ${sec('Lampiran · '+lp.length+(lp.some(l=>l.file)?' formulir · ketuk untuk membuka':''),lp.length?lampHTML(lp):'')}
 
  ${k?`<div class="lnk">`:''}${k?(k.url?`<a href="${esc(k.url)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`:`<a href="#" data-act="kalk" data-k="${esc(k.nama)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`):''}${k?'</div>':''}
- ${np?`<p class="nn">Geser ke kiri untuk membaca pasal ›</p>`:''}</div><i class="shd"></i>`;
- $('cfs').appendChild(el);return el;
+ ${np?`<p class="nn">Geser ke kiri untuk membaca pasal ›</p>`:''}</div>${np?csbHtml():''}<i class="shd"></i>`;
+ csbFill(el);$('cfs').appendChild(el);return el;
 }
 function noteKey(i){return CF.pid+':'+CF.a[i].nomor_pasal}
 function noteBtn(i){const el=CF.els.get(i);if(!el)return;const on=!!((NOTES[noteKey(i)]||{}).t||'').trim(),b=el.querySelector('[data-nt]');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
@@ -2050,7 +2091,7 @@ function cfOutro(done){if(CFA.busy)return;CFA.busy=true;cancelAnimationFrame(cfR
 function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.length-1,t));const f=CF.pos,t0=performance.now();dur=dur||380;
  const st=now=>{const k=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-k,3);CF.pos=f+(t-f)*e;cfLayout();if(k<1)cfRaf=requestAnimationFrame(st)};cfRaf=requestAnimationFrame(st)}
 (function(){const v=$('cfv');let id=null,x0=0,y0=0,p0=0,mode='',hist=[];
- v.addEventListener('pointerdown',e=>{if(CFA.busy)return;if(CFA.sp<1||CFA.ap<1){cancelAnimationFrame(CFA.raf);CFA.sp=1;CFA.ap=1}if(CF.noting!=null||e.target.closest('textarea,[data-cp],[data-nt],[data-bm],[data-nx],[data-nd],[data-gops],.mb,a,.tli,.lpi'))return;cancelAnimationFrame(cfRaf);id=e.pointerId;x0=e.clientX;y0=e.clientY;p0=CF.pos;mode='';hist=[[performance.now(),e.clientX]]});
+ v.addEventListener('pointerdown',e=>{if(CFA.busy)return;if(CFA.sp<1||CFA.ap<1){cancelAnimationFrame(CFA.raf);CFA.sp=1;CFA.ap=1}if(CF.noting!=null||e.target.closest('textarea,[data-cp],[data-nt],[data-bm],[data-nx],[data-nd],[data-gops],.csb,a,.tli,.lpi'))return;cancelAnimationFrame(cfRaf);id=e.pointerId;x0=e.clientX;y0=e.clientY;p0=CF.pos;mode='';hist=[[performance.now(),e.clientX]]});
  v.addEventListener('pointermove',e=>{if(e.pointerId!==id)return;const dx=e.clientX-x0,dy=e.clientY-y0;
   if(!mode){if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){mode='x';try{v.setPointerCapture(id)}catch(_){}}else if(Math.abs(dy)>8){mode='y';return}else return}
   if(mode!=='x')return;let p=p0-dx/CF.step;const n=CF.a.length-1;if(p<0)p=p/3;if(p>n)p=n+(p-n)/3;CF.pos=p;cfLayout();
@@ -2070,8 +2111,11 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
   const nd=e.target.closest('[data-nd]');if(nd){const c=nd.closest('.cf'),i=+c.dataset.i;delete NOTES[noteKey(i)];saveNotes();noteBtn(i);c.querySelector('.cnp textarea').value='';nd.hidden=true;toast('Catatan dihapus');return}
   const b=e.target.closest('[data-cp]');if(b){const x=CF.a[+b.closest('.cf').dataset.i],p=per(CF.pid);if(x._sum){copy(cite(p),'Kutipan disalin');return}copy(`${p.nomor_lengkap}, ${psLab(x.nomor_pasal)}\n${x.isi.replace(/^[@#]/gm,'')}`,'Pasal disalin');return}
   const g=e.target.closest('[data-gops]');if(g&&g.closest('.cf.cur')){cfGo(+g.dataset.gops);return}
-  const m=e.target.closest('.mb');if(m)cfMark(m.closest('.cf'))});
- document.addEventListener('keydown',e=>{if(!$('ps').classList.contains('on')||e.target.closest('textarea')||CF.noting!=null)return;if(e.key==='ArrowRight')cfGo(Math.round(CF.pos)+1);if(e.key==='ArrowLeft')cfGo(Math.round(CF.pos)-1)});
+  const mx=e.target.closest('[data-mx]');if(mx){csbSet('');const c=mx.closest('.cf');c&&c.querySelector('.csb input').focus();return}
+  const mj=e.target.closest('[data-mn],[data-mp]');if(mj&&mj.closest('.cf.cur')){cfLompat(mj.hasAttribute('data-mn')?1:-1)}});
+ let csbT;v.addEventListener('input',e=>{const inp=e.target.closest('.csb input');if(!inp)return;clearTimeout(csbT);csbT=setTimeout(()=>csbSet(inp.value.trim()),280)});
+ v.addEventListener('keydown',e=>{const inp=e.target.closest('.csb input');if(!inp||e.key!=='Enter')return;e.preventDefault();clearTimeout(csbT);if(inp.value.trim()!==dQ)csbSet(inp.value.trim());cfLompat(1)});
+ document.addEventListener('keydown',e=>{if(!$('ps').classList.contains('on')||e.target.closest('textarea,input')||CF.noting!=null)return;if(e.key==='ArrowRight')cfGo(Math.round(CF.pos)+1);if(e.key==='ArrowLeft')cfGo(Math.round(CF.pos)-1)});
  addEventListener('resize',()=>{if($('ps').classList.contains('on')){cfSize();cfLayout()}});
 })();
 

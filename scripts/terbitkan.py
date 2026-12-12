@@ -28,6 +28,39 @@ def kata(teks):
     t = ''.join(c for c in t if not unicodedata.combining(c))
     return set(w for w in re.sub(r'[^a-z0-9]+', ' ', t).split() if len(w) >= 2 or w.isdigit())
 
+JUDUL_RE = re.compile(r'^(BAB\s+[IVXLC]+[A-Z]?|Bagian\s+(Ke\w+|Pertama|Umum)|Paragraf\s+\d+[A-Z]?)\b')
+def _kapital(s):
+    return not re.search(r'[a-z]', s) and re.search(r'[A-Z]{3,}', s) and not re.match(r'^[#@(]|^\d+\.', s)
+def bersih_judul(ps):
+    """Judul BAB/Bagian/Paragraf (dan nama penanda tangan) yang terbawa ke akhir pasal sebelumnya dibuang;
+    judul BAB dipindah ke kolom bab pasal berikutnya. Aturan sama dengan buangJudul() di aplikasi."""
+    for i, x in enumerate(ps):
+        L = (x.get('isi') or '').rstrip().split('\n'); buang = []
+        while len(L) >= 2:
+            z, y = L[-1].strip(), L[-2].strip()
+            if (len(z) > 130 and not (_kapital(z) and len(z) < 300)) or re.search(r'\bPasal \d+[A-Z]? [A-Z]', z): break
+            if JUDUL_RE.match(y) and len(y) < 40 and not re.search(r'[.;:,]$', z): buang = [y, z] + buang; del L[-2:]; continue
+            if JUDUL_RE.match(z) or _kapital(z): buang = [z] + buang; L.pop(); continue
+            break
+        if not buang: continue
+        x['isi'] = '\n'.join(L)
+        judul = ' '.join(b for b in buang if _kapital(b))
+        if judul and i + 1 < len(ps):
+            nb = ps[i + 1].get('bab') or ''
+            if nb.startswith('BAB') and '·' not in nb: ps[i + 1]['bab'] = nb + ' · ' + judul
+    return ps
+
+def rapikan_semua_pasal():
+    """Sekali jalan atas semua data/pasal/*.json; hanya berkas yang berubah ditulis ulang."""
+    if not os.path.isdir(PASAL): return 0
+    n = 0
+    for fn in os.listdir(PASAL):
+        fp = os.path.join(PASAL, fn); a = json.load(open(fp, encoding='utf8'))
+        lama = json.dumps(a, ensure_ascii=False); bersih_judul(a)
+        if json.dumps(a, ensure_ascii=False) != lama:
+            json.dump(a, open(fp, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':')); n += 1
+    return n
+
 def buat_indeks(db):
     """Indeks isi pasal untuk pencarian di aplikasi tanpa mengunduh seluruh teks:
     {"v": versi, "p": {kata: id peraturan bertambah, ditulis selisih heksadesimal dipisah koma}}."""
@@ -102,7 +135,7 @@ def main():
         pf = os.path.join(INBOX, s, 'pasal.json')
         if os.path.exists(pf):
             # teks pasal disimpan satu berkas per peraturan (data/pasal/<id>.json) supaya db.json tetap kecil
-            ps = [dict(x, peraturan_id=p['id']) for x in json.load(open(pf, encoding='utf8'))]
+            ps = bersih_judul([dict(x, peraturan_id=p['id']) for x in json.load(open(pf, encoding='utf8'))])
             os.makedirs(PASAL, exist_ok=True)
             json.dump(ps, open(os.path.join(PASAL, f"{p['id']}.json"), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
             db['pasal'] = [x for x in db['pasal'] if x['peraturan_id'] != p['id']]
@@ -125,6 +158,11 @@ def main():
         masuk.append((s, p['nomor_lengkap'], bool(m.get('otomatis'))))
     hari = dt.date.today()
     tetapkan_status(db)
+    n = rapikan_semua_pasal()
+    grup = {}
+    for x in db['pasal']: grup.setdefault(x['peraturan_id'], []).append(x)
+    for g in grup.values(): bersih_judul(sorted(g, key=lambda x: x.get('urutan', 0)))
+    if n: print(f'Judul BAB/Bagian terbawa dirapikan di {n} berkas pasal')
     if masuk:
         db['info_db'] = {'versi': dt.datetime.now(dt.timezone.utc).strftime('%Y.%m.%d.%H%M'), 'diperbarui': hari.isoformat(), 'catatan': f'Ditambahkan {len(masuk)} peraturan: ' + ', '.join(x[1] for x in masuk[:20]) + (' …' if len(masuk) > 20 else '')}
         json.dump(db, open(DB, 'w', encoding='utf8'), ensure_ascii=False, indent=1)

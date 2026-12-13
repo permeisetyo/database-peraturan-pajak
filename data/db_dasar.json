@@ -1,8 +1,8 @@
 {
  "info_db": {
-  "versi": "2026.12.13.1922",
+  "versi": "2026.12.13.2324",
   "diperbarui": "2026-12-13",
-  "catatan": "Ditambahkan 1 peraturan: UU 123 Tahun 2021"
+  "catatan": "Perbaikan data dan teks pasal"
  },
  "jenis_peraturan": [
   {
@@ -1118,8 +1118,7 @@
     "(2) Contoh: PT ABC merupakan produsen Barang Kena Pajak A yang tergolong mewah, Dalam menghasilkan Barang Kena Pajak A, PT ABC juga membeli Barang Kena Pajak B yang tergolong mewah yang akan dipasang pada Barang Kena Pajak A yang dihasilkannya.",
     "(3) Contoh 1: PT X yang menghasilkan Barang Kena Pajak yang tergolong mewah menjual Barang Kena Pajak tersebut kepada PT A dengaa Harga Jual sebesar Rp1OA.000.000,00 (seratus juta rupiah) pada tanggal 1 September 2022.",
     "Contoh 1: PI A yang merupakan Pengusaha Kena Pajak melakukan penyerahan Barang Kena Pajak kepada PI B dengan nilai sebesar US$10.000,00 (sepuluh ribu dolar Amerika Serikat).",
-    "2022.",
-    "7.",
+    "7. Tanggal 1 Agustus 2023, diterima pembayaran pelunasan seluruh jasa pemborongan.",
     "(1) Huruf a Contoh: PT X yang merupakan Pengusaha Kena Pajak melakukan penyerahan Barang Kena Pajak secara nyata kepada T\\ran V pada tanggal 31 Desember 2024."
    ],
    "n_pasal": 1
@@ -1153,7 +1152,7 @@
    "berlaku_rinci": [
     "a. sebelum tanggal 29 Oktober 2021, pengenaan sanksi administratifnya dihitung menggunakan tarif bunga sesuai dengan Keputusan Menteri mengenai penghitungan tarif bunga sebagai dasar penghitungan sanksi administratif berupa bunga dan pemberian imbalan bunga yang berlaku sejak tanggal 29 Oktober 2021 sampai dengan 31 Oktober 2021; atau.",
     "b. sejak tanggal 29 Oktober 2021, pengenaan sanksi administratifnya dihitung menggunakan tarif bunga sesuai dengan Keputusan Menteri mengenai penghitungan tarif bunga sebagai dasar penghitungan sanksi administratif berupa bunga dan pemberian imbalan bunga yang berlaku pada tanggal dimulainya penghitungan sanksi;.",
-    "8."
+    "8. Penunjukan kuasa Wajib Pajak yang dilaksanakan berdasarkan Peraturan Pemerintah Nomor 74 Tahun 2011 tentang Tata Cara Pelaksanaan Hak dan Pemenuhan Kewajiban Perpajakan masih tetap berlaku sampai dengan diberlakukannya peraturan pelaksanaan berdasarkan ketentuan Pasal 44E ayat."
    ]
   },
   {
@@ -1316,7 +1315,10 @@
    "penandatangan": null,
    "halaman": null,
    "n_pasal": 135,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "c. Peraturan Pemerintah Nomor 10 Tahun 2021 tentang Pajak Daerah dan Retribusi Daerah Dalam Rangka Mendukung Kemudahan Berusaha dan Layanan Daerah (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 6622); dinyatakan tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.",
+    "c. Peraturan Pemerintah Nomor 10 Tahun 2021 tentang Pajak Daerah dan Retribusi Daerah Dalam Rangka Mendukung Kemudahan Berusaha dan Layanan Daerah (Lembaran Negara Republik Indonesia Tahun 2O2L Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 6622); dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 26,
@@ -1456,10 +1458,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 2,
-   "berlaku_rinci": [
-    "a.",
-    "b."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 31,
@@ -1487,10 +1486,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 2,
-   "berlaku_rinci": [
-    "a. untuk pembayaran kontrak atau bagian dari kontrak sebelum berlakunya Peraturan Pemerintah ini, pengenaan Pajak Penghasilan dilaksanakan berdasarkan Peraturan Pemerintah Nomor 51 Tahun 2008 tentang Pajak Penghasilan atas Penghasilan dari Usaha Jasa Konstruksi sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 40 Tahun 2009 tentang Perubahan atas Peraturan Pemerintah Nomor 51 Tahun 2008 tentang Pajak Penghasilan atas Penghasilan dari Usaha Jasa Konstruksi;.",
-    "2."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 32,
@@ -11794,9 +11790,9 @@
    "n_pasal": 2,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "c.",
-    "d.",
-    "e.",
+    "c. GB (Gudang Berikat) di DPIL diberlakukan ketentuan pemindahan barang dari KB ke GD sebagaimana dimaksud dalam Keputusan Menteri Keuangan Nomor 291/KMK.05/1977 tentang Kawasan Berikat;.",
+    "d. KB lainnya di DPIL diberlakukan ketentuan pemindahan barang dari KB ke KB sebagaimana dimaksud dalam Keputusan Menteri Keuangan Nomor 291/KMK.05/1977 tentang Kawaan Berikat;.",
+    "e. Produsen pengguna fasilitas KITE di DPIL diberlakukan ketentuan sebagaimana dimaksud dalam Pasal 14 huruf k Keputusan Menteri Keuangan Nomor 291/KMK.05/1977 tentang Kawaan Berikat;.",
     "(2) Pengeluaran barang dari satu Kawasan Berikat (Bonded Zone) Daerah Industri Pulau Batam ke Kawasan Berikat (Bonded Zone) Daerah Industri Pulau Batam lainnya, berlaku ketentuan pemindahan barang dari KB dan/ atau Pengusaha pada Gudang Berikat (PDKB) dan/atau GB dan/atau Pengusaha Pada Gudang Berikat (PPGB) ke KB da/atau PDKB dan/atau GB dan/atau PPGB yang lain sebagaimana dimaksud dalam Keputusan Menteri Keuangan Nomor 399/KMK.01/1996 Tentang Gudang Berikat sesuai ijin yang dimiliki oleh Pengusaha Kawasan Berikat (Bonded Zone) Daerah Industri Pulau Batam yang bersangkutan.",
     "(2) berlaku sampai dengan 31 Desember 2005.",
     "(2) Paling lambat tanggal 31 Desember 2005 perlakukan terhadap semua barang impor yang dimasukan ke Pulau Batam diperlakukan sama dengan pemasukan ke DPIL, kecuali ditentukan lain sesuai ketentuan yang berlaku.”."
@@ -16113,10 +16109,9 @@
    "n_pasal": 51,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2.",
-    "3.",
-    "4."
+    "1. Lampiran I-3 Keputusan Menteri Keuangan Nomor 519/KMK.01/2003 khususnya Nomor Urut 4 mengenai Kantor Wilayah Direktorat Jenderal Pajak Jakarta I dinyatakan tidak berlaku.",
+    "3. Lampiran III-4 Keputusan Menteri Keuangan Nomor 519/KMK.01/2003 khususnya Nomor Urut 43 Mengenai KPPBB Jakarta Pusat Satu dan Nomor Urut 44 mengenai KPPBB Jakarta Pusat Dua dinyatakan tidak berlaku selambat-lambatnya tanggal 31 Maret 2005.",
+    "4. Lampiran IV-2 dan IV-3 Keputusan Menteri Keuangan Nomor 519/KMK.01/2003 khususnya Nomor Urut 16 mengenai Karikpa Jakarta Lima dan Nomor Urut 17 mengenai Karikpa Jakarta Enam dinyatakan tidak berlaku selambat-lambatnya tanggal 31 Maret 2005."
    ]
   },
   {
@@ -28432,12 +28427,12 @@
    "berlaku_rinci": [
     "(1) hanya diberikan kepada hasil tembakau yang disesuaikan harga jual ecerannya, terhitung sejak tanggal diberlakukannya keputusan ini sampai dengan tanggal 31 Maret 1999, yang melampaui batasan maksimum strata harga jual eceran dari golongan tarif hasil tembakau sebagaimana yang dimaksud dalam Keputusan Menteri Keuangan Republik Indonesia Nomor 118/KMK.05/1998 tanggal 27 Februari 1998.",
     "(3) Dengan pemberian penetapan tarif cukai khusus sebagaimana dimaksud pada ayat (1), maka tarif cukai sebagaimana dimaksud dalam Keputusan Menteri Keuangan Republik Indonesia Nomor 118/KMK.05/1998 tanggal 27 Februari 1998 dinyatakan tidak berlaku terhadap hasil tembakau yang mendapatkan penetapan tarif cukai khusus tersebut.",
-    "a.",
-    "b.",
-    "c.",
-    "d.",
-    "e.",
-    "f."
+    "a. Terhadap sigaret putih mesin dari golongan tarif cukai 20%, yang terhitung sejak tanggal diberlakukannya keputusan ini disesuaikan harga jual ecerannya ke dalam strata harga jual eceran dari golongan tarif cukai 26% sebagaimana dimaksud dalam Keputusan Menteri Keuangan Republik Indonesia Nomor 118/KMK.05/1998 tanggal 27 Februari 1998, ditetapkan tarif cukai sebesar 22%;.",
+    "b. Terhadap sigaret putih mesin dari golongan tarif cukai 20%, yang terhitung sejak tanggal diberlakukannya keputusan ini disesuaikan harga jual ecerannya ke dalam strata harga jual eceran dari golongan tarif cukai 34% sebagaimana dimaksud dalam Keputusan Menteri Keuangan Republik Indonesia Nomor 118/KMK.05/1998 tanggal 27 Februari 1998, ditetapkan tarif cukai sebesar 28%;.",
+    "c. Terhadap sigaret putih mesin dari golongan tarif cukai 20%, yang terhitung sejak tanggal diberlakukannya keputusan ini disesuaikan harga jual ecerannya ke dalam strata harga jual eceran dari golongan tarif cukai 38% sebagaimana dimaksud dalam Keputusan Menteri Keuangan Republik Indonesia Nomor 118/KMK.05/1998 tanggal 27 Februari 1998, ditetapkan tarif cukai sebesar 36%;.",
+    "d. Terhadap sigaret putih mesin dari golongan tarif cukai 26%, yang terhitung sejak tanggal diberlakukannya keputusan ini disesuaikan harga jual ecerannya ke dalam strata harga jual eceran dari golongan tarif cukai 34% sebagaimana dimaksud dalam Keputusan Menteri Keuangan Republik Indonesia Nomor 118/KMK.05/1998 tanggal 27 Februari 1998, ditetapkan tarif cukai sebesar 28%;.",
+    "e. Terhadap sigaret putih mesin dari golongan tarif cukai 26%, yang terhitung sejak tanggal diberlakukannya keputusan ini disesuaikan harga jual ecerannya ke dalam strata harga jual eceran dari golongan tarif cukai 38% sebagaimana dimaksud dalam Keputusan Menteri Keuangan Republik Indonesia Nomor 118/KMK.05/1998 tanggal 27 Februari 1998, ditetapkan tarif cukai sebesar 36%;.",
+    "f. Terhadap sigaret putih mesin dari golongan tarif cukai 34%, yang terhitung sejak tanggal diberlakukannya keputusan ini disesuaikan harga jual ecerannya ke dalam strata harga jual eceran dari golongan tarif cukai 38% sebagaimana dimaksud dalam Keputusan Menteri Keuangan Republik Indonesia Nomor 118/KMK.05/1998 tanggal 27 Februari 1998, ditetapkan tarif cukai sebesar 36%;."
    ]
   },
   {
@@ -33283,9 +33278,9 @@
    "n_pasal": 1,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "3.",
-    "4."
+    "1. Ketentuan Pemberitahuan Ekspor Barang Tertentu (PEBT) dan dokumen PEBT sebagaimana dimaksud dalam Lampiran I Keputusan Menteri Keuangan Republik Indonesia Nomor : 488/KMK.05/1996 dan Lampiran X Keputusan Menteri Keuangan Republik Indonesia Nomor : 101/KMK.05/1997 tentang Pemberitahuan Pabean, dinyatakan dicabut dan tidak berlaku.",
+    "3. Keputusan Menteri Keuangan Republik Indonesia Nomor : 295/KMK.01/1997 dinyatakan dicabut dan tidak berlaku lagi.",
+    "4. Pos Tarif 98 sebagaimana dimaksud dalam Lampiran Keputusan Menteri Keuangan Republik Indonesia Nomor : 295/KMK.01/1997 dihapuskan dan dikembalikan kepada Pos Tarif yang berlaku pada Buku Tarif Bea Masuk Indonesia."
    ]
   },
   {
@@ -39431,8 +39426,8 @@
    "n_pasal": 30,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Keputusan Menteri Keuangan Nomor 129/KMK.04/2003 tentang Pembebasan Dan Pengembalian Bea Masuk Dan/Atau Cukai Serta Pajak Pertambahan Nilai Dan Pajak Penjualan Atas Barang Mewah Tidak Dipungut Atas Impor Barang Dan/Atau Bahan Untuk Diolah, Dirakit Atau Dipasang Pada Barang Lain Dengan Tujuan Untuk Diekspor Dan Pengawasannya dinyatakan tidak berlaku;.",
+    "2. Semua peraturan pelaksanaan Keputusan Menteri Keuangan Nomor 129/KMK.03/2003 dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Keputusan Menteri Keuangan ini dan belum diganti dengan peraturan pelaksanaan yang baru."
    ]
   },
   {
@@ -39731,11 +39726,11 @@
    "n_pasal": 45,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2.",
-    "3.",
-    "4.",
-    "5."
+    "1. Lampiran I-5 Keputusan Menteri Keuangan Nomor 519/KMK.01/2003 khususnya Nomor Urut 9 mengenai Kantor Wilayah Direktorat Jenderal Pajak Jakarta Khusus dinyatakan tidak berlaku.",
+    "2. Lampiran II-7 Keputusan Menteri Keuangan Nomor 519/KMK.01/2003 khususnya Nomor Urut 74 mengenai KPP Perusahaan Negara dan Daerah, dinyatakan tidak berlaku.",
+    "3. Keputusan Menteri Keuangan Nomor 65/KMK.01/2002 sebagaimana telah diubah dengan Keputusan Menteri Keuangan Nomor 38/KMK.01/2003 tentang Organisasi dan Tata Kerja Kantor Wilayah Direktorat Jenderal Pajak Wajib Pajak Besar dan Kantor Pelayanan Pajak Wajib Pajak Besar, dinyatakan tidak berlaku.",
+    "4. Lampiran II-7 Keputusan Menteri Keuangan Nomor 519/KMK.01/2003 khususnya Nomor Urut 75 mengenai KPP Penanaman Modal Asing Satu, Nomor Urut 76 mengenai KPP Penanaman Modal Asing Dua, Nomor Urut 77 mengenai KPP Penanaman Modal Asing Tiga, Nomor Urut 78 mengenai KPP Penanaman Modal Asing Empat, Nomor Urut 79 mengenai KPP Penanaman Modal Asing Lima, Nomor Urut 80 mengenai KPP Badan dan Orang Asing, dan Nomor Urut 81 mengenai KPP Perusahaan Masuk Bursa dinyatakan tidak berlaku selambat-lambatnya tanggal 31 Desember 2004.",
+    "5. Lampiran IV-3 Keputusan Menteri Keuangan Nomor 519/KMK.01/2003 khususnya Nomor Urut 20 mengenai Karikpa Jakarta Khusus Satu dan Nomor Urut 21 mengenai Karikpa Jakarta Khusus Dua dinyatakan tidak berlaku selambat-lambatnya tanggal 31 Desember 2004."
    ]
   },
   {
@@ -47791,7 +47786,7 @@
    "n_pasal": 6,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "3.",
+    "3. Keputusan Menteri Keuangan Nomor : 582/KMK.04/1996 tanggal 23 September 1996, dinyatakan tidak berlaku lagi.",
     "Keputusan ini berlaku untuk penebusan stiker PPN atas rekaman suara/lagu pada atau setelah 1 April 2000."
    ]
   },
@@ -50431,8 +50426,8 @@
    "n_pasal": 3,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "a.",
-    "b."
+    "a. Formulir yang ada pada Keputusan Direktur Jenderal Pajak Nomor KEP-503/PJ./2000 tentang Tata Cara Penerbitan Surat Tagihan Pajak Pajak Bumi dan Bangunan dan Tata Cara Pelaksanaan Penagihan Pajak Bumi dan Bangunan dan Bea Perolehan Hak Atas Tanah dan Bangunan, dicabut dan dinyatakan tidak berlaku.",
+    "b. Keputusan Direktur Jenderal Pajak Nomor KEP-645/PJ./2001 tentang Bentuk, Jenis, dan Kode Kartu, Formulir, Surat, dan Buku yang Digunakan dalam Pelaksanaan Penagihan Pajak dengan Surat Paksa sebagaimana telah diubah dengan Keputusan Direktur Jenderal Pajak Nomor KEP-474/PJ./2002, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -50779,7 +50774,7 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "Peraturan Direktur Jenderal Pajak Nomor PER-173/PJ/2007 tentang Sistem, Bentuk, Jenis dan Kode Laporan Rutin di Lingkungan Direktorat Jenderal Pajak sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor PER-40/PJ/2008, dicabut dan dinyatakan tidak berlaku.",
-    "b."
+    "b. Peraturan Direktur Jenderal Pajak ini berlaku mulai tanggal 1 Mei 2011."
    ]
   },
   {
@@ -50849,8 +50844,8 @@
    "n_pasal": 2,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "k.",
-    "1."
+    "k. Surat Pernyataan (bermeterai Rp6000,00) dari Wajib Pajak yang menyatakan bahwa mata uang fungsional yang digunakan Wajib Pajak sesuai Standar Akuntansi Keuangan yang berlaku di Indonesia adalah satuan mata uang Dollar Amerika Serikat bagi Wajib Pajak yang menyajikan laporan keuangan dalam mata uang fungsionalnya menggunakan satuan mata uang Dollar Amerika Serikat sesuai Standar Akuntansi Keuangan yang berlaku di Indonesia dengan menggunakan format sesuai dengan Lampiran VI yang tidak terpisahkan dari Peraturan Direktur Jenderal Pajak ini.",
+    "1. Dengan berlakunya Peraturan Menteri Keuangan Nomor 24/PMK.011/2012, untuk memperoleh izin menyelenggarakan pembukuan dengan menggunakan bahasa Inggris dan satuan mata uang Dollar Amerika Serikat, Wajib Pajak sebagaimana dimaksud dalam Pasal 1 huruf h yang tahun bukunya dimulai dalam bulan Januari, Februari, Maret atau April, pada tahun 2012, harus mengajukan permohonan paling lambat 30 (tiga puluh) hari setelah Peraturan Menteri Keuangan Nomor 24/PMK.011/2012 diundangkan."
    ]
   },
   {
@@ -50988,9 +50983,9 @@
    "status": "Dicabut",
    "berlaku_rinci": [
     "c. paling sedikit mencantumkan informasi mengenai nama WPLN, tanggal penerbitan, dan tahun pajak berlakunya Certificate of Residence ; dan.",
-    "1.",
-    "2.",
-    "3."
+    "1. SKD yang telah disahkan berdasarkan Peraturan Direktur Jenderal Pajak Nomor PER-61/PJ/2009 tentang Tata Cara Penerapan Persetujuan Penghindaran Pajak Berganda sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor PER-24/PJ/2010 dan masa berlakunya belum terlewati, tetap dapat dipergunakan sampai dengan berakhirnya masa berlaku tersebut;.",
+    "2. Peraturan Direktur Jenderal Pajak Nomor PER-61/PJ/2009 tentang Tata Cara Penerapan Persetujuan Penghindaran Pajak Berganda sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor PER-24/PJ/2010, dicabut dan dinyatakan tidak berlaku; dan.",
+    "3. Peraturan Direktur Jenderal Pajak Nomor PER-62/PJ/2009 tentang Pencegahan Penyalahgunaan Persetujuan Penghindaran Pajak Berganda sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor PER-25/PJ/2010, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -51226,10 +51221,7 @@
    "status": "Berlaku",
    "n_pasal": 25,
    "teks_ocr": true,
-   "berlaku_rinci": [
-    "Pada saat Peraturan Direktur Jenderal ini mulai berlaku, Peraturan Direktur Jenderal Pajak Nomor 16/PJ/2013 tentang Izin Mengikuti Pendidikan di Luar Kedinasan bagi Pegawai di Lingkungan Direktorat Jenderal Pajak dan perubahannya dicabut dan dinyatakan tidak berlaku.",
-    "2."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 1864,
@@ -53585,7 +53577,7 @@
    "berlaku_rinci": [
     "Pada saat Peraturan Direktur Jenderal ini berlaku, Keputusan Direktur Jenderal Nomor 205/BC/2003 tentang Petunjuk Pelaksanaan Tata Laksana Kemudahan Impor Tujuan Ekspor dan Pengawasannya sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Direktur Jenderal Nomor 9/BC/2011 dicabut dan dinyatakan tidak berlaku.",
     "dan apabila dikemudian hari berdasarkan hasil pemeriksaan Direktorat Jenderal Bea dan Cukai terbukti tidak benar maka kami bersedia mempertanggungjawabkan sesuai ketentuan yang berlaku. …………….., ……………….. Pemohon Materai Rp.6000,00 TTD DIREKTUR JENDERAL, ttd.",
-    "3."
+    "3. Pimpinan Perusahaan; DIREKTUR JENDERAL, ttd."
    ]
   },
   {
@@ -53614,9 +53606,10 @@
    "n_pasal": 46,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "4.",
+    "4. Pasal 4 dan Lampiran V Peraturan Direktur Jenderal Bea dan Cukai nomor 25/BC/2009 tentang Bentuk dan Isi Surat Penetapan, Surat Keputusan, Surat Teguran, dan Surat Paksa, dicabut dan dinyatakan tidak berlaku.",
     "b. apabila terdapat sisa dart penyetoran tersebut pada huruf a, dikembalikan kepada Principal.",
-    "d."
+    "d. Denda Administrasi : Rp. 723.879.000,00 KELIMA : Tagihan yang seharusnya dibayar sebagaimana dimaksud pada diktum KETIGA telah dilunasi sesuai dengan Bukti Penerimaan Negara (BPN) Bank Mandiri kode billing 620170100188828 dengan NTPN 88C853SHCOGNDT. KEENAM : Selisih antara kekurangan pembayaran bea masuk dengan pelunasan sebesar Rp 1.127.241.000,00 dapat dimintakan pengembalian kepada Kepala KPPBC TMP C Magelang.",
+    "4. Kepala Kepala KPPBC TMP C Magelang."
    ]
   },
   {
@@ -55838,9 +55831,9 @@
    "n_pasal": 26,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2.",
-    "3."
+    "1. Terhadap Surat Perintah Pemeriksaan yang diterbitkan sebelum tanggal 1 Januari 2008 dan sampai dengan berlakunya Peraturan Direktur Jenderal Pajak ini belum selesai, Pemeriksaannya tetap dilakukan berdasarkan Peraturan Direktur Jenderal Pajak Nomor 123/PJ/2006 tentang Petunjuk Pelaksanaan Pemeriksaan Lapangan sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor 176/PJ/2006.",
+    "2. Terhadap Surat Perintah Pemeriksaan yang diterbitkan setelah tanggal 1 Januari 2008 dan sampai dengan berlakunya Peraturan Direktur Jenderal Pajak ini belum selesai, maka prosedur pemeriksaan yang belum selesai tersebut dilaksanakan berdasarkan Peraturan Direktur Jenderal Pajak ini.",
+    "3. Peraturan Direktur Jenderal Pajak Nomor 123/PJ/2006 tentang Petunjuk Pelaksanaan Pemeriksaan Lapangan sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor 176/PJ/2006, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -56951,9 +56944,8 @@
    "n_pasal": 44,
    "teks_ocr": true,
    "berlaku_rinci": [
-    "a.",
-    "b.",
-    "c.",
+    "a. Jaminan yang digunakan sekali dan telah diterima sebelum berlakunya Peraturan Menteri Keuangan Nomor 168/PMK.04/2022 tentang Jaminan Dalam Rangka Kegiatan Kepabeanan dan Cukai, tetap dapat digunakan sebagai Jaminan dalam rangka kepabeanan dan/atau cukai sampai dengan jangka waktu Jaminan berakhir,.",
+    "b. Jaminan yang digunakan secara terus menerus dan telah diterima sebelum berlakunya Peraturan Menteri Keuangan Nomor 168/PMK.04/2022 tentang Jaminan Dalam Rangka Kegiatan Kepabeanan dan Cukai, tetap dapat digunakan sebagai Jaminan dalam rangka kepabeanan dan/atau cukai sampai dengan diterbitkannya Jaminan baru,.",
     "Pada saat Peraturan Direktur Jenderal ini mulai berlaku, Peraturan Direktur Jenderal Bea dan Cukai Nomor PER- 2/BC/2011 tentang Pengelolaan Jaminan Dalam Rangka Kepabeanan dicabut dan dinyatakan tidak berlaku. |."
    ]
   },
@@ -56983,9 +56975,9 @@
    "n_pasal": 26,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2.",
-    "3."
+    "1. Terhadap Surat Perintah Pemeriksaan yang diterbitkan sebelum tanggal 1 Januari 2008 dan sampai dengan berlakunya Peraturan Dircktur Jenderal Pajak ini belum selesai, pemeriksaannya tetap dilakukan berdasarkan Keputusan Direktur Jenderal Pajak Nomor 142/PJ/2005 tentang Petunjuk Pelaksanaan Pemeriksaan Kantor sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor 173/PJ/2006.",
+    "2. Terhadap Surat Perintah Pemeriksaan yang diterbitkan setelah tanggal 1 Januari 2008 dan sampai dengan berlakunya Peraturan Direktur Jenderal Pajak ini belum selesai, maka prosedur pemeriksaan yang belum selesai tersebut dilaksanakan berdasarkan Peraturan Direktur Jenderal Pajak ini.",
+    "3. Keputusan Direktur Jenderal Pajak Nomor 142/PJ/2005 tentang Petunjuk Pelaksanaan Pemeriksaan Kantor sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor 173/PJ/2006, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -58155,7 +58147,7 @@
    "status": "Dicabut",
    "berlaku_rinci": [
     "a. tata cara penetapan NJOP sebagai dasar pengenaan PBB untuk tahun pajak 2014 dan sebelumnya yang dilaksanakan setelah berlakunya Peraturan Direktur Jenderal ini, dilakukan berdasarkan ketentuan sebagaimana diatur dalam Peraturan Direktur Jenderal ini,.",
-    "b."
+    "b. Peraturan Direktur Jenderal Pajak Nomor PER-60/PJ/2010 tentang Tata Cara Penetapan Nilai Jual Objek Pajak sebagai Dasar Pengenaan Pajak Bumi dan Bangunan, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -58465,7 +58457,7 @@
    "n_pasal": 16,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "b.",
+    "b. Penetapan pemotong dan/atau. pemungut PPh berdasarkan PER-20/PJ/2019 tentang Bentuk, Isi, Tata Cara Pengisian dan Penyampaian Surat Pemberitahuan Masa Pajak Penghasilan Unifikasi serta Format Bukti Pemotongan/Pemungutan Unifikasi tetap berlaku dan pelaksanaan selanjutnya dilakukan berdasarkan Peraturan Direktur Jenderal ini.",
     "Pada saat Peraturan Direktur Jenderal ini mulai berlaku, Peraturan Direktur Jenderal Pajak Nomor PER-20/PJ/2019 tentang Bentuk, Isi, Tata Cara Pengisian dan Penyampaian Surat Pemberitahuan Masa Pajak Penghasilan Unifikasi serta Format Bukti Pemotongan/Pemungutan Unifikasi, dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -58645,7 +58637,7 @@
    "status": "Dicabut",
    "berlaku_rinci": [
     "Pada saat berlakunya Peraturan Menteri Keuangan Nomor 84/PMK.03/2012 tentang Tata Cara Pembuatan dan Tata Cara Pembetulan atau Penggantian Faktur Pajak, Peraturan Direktur Jenderal Pajak Nomor PER-13/PJ/2010 Tentang Bentuk, Ukuran, Prosedur Pemberitahuan dalam Rangka Pembuatan, Tata Cara Pengisian Keterangan, Tata Cara Pembetulan atau Penggantian, dan Tata Cara Pembatalan Faktur Pajak sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor PER-65/PJ/2010 dinyatakan tetap berlaku sampai dengan berlakunya Peraturan Direktur Jenderal Pajak ini.",
-    "a."
+    "a. Peraturan Direktur Jenderal Pajak PER-13/PJ/2010 Tentang Bentuk, Ukuran, Prosedur Pemberitahuan dalam Rangka Pembuatan, Tata Cara Pengisian Keterangan, Tata Cara Pembetulan atau Penggantian, dan Tata Cara Pembatalan Faktur Pajak sebagaimana telah diubah; dengan Peraturan Direktur Jenderal Pajak Nomor PER-65/PJ/2010 dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -58867,7 +58859,7 @@
    "berlaku_rinci": [
     "(2) Penyampaian pemberitahuan untuk menyelenggarakan pembukuan dalam bahasa Indonesia dan satuan mata uang Rupiah sebelum berlakunya Peraturan Direktur Jenderal ini diselesaikan sesuai dengan ketentuan sebagaimana dimaksud dalam Keputusan Menteri Keuangan Nomor 543/KMK.04/2000;.",
     "(3) Penyampaian pemberitahuan atau pengajuan permohonan izin menyelenggarakan pembukuan dalam bahasa Indonesia dan satuan mata uang Dolar Amerika Serikat sebelum berlakunya Peraturan Direktur Jenderal ini diselesaikan sesuai dengan ketentuan sebagaimana dimaksud dalam Peraturan Direktur Jenderal Pajak Nomor PER-23/PJ/2015.",
-    "1."
+    "1. Peraturan Peraturan Direktur Jenderal Pajak Nomor PER-23/PJ/2015 tentang Tata Cara Permohonan, Pemberitahuan, Pemberian, Pembatalan Serta Permohonan Dan Penerbitan Kembali Izin Penyelenggaraan Pembukuan dengan Menggunakan Bahasa Inggris dan Satuan Mata Uang Dolar Amerika Serikat, dicabut dan dinyatakan tidak berlaku; dan."
    ]
   },
   {
@@ -59989,7 +59981,7 @@
    "n_pasal": 14,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "b.",
+    "b. SKD SPDN yang telah diterbitkan atau Formulir Khusus yang telah disahkan berdasarkan Peraturan Direktur Jenderal Nomor PER-35/PJ/2010 tentang Surat Keterangan Domisili bagi Subjek Pajak Dalam Negeri Indonesia dalam Rangka Penerapan Persetujuan Penghindaran Pajak Berganda, dinyatakan tetap berlaku sampai dengan jangka waktu yang telah ditetapkan dalam SKD SPDN atau Formulir Khusus yang telah disahkan tersebut.",
     "Pada saat Peraturan Direktur Jenderal ini mulai berlaku, Peraturan Direktur Jenderal Pajak Nomor PER-35/PJ/2010 tentang Surat Keterangan Domisili bagi Subjek Pajak Dalam Negeri Indonesia dalam Rangka Penerapan Persetujuan Penghindaran Pajak Berganda, dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -60303,9 +60295,9 @@
    "n_pasal": 49,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
-    "b.",
-    "2."
+    "a. Peraturan Direktur Jenderal Nomor PER-15/BC/2012 tentang Tata Laksana Tata Laksana Pengembalian Bea Masuk Yang Telah Dibayar Atas Impor Barang Dan Bahan Untuk Diolah, Dirakit, Atau Dipasang Pada Barang Lain Dengan Tujuan Untuk Diekspor sebagaimana telah diubah dengan Peraturan Direktur Jenderal Nomor PER-05/BC/2014 dicabut dan dinyatakan tidak berlaku.",
+    "b. Pasal 27 ayat (2), Pasal 46 dan Pasal 47 pada Peraturan Direktur Jenderal Nomor PER-32/BC/2014 tentang Tata Laksana Kepabeanan di Bidang Ekspor sebagaimana telah diubah dengan Peraturan Direktur Jenderal Nomor PER-29/BC/2016 dicabut dan dinyatakan tidak berlaku.",
+    "2. Berdasarkan hal tersebut di atas maka terhitung tanggal ................. fasilitas KITE Pengembalian ......... (Perusahaan) diberlakukan kembali."
    ]
   },
   {
@@ -60596,8 +60588,8 @@
    "status": "Dicabut",
    "berlaku_rinci": [
     "a. sejak tanggal 2 Januari tahun 2019 sampai dengan Peraturan Direktur Jenderal ini diterbitkan, tetap berlaku dan berakhir dalam jangka waktu 1 (satu) bulan sejak berlakunya Peraturan Direktur Jenderal ini; dan.",
-    "b.",
-    "2.",
+    "b. Sebelum tanggal 2 Januari tahun 2019 dinyatakan tidak berlaku.",
+    "2. Permohonan SKF yang telah diajukan oleh Wajib Pajak sebelum berlakunya Peraturan Direktur Jenderal ini dan belum diterbitkan SKF atau keputusan, diselesaikan sesuai dengan ketentuan sebagaimana dimaksud dalam Peraturan Direktur Jenderal ini dan Jangka waktu penyelesaiannya sesuai Peraturan Direktur Jenderal Pajak Nomor PER-32/PJ/2014.",
     "Pada saat Peraturan Direktur Jenderal Pajak ini berlaku, Peraturan Direktur Jenderai Pajak Nomor PER-32/PJ/2014 tentang Tata Cara Pemberian Surat Keterangan Fiskal dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -60855,7 +60847,7 @@
    "n_pasal": 25,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "b.",
+    "b. Surat Pemberitahuan Tahunan Pajak Penghasilan Wajib Pajak orang pribadi untuk Tahun Pajak 2025 atau Bagian Tahun Pajak 2025 yang diterima sebelum berlakunya Peraturan Direktur Jenderal ini dan:.",
     "(1) huruf g, Pasal 95 sampai dengan Pasal 112, Pasal 127 dan Pasal 128 Peraturan Direktur Jenderal Pajak Nomor PER-11/PJ/2025 tentang Ketentuan Pelaporan Pajak Penghasilan, Pajak Pertambahan Nilai, Pajak Penjualan atas Barang Mewah, dan Bea Meterai dalam Rangka Pelaksanaan Sistem Inti Administrasi Perpajakan, dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -62629,8 +62621,8 @@
    "n_pasal": 31,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Terhadap Surat Perintah Pemeriksaan yang diterbitkan sebelum tanggal 3 Mei 2011 dan sampai berlakunya Peraturan Direktur Jenderal Pajak ini belum selesai, Pemeriksaannya tetap dilakukan berdasarkan Peraturan Direktur Jenderal Pajak Nomor PER-19/PJ/2008 tentang Petunjuk Pelaksanaan Pemeriksaan Lapangan atau Peraturan Direktur Jenderal Pajak Nomor PER-20/PJ/2008 tentang Petunjuk Pelaksanaan Pemeriksaan Kantor.",
+    "2. Terhadap Surat Perintah Pemeriksaan yang diterbitkan sejak tanggal 3 Mei 2011 dan belum diselesaikan sampai dengan berlakunya Peraturan Direktur Jenderal Pajak ini, maka prosedur Pemeriksaan yang belum selesai tersebut dilakukan berdasarkan Peraturan Direktur Jenderal Pajak ini."
    ]
   },
   {
@@ -62688,8 +62680,7 @@
    "berlaku_rinci": [
     "(1) Pemblokiran Akses Kepabeanan yang telah dilakukan berdasarkan Peraturan Direktur Jenderal Nomor PER-04/BC/2017 tentang Petunjuk Pelaksanaan Registrasi Kepabeanan sebagaimana telah diubah dengan Peraturan Direktur Jenderal Nomor PER-06/BC/2018 tentang Perubahan Atas Peraturan Direktur Jenderal Nomor PER-04/BC/2017 tentang Petunjuk Pelaksanaan Registrasi Kepabeanan sebelum berlakunya Peraturan Direktur Jenderal ini, dinyatakan tetap berlaku dan proses penyelesaiannya dilakukan berdasarkan Peraturan Direktur Jenderal ini.",
     "(3) Pembukaan Pemblokiran Sementara Terbatas (PPST) yang diajukan sebelum berlakunya Peraturan Direktur Jenderal ini dan belum mendapatkan keputusan, dinyatakan tetap berlaku dan proses penyelesaiannya - Ig- dilakukan berdasarkan Keputusan Direktur Jenderal Bea dan Cukai Nomor KEP-14/BC/2001 tentang Pemblokiran Perusahaan di Bidang Kepabeanan sebagaimana telah diubah beberapa kali terakhir dengan Peraturan Direktur Jenderal Nomor P-09/BC/2007 tentang Perubahan Kedua Keputusan Direktur Jenderal Bea dan Cukai Nomor KEP-14/BC/2001 tentang Pemblokiran Perusahaan di Bidang Kepabeanan.",
-    "Pada saat Peraturan Direktur Jenderal ini mulai berlaku: “Keputusan Direktur Jenderal Bea dan Cukai Nomor KEP-14/BC/2001 tentang Pemblokiran Perusahaan di Bidang Kepabeanan sebagaimana telah diubah beberapa kali terakhir dengan Peraturan Direktur Jenderal Nomor P-09/BC/2007 tentang Perubahan Kedua Keputusan Direktur Jenderal Bea dan Cukai Nomor KEP-14/BC/2001 tentang Pemblokiran Perusahaan di Bidang Kepabeanan, dicabut dan dinyatakan tidak berlaku.",
-    "(2) nanaanna (03).nnannnab 0 nnnnnnaaaan (Wp. caca mt | swag Ost ega asl NE EA dst Berdasarkan Peraturan Menteri Keuangan Republik Indonesia Nomor.../PMK.04/2019 tanggal ... 2019 tentang Registrasi Kepabeanan, memberikan persetujuan Pembukaan Pemblokiran Sementara Terbatas (PPST) untuk menyelesaikan kegiatan kepabeanan sebagai berikut: Waktu Rencana No."
+    "Pada saat Peraturan Direktur Jenderal ini mulai berlaku: “Keputusan Direktur Jenderal Bea dan Cukai Nomor KEP-14/BC/2001 tentang Pemblokiran Perusahaan di Bidang Kepabeanan sebagaimana telah diubah beberapa kali terakhir dengan Peraturan Direktur Jenderal Nomor P-09/BC/2007 tentang Perubahan Kedua Keputusan Direktur Jenderal Bea dan Cukai Nomor KEP-14/BC/2001 tentang Pemblokiran Perusahaan di Bidang Kepabeanan, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -63871,8 +63862,8 @@
    "n_pasal": 6,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Ketentuan-:ketentuan yang mengatur tentang Jenis BBM Tertentu Minyak Solar dalam Peraturah Direktur Jenderal Pajak Nomor PER-40/PJ/2011 sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor PER-13/PJ/2012 tentang Tata Cara Penerbitan Faktur Pajak dan Surat Setoran Pajak atas Penyerahan Jenis Bahan Bakar Minyak Tertentu Minyak Solar dicabut dan dinyatakari tidak berlaku;.",
+    "2. Atas pembayaran Subsidi Tetap yang dilakukan dalam tahun 2015, berlaku ketentuan Peraturan Direktur Jenderal Pajak ini."
    ]
   },
   {
@@ -64144,8 +64135,8 @@
    "n_pasal": 13,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
-    "b."
+    "a. Peraturan Direktur Jenderal Pajak Nomor PER-146/PJ/2006 tentang Bentuk, Isi, dan Tata Cara Penyampaian Surat Pemberitahuan Masa Pajak Pertambahan Nilai (SPT Masa PPN) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Direktur Jenderal Pajak PER-14/PJ/2010 tetap berlaku, sepanjang digunakan untuk pelaporan SPT Masa PPN Masa Pajak Januari 2007 sampai dengan Masa Pajak Desember 2010;.",
+    "b. Peraturan Direktur Jenderal Pajak Nomor PER-29/PJ/2008 tentang Bentuk, Isi, dan Tata Cara Penyampaian Surat Pemberitahuan Masa Pajak Pertambahan Nilai (SPT Masa PPN) dalam bentuk Formulir Kertas (Hard Copy) bagi Pengusaha Kena Pajak yang Dikukuhkan di Kantor Pelayanan Pajak dalam rangka Pengolahan Data dan Dokumen di Pusat Pengolahan Data dan Dokumen Perpajakan sebagaimana telah diubah dengan Peraturan Direktur Jenderal Pajak Nomor PER-15/PJ/2010 tetap berlaku, sepanjang digunakan untuk pelaporan SPT Masa PPN Masa Pajak Januari 2008 sampai dengan Masa Pajak Desember 2010; dan."
    ]
   },
   {
@@ -66611,8 +66602,6 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "Pada saat Peraturan Direktur Jenderal ini mulai berlaku, Peraturan Direktur Jenderal Nomor PER-4/BC/2019 tentang Petunjuk Pelaksanaan Peraturan Menteri Keuangan Republik Indonesia Nomor 160/PMK.04/2018 tentang Pembebasan Bea Masuk dan Tidak Dipungut Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah atas Impor Barang dan Bahan untuk Diolah, Dirakit, atau Dipasang pada Barang Lain dengan Tujuan untuk Diekspor, dicabut dan dinyatakan tidak berlaku. -. 60-.",
-    "Menimbang : a. bahwa setelah dilakukan penelitian terhadap surat permohonan badan usaha .......... nomor ........ tanggal ....... , diperoleh kesimpulan bahwa badan usaha telah memenuhi persyaratan dan kriteria untuk ditetapkan sebagai Perusahaan KITE Pembebasan, bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu menetapkan Keputusan Menteri Keuangan tentang Penetapan Sebagai Perusahaan KITE Pembebasan kepada Mengingat : 1.",
-    "(4).",
     "(2) nana Sifat” 1... (3)... Lampiran : ...... (M...... Hal Pemberlakuan Kembali Fasilitas KITE Pembebasan di... Sehubungan dengan pelaksanaan ketentuan Pasal....... (Para Peraturan Menteri Keuangan Nomor 149/PMK.04/2022 tentang Pembebasan Bea Masuk dan Tidak Dipungut Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah atas Impor Barang dan Bahan untuk Diolah, Dirakit, atau Dipasang pada Barang Lain dengan Tujuan untuk Diekspor, dengan ini disampaikan hal-hal sebagai berikut:."
    ]
   },
@@ -68561,7 +68550,7 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "Dengan berlakunya Peraturan Presiden ini 1.Keputusan Presiden Nomor 96 Tahun 2000 sebagaimana telah diubah dengan Keputusan Presiden Nomor 118 Tahun 2000 tentang Bidang Usaha Yang Tertutup Dan Bidang Usaha Yang Terbuka Dengan Persyaratan Tertentu Bagi Penanaman Modal; dan.",
-    "2."
+    "2. Keputusan Presiden Nomor 127 Tahun 2001 tentang Bidang/Jenis Usaha Yang Dicadangkan Untuk Usaha Kecil Dan Bidang/Jenis Usaha Yang Terbuka Untuk Usaha Menengah Atau Besar Dengan Syarat Kemitraan, dinyatakan tidak berlaku."
    ]
   },
   {
@@ -69307,7 +69296,7 @@
    "status": "Berlaku (diubah)",
    "berlaku_rinci": [
     "Peraturan Menteri 1n1 mulai berlaku pada tanggal 1 April 2022.",
-    "6.",
+    "6. Untuk keperluan hukum, klasifikasi barang 6. For legal purposes, the classification of goods in dalam subpos dari suatu pos harus the subheadings of a heading shall be ditentukan berdasarkan uraian dari subpos determined according to the terms of those tersebut dan Catatan Subpos bersangkutan, subheadings and any related Subheading Notes serta Ketentuan di atas dengan penyesuaian and, mutatis mutandis, to the above Rules, on seperlunya, dengan pengertian bahwa hanya the understanding that only subheadings at the subpos yang setara yang dapat same level are comparable.",
     "(4) atau kolom (5), tidak kurang dari than that shown against the cereal yang ditentukan untuk serealia yang concerned. bersangku tan.",
     "moluska atau invertebrata air lainnya, atau molluscs or other aquatic invertebrates, or of dari serangga insects Catatan.",
     "(2) Chemically modified polymers are to be harus diklasifikasikan dalam subpos classified in the subheading appropriate yang sesuai dengan polimer yang tidak to the unmodified polymer. dimodifikasi.",
@@ -69669,8 +69658,8 @@
    "berlaku_rinci": [
     "(3) Semua sanksi terhadap Penilai Publik, KJPP, dan/atau Cabang KJPP yang telah dikenakan berdasarkan Peraturan Menteri Keuangan Nomor 125/PMK.01/2008 tentang Jasa Penilai Publik dinyatakan tetap berlaku, dan selanjutnya tunduk kepada ketentuan dalam Peraturan Menteri ini.",
     "(4) Persetujuan pembukaan Kantor Perwakilan sebagaimana dimaksud dalam Pasal 28 berlaku sampai dengan 31 Desember 2015.",
-    "a.",
-    "b."
+    "a. Lampiran nomor 4, nomor 5, nomor 14, nomor 16, dan nomor 18 dalam Peraturan Menteri Keuangan Nomor 49 Tahun 2006 tentang Pelimpahan Wewenang Menteri Keuangan Kepada Sekretaris Jenderal Departemen Keuangan Untuk Dan Atas Nama Menteri Keuangan Menandatangani Keputusan Dan Atau Peraturan Menteri Keuangan Terhadap Pembinaan Akuntan Dan Jasa Penilai, dinyatakan tidak berlaku; dan.",
+    "b. Peraturan Menteri Keuangan Nomor 125/PMK.01/2008 tentang Jasa Penilai Publik dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -71002,7 +70991,7 @@
    "berlaku_rinci": [
     "Ketentuan mengenai penetapan saat diperolehnya dividen dan dasar penghitungannya oleh Wajib Pajak dalam negeri atas penyertaan modal pada badan usaha di luar negeri selain badan usaha yang menjual sahamnya di bursa efek sebagaimana diatur dalam Peraturan Menteri ini mulai berlaku pada Tahun Pajak 2017.",
     "a. ketentuan yang mengatur mengenai besarnya pengkreditan pajak penghasilan yang dibayar atau dipotong di luar negeri atas penghasilan berupa dividen yang diterima dari BULN Nonbursa terkendali langsung sebagaimana diatur dalam Keputusan Menteri Keuangan Nomor 164/KMK.03/2002 tentang Kredit Pajak Luar Negeri dinyatakan tidak berlaku; dan.",
-    "b."
+    "b. Peraturan Menteri Keuangan Nomor 256/PMK.03/2008 tentang Penetapan Saat Diperolehnya Dividen oleh Wajib Pajak Dalam Negeri atas Penyertaan Modal pada Badan Usaha di Luar Negeri selain Badan Usaha yang Menjual Sahamnya di Bursa Efek (Berita Negara Republik Indonesia Tahun 2009 Nomor 10), dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -71618,11 +71607,8 @@
    "n_pasal": 19,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2.",
-    "3.",
     "e. diajukan paling lama 1 (satu) tahun sejak Peraturan Pemerintah Nomor 78 Tahun 2019 berlaku tentang Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu berlaku.",
-    "4.",
+    "4. Terhadap Wajib Pajak dengan izin usaha yang diterbitkan oleh Lernbaga OSS yang diterbitkan sebelum berlakunya Peraturan Pemerintah Nomor 78 Tahun 2019 tentang Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu, pemberian fasilitas Pajak Penghasilan berdasarkan Peraturan Pemerintah Nomor 78 Tahun 2019 tentang Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu dapat diproses berdasarkan Peraturan Menteri ini, sepanjang:.",
     "e. diajukan paling lama 1 (satu) tahun sejak Peraturan Pemerintah Nomor 78 Tahun 2019 tentang Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu berlaku.",
     "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 89/PMK.010/2015 tentang Tata Cara Pemberian Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-Bidang Usaha Tertentu dan/atau di Daerah-Daerah Tertentu serta Pengalihan Aktiva dan Sanksi bagi Wajib Pajak Badan dalam Negeri yang Diberikan Fasilitas Pajak Penghasilan (Berita Negara Republik Indonesia Tahun 2015 Nomor 652), dicabut dan dinyatakan tidak berlaku."
    ]
@@ -71653,7 +71639,7 @@
    "n_pasal": 21,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
+    "1. Terhadap usulan pemberian fasilitas Pajak Penghasilan berdasarkan Peraturan Pemerintah Nomor 52 Tahun 2011 tentang Perubahan Kedua Atas Peraturan Pemerintah Nomor 1 Tahun 2007 tentang Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu yang telah disampaikan oleh Kepala Badan Koordinasi Penanaman Modal kepada Menteri Keuangan melalui Direktur Jenderal Pajak sebelum berlakunya Peraturan Menteri ini, dilakukan pemrosesan lebih lanjut berdasarkan Peraturan Menteri Keuangan Nomor 144/PMK.011/2012.",
     "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 144/PMK.011/2012 tentang Pemberian Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu, dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -71682,10 +71668,7 @@
    "status_jdih": null,
    "n_pasal": 16,
    "status": "Berlaku",
-   "berlaku_rinci": [
-    "Peraturan Menteri ini mulai berlaku pada tanggal 29 Februari 2024.",
-    "4."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 2666,
@@ -72150,10 +72133,7 @@
    "status_jdih": null,
    "n_pasal": 32,
    "status": "Dicabut",
-   "berlaku_rinci": [
-    "1.",
-    "3."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 2685,
@@ -72364,8 +72344,8 @@
    "n_pasal": 11,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2.",
+    "1. Buku rekening barang kena cukai yang dibuat berdasarkan Keputusan Menteri Keuangan Nomor 246/KMK.05/1996 tentang Penyelenggaraan Buku Rekening Barang Kena Cukai dan Buku Rekening Kredit harus ditutup sebelum Peraturan Menteri Keuangan ini berlaku dan saldonya dipindahkan sebagai saldo awal Buku Rekening Barang Kena Cukai yang dibuat berdasarkan Peraturan Menteri Keuangan ini.",
+    "2. Buku rekening kredit yang dibuat berdasarkan Keputusan Menteri Keuangan Nomor 246/KMK.05/1996 tentang Penyelenggaraan Buku Rekening Barang Kena Cukai dan Buku Rekening Kredit harus ditutup sebelum Peraturan Menteri Keuangan ini berlaku dan utang cukai atas masing-masing penundaan pembayaran cukai dan utang cukai atas masing-masing pembayaran secara berkala yang belum diselesaikan dipindahkan ke dalam Buku Rekening Barang Kena Cukai yang dibuat berdasarkan Peraturan Menteri Keuangan ini.",
     "Pada saat Peraturan Menteri Keuangan ini berlaku, Keputusan Menteri Keuangan Nomor 246/KMK.05/1996 tentang Penyelenggaraan Buku Rekening Barang Kena Cukai dan Buku Rekening Kredit, dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -72606,9 +72586,7 @@
     "(1) Fasilitas PPh dalam rangka penanganan COVID-19 sebagaimana diatur dalam Peraturan Pemerintah Nomor 29 Tahun 2020 tentang Fasilitas Pajak Penghasilan dalam Rangka Penanganan Corona Virus Disease 2019 (COVID-19), berupa pengenaan tarif PPh sebesar 0% (nol persen) dan bersifat final atas tambahan penghasilan yang diterima sumber daya manusia di bidang kesehatan, berlaku mulai tanggal 1 Januari 2022 sampai dengan tanggal 30 Juni 2022.",
     "(6) huruf b, ayat (7), ayat (8), dan ayat (10), berlaku sejak Masa Pajak Januari 2022 sampai dengan Masa Pajak Juni 2022.",
     "(13) kepada Pihak Tertentu, Pihak Ketiga, atau Industri Farmasi Produksi Vaksin dan/atau Obat berlaku sejak tanggal surat keterangan bebas diterbitkan sampai dengan tanggal 30 Juni 2022.",
-    "(9) berlaku sampai dengan tanggal 30 Juni 2022.",
-    "8.",
-    "1."
+    "(9) berlaku sampai dengan tanggal 30 Juni 2022."
    ]
   },
   {
@@ -73151,7 +73129,7 @@
    "n_pasal": 88,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
+    "a. Dokumen Penagihan, daftar, formulir, dan laporan yang telah diterbitkan berdasarkan Peraturan Menteri Keuangan Nomor 111/PMK.04/2013 tentang Tata Cara Penagihan Bea Masuk dan/atau Cukai sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 169/PMK.04/2017 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 111/PMK.04/2013 tentang Tata Cara Penagihan Bea Masuk dan/atau Cukai, dinyatakan tetap berlaku sampai dengan Utang dibayar lunas atau dihapustagihkan; dan.",
     "Peraturan Menteri ini mulai berlaku setelah 30 (tiga puluh) hari terhitung sejak tanggal diundangkan."
    ]
   },
@@ -73559,7 +73537,7 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "a. terhadap keputusan penetapan Wajib Pajak dengan kriteria tertentu yang telah diterbitkan berdasarkan Peraturan Menteri Keuangan Nomor 39/PMK.03/2018 tentang Tata Cara Pengembalian Pendahuluan Kelebihan Pembayaran Pajak sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 119 Tahun 2024 tentang Perubahan Ketiga atas Peraturan Menteri Keuangan Nomor 39/PMK.03/2018 tentang Tata Cara Pengembalian Pendahuluan Kelebihan Pembayaran Pajak dinyatakan tidak berlaku;.",
-    "b."
+    "b. Wajib Pajak yang keputusan penetapannya dinyatakan tidak berlaku sebagaimana dimaksud dalam huruf a dapat mengajukan kembali permohonan penetapan sebagai Wajib Pajak dengan kriteria tertentu mulai tanggal 1 Juni 2026 sampai dengan 10 Juni 2026 atau sesuai tanggal sebagaimana dimaksud dalam Pasal 4 ayat."
    ]
   },
   {
@@ -74237,10 +74215,8 @@
    "n_pasal": 2,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "2.",
-    "3.",
-    "4."
+    "1. Terhadap permohonan Pengembalian Pendahuluan yang belum diselesaikan pada saat Peraturan Menteri ini mulai berlaku, diselesaikan berdasarkan Peraturan Menteri Keuangan Nomor 39/PMK.03/2018 tentang Tata Cara Pengembalian Pendahuluan Kelebihan Pembayaran Pajak sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 209/PMK.03/2021 tentang Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 39/PMK.03/2018 tentang Tata Cara Pengembalian Pendahuluan Kelebihan Pembayaran Pajak.",
+    "2. Terhadap permohonan Pengembalian Pendahuluan atas Tahun Pajak atau bagian Tahun Pajak sampai dengan Tahun Pajak 2024 yang disampaikan setelah berlakunya Peraturan Menteri ini, diselesaikan berdasarkan Peraturan Menteri Keuangan Nomor 39/PMK.03/2018 tentang Tata Cara Pengembalian Pendahuluan Kelebihan Pembayaran Pajak sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 209/PMK.03/2021 tentang Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 39/PMK.03/2018 tentang Tata Cara Pengembalian Pendahuluan Kelebihan Pembayaran Pajak."
    ]
   },
   {
@@ -74627,7 +74603,7 @@
    "berlaku_rinci": [
     "(1) yang memiliki Nomor Induk Perusahaan (NIPER) dalam status aktif pada saat berlakunya Peraturan Menteri Keuangan Nomor 147/PMK.04/2011 tentang Kawasan Berikat yang berada di luar kawasan industri atau berada di kawasan budidaya yang diperuntukkan bagi kegiatan industri, dapat diberikan izin Pengusaha Kawasan Berikat sebagaimana dimaksud dalam Pasal 6 dengan tidak diberlakukan ketentuan sebagaimana dimaksud dalam Pasal 4 sepanjang memenuhi kriteria:.",
     "(1) Terhadap izin sebagai Kawasan Berikat yang telah diterbitkan sebelum berlakunya Peraturan Menteri Keuangan Nomor 147/PMK.04/2011 tentang Kawasan Berikat yang berada di luar kawasan industri atau berada di kawasan budidaya yang diperuntukkan bagi kegiatan industri, dapat diberikan perpanjangan izin sebagaimana dimaksud dalam Pasal 6 dengan tidak diberlakukan ketentuan sebagaimana dimaksud dalam Pasal 4 sepanjang memenuhi kriteria:.",
-    "a.",
+    "a. Penyelenggara Kawasan Berikat, Penyelenggara Kawasan Berikat sekaligus Pengusaha Kawasan Berikat, atau PDKB yang telah mendapatkan izin Kawasan Berikat sebelum Peraturan Menteri Keuangan Nomor 147/PMK.04/2011 berlaku, yang mengalami merger atau diakuisisi; atau.",
     "(4) Terhadap barang modal yang diimpor dengan mendapatkan penangguhan bea masuk, pembebasan cukai, dan tidak dipungut PDRI serta importasinya dilakukan sebelum berlakunya Peraturan Menteri Keuangan Nomor 147/PMK.04/2011 tentang Kawasan Berikat, tetap diberlakukan ketentuan pemindahtanganan sesuai Keputusan Menteri Keuangan Nomor 291/KMK.05/1997 tentang Kawasan Berikat sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 101/PMK.04/2005."
    ]
   },
@@ -75867,8 +75843,8 @@
    "n_pasal": 2,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "b.",
+    "1. Atas harta berwujud sebagaimana dimaksud dalam Pasal 1 yang telah disusutkan berdasarkan Peraturan Menteri Keuangan Nomor 249/PMK.03/2008, berlaku ketentuan sebagai berikut:.",
+    "b. Terhadap nilai sisa buku fiskal harta berwujud berdasarkan Peraturan Menteri Keuangan Nomor 249/PMK.03/2008, yang mempunyai sisa masa manfaat berdasarkan Peraturan Menteri ini kurang atau sama dengan 1 (satu) tahun, disusutkan sekaligus pada tahun buku saat berlakunya Peraturan Menteri ini.",
     "Ketentuan mengenai penyusutan atas pengeluaran untuk memperoleh harta berwujud yang dimiliki dan digunakan dalam bidang usaha tertentu sebagaimana diatur dalam Peraturan Menteri ini, mulai berlaku sejak Tahun Pajak 2012."
    ]
   },
@@ -75950,7 +75926,7 @@
    "n_pasal": 2,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
+    "a. Keputusan Menteri mengenai pemberian fasilitas kepabeanan dan/atau cukai serta perpajakan atas impor barang untuk keperluan penanggulangan pandemi Corona Virus Disease 2019 (COVID-19) tetap berlaku sepanjang:.",
     "b. pelaksanaan monitoring dan evaluasi serta pengenaan sanksi administrasi dalam rangka pemberian fasilitas kepabeanan dan/atau cukai serta perpajakan atas impor barang untuk keperluan penanganan pandemi Corona Virus Disease 2019 (COVID-19) beserta hak dan kewajiban yang ditimbulkan sebelum berlakunya Keputusan Presiden Nomor 17 Tahun 2023 tentang Penetapan Berakhirnya Status Pandemi Corona Virus Disease 2019 (COVID-19) di Indonesia, dinyatakan masih tetap berlaku sampai dengan terpenuhinya hak dan kewajiban tersebut sesuai dengan ketentuan peraturan perundang-undangan."
    ]
   },
@@ -76143,7 +76119,7 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "Peraturan Menteri Keuangan Nomor 188/PMK.04/2020 tentang Pemberian Fasilitas Kepabeanan dan/atau Cukai serta Perpajakan atas Impor Pengadaan Vaksin dalam rangka Penanganan Pandemi Corona Virus Disease 2019 (COVID-19) (Berita Negara Republik Indonesia Tahun 2020 Nomor 1393), dicabut clan dinyatakan tidak berlaku.",
-    "a."
+    "a. Keputusan Menteri mengenai pemberian fasilitas kepabeanan dan/atau cukai serta perpajakan atas impor vaksin, bahan baku vaksin, dan peralatan yang diperlukan dalam produksi vaksin, serta peralatan untuk pelaksanaan vaksinasi dalam rangka penanganan pandemi Corona Virus Disease 2019 (COVID-19) tetap berlaku sepanjang:."
    ]
   },
   {
@@ -77077,9 +77053,8 @@
    "n_pasal": 19,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "4.",
-    "5.",
-    "7.",
+    "4. Usulan pemberian pengurangan Pajak Penghasilan badan dari Kepala Badan Koordinasi Penanaman Modal kepada Menteri Keuangan sejak tanggal 4 April 2018 sampai dengan sebelum berlakunya Peraturan Menteri ini, yang belum diterbitkan Keputusan IV:enteri Keuangan mengenai pemberian pengurangan Pajak Penghasilan badan atau disampaikan pemberitahuan secara tertulis mengenai penolakan, diproses berdasarkan Peraturan Menteri Keuangan Nomor 35/PMK.Jl0/2018 tentang Pemberian Fasilitas Pengurangan Pajak Penghasilan Badan.",
+    "7. Ketentuan sebagaimana dimaksud dalam Pasal 9 juga berlaku bagi Wajib Pajak yang mendapatkan pengurangan Pajak Penghasilar badan berdasarkan Peraturan Menteri Keuangan Nomor 35/PMK.010/2018 tentang Pemberian Fasilitas Pengurangan Pajak Penghasilan Badan.",
     "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 35/PMK.010/2018 tentang Pemberian Fasilitas Pengurangan Pajak Penghasilan Badan (Berita Negara Republik Indonesia Tahun 2018 Nomor 451), dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -77195,9 +77170,9 @@
    "n_pasal": 49,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "a.",
-    "c.",
-    "e.",
+    "a. Terhadap izin sebagai Kawasan Berikat yang tidak ditetapkan jangka waktunya dan telah diterbitkan sebelum berlakunya Peraturan Menteri Keuangan ini, tetap berlaku selama jangka waktu 3 (tiga) tahun terhitung sejak berlakunya Peraturan Pemerintah Nomor 32 Tahun 2009 tentang Tempat Penimbunan Berikat.",
+    "c. Terhadap izin sebagai Kawasan Berikat yang telah diterbitkan sebelum berlakunya Peraturan Menteri Keuangan ini dan lokasi Kawasan Berikat tersebut berada di luar kawasan industri, dapat diberikan perpanjangan sampai dengan tanggal 31 Desember 2014.",
+    "e. Terhadap izin sebagai Kawasan Berikat yang telah diterbitkan sebelum berlakunya Peraturan Menteri Keuangan ini, harus memenuhi ketentuan mengenai pendayagunaan teknologi informasi sebagaimana dimaksud dalam Pasal 20 huruf d dalam jangka waktu paling lambat tanggal 31 Desember 2012.",
     "Pada saat Peraturan Menteri Keuangan ini mulai berlaku, Keputusan Menteri Keuangan Nomor 291/KMK.05/1997 tentang Kawasan Berikat sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 101/PMK.04/2005, dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -77920,10 +77895,10 @@
    "n_pasal": 31,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "a.",
+    "a. Meterai tempel yang telah dicetak berdasarkan Peraturan Menteri Keuangan Nomor 65/PMK.03/2014 tentang Bentuk, Ukuran, dan Warna Benda Meterai tetap berlaku dan masih dapat dipergunakan sampai dengan tanggal 31 Desember 2021, dan tidak dapat ditukarkan dengan uang atau dalam bentuk apa pun.",
     "1. menggunakan Meterai tempel yang sah dan berlaku sesuai dengan Peraturan Menteri Keuangan Nomor 65/PMK.03/2014 tentang Bentuk, Ukuran, dan Warna Benda Meterai, serta belum pernah dipakai untuk pembayaran Bea Meterai atas suatu Dokumen;.",
-    "c.",
-    "d."
+    "c. Izin pembubuhan tanda Bea Meterai lunas dengan menggunakan mesin teraan meterai digital dan teknologi percetakan, serta izin sebagai pelaksana pembubuhan tanda Bea Meterai lunas yang diterbitkan berdasarkan Keputusan Menteri Keuangan Nomor 133b/KMK.04/2000 tentang Pelunasan Bea Meterai dengan Menggunakan Cara Lain masih berlaku sampai dengan masa berlaku izin berakhir atau izin dicabut.",
+    "d. Izin pembubuhan tanda Bea Meterai lunas dengan menggunakan sistem komputerisasi yang diterbitkan berdasarkan Keputusan Menteri Keuangan Nomor 133b/KMK.04/2000 tentang Pelunasan Bea Meterai dengan Menggunakan Cara Lain masih berlaku dalam hal:."
    ]
   },
   {
@@ -79997,7 +79972,7 @@
    "n_pasal": 13,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
+    "1. Surat Keterangan Bebas pemungutan PPh Pasal 22 atau Surat Keterangan Bebas pemotongan PPh Pasal 23 yang telah diterbitkan berdasarkan Peraturan Menteri Keuangan Nomor 28/PMK.03/2020 tentang Pemberian Fasilitas Pajak terhadap Barang dan Jasa yang Diperlukan Dalam Rangka Penanganan Pandemi Corona Virus Disease 2019 dinyatakan masih tetap berlaku dan dapat digunakan sampai dengan Masa Pajak sebagaimana diatur dalam Peraturan Menteri ini.",
     "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 28/PMK.03/2020 tentang Pemberian Fasilitas Pajak terhadap Barang dan Jasa yang Diperlukan dalam rangka Penanganan Pandemi Corona Virus Disease 2019 (Berita Negara Republik Indonesia Tahun 2020 Nomor 335), dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -80593,7 +80568,7 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "1. terhadap Perusahaan KITE Pengembalian yang telah ditetapkan berdasarkan Peraturan Menteri Keuangan Nomor 161/PMK.04/2018 tentang Pengembalian Bea Masuk atas Impor Barang dan Bahan untuk Diolah, Dirakit, atau Dipasang pada Barang lain dengan Tujuan untuk Diekspor (Berita Negara Republik Indonesia Tahun 2018 Nomor 1670), berlaku ketentuan sebagai berikut:.",
-    "(21) diisi jabatan yang menandatangani surat. f) N. PERIODE PEMBERLAKUAN KETENTUAN TERKAIT TERKAIT PERMOHONAN PENGEMBALIAN BEA MASUK SESUAI DENGAN PERATURAN MENTER! KEUANGAN NOMOR 161/PMK.04/2018 TENTANG PENGEMBALIAN BEA MASUK ATAS IMPOR BARANG DAN BAHAN UNTUK DIOLAH, DIRAKIT, ATAU DIPASANG PADA BARANG LAIN DENGAN TUJUAN UNTUK DIEKSPOR No."
+    "(21) diisi jabatan yang menandatangani surat. f) N. PERIODE PEMBERLAKUAN KETENTUAN TERKAIT TERKAIT PERMOHONAN PENGEMBALIAN BEA MASUK SESUAI DENGAN PERATURAN MENTER! KEUANGAN NOMOR 161/PMK.04/2018 TENTANG PENGEMBALIAN BEA MASUK ATAS IMPOR BARANG DAN BAHAN UNTUK DIOLAH, DIRAKIT, ATAU DIPASANG PADA BARANG LAIN DENGAN TUJUAN UNTUK DIEKSPOR No. Kantor Wilayah DJBC Tanggal Akhir Pemberlakuan."
    ]
   },
   {
@@ -80623,8 +80598,8 @@
    "status": "Dicabut",
    "berlaku_rinci": [
     "(2) Peraturan Menteri Keuangan Nomor 106/ PM K .04/2007 tentang Pembebasan Bea Masuk dan/atau Cukai atas Impor Kembali Barang yang telah Diekspor dinyatakan tidak berlaku terhadap barang yang pada saat impor awalnya telah memperoleh fasilitas KITE Pembebasan;.",
-    "b.",
-    "c."
+    "b. Peraturan Menteri Keuangan Nomor 254/PMK.04/2011 tentang Pembebasan Bea Masuk atas Impor Barang dan Bahan untuk Diolah, Dirakit, atau Dipasang pada Barang Lain dengan Tujuan untuk Diekspor sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 176/PMK.04/2013 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 254/PMK.04/2011 tentang Pembebasan Bea Masuk atas Impor Barang dan Bahan untuk Diolah, Dirakit, atau Dipasang pada Barang Lain dengan Tujuan untuk Diekspor, dicabut dan dinyatakan tidak berlaku; dan.",
+    "c. Peraturan Menteri Keuangan Nomor 16/PMK.011/2008 tentang Pembebasan Bea Masuk atas Impor Barang dan Bahan yang akan Dirakit Menjadi Kendaraan Bermotor untuk Tujuan Ekspor, sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 171/ PMK.011/2008 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 16/PMK.011/2008 tentang Pembebasan Bea Masuk atas Impor Barang dan Bahan yang akan Dirakit Menj adi Kendaraan Bermotor untuk Tujuan Ekspor, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -80924,8 +80899,10 @@
    "n_pasal": 65,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Terhadap PKP yang dikukuhkan sebelum tanggal 1 Agustus 2017, dan sampai dengan berlakunya Peraturan Menteri ini:.",
+    "2. PKP yang dikukuhkan sejak tanggal 1 Agustus 2017, dan sampai dengan berlakunya Peraturan Menteri ini belum memiliki Sertifikat Elektronik, berlaku ketentuan sebagai berikut:.",
+    "1. Peraturan pelaksanaan dari Peraturan Menteri Keuangan Republik Indonesia Nomor 182/PMK.03/2015 tentang Tata Cara Pendaftaran Nomor Pokok Wajib Pajak, Pengukuhan Pengusaha Kena Pajak, Penghapusan Nomor Pokok Wajib Pajak, dan Pencabutan Pengukuhan Pengusaha Kena Pajak (Berita Negara Republik Indonesia Tahun 2015 Nomor 1466), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Menteri ini dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Menteri ini; dan.",
+    "2. Peraturan Menteri Keuangan Republik Indonesia Nomor 182/PMK.03/2015 tentang Tata Cara Pendaftaran Nomor Pokok Wajib Pajak, Pengukuhan Pengusaha Kena Pajak, Penghapusan Nomor Pokok Wajib Pajak, dan Pencabutan Pengukuhan Pengusaha Kena Pajak (Berita Negara Republik Indonesia Tahun 2015 Nomor 1466), dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -80955,7 +80932,7 @@
    "status": "Dicabut",
    "berlaku_rinci": [
     "1. peraturan pelaksanaan dari Peraturan Menteri Keuangan Nomor 73/PMK.03/2012 tentang Jangka Waktu Pendaftaran dan Pelaporan Kegiatan Usaha, Tata Cara Pendaftaran, Pemberian, dan Penghapusan Nomor Pokok Wajib Pajak, Serta Pengukuhan dan Pencabutan Pengukuhan Pengusaha Kena Pajak, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Menteri ini dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Menteri ini; dan.",
-    "2."
+    "2. Peraturan Menteri Keuangan Nomor 73/PMK.03/2012 tentang Jangka Waktu Pendaftaran dan Pelaporan Kegiatan Usaha, Tata Cara Pendaftaran, Pemberian, dan Penghapusan Nomor Pokok Wajib Pajak, serta Pengukuhan dan Pencabutan Pengukuhan Pengusaha Kena Pajak, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -81680,10 +81657,7 @@
    "status_jdih": null,
    "n_pasal": 32,
    "status": "Berlaku",
-   "berlaku_rinci": [
-    "a.",
-    "b."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 3046,
@@ -81900,8 +81874,7 @@
    "n_pasal": 18,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "3.",
-    "4.",
+    "3. Usulan pemberian pengurangan Pajak Penghasilan badan dari Kepala Badan Koordinasi Penanaman Modal kepada Menteri Keuangan sejak tanggal 16 Agustus 2015 sampai dengan sebelum berlakunya Peraturan Menteri ini, yang belum diterbitkan Keputusan Menteri Keuangan mengenai pemberian pengurangan Pajak Penghasilan badan atau disampaikan pemberitahuan secara tertulis mengenai penolakan, diproses berdasarkan Peraturan Menteri ini.",
     "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 159/PMK.010/2015 tentang Pemberian Fasilitas Pengurangan Pajak Penghasilan Badan (Berita Negara Republik Indonesia Tahun 2015 Nomor 1218) sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 103/PMK.010/2016 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 159/PMK.010/2015 tentang Pemberian Fasilitas Pengurangan Pajak Penghasilan Badan (Berita Negara Republik Indonesia Tahun 2016 Nomor 967), dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -82042,7 +82015,7 @@
    "n_pasal": 22,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "a.",
+    "a. Peraturan Menteri Nomor 84/PMK.03/2012 tentang Tata Cara Pembuatan dan Tata Cara Pembetulan atau Penggantian Faktur Pajak, dicabut dan dinyatakan tidak berlaku;.",
     "b. peraturan pelaksanaan dari Peraturan Menteri Nomor 84/PMK.03/2012 tentang Tata Cara Pembuatan dan Tata Cara Pembetulan atau Penggantian Faktur Pajak, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Peraturan Menteri ini dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Menteri ini."
    ]
   },
@@ -82873,8 +82846,8 @@
    "n_pasal": 19,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
-    "c.",
+    "a. Surat Keterangan Bebas yang sudah diterbitkan berdasarkan Keputusan Menteri Keuangan Nomor 370/KMK.03/2003 tentang Pelaksanaan Pajak Pertambahan Nilai yang Dibebaskan atas Impor dan/atau Penyerahan Barang Kena Pajak Tertentu dan/ atau Penyerahan Jasa Kena Pajak Tertentu tetap berlaku sampai dengan dimanfaatkan;.",
+    "c. Permohonan Surat Keterangan Bebas yang telah diajukan dan masih dalam proses penyelesaian sebelum berlakunya Peraturan Menteri ini, diselesaikan berdasarkan Keputusan Menteri Keuangan Nomor 370/KMK.03/2003 tentang Pelaksanaan Pajak Pertambahan Nilai yang Dibebaskan atas Impor dan/atau Penyerahan Barang Kena Pajak Tertentu dan/ atau Penyerahan Jasa Kena Pajak Tertentu; dan/ atau.",
     "Pada saat Peraturan Menteri ini mulai berlaku, Keputusan Menteri Keuangan Nomor 370/KMK.03/2003 tentang Pelaksanaan Pajak Pertambahan Nilai yang Dibebaskan atas Impor dan/atau Penyerahan Barang Kena Pajak Tertentu dan/atau Penyerahan Jasa Kena Pajak Tertentu, dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -83092,10 +83065,7 @@
    "status_jdih": null,
    "n_pasal": 16,
    "status": "Dicabut",
-   "berlaku_rinci": [
-    "1.",
-    "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 130/PMK.011/2011 tentang Pemberian Fasilitas Pembebasan atau Pengurangan Pajak Penghasilan Badan sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 192/PMK.011/2014, dicabut dan dinyatakan tidak berlaku."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 3099,
@@ -83288,8 +83258,8 @@
    "n_pasal": 11,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Keputusan Menteri Keuangan Nomor 72/KMK.04/1991 tentang Tata Cara Penerbitan Surat Keputusan Kelebihan Pembayaran, Perhitungan dan Pengembalian Kelebihan Pembayaran Pajak Bumi dan Bangunan dicabut dan dinyatakan tidak berlaku.",
+    "2. Peraturan pelaksanaan dari Keputusan Menteri Keuangan Nomor 72/KMK.04/1991, sepanjang tidak bertentangan dengan Peraturan Menteri Keuangan ini, tetap berlaku sampai dengan diterbitkannya peraturan pelaksanaan dari Peraturan Menteri Keuangan ini."
    ]
   },
   {
@@ -83553,8 +83523,8 @@
    "n_pasal": 36,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Untuk pemberitahuan pabean impor dengan tanggal pendaftaran sebelum berlakunya Peraturan Menteri Keuangan ini, penentuan nilai pabean untuk penghitungan bea masuk menggunakan Keputusan Menteri Keuangan Nomor 690/KMK.05/1996 tentang Nilai Pabean Untuk Perhitungan Bea Masuk.",
+    "2. Keputusan Menteri Keuangan Nomor 690/KMK.05/1996 tentang Nilai Pabean Untuk Perhitungan Bea Masuk, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -83611,8 +83581,8 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "(2) Peraturan Menteri Keuangan Nomor 106/ PM K .04/2007 tentang Pembebasan Bea Masuk dan/atau Cukai atas Impor Kembali Barang yang telah Diekspor dinyatakan tidak berlaku terhadap barang yang pada saat impor awalnya telah memperoleh fasilitas KITE Pembebasan;.",
-    "b.",
-    "c."
+    "b. Peraturan Menteri Keuangan Nomor 254/PMK.04/2011 tentang Pembebasan Bea Masuk atas Impor Barang dan Bahan untuk Diolah, Dirakit, atau Dipasang pada Barang Lain dengan Tujuan untuk Diekspor sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 176/PMK.04/2013 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 254/PMK.04/2011 tentang Pembebasan Bea Masuk atas Impor Barang dan Bahan untuk Diolah, Dirakit, atau Dipasang pada Barang Lain dengan Tujuan untuk Diekspor, dicabut dan dinyatakan tidak berlaku; dan.",
+    "c. Peraturan Menteri Keuangan Nomor 16/PMK.011/2008 tentang Pembebasan Bea Masuk atas Impor Barang dan Bahan yang akan Dirakit Menjadi Kendaraan Bermotor untuk Tujuan Ekspor, sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 171/ PMK.011/2008 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 16/PMK.011/2008 tentang Pembebasan Bea Masuk atas Impor Barang dan Bahan yang akan Dirakit Menj adi Kendaraan Bermotor untuk Tujuan Ekspor, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -83642,7 +83612,7 @@
    "status": "Dicabut",
    "berlaku_rinci": [
     "1) atas Bahan Baku yang diimpor oleh badan usaha yang telah memiliki NIPER sebelum berlakunya Peraturan Menteri ini dengan mendapatkan fasilitas Kemudahan Impor Tujuan Ekspor, badan usaha tersebut wajib menyelesaikan pertanggungjawaban paling lama pada tanggal 31 Maret 2013 terhadap fasilitas Kemudahan Impor Tujuan Ekspor yang diterimanya berdasarkan Keputusan Menteri Keuangan Nomor 580/KMK.04/2003 tentang Tatalaksana Kemudahan Impor Tujuan Ekspor dan Pengawasannya sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 15/PMK.011/2011;.",
-    "h."
+    "h. Terhadap laporan pertanggungjawaban yang telah disampaikan oleh badan usaha yang telah memiliki NIPER sebelum berlakunya Peraturan Menteri ini dan masih dalam proses penelitian, penyelesaian penelitian dilakukan berdasarkan Keputusan Menteri Keuangan Nomor 580/KMK.04/2003 tentang Tatalaksana Kemudahan Impor Tujuan Ekspor dan Pengawasannya sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 15/PMK.011/2011 dalam jangka waktu paling lama pada tanggal 1 April 2014."
    ]
   },
   {
@@ -83671,8 +83641,8 @@
    "n_pasal": 2,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "a.",
-    "e.",
+    "a. Terhadap Perusahaan yang telah memiliki NIPER Pembebasan berdasarkan Peraturan Menteri Keuangan Nomor 254/PMK.04/2011 tentang Pembebasan Bea Masuk Atas Impor Barang Dan Bahan Untuk Diolah, Dirakit, Atau Dipasang Pada Barang Lain Dengan Tujuan Untuk Diekspor, harus melakukan perubahan data NIPER Pembebasan sesuai persyaratan dalam Peraturan Menteri ini dalam jangka waktu paling lambat 12 (dua belas) bulan sejak berlakunya Peraturan Menteri ini.",
+    "e. Terhadap laporan pertanggungjawaban yang masih dalam proses pemeriksaan pada saat Peraturan Menteri ini diberlakukan, diselesaikan berdasarkan Peraturan Menteri Keuangan Nomor 254/PMK.04/2011 tentang Pembebasan Bea Masuk Atas Impor Barang Dan Bahan Untuk Diolah, Dirakit, Atau Dipasang Pada Barang Lain Dengan Tujuan Untuk Diekspor;.",
     "(3) Peraturan Menteri Keuangan Nomor 143/PMK.04/2011 tentang Gudang Berikat dinyatakan tidak berlaku."
    ]
   },
@@ -83927,8 +83897,8 @@
    "n_pasal": 10,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Kegiatan membangun sendiri yang telah dimulai sebelum berlakunya Peraturan Menteri Keuangan ini dan belum selesai pembangunannya, dikenakan Pajak Pertambahan Nilai berdasarkan Keputusan Menteri Keuangan Nomor 554/KMK.04/2000 tentang Batasan dan Tata Cara Pengenaan Pajak Pertambahan Nilai atas Kegiatan Membangun Sendiri yang Dilakukan Tidak Dalam Kegiatan Usaha atau Pekerjaan oleh Orang Pribadi atau Badan yang Hasilnya Digunakan Sendiri atau Digunakan Pihak Lain sebagaimana telah diubah dengan Keputusan Menteri Keuangan Nomor 320/KMK.03/2002.",
+    "2. Keputusan Menteri Keuangan Nomor 554/KMK.04/2000 tentang Batasan dan Tata Cara Pengenaan Pajak Pertambahan Nilai atas Kegiatan Membangun Sendiri yang Dilakukan Tidak Dalam Kegiatan Usaha atau Pekerjaan oleh Orang Pribadi atau Badan yang Hasilnya Digunakan Sendiri atau Digunakan Pihak Lain sebagaimana telah diubah dengan Keputusan Menteri Keuangan Nomor 320/KMK.03/2002, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -83958,7 +83928,7 @@
    "pembaca": 3,
    "berlaku_rinci": [
     "(1) dan belum selesai pembangunannya pada saat Peraturan Menteri Keuangan ini mulai berlaku, termasuk kegiatan membangun sendiri yang dilakukan secara bertahap sebagaimana dimaksud dalam Pasal 4 ayat (2), dikenakan Pajak Pertambahan Nilai berdasarkan Peraturan Menteri Keuangan Nomor 39/PMK.03/2010 tentang Batasan dan Tata Cara Pengenaan Pajak Pertambahan Nilai atas Kegiatan Membangun Sendiri.",
-    "2."
+    "2. Peraturan Menteri Keuangan Nomor 39/PMK.03/2010 tentang Batasan dan Tata Cara Pengenaan Pajak Pertambahan Nilai atas Kegiatan Membangun Sendiri, dicabut dan dinyatakan tidak berlaku."
    ],
    "n_pasal": 13
   },
@@ -84067,7 +84037,7 @@
    "n_pasal": 26,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
+    "a. Surat Keterangan yang diterbitkan berdasarkan Peraturan Menteri Keuangan Nomor 99/PMK.03/2018 tentang Pelaksanaan Peraturan Pemerintah Nomor 23 Tahun 2018 tentang Pajak Penghasilan atas Penghasilan dari Usaha yang Diterima atau Diperoleh Wajib Pajak yang Memiliki Peredaran Bruto Tertentu dan masih berlaku, dinyatakan tetap berlaku sampai dengan berakhirnya Jangka Waktu Tertentu dalam Surat Keterangan dimaksud; dan.",
     "b. bagi Wajib Pajak perseroan perorangan yang didirikan oleh 1 ( satu) orang yang memiliki Surat Keterangan yang masih berlaku berdasarkan Peraturan Menteri Keuangan Nomor 99/PMK.03/2018 ten tang Pelaksanaan Peraturan Pemerintah Nomor 23 Tahun 2018 tentang Pajak Penghasilan atas Penghasilan dari Usaha yang Diterima atau Diperoleh Wajib Pajak yang Memiliki Peredaran Bruto Tertentu, dapat mengajukan permohonan kembali Surat Keterangan untuk menyesuaikan Jangka Waktu Tertentu dalam Surat Keterangan."
    ]
   },
@@ -84997,8 +84967,8 @@
    "n_pasal": 41,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Terhadap Surat Perintah Pemeriksaan yang diterbitkan sebelum tanggal 1 Januari 2008 dan sampai dengan berlakunya Peraturan Menteri Keuangan ini belum selesai, Pemeriksaannya tetap dilakukan berdasarkan Keputusan Menteri Keuangan Nomor 545/KMK.04/2000 tentang Tata Cara Pemeriksaan Pajak sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 123/PMK.03/2006.",
+    "2. Keputusan Menteri Keuangan Nomor 545/KMK.04/2000 tentang Tata Cara Pemeriksaan Pajak sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 123/PMK.03/2006, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -85829,7 +85799,7 @@
    "n_pasal": 18,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "b.",
+    "b. Keputusan Menteri 1nengenai pen1berian pembebasan bea 1nas uk atas l111por Ke1nbali yang diterbitkan berdasarkan Peraturan Menteri Keuangan Nomor 106/PMK.04/2007 tentang Pe1nbebasan Bea Masuk dan/atau Cukai atas Impor Kembali Barang yang Telah Diekspor dan belun1 clirealisasikan ilnpornya, tetap berlaku clan realisasi in1pornya clilaksanakan sesuai clengan ~etentuan dalan1 Peraturan Menteri ini; clan.",
     "Pada saat Peraturan Menteri ini 1nulai berlaku, Peraturan Menteri Keuangan N01nor 106/PMK.04/2007 tentang Pembebasan Bea Masuk dan/ a.tau Cukai atas ln1por Ken1bali Barang yang Telah Diekspor, dicabut dan dinyatakan ticlak berlaku.",
     "Peraturan Menteri ini 1nulai berlaku setelah 60 (enan1 puluh) hari terhitung sejak tanggal cliunclangkan."
    ]
@@ -85860,9 +85830,9 @@
    "n_pasal": 2,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "a.",
-    "d.",
-    "2."
+    "a. Izin Praktik yang telah diterbitkan oleh Direktur Jenderal Pajak berdasarkan Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak (Berita Negara Republik Indonesia Tahun 2014 Nomor 761), dinyatakan tetap berlaku.",
+    "d. Teguran tertulis, pembekuan Izin Praktik, dan pencabutan Izin Praktik yang telah ditetapkan berdasarkan Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak (Berita Negara Republik Indonesia Tahun 2014 Nomor 761), dinyatakan tetap berlaku sampai dengan berakhirnya jangka waktu sanksi.",
+    "2. Peraturan dan keputusan pelaksanaan yang telah ditetapkan berdasarkan Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak (Berita Negara Republik Indonesia Tahun 2014 Nomor 761) dinyatakan tetap berlaku sepanjang tidak bertentangan dengan peraturan ini dan sampai dengan diterbitkannya peraturan dan keputusan pelaksanaan berdasarkan Peraturan Menteri ini."
    ]
   },
   {
@@ -85984,7 +85954,7 @@
    "n_pasal": 2,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
+    "a. Terhadap Perusahaan yang telah memiliki NIPER Pengembalian berdasarkan Peraturan Menteri Keuangan Nomor 253/PMK.04/2011 tentang Pengembalian Bea Masuk Atas Impor Barang Dan Bahan Untuk Diolah, Dirakit, Atau Dipasang Pada Barang Lain Dengan Tujuan Untuk Diekspor, harus melakukan perubahan data NIPER Pengembalian sesuai persyaratan dalam Peraturan Menteri ini dalam jangka waktu paling lambat 12 (dua belas) bulan sejak berlakunya Peraturan Menteri ini.",
     "(3) Peraturan Menteri Keuangan Nomor 143/PMK.04/2011 tentang Gudang Berikat dinyatakan tidak berlaku."
    ]
   },
@@ -86815,7 +86785,7 @@
    "n_pasal": 9,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "2.",
+    "2. Terhadap permohonan untuk mendapatkan atau terhadap permohonan perpanjangan Keputusan Ketua Pengadilan Pajak mengenai izin kuasa hukum dan Kartu Tanda Pengenal Kuasa Hukum yang diajukan sebelum berlakunya Peraturan Menteri ini, berlaku ketentuan mengenai persyaratan sebagaimana diatur dalam Peraturan Menteri Keuangan Nomor 06/PMK.01/2007 tentang Persyaratan Untuk Menjadi Kuasa Hukum Pada Pengadilan Pajak.",
     "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 06/PMK.01/2007 tentang Persyaratan Untuk Menjadi Kuasa Hukum Pada Pengadilan Pajak, dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -87447,8 +87417,8 @@
    "n_pasal": 31,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Keputusan Menteri Keuangan Nomor 561/KMK.04/2000 tentang Tata Cara Pelaksanaan Penagihan Seketika dan Sekaligus dan Pelaksanaan Surat Paksa dinyatakan tidak berlaku, kecuali untuk hak dan kewajiban perpajakan untuk Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak 2007 dan sebelumnya.",
+    "2. Keputusan Menteri Keuangan Nomor 564/KMK.04/2000 tentang Tata Cara Pelaksanaan Surat Paksa dan Penyitaan di Luar Wilayah Kerja Pejabat yang Menerbitkan Surat Paksa, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -87647,8 +87617,8 @@
    "n_pasal": 9,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Penetapan Wajib Pajak Patuh berdasarkan Keputusan Menteri Keuangan Nomor 544/KMK.04/2000 tentang Kriteria Wajib Pajak yang Dapat Diberikan Pengembalian Pendahuluan Kelebihan Pajak sebagaimana telah diubah dengan Keputusan Menteri Keuangan Nomor 235/KMK.03/2003 masih tetap berlaku sesuai dengan jangka waktu penetapan paling lama sampai dengan tanggal 31 Desember 2008.",
+    "2. Keputusan Menteri Keuangan Nomor 544/KMK.04/2000 tentang Kriteria Wajib Pajak yang Dapat Diberikan Pengembalian Pendahuluan Kelebihan Pajak sebagaimana telah diubah dengan Keputusan Menteri Keuangan Nomor 235/KMK.03/2003, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -87988,10 +87958,8 @@
    "tgl_berlaku": null,
    "ket_berlaku": "diundangkan",
    "berlaku_rinci": [
-    "a.",
-    "b.",
-    "c.",
-    "d."
+    "a. Pembayaran Kembali (Reimbursement) PPN atau PPN dan PPnBM yang telah disampaikan oleh Kepala SKK Migas atau Kepala BPMA kepada Direktorat Jenderal Anggaran dan belum diselesaikan pembayarannya sebelum Peraturan Menteri ini mulai berlaku, diselesaikan berdasarkan Peraturan Menteri Keuangan Nomor 119/PMK.02/2019 tentang Tata Cara Pembayaran Kembali (Reimbursement) Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah atas Perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak Kepada Kontraktor dalam Kegiatan Usaha Hulu Minyak dan Gas Bumi;.",
+    "c. Pembayaran Imbalan (Fee) Penjualan Minyak dan/atau Gas Bumi Bagian Negara yang telah disampaikan oleh Kepala SKK Migas kepada Direktorat Jenderal Anggaran dan belum diselesaikan pembayarannya sebelum Peraturan Menteri ini mulai berlaku, diselesaikan berdasarkan Peraturan Menteri Keuangan Nomor 114/PMK.02/2017 tentang Tata Cara Pembayaran Imbalan (Fee) kepada Penjual Minyak dan/atau Gas Bumi Bagian Negara yang Dibebankan pada Bagian Negara dari Penerimaan Hasil Penjualan Minyak dan/atau Gas Bumi; dan."
    ]
   },
   {
@@ -89149,8 +89117,8 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "Dengan berlakunya Peraturan Menteri Keuangan ini, terhadap permohonan untuk mendapatkan NPPBKC yang telah diajukan sebelum berlakunya Peraturan Menteri Keuangan ini dan belum mendapatkan keputusan, penyelesaiannya dilakukan berdasarkan Keputusan Menteri Keuangan Nomor 641/KMK.05/1997 tentang Pemberian Nomor Pokok Pengusaha Tempat Penjualan Eceran Etil Alkohol dan Minuman Mengandung Etil Alkohol dan Peraturan Menteri Keuangan Nomor 35/PMK.04/2007 tentang Nomor Pokok Pengusaha Barang Kena Cukai untuk Pengusaha Pabrik dan Importir Minuman Mengandung Etil Alkohol.",
-    "1.",
-    "2."
+    "1. Keputusan Menteri Keuangan Nomor 641/KMK.05/1997 tentang Pemberian Nomor Pokok Pengusaha Tempat Penjualan Eceran Etil Alkohol dan Minuman Mengandung Etil Alkohol, sepanjang mengatur ketentuan mengenai minuman mengandung etil alkohol, dinyatakan tidak berlaku.",
+    "2. Peraturan Menteri Keuangan Nomor 35/PMK.04/2007 tentang Nomor Pokok Pengusaha Barang Kena Cukai untuk Pengusaha Pabrik dan Importir Minuman Mengandung Etil Alkohol, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -89556,10 +89524,11 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "Pada saat Peraturan Menteri ini mulai berlaku, terhadap ketentuan mengenai tata cara pengajuan dan penyelesaian keringanan PNBP Terutang yang berlaku pada Instansi Pengelola Bendahara Umum Negara sebelum Peraturan Menteri ini ditetapkan, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Menteri ini atau belum diganti.",
-    "b.",
-    "sebagaimana ditunjukkan dalam Tabel 1.",
-    "b. l.",
-    "5."
+    "b. Simulasi Penyelesaian Keringanan PNBP Dalam Bentuk Penundaan Wajib Bayar dapat mengajukan keringanan atas PNBP Terutang sebelum dilimpahkan ke instansi yang berwenang melakukan pengurusan piutang negara.",
+    "sebagaimana ditunjukkan dalam Tabel 1. Berdasarkan Surat Tagihan PNBP Terutang terse but, PT. A melunasi seluruh kewajiban PNBP Terutang pada tanggal 24 Oktober 2021.",
+    "b. l. Pengajuan keringanan PNBP Terutang dalam bentuk pengangsuran diterima sebelum atau sampai dengan tanggal jatuh tempo pembayaran PNBP. PT. B mengajukan permohonan keringanan PNBP Terutang dalam bentuk pengangsuran.",
+    "sebagaimana ditunjukkan dalam Tabel 1. Besaran pokok PNBP Terutang berdasarkan jumlah kewajiban PNBP untuk setiap kali pembayaran angsuran dalam surat persetujuan keringanan PNBP berupa pengangsuran.",
+    "5. Pengembalian PNBP yang masih dalam Penguasaan Bendahara Penerimaan Dalam kondisi tertentu, pembayaran PNBP yang diterima dari Wajib Bayar belum dapat disetorkan ke kas negara secara langsung."
    ]
   },
   {
@@ -91405,8 +91374,8 @@
    "n_pasal": 14,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Keputusan Menteri Keuangan Nomor 576/KMK.01/2000 tentang Persyaratan Seorang Kuasa untuk Menjalankan Hak dan/atau Memenuhi Kewajiban Menurut Ketentuan Perundang-undangan Perpajakan sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 97/PMK.03/2005 dinyatakan tidak berlaku.",
+    "2. Surat kuasa khusus yang telah dibuat Wajib Pajak berdasarkan Keputusan Menteri Keuangan Nomor 576/KMK.01/2000 tentang Persyaratan Seorang Kuasa untuk Menjalankan Hak dan/atau Memenuhi Kewajiban Menurut Ketentuan Perundang-undangan Perpajakan sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 97/PMK.03/2005 dan disampaikan kepada Direktur Jenderal Pajak oleh Wajib Pajak sebelum berlakunya Peraturan Menteri Keuangan ini, masih berlaku untuk pelaksanaan hak dan/atau memenuhi kewajiban perpajakan sesuai dengan surat kuasa khusus dimaksud."
    ]
   },
   {
@@ -92387,7 +92356,7 @@
    "status": "Dicabut",
    "berlaku_rinci": [
     "Surat kuasa khusus yang telah dibuat Wajib Pajak berdasarkan Peraturan Menteri Keuangan Nomor 22/PMK.03/2008 tentang Persyaratan serta Pelaksanaan Hak dan Kewajiban Seorang Kuasa dan telah disampaikan kepada Direktur Jenderal Pajak oleh Wajib Pajak sebelum Peraturan Menteri ini mulai berlaku, masih dapat dipergunakan untuk pelaksanaan hak dan/atau pemenuhan kewajiban perpajakan sesuai dengan surat kuasa khusus dimaksud.",
-    "a."
+    "a. Peraturan Menteri Keuangan Nomor 22/PMK.03/2008 tentang Persyaratan serta Pelaksanaan Hak dan Kewajiban Seorang Kuasa dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -95154,7 +95123,7 @@
    "berlaku_rinci": [
     "(1) Pembayaran PBB Migas yang dilakukan sendiri oleh Wajib Pajak berlaku untuk Wajib Pajak yang kontraknya ditandatangani setelah berlakunya Peraturan Pemerintah Nomor 79 Tahun 2010 tentang Biaya Operasi yang Dapat Dikembalikan dan Perlakuan Pajak Penghasilan di Bidang Usaha Hulu Minyak dan Gas Bumi.",
     "(2) Pembayaran PBB Panas Bumi yang dilakukan sendiri oleh Wajib Pajak berlaku untuk Wajib Pajak yang memiliki izin pengusahaan Panas Bumi setelah berlakunya Undang-Undang Nomor 27 Tahun 2003 tentang Panas Bumi.",
-    "1."
+    "1. Pada saat Peraturan Menteri ini mulai berlaku, peraturan pelaksanaan Peraturan Menteri Keuangan Nomor 76/PMK.03/2013 tentang Penatausahaan Pajak Bumi dan Bangunan Sektor Pertambangan untuk Pertambangan Minyak Bumi, Gas Bumi, dan Panas Bumi dinyatakan tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Menteri ini dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Menteri ini."
    ]
   },
   {
@@ -95630,7 +95599,7 @@
     "c. pemenuhan/tidak dipenuhinya kriteria sebagaimana dimaksud dalam …………(14) Peraturan Menteri Keuangan Nomor…….Tahun 2024.",
     "2. di luar wilayah Ibu Kota Nusantara : Rp 3.000.000.000,00 Atas penghasilan yang diterima atau diperoleh PT XYZ pada Tahun Pajak 2029 berlaku sebagai berikut:.",
     "(13) berhak untuk memanfaatkan Fasilitas Pajak Penghasilan yang bersifat final dengan tarif sebesar 0% (nol persen) atas Penghasilan dari Peredaran Bruto Usaha Tertentu di Wilayah Ibu Kota Nusantara terhitung sejak tanggal persetujuan sampai dengan tahun 2035.",
-    "b."
+    "b. Dalam pelaksanaan impor berlaku ketentuan larangan dan pembatasan sesuai ketentuan peraturan perundang- undangan yang berlaku."
    ]
   },
   {
@@ -96084,8 +96053,8 @@
    "n_pasal": 10,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Keputusan Menteri Keuangan Nomor 633/KMK.04/1997 tentang Tata Cara Pengembalian Kelebihan Pembayaran Bea Perolehan Hal atas Tanah dan Bangunan dinyatakan tidak berlaku.",
+    "2. Peraturan Pelaksanaan Keputusan Menteri Keuangan Nomor 633/KMK.04/1997, sepanjang tidak bertentangan dengan Peraturan Menteri Keuangan ini tetap berlaku sampai dengan diterbitkannya peraturan pelaksanaan dari Peraturan Menteri Keuangan ini."
    ]
   },
   {
@@ -96222,9 +96191,9 @@
    "n_pasal": 8,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "a.",
-    "b.",
-    "c."
+    "a. Keputusan Menteri Keuangan Nomor 83/KMK.03/2002 tentang Pajak Pertambahan Nilai atas Penyerahan Emas Perhiasan oleh Pengusaha Toko Emas Perhiasan, dicabut dan dinyatakan tidak berlaku;.",
+    "b. Ketentuan Pasal 2 huruf 1 dan Pasal 3 huruf c Peraturan Menteri Keuangan Nomor 75/PMK.03/2010 tentang Nilai Lain sebagai Dasar Pengenaan Pajak sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 38/PMK.011/2013, beserta perubahannya, dinyatakan tidak berlaku; dan.",
+    "c. Ketentuan mengenai perlakuan Pajak Pertambahan Nilai atas penyerahan Emas Perhiasan sebagaimana dimaksud dalam Pasal 1 angka 4 huruf b, Pasal 3 huruf b, dan Pasal 5 huruf b Peraturan Menteri Keuangan Nomor 79/PMK.03/2010 tentang Pedoman Penghitungan Pengkreditan Pajak Masukan Bagi Pengusaha Kena Pajak yang Melakukan Kegiatan Usaha Tertentu, dinyatakan tidak berlaku."
    ]
   },
   {
@@ -96844,9 +96813,9 @@
    "n_pasal": 5,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2.",
-    "3."
+    "1. Keputusan Menteri Keuangan Nomor 506/KMK.03/2004 tentang Pemberlakuan Kode Etik Pegawai di Lingkungan Direktorat Jenderal Pajak pada Kantor Wilayah Direktorat Jenderal Pajak Jakarta I dan Kantor Pelayanan Pajak di Lingkungan Kantor Wilayah Direktorat Jenderal Pajak Jakarta I;.",
+    "2. Keputusan Menteri Keuangan Nomor 512/KMK.03/2004 tentang Pemberlakuan Kode Etik Pegawai di Lingkungan Direktorat Jenderal Pajak pada Kantor Wilayah Direktorat Jenderal Pajak Jakarta Khusus dan Kantor Pelayanan Pajak di Lingkungan Kantor Wilayah Direktorat Jenderal Pajak Jakarta Khusus;.",
+    "3. Keputusan Menteri Keuangan Nomor 69/KMK.03/2006 tentang Pemberlakuan Kode Etik Pegawai di Lingkungan Direktorat Jenderal Pajak pada Kantor Wilayah Maupun Kantor Pelayanan Pajak Madya di Lingkungan Kantor Wilayah Direktorat Jenderal Pajak Sumatera Bagian Tengah, Kantor Wilayah Direktorat Jenderal Pajak Jawa Bagian Barat I, Kantor Wilayah Direktorat Jenderal Pajak Jawa Bagian Barat III, dan Kantor Wilayah Direktorat Jenderal Pajak Bali,."
    ]
   },
   {
@@ -98269,8 +98238,8 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "Pelaksanaan Pertukaran Informasi berdasarkan Peraturan Menteri Keuangan Nomor 60/PMK.03/2014 tentang Tata Cara Pertukaran Informasi (Exchange of Information ) sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 125/PMK.010/2015 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 60/PMK.03/2014 tentang Tata Cara Pertukaran Informasi (Exchange of Information) yang belum selesai sampai dengan sebelum berlakunya Peraturan Menteri ini, dilakukan pemrosesan lebih lanjut sesuai Peraturan Menteri ini.",
-    "a.",
-    "b."
+    "a. Pejabat yang Berwenang untuk melaksanakan Pertukaran Informasi, sejak berlakunya Peraturan Menteri ini sampai dengan sebelum ditetapkan Keputusan Menteri Keuangan yang mengatur mengenai Pejabat yang Berwenang, adalah sesuai dengan Peraturan Menteri Keuangan Nomor 234/PMK.01/2015 tentang Organisasi dan Tata Kerja Kementerian Keuangan; dan.",
+    "b. Peraturan Menteri Keuangan Nomor 60/PMK.03/2014 tentang Tata Cara Pertukaran Informasi (Exchange of Information) (Berita Negara Republik Indonesia Tahun 2014 Nomor 404) sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 125/PMK.010/2015 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 60/PMK.03/2014 tentang Tata Cara Pertukaran Informasi (Exchange of Information) (Berita Negara Republik Indonesia Tahun 2015 Nomor 1016), dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -98544,10 +98513,7 @@
    "status_jdih": null,
    "n_pasal": 19,
    "status": "Berlaku",
-   "berlaku_rinci": [
-    "b.",
-    "2."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 3688,
@@ -99104,10 +99070,7 @@
    "status_jdih": null,
    "n_pasal": 14,
    "status": "Berlaku",
-   "berlaku_rinci": [
-    "a. terhadap Pemberitahuan Pabean yang telah disampaikan dan telah mendapatkan nomor pendaftaran berdasarkan Peraturan Menteri Keuangan Nomor 48/PMK.04/2012 tentang Pemberitahuan Pabean dalam rangka Pemasukan dan Pengeluaran Barang ke dan dari Kawasan yang Telah Ditetapkan Sebagai Kawasan Perdagangan Bebas dan Pelabuhan Bebas (Berita Negara Republik Indonesia Tahun 2012 Nomor 332), masih tetap berlaku sampai dengan 30 (tiga puluh) hari terhitung sejak berlakunya Peraturan Menteri ini; dan.",
-    "b."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 3709,
@@ -99861,10 +99824,7 @@
    "status_jdih": null,
    "n_pasal": 29,
    "status": "Berlaku",
-   "berlaku_rinci": [
-    "b.",
-    "c."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 3737,
@@ -100223,8 +100183,8 @@
    "n_pasal": 18,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
-    "b.",
+    "a. Kepala Kantor Wilayah sebelum berlakunya Peraturan Menteri Keuangan ini, Pembebasan Cukai diselesaikan berdasarkan dengan Keputusan Menteri Keuangan Nomor 243/KMK.05/1996 tentang Pembebasan Cukai sebagaimana telah diubah dengan Keputusan Menteri Keuangan Nomor 36/KMK.05/1998;.",
+    "b. Direktur Jenderal c.q. Direktur Cukai sebelum berlakunya Peraturan Menteri Keuangan ini Pembebasan Cukai diselesaikan berdasarkan dengan Keputusan Menteri Keuangan Nomor 243/KMK.05/1996 tentang Pembebasan Cukai sebagaimana telah diubah dengan Keputusan Menteri Keuangan Nomor 36/KMK.05/1998;.",
     "Pada saat Peraturan Menteri Keuangan ini berlaku, Keputusan Menteri Keuangan Nomor 243/KMK.05/1996 tentang Pembebasan Cukai sebagaimana telah diubah dengan Keputusan Menteri Keuangan Nomor 36/KMK.05/1998 dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -100453,7 +100413,7 @@
    "n_pasal": 13,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "b.",
+    "b. SKA Form JIEPA yang diterbitkan sebelum dan pada tanggal 25 Juni 2023 masih dapat digunakan sampai masa berlaku SKA;.",
     "Peraturan Menteri ini mulai berlaku pada tanggal 1 Mei 2023."
    ]
   },
@@ -101601,8 +101561,8 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "Dalam hal Iuran Asuransi Kesehatan dan Tunjangan Pemeliharaan Kesehatan Veteran Non Tuvet masih dianggarkan dalam Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2009, Peraturan Menteri Keuangan ini masih berlaku sampai dengan ditetapkannya pengganti Peraturan Menteri Keuangan ini.",
-    "1.",
-    "2."
+    "1. Keputusan Menteri Keuangan Nomor 378/KMK.02/2003 tentang Subsidi dan luran Pemerintah Dalam Penyelenggaraan Asuransi Kesehatan bagi Pegawai Negeri Sipil dan Penerima Pensiun tetap berlaku, sepanjang tidak bertentangan dan belum diubah berdasarkan Peraturan Menteri Keuangan ini; dan.",
+    "2. Peraturan Menteri Keuangan Nomor 31 / PMK.02/ 2007 tentang Tata Cara Penyediaan, Pelaksanaan dan Pertanggungjawaban Alokasi Dana luran Asuransi Kesehatan dan Tunjangan Pemeliharaan Kesehatan Veteran Non Tunjangan Veteran Tahun Anggaran 2007, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -102042,7 +102002,7 @@
    "berlaku_rinci": [
     "Ketentuan mengenai Pembukuan dengan stelsel kas untuk tujuan perpajakan sebagaimana dimaksud dalam Peraturan Menteri ini mulai berlaku pada Tahun Pajak 2022.",
     "a. peraturan pelaksanaan dari Peraturan Menteri Keuangan Nomor 197/PMK.03/2007 tentang Bentuk dan Tata Cara Pencatatan bagi Wajib Pajak Orang Pribadi, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Menteri ini; dan.",
-    "b."
+    "b. Peraturan Menteri Keuangan Nomor 197/PMK.03/2007 tentang Bentuk dan Tata Cara Pencatatan bagi Wajib Pajak Orang Pribadi, dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -102461,11 +102421,10 @@
    "status": "Berlaku",
    "n_pasal": 62,
    "berlaku_rinci": [
-    "a.",
-    "b.",
-    "d.",
-    "f.",
-    "2."
+    "a. Izin Praktik yang telah diterbitkan berdasarkan Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 175/PMK.01/2022 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak sebelum Peraturan Menteri ini berlaku, dinyatakan tetap berlaku sebagai Izin Konsultan Pajak sebagaimana diatur dalam Peraturan Menteri ini.",
+    "b. Izin Praktik, peningkatan Izin Praktik, dan/atau layanan administrasi Konsultan Pajak lainnya yang masih dalam proses penyelesaian sebelum berlakunya Peraturan Menteri ini, persyaratannya tetap mengacu Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 175/PMK.01/2022 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak dan penyelesaiannya dilakukan berdasarkan Peraturan Menteri ini.",
+    "d. Teguran tertulis, pembekuan Izin Praktik, dan pencabutan Izin Praktik yang telah ditetapkan berdasarkan Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 175/PMK.01/2022 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak, dinyatakan tetap berlaku sampai dengan berakhirnya jangka waktu sanksi.",
+    "2. Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak (Berita Negara Republik Indonesia Tahun 2014 Nomor 761) sebagaimana telah diubah dengan Peraturan Menteri Keuangan Nomor 175/PMK.01/2022 tentang Perubahan atas Peraturan Menteri Keuangan Nomor 111/PMK.03/2014 tentang Konsultan Pajak (Berita Negara Republik Indonesia Tahun 2022 Nomor 1203), dicabut dan dinyatakan tidak berlaku."
    ]
   },
   {
@@ -103296,7 +103255,7 @@
    "n_pasal": 16,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "1.",
+    "1. Keputusan Ketua Pengadilan Pajak tentang Ijin Kuasa Hukum dan Kartu Tanda Pengenal, yang masih berlaku yang berlandaskan pada KMK 450/2003, masih berlaku sampai dengan berakhirnya jangka waktu masa berlakunya Keputusan Ketua Pengadilan Pajak tersebut.",
     "Pada saat Peraturan Menteri Keuangan ini mulai berlaku, maka Keputusan Menteri Keuangan Nomor 450/KMK.01/2003 tentang Persyaratan Untuk Menjadi Kuasa Hukum Pada Pengadilan Pajak (KMK 450/2003) dicabut dan dinyatakan tidak berlaku."
    ]
   },
@@ -103919,10 +103878,7 @@
    "status_jdih": null,
    "status": "Berlaku",
    "n_pasal": 17,
-   "berlaku_rinci": [
-    "a.",
-    "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 51/PMK.010/2022 tentang Penetapan Tarif Bea Masuk dengan Skema User Specific Duty Free Scheme dalam Rangka Persetujuan antara Republik Indonesia dan Jepang mengenai suatu Kemitraan Ekonomi (Agreement between the Republic of Indonesia and Japan for an Economic Partnership) (Berita Negara Republik Indonesia Tahun 2022 Nomor 351), dicabut dan dinyatakan tidak berlaku."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 3894,
@@ -104113,8 +104069,8 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "Dengan berlakunya Peraturan Menteri Keuangan ini, pita cukai yang telah dipesan berdasarkan permohonan penyediaan pita cukai dengan tarif cukai sebagaimana dimaksud dalam Peraturan Menteri Keuangan Nomor 90/PMK.04/2006 tentang Penetapan Tarif Cukai Minuman Dan Konsentrat Yang Mengandung Etil Alkohol dan tidak direalisasikan dengan dokumen pemesanan pita cukai sampai dengan tanggal 31 Maret 2010, tidak dikenakan biaya pengganti pencetakan pita cukai.",
-    "1.",
-    "2."
+    "1. Peraturan Menteri Keuangan Nomor 89/PMK.04/2006 tentang Penetapan Tarif Cukai Etil Alkohol Atau Etanol dan Peraturan Menteri Keuangan Nomor 90/PMK.04/2006 tentang Penetapan Tarif Cukai Minuman Dan Konsentrat Yang Mengandung Etil Alkohol, dicabut dan dinyatakan tidak berlaku;.",
+    "2. Lampiran IV nomor a, nomor a1, nomor a2, nomor a3, dan nomor a4, serta Lampiran VI nomor a, nomor a1, dan nomor a2, sebagaimana ditetapkan dalam Peraturan Menteri Keuangan Nomor 620/PMK.03/2004 tentang Jenis Barang Kena Pajak yang Tergolong Mewah Selain Kendaraan Bermotor yang Dikenakan Pajak Penjualan atas Barang Mewah sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 103/PMK.03/2009 , dinyatakan tidak berlaku."
    ]
   },
   {
@@ -104278,8 +104234,7 @@
    "berlaku_rinci": [
     "(1) berlaku sampai dengan 31 Desember 2025.",
     "Peraturan Menteri ini mulai berlaku setelah 7 (tujuh) hari terhitung sejak tanggal diundangkan.",
-    "1.",
-    "4.",
+    "4. Subpos 8482.40 berlaku hanya untuk bantalan 4. Subheading 8482.40 applies only to bearings yang rol silindrisnya mempunyai diameter which cylindrical rollers of a uniform diameter seragam tidak melebihi 5 mm dan mempunyai not exceeding 5 mm and having a length which panjang sekurang-kurangnya tiga kali is at least three times the diameter.",
     "perekam dan pereproduksi gambar dan suara television image and sound recorders and televisi, dan bagian serta aksesori dari barang reproducers, and parts and accessories of such tersebut articles Catatan."
    ]
   },
@@ -107391,9 +107346,9 @@
    "n_pasal": 82,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
+    "a. Kontrak dalam peneetakan Meterai Tempel, distribusi dan penjualan Meterai Tempel, serta pembuatan dan distribusi Meterai Elektronik yang dibuat berdasarkan Peraturan Menteri Keuangan Nomor 133/PMK.03/2021 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 86 Tahun 2021 tentang Pengadaan, Pengelolaan, dan Penjualan Meterai dinyatakan tetap berlaku sampai dengan terpenuhinya seluruh hak dan kewajiban sesuai dengan ketentuan peraturan perundang-undangan;.",
     "b. besaran kompensasi pencetakan per keping Meterai Tempel, besaran kompensasi distribusi dan penjualan per keping Meterai Tempel, serta besaran kompensasi pembuatan dan distribusi per unit Meterai Elektronik yang ditetapkan berdasarkan Peraturan Menteri Keuangan Nomor 133/PMK.03/2021 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 86 Tahun 2021 tentang Pengadaan, Pengelolaan, dan Penjualan Meterai dinyatakan tetap berlaku;.",
-    "c."
+    "c. Izin pembuatan Meterai Dalam Bentuk Lain yang diterbitkan berdasarkan Peraturan Menteri Keuangan Nomor 133/PMK.03/2021 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 86 Tahun 2021 tentang Pengadaan, Pengelolaan, dan Penjualan Meterai dinyatakan tetap berlaku sampai dengan masa berlaku izin berakhir atau izin dicabut;."
    ]
   },
   {
@@ -108049,7 +108004,7 @@
    "n_pasal": 11,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
+    "a. SKA Form D yang diterbitkan sampai dengan tanggal 31 Oktober 2022 dengan menggunakan format sebagaimana tercantum dalam Lampiran huruf A angka VII Peraturan Menteri Keuangan Nomor 131/PMK.04/2020 tentang Tata Cara Pengenaan Tarif Bea Masuk atas Barang Impor berdasarkan Persetujuan Perdagangan Barang ASEAN, masih tetap berlaku dan dilakukan pemrosesan berdasarkan ketentuan sebagaimana diatur dalam Peraturan Menteri ini; dan.",
     "b. terhadap pemberitahuan pabean impor, PPFTZ-01 pemasukan barang ke Kawasan Bebas dari luar Daerah Pabean, dan pemberitahuan pabean pemasukan barang ke KEK dari luar Daerah Pabean, yang dilampiri dengan SKA Form D yang diterbitkan berdasarkan amandemen Operational Certification Procedures (OCP) ASEAN Trade In Goods Agreement dan amandemen SKA Form D terhitung sejak tanggal 1 Mei 2022 sampai dengan berlakunya Peraturan Menteri ini, dilakukan pemrosesan berdasarkan ketentuan sebagaimana diatur dalam Peraturan Menteri ini.",
     "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan."
    ]
@@ -110973,8 +110928,7 @@
    "status": "Berlaku",
    "berlaku_rinci": [
     "(1) dan Pasal 20 berlaku sejak tanggal 1 April 2010.",
-    "a.",
-    "b."
+    "b. Peraturan pelaksanaan dari Peraturan Pemerintah Nomor 144 Tahun 2000 tentang Jenis Barang dan Jasa yang Tidak Dikenakan Pajak Pertambahan Nilai dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Undang-Undang Pajak Pertambahan Nilai dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Pemerintah ini."
    ]
   },
   {
@@ -113987,8 +113941,9 @@
    "n_pasal": 2,
    "status": "Dicabut",
    "berlaku_rinci": [
-    "a.",
-    "b."
+    "a. Kontrak Kerja Sama yang telah ditandatangani sebelum berlakunya Undang-Undang Nomor 22 Tahun 2001 tentang Minyak dan Gas Bumi tetap berlaku sampai dengan tanggal berakhirnya kontrak yang bersangkutan.",
+    "b. Kontrak Kerja Sama yang telah ditandatangani setelah Undang-Undang Nomor 22 Tahun 2001 tentang Minyak dan Gas Bumi dan sebelum berlakunya Peraturan Pemerintah Nomor 79 Tahun 2010 tentang Biaya Operasi Yang Dapat Dikembalikan dan Perlakuan Pajak Penghasilan di Bidang Usaha Hulu Minyak dan Gas Bumi tetap berlaku sampai dengan tanggal berakhirnya kontrak yang bersangkutan.",
+    "a. Terhadap Kontrak Kerja Sama yang telah ditandatangani setelah berlakunya Peraturan Pemerintah Nomor 79 Tahun 2010 tentang Biaya Operasi Yang Dapat Dikembalikan dan Perlakuan Pajak Penghasilan di Bidang Usaha Hulu Minyak dan Gas Bumi tetap berlaku sampai dengan tanggal berakhirnya kontrak yang bersangkutan."
    ]
   },
   {
@@ -114071,9 +114026,9 @@
    "n_pasal": 5,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "1.",
-    "2.",
-    "3."
+    "1. Jasa angkutan udara dalam negeri dan jasa telekomunikasi, mulai berlaku untuk pembayaran yang dilakukan sejak tanggal 15 Januari 1989;.",
+    "2. Barang Kena Pajak dan Jasa Kena Pajak kepada badan tertentu baik Pemerintah maupun Swasta yang ditunjuk sebagai Pemungut Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah, mulai berlaku untuk pembayaran yang dilakukan sejak tanggal 1 Januari 1989;.",
+    "3. Barang Kena Pajak oleh Pedagang Besar dan Jasa Kena Pajak lainnya oleh Pengusaha Jasa Kena Pajak, mulai berlaku untuk penyerahan yang terjadi sejak tanggal 1 April 1988."
    ]
   },
   {
@@ -115025,10 +114980,7 @@
    "status_jdih": null,
    "n_pasal": 7,
    "status": "Berlaku",
-   "berlaku_rinci": [
-    "a.",
-    "b."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 4310,
@@ -117991,7 +117943,7 @@
    "n_pasal": 21,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "b.",
+    "b. Peraturan Pemerintah Nomor 35 Tahun 2005 tentang Pungutan Ekspor Atas Barang Ekspor Tertentu (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 82, Tambahan Lembaran Negara Republik Indonesia Nomor 4531), dicabut dan dinyatakan tidak berlaku.",
     "(2) Peraturan pelaksanaan dari Peraturan Pemerintah Nomor 35 Tahun 2005 tentang Pungutan Ekspor Atas Barang Ekspor Tertentu (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 82, Tambahan Lembaran Negara Republik Indonesia Nomor 4531 yang telah ada tetap berlaku sepanjang tidak bertentangan dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Pemerintah ini."
    ]
   },
@@ -120772,8 +120724,8 @@
    "n_pasal": 44,
    "status": "Berlaku",
    "berlaku_rinci": [
-    "a.",
-    "b."
+    "a. Undang-undang Nomor 62 Tahun 1958 tentang Kewarganegaraan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 1958 Nomor 113, Tambahan Lembaran Negara Nomor 1647) sebagaimana telah diubah dengan Undang-undang Nomor 3 Tahun 1976 tentang Perubahan Pasal 18 Undang-undang Nomor 62 Tahun 1958 tentang Kewarganegaraan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 1976 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 3077) dicabut dan dinyatakan tidak berlaku;.",
+    "b. Peraturan Pelaksanaan Undang-undang Nomor 62 Tahun 1958 tentang Kewarganegaraan Republik Indonesia sebagaimana telah diubah dengan Undang-undang Nomor 3 Tahun 1976 tentang Perubahan Pasal 18 Undang-undang Nomor 62 Tahun 1958 tentang Kewarganegaraan Republik Indonesia dinyatakan masih tetap berlaku sepanjang tidak bertentangan atau belum diganti berdasarkan ketentuan dalam Undang-undang ini."
    ]
   },
   {
@@ -124523,8 +124475,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": [
-    "1.",
-    "2."
+    "1. Tahapan Pemeriksaan Bukti Permulaan sebelum tanggal berlakunya Peraturan Direktur Jenderal Pajak ini, mengacu pada Keputusan Direktur Jenderal Pajak Nomor KEP-272/PJ./2002 tentang Petunjuk Pelaksanaan Pengamatan, Pemeriksaan Bukti Permulaan, dan Penyidikan Tindak Pidana di Bidang Perpajakan.",
+    "2. Keputusan Direktur Jenderal Pajak Nomor KEP-272/PJ./2002 tentang Petunjuk Pelaksanaan Pengamatan, Pemeriksaan Bukti Permulaan, dan Penyidikan Tindak Pidana di Bidang Perpajakan yang berkaitan dengan Pemeriksaan Bukti Permulaan, dicabut dan dinyatakan tidak berlaku."
    ],
    "n_pasal": 21,
    "status": "Berlaku"
@@ -127891,8 +127843,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": [
-    "a.",
-    "b."
+    "a. Lampiran I nomor urut 95 sampai dengan 124 Keputusan Menteri Keuangan Nomor 28/KM.1/2004 dinyatakan tidak berlaku.",
+    "b. Lampiran II nomor urut 379 sampai dengan 499, Lampiran III nomor urut 298 sampai dengan 315, Lampiran IV nomor urut 34 sampai dengan 39 Keputusan Menteri Keuangan Nomor 28/KM.1/2004 dinyatakan tidak berlaku setelah diterapkannya organisasi dan tata kerja Kantor Pelayanan Pajak Pratama di lingkungan Kantor Wilayah Direktorat Jenderal Pajak Jakarta I secara bertahap melalui Keputusan Direktur Jenderal Pajak."
    ],
    "n_pasal": 3,
    "status": "Berlaku"
@@ -132843,7 +132795,7 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": [
-    "Dengan berlakunya keputusan ini, maka Keputusan Menteri Keuangan RI Nomor 3484/KM.5/1997 tanggal 17 Nopember 1997 Jo.",
+    "Dengan berlakunya keputusan ini, maka Keputusan Menteri Keuangan RI Nomor 3484/KM.5/1997 tanggal 17 Nopember 1997 Jo. Nomor : 737/KM.5/1999 tanggal 26 April 1999 dinyatakan tidak berlaku lagi.",
     "Keputusan ini berlaku sejak tanggal ditetapkan dan merupakan bagian yang tidak terpisahkan dari Keputusan Menteri Keuangan RI Nomor : 50/KMK.05/1996 tanggal 29 Januari 1996, dengan catatan akan diadakan pembetulan seperlunya apabila ternyata di kemudian hari terdapat kekeliruan dalam penetapan ini."
    ],
    "n_pasal": 2,

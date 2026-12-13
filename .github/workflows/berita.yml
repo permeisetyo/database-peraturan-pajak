@@ -1,0 +1,49 @@
+name: Berita pajak
+
+# Mengambil siaran pers dan pengumuman terbaru dari pajak.go.id setiap 3 jam,
+# meringkasnya dengan AI (bila secret ANTHROPIC_API_KEY diatur), lalu menerbitkan dist/berita.json.
+on:
+  schedule:
+    - cron: '41 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: data-peraturan
+  cancel-in-progress: false
+
+jobs:
+  berita:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q -r requirements.txt
+      - name: Tarik dan ringkas berita
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/berita.py
+      - name: Susun ulang paket aplikasi
+        run: python scripts/terbitkan.py
+      - name: Simpan ke repositori
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -q -m "Berita pajak $(date -u +%F\ %H:%M)" && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

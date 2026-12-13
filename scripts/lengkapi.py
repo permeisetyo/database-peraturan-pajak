@@ -11,13 +11,14 @@ Hasil ditulis langsung ke data/pasal/<id>.json, keterangannya ke data/teks_tamba
 """
 import json, os, re, shutil, subprocess, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
-import djp, jdih, teks
+import djp, jdih, teks, bpk
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PASAL = os.path.join(ROOT, 'data', 'pasal')
 TAMBAHAN = os.path.join(ROOT, 'data', 'teks_tambahan.json')
 MAKS_HAL = 80          # halaman OCR per naskah (lampiran tabel panjang tidak perlu)
 MAKS_COBA = 2          # percobaan per peraturan sebelum dilewati
+VERSI = 2              # naikkan bila cara melengkapi berubah: hitungan percobaan lama diulang dari nol
 URUT_JENIS = {'UU': 0, 'PERPPU': 0, 'PP': 1, 'PERPRES': 2, 'KEPPRES': 2, 'PMK': 3, 'PER': 4, 'KMK': 5, 'KEP': 6, 'SE': 7}
 
 def muat(f, d):
@@ -91,9 +92,19 @@ def satu(p):
         except Exception as e:
             print('  ! pajak.go.id gagal', p.get('nomor_lengkap'), e)
     pdf = url_pdf(p)
-    if not pdf: return [], {'alasan': 'tanpa PDF'}
-    isi = unduh(pdf)
-    if not isi: return [], {'alasan': 'PDF tidak terunduh'}
+    isi = None
+    if pdf:
+        try: isi = unduh(pdf)
+        except Exception as e: print('  ! unduh gagal', pdf, e)
+    if not isi:
+        # cadangan resmi: JDIH BPK (UU, Perppu, PP, Perpres, Keppres, PMK, KMK)
+        try:
+            pdf = bpk.cari_pdf(p.get('_kode'), p.get('nomor'), p.get('tahun'))
+            isi = bpk.ambil(pdf).content if pdf else None
+            if isi and isi[:5] != b'%PDF-': isi = None
+        except Exception as e:
+            print('  ! JDIH BPK gagal', p.get('nomor_lengkap'), e); isi = None
+    if not isi: return [], {'alasan': 'PDF tidak tersedia di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK'}
     txt, ocr = teks_pdf(isi)
     if len(txt.strip()) < 200: return [], {'alasan': 'PDF tanpa teks'}
     ps = pecah_teks(txt)
@@ -102,6 +113,8 @@ def satu(p):
 def lengkapi(db, st, habis):
     """Dipanggil tarik_massal.py pada mode pantau, memakai sisa waktu jalan."""
     jk = {j['id']: j['kode'] for j in db['jenis_peraturan']}
+    if st.get('lengkapi_versi') != VERSI:
+        st['lengkapi'] = {}; st['lengkapi_versi'] = VERSI   # cara baru: semua yang gagal dicoba lagi
     coba = st.setdefault('lengkapi', {})
     tamb = muat(TAMBAHAN, {})
     calon = [p for p in db['peraturan'] if not os.path.exists(os.path.join(PASAL, f"{p['id']}.json"))

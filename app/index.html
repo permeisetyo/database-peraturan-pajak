@@ -33,12 +33,14 @@ button,.itm,.sub{transition:transform .16s cubic-bezier(.2,.8,.2,1),opacity .16s
 .card,[data-p]{--acc:#0a6cff;--acc-soft:#e6f0ff;--acc-ink:#0a4fb8;--acc-d:#0858d4;--hero:linear-gradient(135deg,#0b2a6f,#0a6cff)}
 [data-p="1"]{--acc:#0d9488;--acc-soft:#e0f4f1;--acc-ink:#0f766e;--acc-d:#0f766e;--hero:linear-gradient(135deg,#134e4a,#14b8a6)}
 [data-p="2"]{--acc:#7c3aed;--acc-soft:#efe9fe;--acc-ink:#5b21b6;--acc-d:#6d28d9;--hero:linear-gradient(135deg,#3b0764,#7c3aed)}
+[data-p="4"]{--acc:#e11d48;--acc-soft:#fde8ee;--acc-ink:#be123c;--acc-d:#be123c;--hero:linear-gradient(135deg,#4c0519,#e11d48)}
 [data-p="3"]{--acc:#ea580c;--acc-soft:#fff0e6;--acc-ink:#c2410c;--acc-d:#c2410c;--hero:linear-gradient(135deg,#7c2d12,#ea580c)}
 html[data-theme=dark] .card,html[data-theme=dark] [data-p]{--acc:#2f7dff;--acc-soft:#14284d;--acc-ink:#8dbaff;--acc-d:#2468d8}
 html[data-theme=dark] [data-p="1"]{--acc:#14b8a6;--acc-soft:#0f2e2b;--acc-ink:#5eead4;--acc-d:#0f9488}
 html[data-theme=dark] [data-p="2"]{--acc:#8b5cf6;--acc-soft:#2a1d47;--acc-ink:#c4b5fd;--acc-d:#7c3aed}
+html[data-theme=dark] [data-p="4"]{--acc:#f43f5e;--acc-soft:#3b0d18;--acc-ink:#fda4af;--acc-d:#e11d48}
 html[data-theme=dark] [data-p="3"]{--acc:#f0701f;--acc-soft:#3b1f0e;--acc-ink:#ffab74;--acc-d:#d3601a}
-.tpst{display:flex;font:inherit;align-items:center;gap:8px;margin-top:calc(var(--u)*8)}.tpbar{flex:none;display:flex;gap:2px;width:calc(var(--u)*70);height:6px;border-radius:99px;overflow:hidden;background:rgb(255 255 255/.18)}.tpbar i{display:block;height:100%}.tpbar .b{background:#fff}.tpbar .u{background:rgb(255 255 255/.6)}.tpbar .c{background:rgb(255 255 255/.28)}.tpst .tps{font:600 calc(var(--u)*11.5) var(--body);letter-spacing:0;opacity:.85;overflow:hidden;text-overflow:ellipsis}
+.tpst{display:flex;font:inherit;align-items:center;gap:8px;margin-top:calc(var(--u)*8)}.tpbar{flex:none;display:flex;gap:2px;width:calc(var(--u)*70);height:6px;border-radius:99px;overflow:hidden;background:rgb(255 255 255/.18)}.tpbar i{display:block;height:100%}.tpbar .b{background:#4ade80}.tpbar .u{background:#facc15}.tpbar .c{background:#f87171}.tpst .tps{font:600 calc(var(--u)*11.5) var(--body);letter-spacing:0;opacity:.85;overflow:hidden;text-overflow:ellipsis}
 #tpBig .nwj{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #tpM1 small,#tpM2 small,#kM1 small,#kM2 small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #dbVer{cursor:pointer}
@@ -86,9 +88,9 @@ html.spl,html.spl body{background:#fff}html.spl[data-spl=dark],html.spl[data-spl
 .top h1 span{font:800 calc(var(--u)*20)/1.05 var(--head);letter-spacing:-.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .top h1 small{font:600 calc(var(--u)*11.5)/1 var(--body);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ib{width:calc(var(--u)*40);height:calc(var(--u)*40);border-radius:50%;background:var(--tile);color:var(--mute);display:grid;place-items:center;flex:none}
-.tabs{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin:0 var(--px);padding:3px;background:var(--tile);border-radius:14px;touch-action:none;user-select:none;-webkit-user-select:none}
-.thumb{position:absolute;top:3px;bottom:3px;left:3px;width:calc((100% - 6px)/4);background:var(--acc);border-radius:11px;box-shadow:0 3px 10px color-mix(in srgb,var(--acc) 30%,transparent);transition:transform .35s var(--ease),background .35s}
-.tab{position:relative;z-index:1;padding:calc(var(--u)*10) 0;font:600 calc(var(--u)*13) var(--body);color:var(--mute);white-space:nowrap}
+.tabs{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin:0 var(--px);padding:3px;background:var(--tile);border-radius:14px;touch-action:none;user-select:none;-webkit-user-select:none}
+.thumb{position:absolute;top:3px;bottom:3px;left:3px;width:calc((100% - 6px)/5);background:var(--acc);border-radius:11px;box-shadow:0 3px 10px color-mix(in srgb,var(--acc) 30%,transparent);transition:transform .35s var(--ease),background .35s}
+.tab{position:relative;z-index:1;padding:calc(var(--u)*10) 0;font:600 calc(var(--u)*12.5) var(--body);color:var(--mute);white-space:nowrap}
 .tab[aria-selected=true]{color:#fff}
 .view{flex:1;min-height:0;overflow:hidden;touch-action:pan-y}
 .bz{flex:none;display:flex;gap:8px;margin:6px var(--px) calc(10px + env(safe-area-inset-bottom,0px));padding:6px;border-radius:18px;background:var(--tile);box-shadow:inset 0 0 0 1px var(--line)}
@@ -168,9 +170,9 @@ html.spl,html.spl body{background:#fff}html.spl[data-spl=dark],html.spl[data-spl
 .gopen{display:block;width:100%;margin-top:10px;padding:11px 14px;border-radius:12px;background:var(--acc);color:#fff;font:700 calc(var(--u)*13.5) var(--body);text-align:center}
 .bzb{flex:none;width:50px;border-radius:13px;display:grid;place-items:center;background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgb(0 0 0/.06)}
 .bzb:active{transform:scale(.94)}
-.track{display:flex;width:400%;height:100%;transition:transform .42s var(--ease)}
+.track{display:flex;width:500%;height:100%;transition:transform .42s var(--ease)}
 .track.drag{transition:none}
-.slide{width:25%;height:100%;padding:calc(var(--u)*10) var(--px) 0;display:flex;flex-direction:column;gap:var(--g);min-width:0}
+.slide{width:20%;height:100%;padding:calc(var(--u)*10) var(--px) 0;display:flex;flex-direction:column;gap:var(--g);min-width:0}
 .scr{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;margin:0 calc(var(--px)*-1);padding:0 var(--px) calc(var(--u)*18)}
 .scr::-webkit-scrollbar{display:none}
 .hero{flex:none;border-radius:24px;padding:calc(var(--u)*16);color:#fff;background:var(--hero);display:flex;flex-direction:column;gap:calc(var(--u)*10);justify-content:space-between;box-sizing:border-box}
@@ -198,12 +200,14 @@ html[data-theme=dark] .srch{background:#0f1218;color:var(--mute)}html[data-theme
 .lh button b{font-size:inherit;color:var(--acc-ink)}
 .list{display:flex;flex-direction:column;gap:var(--g)}
 .itm{display:block;width:100%;text-align:left;background:var(--tile);border-radius:18px;padding:calc(var(--u)*12) calc(var(--u)*14);color:var(--ink)}
-.itm .bd{display:flex;align-items:center;gap:6px;margin-bottom:calc(var(--u)*6)}
-.itm .bd .tp{margin-left:auto;font-size:calc(var(--u)*11.5);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.itm .bd{display:flex;flex-wrap:wrap;align-items:center;align-content:flex-start;column-gap:calc(var(--u)*8);row-gap:calc(var(--u)*8);height:calc(var(--u)*22);overflow:hidden;margin-bottom:calc(var(--u)*2)}
+.itm .bd h3{flex:0 1 auto;max-width:100%;min-width:0;line-height:calc(var(--u)*22);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.itm .bd .nm{display:flex;align-items:center;gap:calc(var(--u)*9);flex:0 1 auto;min-width:0;max-width:100%}.dot{flex:none;width:calc(var(--u)*9);height:calc(var(--u)*9);border-radius:50%;background:#22c55e;box-shadow:0 0 0 calc(var(--u)*2.5) rgb(34 197 94/.18)}.dot.chg,.dot.part{background:#eab308;box-shadow:0 0 0 calc(var(--u)*2.5) rgb(234 179 8/.2)}.dot.rev{background:#ef4444;box-shadow:0 0 0 calc(var(--u)*2.5) rgb(239 68 68/.18)}.dot.fut{background:#9ca3af;box-shadow:0 0 0 calc(var(--u)*2.5) rgb(156 163 175/.2)}
+.lgd{flex:none;display:flex;align-items:center;justify-content:space-between;gap:calc(var(--u)*6);margin:calc(var(--u)*8) 0 calc(var(--u)*2);padding:calc(var(--u)*9) calc(var(--u)*12);background:var(--tile);border-radius:14px;font:500 calc(var(--u)*12) var(--body);color:var(--mute)}.lgd span{display:flex;align-items:center;gap:calc(var(--u)*7);white-space:nowrap}
+.itm .bd .tp{flex:none;margin-left:auto;font-size:calc(var(--u)*11.5);color:var(--mute);white-space:nowrap}
 .itm h3{margin:0;font:800 calc(var(--u)*17)/1.15 var(--head);letter-spacing:-.02em}
-.itm p{margin:calc(var(--u)*3) 0 0;font-size:calc(var(--u)*13);line-height:1.4;color:var(--ink);opacity:.82;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.itm p{margin:calc(var(--u)*3) 0 0;font-size:calc(var(--u)*13);line-height:1.4;color:var(--ink);opacity:.82;text-align:left;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:calc(2em * 1.4);max-height:calc(2em * 1.4)}
 .itm .hit{margin-top:calc(var(--u)*6);font:600 calc(var(--u)*12) var(--body);color:var(--acc-ink)}
-.itm .chg{margin-top:calc(var(--u)*4);font-size:calc(var(--u)*12);color:var(--mute)}
 .bj,.bs{flex:none;font:700 calc(var(--u)*10.5)/1 var(--body);border-radius:99px;padding:4px 8px;white-space:nowrap}
 .bj{background:var(--acc-soft);color:var(--acc-ink)}
 .bs{background:var(--ok-soft);color:var(--ok)}
@@ -219,7 +223,7 @@ html[data-theme=dark] .bs.chg{background:#3a2f0e;color:#f4cf5b}html[data-theme=d
 <h1><span>Database Peraturan Pajak</span><small>PPh · PPN · KUP · Penagihan · PBB · Bea Masuk</small></h1>
 <button class="ib" id="gearBtn" aria-label="Pengaturan" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></header>
 <nav class="tabs" role="tablist" id="tabs"><i class="thumb" id="thumb"></i>
-<button class="tab" role="tab" id="tab0" data-go="0">Cari</button><button class="tab" role="tab" id="tab1" data-go="1">Topik</button><button class="tab" role="tab" id="tab2" data-go="2">Kalender</button><button class="tab" role="tab" id="tab3" data-go="3">Simpan</button></nav>
+<button class="tab" role="tab" id="tab0" data-go="0">Cari</button><button class="tab" role="tab" id="tab1" data-go="1">Topik</button><button class="tab" role="tab" id="tab2" data-go="2">Kalender</button><button class="tab" role="tab" id="tab3" data-go="3">Simpan</button><button class="tab" role="tab" id="tab4" data-go="4">Berita</button></nav>
 <div class="view" id="view"><div class="track" id="track">
 
 <article class="slide" data-p="0" aria-label="Cari">
@@ -227,6 +231,7 @@ html[data-theme=dark] .bs.chg{background:#3a2f0e;color:#f4cf5b}html[data-theme=d
   <div class="mini"><button type="button" id="nwM1"><small id="nwM1k"></small><b id="nwM1v"></b></button><button type="button" id="nwM2"><small id="nwM2k"></small><b id="nwM2v"></b></button></div></div>
  <div class="sbar" id="sBar" role="button" tabindex="0" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span id="sBarT"></span><em id="sBarF"></em><button type="button" class="sbx" id="sBarX" aria-label="Hapus pencarian dan filter" hidden></button></div>
  <div class="lh"><b id="resT">Hasil pencarian</b><button type="button" id="sortBtn">Urut: <b id="sortV"></b></button></div>
+ <div class="lgd" aria-label="Keterangan status"><span><i class="dot"></i>Berlaku</span><span><i class="dot chg"></i>Diubah</span><span><i class="dot rev"></i>Dicabut</span><span><i class="dot fut"></i>Belum berlaku</span></div>
  <div class="scr" id="scr0"><div class="list" id="res"></div><p class="demo">Data uji · cocokkan dengan naskah resmi di JDIH sebelum dipakai</p></div>
 </article>
 
@@ -235,7 +240,13 @@ html[data-theme=dark] .bs.chg{background:#3a2f0e;color:#f4cf5b}html[data-theme=d
 .skv,.skn{flex:none;display:flex;flex-direction:column;align-items:flex-end;max-width:46%;font-style:normal;text-align:right;line-height:1.15;margin-right:2px}
 .skv b{font:800 calc(var(--u)*13.5) var(--head);color:var(--acc-ink);white-space:nowrap}
 .skv small,.skn small{font:500 calc(var(--u)*10.5) var(--body);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
-.scs.tight .skv small{display:none}
+.sub .sic svg{color:inherit;opacity:1}
+.sub .sic{flex:none;display:grid;place-items:center;width:calc(var(--u)*32);height:calc(var(--u)*32);border-radius:10px;background:var(--acc-soft);color:var(--acc-ink)}
+.sub .snm{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.sub .snm b{font:600 calc(var(--u)*14.5)/1.2 var(--body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub .snm b em{vertical-align:1px;margin-left:4px}
+.sub .snm small{font:500 calc(var(--u)*11.5)/1.25 var(--body);font-style:normal;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tdt{display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 4px 0 9px;vertical-align:1px}.tdt.b{background:#4ade80}.tdt.u{background:#facc15}.tdt.c{background:#f87171}
 .tseg{grid-template-columns:repeat(6,minmax(0,1fr))}.tseg>button{padding:0 2px;font-size:calc(var(--u)*12.5)}
 .tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .tgrid button{min-height:calc(var(--u)*68);border-radius:16px;padding:calc(var(--u)*10) calc(var(--u)*11);background:rgb(255 255 255/.16);color:#fff;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:4px}
@@ -253,10 +264,10 @@ html[data-theme=dark] .bs.chg{background:#3a2f0e;color:#f4cf5b}html[data-theme=d
 .sub svg{flex:none;color:var(--mute);opacity:.7;transition:transform .4s var(--ease)}
 .scs{display:flex;flex-direction:column;overflow:hidden;padding-bottom:calc(var(--u)*8)}
 .scs .sgl{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
-.scs .acc{flex:1 1 0;min-height:0;display:flex;flex-direction:column}.scs .acc .sub{flex:1;min-height:0;padding-top:0;padding-bottom:0}
+.scs .acc{flex:1 0 auto;display:flex;flex-direction:column}.scs .acc .sub{flex:1;min-height:calc(var(--u)*54);padding-top:calc(var(--u)*7);padding-bottom:calc(var(--u)*7)}
 .scs.tight .sub{font-size:calc(var(--u)*13.5)}
 .acc{border-bottom:1px solid var(--line)}.acc:last-child{border-bottom:0}.acc .sub{border-bottom:0}
-.acc.open .sub svg{transform:rotate(90deg)}.acc.open .sub span{color:var(--acc-ink)}
+.acc.open .sub>svg{transform:rotate(90deg)}.acc.open .sub span{color:var(--acc-ink)}
 .accb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .42s var(--ease)}
 .acc.open .accb{grid-template-rows:1fr}
 .acci{min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:8px;padding:0 10px}
@@ -272,13 +283,20 @@ html[data-theme=dark] .gq{background:#3a2f0e;color:#f4e4b0}
 html[data-theme=dark] .gnew{background:#3b1f0e;color:#ffab74}
 em.nw{font:700 10.5px/1 var(--body);font-style:normal;color:#fff;background:#ea580c;border-radius:99px;padding:3px 7px;vertical-align:2px}
 .pgl em.st{font:700 10px/1 var(--body);font-style:normal;border-radius:99px;padding:3px 6px;background:#fdf3d0;color:#854d0e;vertical-align:2px}.pgl em.st.rev{background:#fee9e9;color:#b91c1c}
+.pgl b .dot{display:inline-block;width:8px;height:8px;margin:0 2px 0 8px;vertical-align:2px}.cf.gd .gbx.fill>.pgl{flex:1 1 auto;min-height:0}.cf.gd .gbx>.pgl small{white-space:normal;overflow:visible}.cf.gd .gbx>.pgl .pjd{display:block;-webkit-line-clamp:unset}
+.cf.gd.dcl .gbx>.pgl small{white-space:nowrap;overflow:hidden}.cf.gd.dcl .gbx>.pgl .pjd{display:-webkit-box;-webkit-line-clamp:2}.cf.gd.dc1 .gbx>.pgl .pjd{-webkit-line-clamp:1}.cf.gd.dnj .gbx>.pgl .pjd{display:none}
 .pgl.tx{cursor:default}.pgl .pjd{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-style:normal;font-size:11.5px;line-height:1.35;color:var(--mute);margin-top:2px}
 .gi1{font:600 calc(var(--u)*15)/1.5 var(--body);margin:0 0 12px}
 .gtoc{display:flex;flex-direction:column;gap:5px}.gtoc button{display:flex;align-items:center;gap:10px;padding:7px 12px;border-radius:12px;background:var(--tile);text-align:left;font:600 13.5px var(--body);color:var(--ink)}
+.cf.gd[data-i="0"] .gbx{flex:1 1 auto;display:flex;flex-direction:column;min-height:0;padding-bottom:14px}.cf.gd[data-i="0"] .gtoc{flex:1 1 auto}.cf.gd[data-i="0"] .gtoc button{flex:1 1 0;min-height:30px;padding-top:4px;padding-bottom:4px}
 .gtoc span{flex:none;width:24px;height:24px;border-radius:50%;background:var(--acc-soft);color:var(--acc-ink);display:grid;place-items:center;font:800 12px var(--head)}
-.gx{margin-top:12px;border-radius:14px;padding:12px 14px;background:var(--tile);border-left:3px solid var(--acc)}.gx small{display:block;font:800 calc(var(--u)*11.5) var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--acc-ink);margin-bottom:4px}.gx p{margin:0;font-size:calc(var(--u)*14);line-height:1.55}
+.gx{margin-top:12px;border-radius:14px;padding:12px 14px;background:var(--tile);border:1px solid #22c55e}html[data-theme=dark] .gx{border-color:#4ade80}.gxp{margin:12px 2px 0}.gxp .gxl{margin-top:8px;font-size:calc(var(--u)*12.5);color:var(--mute)}.gxl .dot{display:inline-block;width:8px;height:8px;margin:0 4px 0 6px;vertical-align:0}.gxl .dot:first-child{margin-left:0}.gxp small{display:block;font:800 calc(var(--u)*11.5) var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--acc-ink);margin-bottom:4px}.gxp p{margin:0;font-size:calc(var(--u)*14);line-height:1.55;color:var(--ink)}.gx small{display:block;font:800 calc(var(--u)*11.5) var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--acc-ink);margin-bottom:4px}.gx p{margin:0;font-size:calc(var(--u)*14);line-height:1.55}
 .gref{display:block;width:100%;text-align:left;margin-top:10px;border-radius:14px;padding:11px 14px;background:var(--tile);color:var(--ink)}.gref small{display:block;font:800 calc(var(--u)*11) var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--acc-ink)}.gref b{display:block;font:700 calc(var(--u)*14)/1.35 var(--body);margin-top:2px}.gref span{display:block;font:600 12px var(--body);color:var(--mute);margin-top:3px}
 .gq+.gkp,.gq+.gref{margin-top:-4px}
+.cf.gd:has(.gq) .gq{margin-bottom:8px}.gqb{width:100%;text-align:left}.gqb small{display:block;margin-top:8px;font:600 calc(var(--u)*12) var(--body);color:#a16207}html[data-theme=dark] .gqb small{color:#f4cf5b}
+.gqo{margin-top:16px}.gqo>small{display:block;font:800 calc(var(--u)*11) var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--acc-ink);margin:0 2px 8px}
+.gqi{display:block;width:100%;text-align:left;color:var(--ink);background:var(--tile);border-radius:14px;padding:11px 14px;margin-bottom:8px}
+.gqi p{margin:0;font:500 calc(var(--u)*13.5)/1.5 var(--body)}.gqi span{display:block;margin-top:5px;font:600 calc(var(--u)*11.5) var(--body);color:var(--mute)}
 .gkp{display:block;width:100%;text-align:left;margin-top:12px;border-radius:14px;padding:12px 14px;background:var(--tile);color:var(--ink);font-family:Georgia,'Times New Roman',serif}.gkp small{display:block;font:800 calc(var(--u)*11.5) var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--acc-ink);margin-bottom:6px}.gkp p{margin:0 0 6px;font-size:calc(var(--u)*14);line-height:1.55}.gkp span{display:block;font:700 12px var(--body);color:var(--acc-ink)}
 .cf.gd .txt{display:flex;flex-direction:column}.gsh{margin:12px 0 6px;font:800 calc(var(--u)*16)/1.2 var(--head);letter-spacing:-.01em;color:var(--ink)}.gsh:before{content:'';display:block;height:1px;background:var(--line);margin-bottom:10px}.gbx{flex:none;display:flex;flex-direction:column}.gbx.fill{flex:1;padding-bottom:4px}.gbx.fill .gak{flex:1;grid-auto-rows:minmax(0,200px);align-content:center}.gbx.fill .gak div{justify-content:center}
 .cf.gd .gp{font-size:calc(var(--u)*15);line-height:1.6;margin:0}.cf.gd .gl{margin:0;padding-left:20px;font-size:calc(var(--u)*14.5);line-height:1.55}.cf.gd .gl li{margin:4px 0}
@@ -299,6 +317,17 @@ em.nw{font:700 10.5px/1 var(--body);font-style:normal;color:#fff;background:#ea5
 .pgd>b{display:block;font:700 calc(var(--u)*11.5) var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
 .pgl{display:flex;align-items:center;gap:10px;width:100%;padding:9px 12px;margin-top:6px;border-radius:12px;background:var(--tile);text-align:left;color:var(--ink)}
 .pgl span{flex:1;min-width:0}.pgl b{display:block;font:700 13.5px var(--body)}.pgl small{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pgl svg{flex:none;color:var(--mute)}
+.bri{display:block;width:100%;text-align:left;background:var(--tile);border-radius:18px;padding:calc(var(--u)*12) calc(var(--u)*14);color:var(--ink)}
+.bri .brm{display:flex;align-items:center;gap:6px;font:500 calc(var(--u)*11.5)/1.2 var(--body);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brk{flex:none;font:700 calc(var(--u)*10.5)/1 var(--body);font-style:normal;border-radius:99px;padding:4px 8px;background:var(--line);color:var(--mute)}
+.brk.kebijakan{background:var(--acc-soft);color:var(--acc-ink)}.brk.layanan{background:#e6f1fb;color:#185fa5}html[data-theme=dark] .brk.layanan{background:#0c2a47;color:#85b7eb}
+.bri b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:calc(var(--u)*7);font:700 calc(var(--u)*15)/1.3 var(--body)}
+.bri p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:calc(var(--u)*4) 0 0;font-size:calc(var(--u)*13);line-height:1.45;color:var(--mute)}
+.bri small{display:block;margin-top:calc(var(--u)*7);font:600 calc(var(--u)*11.5) var(--body);color:var(--acc-ink)}
+#brD .txt{padding-bottom:6px}.brr{margin:0 0 4px;font:600 calc(var(--u)*15)/1.55 var(--body);color:var(--ink)}.brr.mute{font-weight:500;color:var(--mute)}
+.brs{margin:16px 2px 6px;font:800 calc(var(--u)*11.5) var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--acc-ink)}
+#brD .gl{margin:0;padding-left:20px;font-size:calc(var(--u)*14);line-height:1.55}#brD .gl li{margin:3px 0}
+.brtp{display:flex;flex-wrap:wrap;gap:6px}.brtp button{background:var(--acc-soft);color:var(--acc-ink);border-radius:99px;padding:7px 12px;font:600 calc(var(--u)*12.5) var(--body)}
 .pgf{margin:14px 0 0;font-size:11.5px;color:var(--mute);line-height:1.4}
 .pg,.pgs{opacity:0;transform:translateY(-8px);transition:opacity .3s ease,transform .4s var(--ease)}
 .acc.open .pg,.acc.open .pgs{opacity:1;transform:none;transition-delay:calc(var(--k,0) * 45ms + 60ms)}
@@ -339,6 +368,12 @@ em.nw{font:700 10.5px/1 var(--body);font-style:normal;color:#fff;background:#ea5
   <div class="mini"><div><small>Catatan pasal</small><b id="ntN"></b></div><div><small>Terakhir disimpan</small><b id="bmLast"></b></div></div></div>
  <div class="seg" id="segSv" style="grid-template-columns:1fr 1fr 1fr" role="tablist"><i class="sth"></i><button data-v="bm" aria-pressed="true">Bookmark</button><button data-v="nt" aria-pressed="false">Catatan</button><button data-v="fm" aria-pressed="false">Formulir</button></div>
  <div class="scr"><div class="list" id="svL"></div></div>
+</article>
+<article class="slide" data-p="4" aria-label="Berita">
+ <div class="hero"><div class="hh"><b>Berita pajak</b><small id="brUpd"></small></div><button type="button" class="big kbig" id="brBig"></button>
+  <div class="mini"><div><small>Kebijakan baru</small><b id="brM1"></b></div><div><small>Sumber</small><b>DJP · resmi</b></div></div></div>
+ <div class="seg" id="segBr" style="grid-template-columns:repeat(4,minmax(0,1fr))" role="tablist"><i class="sth"></i><button data-v="" aria-pressed="true">Semua</button><button data-v="kebijakan" aria-pressed="false">Kebijakan</button><button data-v="layanan" aria-pressed="false">Layanan</button><button data-v="kegiatan" aria-pressed="false">Kegiatan</button></div>
+ <div class="scr"><div class="list" id="brL"></div></div>
 </article>
 
 </div></div>
@@ -497,6 +532,11 @@ html[data-theme=dark] .fvb{background:#0b0d12}
  <div class="act" style="grid-template-columns:1fr"><button class="pri" id="scGo"></button></div>
 </div></div>
 
+<div class="kp" id="brD" role="dialog" aria-modal="true" aria-labelledby="brDT"><div class="sheet" data-p="4">
+ <div class="shh"><div><small id="brDC"></small><b id="brDT"></b></div><button class="x" data-close="brD" aria-label="Tutup"></button></div>
+ <div class="txt" id="brDB"></div>
+ <div class="act" style="grid-template-columns:1fr"><button class="pri" id="brSrc">Baca selengkapnya di pajak.go.id ›</button></div>
+</div></div>
 <div class="kp" id="kday" role="dialog" aria-modal="true" aria-labelledby="kdT"><div class="sheet" data-p="2">
  <div class="shh"><div><small id="kdC"></small><b id="kdT"></b></div><button class="x" data-close="kday" aria-label="Tutup"></button></div>
  <div class="txt" id="kdL"></div>
@@ -1191,6 +1231,169 @@ const CK={
 74:'Rani membeli earphone seharga USD 50 dari toko online luar negeri. Nilainya di atas USD 3, sehingga dikenai bea masuk 7,5% dan PPN. Bila ia membeli tas, tarifnya mengikuti ketentuan khusus untuk komoditas tas.',
 75:'Yayasan sosial menerima hibah ambulans dari lembaga luar negeri. Sebelum barang tiba, yayasan mengajukan permohonan pembebasan bea masuk ke Bea Cukai dengan bukti hibah dan kegiatan sosialnya. Setelah disetujui, ambulans keluar tanpa bea masuk.',
 76:'Importir baja canai panas dari negara yang terkena BMAD membayar bea masuk biasa ditambah BMAD sesuai PMK penetapannya. Bila ia mengimpor barang yang sama dari negara lain yang tidak terkena BMAD, ia hanya membayar bea masuk biasa.'};
+/* penjelasan atas contoh kasus (ditampilkan di bawah contoh) */
+const CKP={
+11:'Tambahan kawin dan tiap tanggungan masing-masing Rp4,5 juta, dan tanggungan dihitung paling banyak 3 orang. Status PTKP mengikuti keadaan pada awal tahun pajak, jadi anak yang lahir di tengah tahun baru dihitung tahun berikutnya.',
+17:'Angka PTKP ini dikurangkan dari penghasilan neto setahun. Sisanya, yaitu penghasilan kena pajak, dikenai tarif Pasal 17 secara berlapis. Status PTKP dilihat dari keadaan pada awal tahun pajak.',
+12:'PPh 22 impor bukan pajak tambahan, melainkan cicilan PPh tahunan yang dibayar di muka. Tarif 2,5% berlaku bagi importir yang punya API; tanpa API tarifnya 7,5%. Simpan dokumen impornya sebagai bukti pengkreditan.',
+13:'Tarif 2% berlaku untuk sewa harta selain tanah dan bangunan serta jasa tertentu, dihitung dari jumlah bruto di luar PPN. Yang memotong adalah pihak yang membayar. Bagi CV Baja, potongan itu menjadi kredit pajak di SPT Tahunannya.',
+14:'Sewa tanah dan bangunan dikenai PPh final, sehingga pajaknya selesai saat dipotong. Karena final, potongan itu tidak dapat dikreditkan, tetapi penghasilannya juga tidak dihitung lagi dengan tarif Pasal 17.',
+15:'Angsuran PPh 25 dihitung dari PPh terutang tahun lalu dikurangi kredit pajak (PPh 21, 22, 23, dan 24), lalu dibagi 12. Angsuran yang dibayar sepanjang tahun dikreditkan di SPT Tahunan berikutnya.',
+16:'Fasilitas Pasal 31E berupa pengurangan tarif 50% hanya untuk bagian penghasilan kena pajak dari omzet sampai Rp4,8 miliar. Porsinya dihitung sebanding dengan omzet; perusahaan beromzet di atas Rp50 miliar tidak mendapat fasilitas ini.',
+18:'Bagian omzet Rp500 juta yang bebas pajak hanya berlaku untuk orang pribadi. Omzet dihitung kumulatif sejak Januari, sehingga PPh final 0,5% baru disetor mulai bulan saat omzet melewati batas itu.',
+19:'Tarif P3B hanya boleh dipakai bila penerima menyerahkan surat keterangan domisili yang sah dan memang pemilik manfaat penghasilan itu. Tanpa itu, pemotong wajib memakai tarif PPh 26 sebesar 20%.',
+21:'Untuk barang mewah, PPN dihitung dari harga jual penuh dengan tarif 12%. Untuk barang lain, DPP-nya nilai lain 11/12 dari harga jual, sehingga beban PPN-nya setara 11%.',
+22:'PPN terutang saat penyerahan atau saat pembayaran, mana yang lebih dulu, sehingga faktur bertanggal sama dengan penyerahan. Pembeli boleh mengkreditkannya di masa faktur dibuat atau paling lambat 3 masa sesudahnya.',
+23:'Perbedaannya ada pada pajak masukan. Penyerahan yang dibebaskan membuat pajak masukan terkait tidak dapat dikreditkan, sedangkan penyerahan yang tidak dipungut tetap boleh mengkreditkannya.',
+24:'PPnBM dikenakan sekali saja, yaitu saat penyerahan oleh produsen atau saat impor. Berbeda dengan PPN, PPnBM yang dibayar pembeli tidak dapat dikreditkan, sehingga menjadi bagian dari harga perolehan.',
+25:'Platform yang ditunjuk DJP wajib memungut, menyetor, dan melaporkan PPN atas penjualan kepada konsumen di Indonesia. Bukti pungutannya ada di tagihan, sehingga konsumen orang pribadi tidak perlu melakukan apa pun.',
+26:'Pajak masukan dikreditkan dengan pajak keluaran di masa yang sama. Bila faktur pembelian terlambat diterima, pengkreditan masih boleh dilakukan paling lambat 3 masa setelah masa faktur itu dibuat.',
+27:'Penjual tetap membuat faktur, tetapi kewajiban menyetor PPN berpindah ke pemungut. Karena PPN-nya tidak diterima tunai, penjual melaporkan faktur itu sebagai penyerahan yang PPN-nya dipungut oleh pemungut.',
+28:'Ekspor barang dikenai PPN 0%, sehingga pajak keluarannya nol sementara pajak masukan tetap ada. Karena itu eksportir hampir selalu lebih bayar, dan termasuk PKP yang boleh meminta restitusi setiap masa.',
+29:'PPN KMS dikenakan atas pembangunan atau perluasan bangunan dengan luas paling sedikit 200 m² yang dikerjakan tanpa kontraktor. Besarannya 2,2% dari biaya membangun, tidak termasuk harga tanah.',
+31:'Sejak NIK berfungsi sebagai NPWP, penduduk tidak perlu mendaftar NPWP terpisah. Kewajiban menjadi PKP muncul saat peredaran bruto setahun melewati Rp4,8 miliar, dan pengukuhan diajukan paling lambat akhir bulan berikutnya.',
+32:'Denda terlambat lapor bersifat tetap, Rp100 ribu untuk SPT Tahunan orang pribadi. Kekurangan bayar yang terlambat disetor dikenai sanksi bunga per bulan, dan keduanya dapat ditagih sekaligus melalui STP.',
+33:'Bunga dihitung per bulan sejak jatuh tempo sampai tanggal bayar, bagian bulan dihitung satu bulan penuh, paling lama 24 bulan. Tarif bunga per bulannya ditetapkan Menteri Keuangan setiap bulan.',
+34:'SPT lebih bayar yang dimintakan restitusi umumnya diperiksa lebih dulu, kecuali memenuhi syarat pengembalian pendahuluan. Temuan pemeriksa dibahas dalam pembahasan akhir sebelum SKP diterbitkan.',
+35:'Jumlah yang disetujui saat pembahasan akhir harus dilunasi sebelum keberatan diajukan. Bila keberatan ditolak atau hanya dikabulkan sebagian, sisa yang belum dibayar dikenai sanksi denda 30%.',
+36:'STP menagih sanksi atau kekurangan bayar dari SPT, sedangkan SKPKB menetapkan kekurangan pajak hasil pemeriksaan. Keduanya menjadi dasar penagihan dan harus dilunasi dalam satu bulan sejak diterbitkan.',
+37:'Di Coretax, pembayaran, bukti potong, dan SPT Masa saling terhubung. Kode billing yang dibuat di Coretax membuat setoran langsung tercatat, sehingga tidak perlu mencocokkan NTPN secara manual.',
+38:'Orang pribadi dengan peredaran bruto di bawah Rp4,8 miliar setahun boleh memakai norma, asal memberi tahu DJP dalam 3 bulan pertama tahun pajak. Pemakai norma tetap wajib menyelenggarakan pencatatan.',
+39:'Pengembalian pendahuluan memungkinkan restitusi tanpa pemeriksaan. Bagi orang pribadi yang bukan pengusaha, fasilitas ini berlaku bila lebih bayarnya tidak melebihi batas tertentu.',
+84:'Pengungkapan saat pemeriksaan dilakukan sebelum SKP terbit dan harus disertai pelunasan kekurangan pajak beserta sanksinya. Pemeriksaan tidak berhenti, tetapi SKP akan memperhitungkan jumlah yang sudah diungkapkan.',
+61:'Surat Teguran dapat terbit setelah 7 hari sejak jatuh tempo lewat. Jika 21 hari setelah Surat Teguran utang belum dilunasi, penagihan berlanjut ke Surat Paksa.',
+62:'Surat Paksa berkekuatan sama dengan putusan pengadilan yang sudah tetap. Bila utang tidak dilunasi dalam 2×24 jam sejak diberitahukan, Jurusita dapat melakukan penyitaan.',
+63:'Penyitaan disaksikan paling sedikit dua orang saksi dan dituangkan dalam berita acara. Sita dicabut bila utang pajak dan biaya penagihan dilunasi.',
+64:'Lelang baru dapat digelar setelah diumumkan, dengan jarak waktu sesuai ketentuan. Hasilnya lebih dulu dipakai untuk biaya penagihan dan utang pajak; sisanya dikembalikan kepada Wajib Pajak.',
+65:'Pencegahan hanya dapat dilakukan bila utang pajak paling sedikit Rp100 juta dan Penanggung Pajak diragukan iktikad baiknya. Lamanya paling lama 6 bulan, dan dicabut begitu utang dilunasi.',
+66:'Penyanderaan adalah upaya terakhir, hanya untuk utang paling sedikit Rp100 juta dan Penanggung Pajak yang diragukan iktikad baiknya. Izin tertulis Menteri Keuangan wajib ada sebelum penyanderaan dilakukan.',
+67:'Jatuh tempo pelunasan STP, SKPKB, dan SKPKBT adalah satu bulan sejak diterbitkan. Setelah lewat 7 hari dari jatuh tempo tanpa pelunasan atau persetujuan angsuran, penagihan aktif dimulai.',
+68:'Angsuran atau penundaan diajukan sebelum jatuh tempo, disertai alasan seperti kesulitan likuiditas. Selama jadwal dipatuhi, tindakan penagihan tidak dilanjutkan, tetapi sanksi bunga tetap dikenakan.',
+69:'Penagihan seketika dan sekaligus dilakukan bila ada tanda Wajib Pajak akan menghindari pembayaran, misalnya memindahtangankan aset atau menghentikan usaha. Seluruh utang ditagih tanpa menunggu jatuh tempo.',
+85:'Hak penagihan daluwarsa 5 tahun sejak ketetapan terbit, tetapi bisa tertangguh. Pemberitahuan Surat Paksa, pengakuan utang seperti permohonan angsuran, atau penyidikan membuat hitungannya dimulai lagi.',
+41:'PBB-P5L dikelola DJP, sehingga SPPT-nya diterbitkan kantor pajak. Jatuh temponya 6 bulan sejak SPPT diterima, dan keberatan diajukan paling lama 3 bulan sejak SPPT diterima.',
+42:'PBB perdesaan dan perkotaan sudah menjadi pajak daerah. Karena itu tarif, jatuh tempo, dan cara bayarnya diatur Perda masing-masing daerah, bukan oleh DJP.',
+44:'SPOP adalah laporan Wajib Pajak tentang objeknya, sedangkan SPPT adalah tagihan yang diterbitkan berdasarkan data itu. SPOP harus dikembalikan dalam 30 hari; bila tidak, pajaknya dapat ditetapkan secara jabatan.',
+45:'Pengecualian berlaku untuk objek yang dipakai semata-mata untuk kepentingan umum dan tidak mencari keuntungan. Begitu sebagian objek dipakai untuk usaha, bagian itu kembali menjadi objek PBB.',
+46:'Pengurangan dapat diberikan karena kondisi objek, misalnya terkena bencana alam, atau karena keadaan Wajib Pajak. Permohonan harus disertai bukti kerusakan dan diajukan dalam jangka waktu yang ditentukan.',
+47:'Keberatan diajukan paling lama 3 bulan sejak SPPT diterima, dengan alasan yang jelas dan bukti. Dalam contoh ini, peta izin menjadi bukti utama bahwa luas areal di SPPT keliru.',
+48:'Denda PBB 2% per bulan dihitung sejak jatuh tempo sampai tanggal bayar, paling lama 24 bulan. Jatuh temponya 6 bulan sejak SPPT diterima.',
+49:'PBB pertambangan menghitung permukaan bumi (areal) dan tubuh bumi. Nilai tubuh bumi berasal dari hasil produksi, sehingga makin besar produksi, makin besar pula PBB-nya.',
+86:'Areal perkebunan dibedakan menurut penggunaannya karena nilainya berbeda. Areal produktif dinilai lebih tinggi daripada areal yang belum ditanami, sedangkan emplasemen dan pabrik dinilai tersendiri.',
+71:'Kode HS menentukan tarif bea masuk dan ketentuan larangan atau pembatasan. Salah klasifikasi yang membuat bea masuk kurang dibayar dapat dikenai denda, selain kekurangan bea masuknya.',
+72:'Nilai pabean umumnya CIF, yaitu harga barang ditambah ongkos angkut dan asuransi sampai pelabuhan tujuan. Nilai dalam valuta asing dikonversi dengan kurs yang berlaku saat pemberitahuan impor.',
+73:'Di Kawasan Berikat, bea masuk dan pajak impor ditangguhkan atau tidak dipungut selama barang diolah. Karena hasilnya diekspor, kewajiban itu tidak pernah timbul.',
+74:'Barang kiriman bernilai di atas USD 3 dikenai bea masuk dan PPN impor, sedangkan sampai USD 3 hanya PPN. Beberapa komoditas, seperti tas, sepatu, dan tekstil, punya tarif khusus.',
+75:'Pembebasan bea masuk untuk hibah keperluan sosial harus diajukan dan disetujui sebelum barang dikeluarkan dari pelabuhan. Setelah itu, barang hanya boleh dipakai sesuai tujuannya.',
+76:'BMAD dikenakan atas barang dari negara atau eksportir tertentu yang terbukti menjual dengan harga dumping. Karena itu, asal barang menentukan apakah BMAD berlaku.',
+77:'Jalur kuning berarti dokumen diteliti tanpa pemeriksaan fisik barang. Jalur ditentukan oleh profil risiko importir dan barangnya.',
+78:'Pembebasan USD 500 dihitung per orang per kedatangan. Kelebihannya dikenai bea masuk dengan tarif 10%, ditambah PPN dan PPh 22 impor.',
+79:'Keberatan pabean diajukan paling lama 60 hari sejak penetapan, dengan menyerahkan jaminan sebesar tagihan. Bukti transaksi menjadi kunci untuk membuktikan nilai yang sebenarnya dibayar.',
+87:'Bea keluar dikenakan pada komoditas tertentu, seperti CPO, untuk menjaga pasokan dan harga di dalam negeri. Tarifnya mengikuti harga referensi yang ditetapkan per periode.',
+81:'Harta berwujud dikelompokkan menurut masa manfaatnya. Kelompok 1 bermasa manfaat 4 tahun, dengan tarif garis lurus 25% atau saldo menurun 50%. Metode yang dipilih harus dipakai secara konsisten.',
+83:'PPN atas jasa luar negeri disetor sendiri oleh pemakai jasa di Indonesia karena penyedianya tidak memungut. Setelah disetor, PKP dapat mengkreditkannya sebagai pajak masukan.'
+};
+/* bagian tambahan panduan agar tiap subtopik punya 5 bagian (draf, perlu ditinjau) — disisipkan sebelum "Tahukah kamu?" */
+const BAG_X={
+25:[{j:'Siapa yang terkena',l:['Pembeli di Indonesia, orang pribadi maupun badan, yang memanfaatkan barang atau jasa digital dari luar negeri','Contohnya langganan streaming, aplikasi, gim, perangkat lunak, dan layanan cloud','Pemungutnya pedagang atau platform luar negeri yang ditunjuk DJP','Daftar pemungut PPN PMSE diumumkan di situs DJP']},
+ {j:'Bukti pungutannya',l:['PPN dicantumkan di invoice, tanda terima, atau dokumen sejenis dari platform','Dokumen itu dipersamakan dengan faktur pajak','PKP pembeli dapat mengkreditkannya bila dokumen mencantumkan nama dan NPWP-nya','Pembeli orang pribadi tidak perlu melapor apa pun']}],
+73:[{j:'Syarat umum',l:['Mendapat izin atau penetapan dari Bea Cukai sebelum memakai fasilitas','Punya sistem pencatatan persediaan yang dapat diawasi (IT Inventory)','Hasil produksi diekspor atau dijual sesuai ketentuan fasilitasnya','Melaporkan pemakaian bahan dan hasil produksi secara berkala']},
+ {j:'Bila dijual ke dalam negeri',l:['Penjualan dari Kawasan Berikat ke dalam negeri dibatasi kuota','Bea masuk dan pajak impor atas bahan baku yang dipakai harus dilunasi','Mengeluarkan barang tanpa izin dapat dikenai sanksi hingga pencabutan fasilitas']}],
+75:[{j:'Pembebasan vs keringanan',l:['Pembebasan: bea masuk tidak dibayar sama sekali','Keringanan: bea masuk dibayar dengan tarif lebih rendah','Keduanya diajukan dan harus disetujui sebelum barang dikeluarkan','Barang yang mendapat fasilitas umumnya tidak boleh dipindahtangankan tanpa izin']},
+ {j:'Yang perlu disiapkan',l:['Surat permohonan kepada Bea Cukai','Rincian jumlah, jenis, dan nilai barang','Dokumen pendukung, misalnya akta hibah, rekomendasi instansi teknis, atau rencana impor','Bukti bahwa barang dipakai sesuai tujuan fasilitas']}],
+45:[{j:'Syaratnya',l:['Dipakai semata-mata untuk kepentingan umum, seperti ibadah, sosial, kesehatan, atau pendidikan','Tidak dimaksudkan untuk memperoleh keuntungan','Bagian yang disewakan atau dipakai untuk usaha tetap dikenai PBB','Pengecualian dinilai per objek, bukan per pemilik']},
+ {j:'Kesalahan umum',l:['Mengira semua aset yayasan otomatis bebas PBB','Tidak melaporkan perubahan penggunaan objek, misalnya sekolah yang sebagian dijadikan toko','Menganggap tanah kosong milik lembaga sosial pasti dikecualikan']}],
+14:[{j:'Contoh objek lain',t:[['Bunga deposito dan tabungan','20%'],['Hadiah undian','25%'],['Penjualan saham di bursa','0,1% dari nilai transaksi'],['Pengalihan hak atas tanah dan/atau bangunan (umum)','2,5%'],['Dividen untuk orang pribadi dalam negeri','10%, bisa dikecualikan bila diinvestasikan']]}],
+17:[{j:'Kewajiban setiap tahun',l:['Menyampaikan SPT Tahunan paling lambat 3 bulan setelah akhir tahun pajak, umumnya 31 Maret','Melaporkan seluruh penghasilan, termasuk yang sudah dipotong atau bersifat final','Mencantumkan daftar harta dan utang pada akhir tahun','Melunasi kekurangan bayar (PPh 29) sebelum SPT disampaikan']}],
+19:[{j:'Kesalahan umum',l:['Memakai tarif P3B tanpa surat keterangan domisili (SKD) yang sah','Memakai SKD yang kedaluwarsa atau tidak mencakup periode pembayaran','Tidak menguji apakah penerima adalah pemilik manfaat (beneficial owner)','Tidak melaporkan PPh 26 walau tarifnya 0% menurut P3B']}],
+22:[{j:'Kesalahan umum',l:['Terlambat membuat faktur, sehingga dikenai sanksi','Salah mencantumkan identitas pembeli, misalnya NPWP atau NIK','Lupa membuat faktur atas uang muka','Membuat faktur untuk transaksi yang sebenarnya tidak terjadi']}],
+23:[{j:'Akibat bagi pajak masukan',l:['Dibebaskan: pajak masukan terkait tidak dapat dikreditkan','Tidak dipungut: pajak masukan tetap dapat dikreditkan','Ditanggung pemerintah: PPN dianggap dibayar pemerintah, dan pajak masukan penjual tetap dapat dikreditkan','Faktur tetap dibuat dengan kode dan keterangan fasilitasnya']}],
+24:[{j:'Kapan dikenakan',l:['Saat penyerahan oleh pengusaha yang menghasilkan barang mewah','Saat impor barang mewah','Hanya dikenakan sekali; tidak dipungut lagi pada penjualan berikutnya','PPnBM yang dibayar saat membeli tidak dapat dikreditkan']}],
+61:[{j:'Kesalahan umum',l:['Mengabaikan Surat Teguran karena merasa utangnya masih dibahas','Mengira mengajukan keberatan otomatis menghentikan seluruh penagihan','Membayar dengan kode billing yang tidak sesuai, sehingga pembayaran tidak terhubung ke ketetapan']}],
+62:[{j:'Bila diabaikan',l:['Setelah 2×24 jam, Jurusita dapat melakukan penyitaan','Barang sitaan dapat dilelang','Penanggung Pajak dapat dicegah ke luar negeri atau disandera bila syaratnya terpenuhi','Biaya penagihan ikut ditanggung Wajib Pajak']}],
+63:[{j:'Yang bisa disita',l:['Barang bergerak, seperti kendaraan, mesin, dan persediaan','Barang tidak bergerak, seperti tanah dan bangunan','Deposito, tabungan, dan rekening bank, yang diblokir lebih dulu','Saham dan surat berharga lain','Piutang Wajib Pajak kepada pihak lain']}],
+64:[{j:'Bila lelang tidak jadi',l:['Lelang tidak dilaksanakan bila utang pajak dan biaya penagihan dilunasi','Barang yang tidak laku dapat dilelang ulang','Hasil lelang dipakai untuk biaya penagihan dan utang pajak','Sisa hasil lelang dikembalikan kepada Wajib Pajak']}],
+65:[{j:'Hak Penanggung Pajak',l:['Menerima salinan keputusan pencegahan','Dapat mengajukan gugatan atas pelaksanaan penagihan ke Pengadilan Pajak','Pencegahan dicabut bila utang pajak dan biaya penagihan dilunasi','Pencegahan berakhir bila jangka waktunya habis']}],
+66:[{j:'Syaratnya',l:['Utang pajak paling sedikit Rp100 juta','Penanggung Pajak diragukan iktikad baiknya dalam melunasi utang','Ada izin tertulis Menteri Keuangan (pajak pusat) atau gubernur (pajak daerah)','Paling lama 6 bulan dan dapat diperpanjang paling lama 6 bulan']}],
+41:[{j:'Sektor yang termasuk',l:['Perkebunan','Perhutanan','Pertambangan: minyak dan gas bumi, panas bumi, serta mineral dan batubara','Sektor lainnya, misalnya perikanan tangkap dan budidaya, jalan tol, serta jaringan pipa dan kabel']}],
+42:[{j:'Kesalahan umum',l:['Mengira SPPT PBB rumah diterbitkan kantor pajak','Membayar ke kanal yang tidak ditunjuk Pemda','Tidak mengurus perubahan data objek setelah jual beli','Membiarkan tunggakan, yang bisa menghambat jual beli atau balik nama']}],
+43:[{j:'Bila NJOP terasa terlalu tinggi',l:['Ajukan keberatan atas SPPT dengan alasan dan bukti, misalnya harga transaksi di sekitar objek','Untuk PBB-P2, keberatan diajukan ke Pemda (Bapenda)','Untuk PBB-P5L, keberatan diajukan ke kantor pajak','Perhatikan batas waktu keberatan sejak SPPT diterima']}],
+71:[{j:'Kesalahan umum',l:['Memilih kode HS dari nama dagang, bukan dari sifat dan fungsi barang','Memakai kode HS dari impor lama tanpa memeriksa perubahan BTKI','Tidak memperhatikan ketentuan larangan dan pembatasan (lartas) yang melekat pada kode HS']}],
+76:[{j:'Cara mengecek',l:['Cari kode HS barang dan negara asalnya','Periksa PMK penetapan BMAD, BMTP, atau BMI yang masih berlaku','Perhatikan nama eksportir; tarif BMAD bisa berbeda per perusahaan','Siapkan surat keterangan asal bila perlu membuktikan negara asal']}],
+27:[{j:'Kewajiban pemungut',l:['Memungut PPN saat melakukan pembayaran kepada PKP penjual','Menyetor PPN yang dipungut sesuai batas waktu','Melaporkan pemungutan dalam SPT Masa PPN','Memeriksa kebenaran faktur pajak dari penjual']}],
+83:[{j:'Kesalahan umum',l:['Mengira jasa dari luar negeri tidak kena PPN karena penjualnya tidak punya NPWP Indonesia','Mengkreditkan PPN yang belum disetor','Lupa memeriksa kewajiban PPh 26 atas pembayaran yang sama']}],
+84:[{j:'Sanksinya',l:['Saat pemeriksaan, sebelum SKP terbit: sanksi bunga sesuai tarif bunga per bulan ditambah uplift','Saat pemeriksaan bukti permulaan: sanksi denda 100% dari pajak yang kurang dibayar','Pengungkapan tidak menghentikan pemeriksaan, tetapi diperhitungkan dalam SKP']}],
+67:[{j:'Yang termasuk utang pajak',l:['Pokok pajak dalam STP, SKPKB, dan SKPKBT','Sanksi bunga, denda, atau kenaikan yang tercantum dalam ketetapan','Kekurangan bayar dari keputusan keberatan, putusan banding, atau pembetulan','Biaya penagihan bila sudah dilakukan tindakan penagihan']}],
+68:[{j:'Yang perlu disiapkan',l:['Surat permohonan sebelum jatuh tempo','Alasan kesulitan likuiditas atau keadaan di luar kekuasaan','Jumlah utang dan jadwal angsuran yang diusulkan','Jaminan, bila diminta']}],
+69:[{j:'Bedanya dengan penagihan biasa',l:['Penagihan biasa menunggu jatuh tempo dan Surat Teguran','Penagihan seketika dapat dilakukan sebelum jatuh tempo','Surat Paksa dapat langsung diterbitkan tanpa Surat Teguran','Seluruh utang pajak dari semua jenis dan tahun ditagih sekaligus']}],
+85:[{j:'Akibatnya',l:['Hak negara untuk menagih hilang','Utang pajak yang daluwarsa dapat diusulkan untuk dihapuskan','Penghapusan ditetapkan dengan keputusan pejabat berwenang','Daluwarsa penagihan tidak menghapus kewajiban lain, seperti menyampaikan SPT']}],
+44:[{j:'Kesalahan umum',l:['Tidak mengembalikan SPOP dalam 30 hari sejak diterima','Mengisi luas atau penggunaan objek tidak sesuai keadaan sebenarnya','Tidak melaporkan perubahan objek, misalnya bangunan baru']}],
+46:[{j:'Bila ditolak',l:['PBB tetap harus dilunasi sesuai SPPT','Perhatikan jatuh tempo agar tidak terkena denda 2% per bulan','Upaya lain, seperti keberatan, dapat ditempuh bila syaratnya terpenuhi']}],
+47:[{j:'Yang perlu disiapkan',l:['Surat keberatan tertulis dalam bahasa Indonesia','Alasan yang jelas dan bukti pendukung, misalnya peta, sertifikat, atau izin','Satu surat keberatan untuk satu SPPT atau SKP','Diajukan paling lama 3 bulan sejak SPPT atau SKP diterima']}],
+48:[{j:'Yang perlu diperhatikan',l:['Jatuh tempo 6 bulan sejak SPPT diterima','Pembayaran memakai NOP yang tercantum di SPPT','Simpan bukti bayar untuk keperluan jual beli atau balik nama','Mengajukan keberatan tidak menunda kewajiban membayar']}],
+49:[{j:'Kewajiban Wajib Pajak',l:['Mengisi dan mengembalikan SPOP beserta lampirannya','Melaporkan data produksi yang menjadi dasar nilai tubuh bumi','Melunasi PBB paling lambat 6 bulan sejak SPPT diterima','Melaporkan perubahan areal izin atau objek']}],
+86:[{j:'Kewajiban Wajib Pajak',l:['Mengisi dan mengembalikan SPOP sesuai luas areal izin','Melaporkan perubahan areal, misalnya areal yang baru ditanami','Melunasi PBB paling lambat 6 bulan sejak SPPT diterima','Menyimpan peta areal dan izin sebagai bukti bila mengajukan keberatan']}],
+77:[{j:'Kesalahan umum',l:['Salah menuliskan kode HS atau nilai pabean','Belum memenuhi izin lartas saat barang tiba','Data di PIB berbeda dengan invoice dan packing list']}],
+78:[{j:'Yang perlu diperhatikan',l:['Barang bawaan diberitahukan dengan customs declaration','Pembebasan USD 500 berlaku per orang per kedatangan','Barang untuk dijual tidak termasuk barang pribadi penumpang','Rokok dan minuman beralkohol punya batas pembebasan tersendiri']}],
+79:[{j:'Kesalahan umum',l:['Mengajukan keberatan lewat dari 60 hari','Tidak menyerahkan jaminan atau melunasi tagihan','Alasan tidak disertai bukti seperti kontrak, invoice, dan bukti pembayaran']}],
+87:[{j:'Kewajiban eksportir',l:['Menyampaikan Pemberitahuan Ekspor Barang (PEB)','Melunasi bea keluar sebelum barang dimuat, bila komoditasnya terkena','Memenuhi ketentuan larangan dan pembatasan ekspor','Menyimpan dokumen ekspor sebagai bukti PPN 0%']}]
+};
+/* penjelasan untuk kartu panduan yang isinya pendek (draf) — kunci: "topik_id|judul bagian" */
+const BAG_E={
+'11|Angka kunci':'TER hanya alat bantu potongan bulanan. Pajak setahun yang sebenarnya tetap dihitung dengan tarif Pasal 17 di bulan Desember, sehingga total potongan setahun sama dengan pajak terutang.',
+'12|Tanpa NPWP?':'Misalnya tarif PPh 22 impor dengan API 2,5%; bila pihak yang dipungut tidak punya NPWP, tarifnya menjadi 5%. Kini NIK juga berfungsi sebagai NPWP orang pribadi penduduk, sehingga tarif lebih tinggi ini makin jarang terjadi.',
+'13|Yang bukan PPh 23':'Penghasilan yang sudah dikenai PPh final tidak dipotong PPh 23 lagi, agar tidak terjadi pemajakan ganda. Karena itu, periksa dulu jenis penghasilannya sebelum menentukan pajak yang dipotong.',
+'14|Angka kunci':'PPh final berarti pajaknya selesai saat dipotong atau disetor. Penghasilan ini tidak digabung lagi dengan penghasilan lain di SPT Tahunan, dan pajaknya tidak dapat dikreditkan.',
+'15|Usaha sedang turun?':'Permohonan diajukan dengan menunjukkan perkiraan penghasilan yang menurun, misalnya dari laporan keuangan beberapa bulan terakhir. Bila disetujui, angsuran PPh 25 bulan berikutnya mengikuti besaran baru, sehingga arus kas tidak terbebani.',
+'17|Usaha atau pekerjaan bebas?':'Dengan norma, penghasilan neto dihitung dari persentase omzet sesuai jenis usaha dan daerah, tanpa perlu pembukuan lengkap. Pemakai norma tetap wajib mencatat omzet dan menyimpan buktinya.',
+'18|Angka kunci':'Batas Rp4,8 miliar menentukan siapa yang boleh memakai tarif final 0,5%. Bila omzet melewati batas itu, tahun berikutnya Wajib Pajak memakai tarif umum dan wajib menyelenggarakan pembukuan.',
+'81|Angka kunci':'Masa manfaat menentukan tarif penyusutan: makin panjang masa manfaatnya, makin kecil biaya yang dibebankan setiap tahun. Pengelompokan harta mengikuti ketentuan Menteri Keuangan.',
+'81|Tanah':'Karena tanah tidak disusutkan, biaya perolehan tanah baru diperhitungkan saat tanah itu dijual. Untuk tanah dengan hak guna bangunan atau hak guna usaha, biaya pengurusan haknya dapat diamortisasi.',
+'21|Contoh hitung':'DPP nilai lain 11/12 membuat beban PPN barang non-mewah tetap setara 11%, walau tarifnya 12%. Faktur tetap mencantumkan tarif 12% dan DPP nilai lainnya.',
+'22|Kesalahan umum':'Kesalahan pada faktur dapat diperbaiki dengan faktur pengganti, sedangkan faktur yang dibuat untuk transaksi yang tidak terjadi harus dibatalkan. Faktur yang tidak benar berisiko tidak dapat dikreditkan oleh pembeli.',
+'23|Contoh yang dibebaskan':'Barang dan jasa ini tetap termasuk objek PPN, tetapi diberi fasilitas dibebaskan. Akibatnya, pengusaha yang menyerahkannya tidak memungut PPN dan tidak dapat mengkreditkan pajak masukan terkait.',
+'23|Akibat bagi pajak masukan':'Bentuk fasilitas menentukan apakah pajak masukan menjadi biaya atau bisa dikreditkan. Karena itu, pastikan kode faktur sesuai jenis fasilitas yang diterima.',
+'24|Kapan dikenakan':'PPnBM dimaksudkan untuk membebani konsumsi barang mewah, bukan rantai distribusinya. Karena itu pengenaannya cukup sekali di tingkat produsen atau importir.',
+'25|Cara kerjanya':'Dengan skema ini, PPN atas produk digital dari luar negeri dipungut seperti PPN atas produk dalam negeri. Konsumen cukup membayar tagihan yang sudah termasuk PPN.',
+'27|Kewajiban pemungut':'Pemungut menjadi pihak yang bertanggung jawab atas PPN yang dipungutnya. Bila terlambat menyetor atau tidak memungut, sanksinya dikenakan kepada pemungut, bukan kepada penjual.',
+'28|Pengembalian pendahuluan':'Pengembalian pendahuluan mempercepat arus kas karena restitusi diberikan setelah penelitian, bukan pemeriksaan. Namun bila kemudian diperiksa dan ditemukan kekurangan, sanksinya bisa lebih berat.',
+'29|Tidak kena':'Batas 200 m² dihitung dari luas bangunan, bukan luas tanah. Pembangunan yang dikerjakan kontraktor PKP tidak kena PPN KMS karena PPN-nya sudah dipungut kontraktor dalam tagihannya.',
+'83|Cara kerjanya':'Mekanisme ini membuat jasa dari luar negeri diperlakukan sama dengan jasa dalam negeri. Bagi PKP, PPN yang disetor sendiri itu tidak menjadi beban karena dapat dikreditkan.',
+'31|Tidak aktif lagi?':'Status nonaktif membuat Wajib Pajak tidak lagi diwajibkan menyampaikan SPT. Bila kemudian kembali memenuhi syarat, misalnya membuka usaha lagi, statusnya dapat diaktifkan kembali.',
+'33|Denda vs bunga':'Denda bersifat tetap dan tidak bergantung pada jumlah pajak, sedangkan bunga dihitung dari pajak yang terlambat atau kurang dibayar dan lamanya keterlambatan. Keduanya ditagih melalui STP.',
+'34|Kewajiban Anda':'Bila Wajib Pajak tidak memenuhi kewajiban ini, pemeriksa dapat menghitung pajaknya secara jabatan. Hasilnya sering lebih tinggi daripada perhitungan berdasarkan data yang lengkap.',
+'37|Tanda tangan elektronik':'Kode otorisasi dibuat sekali di Coretax dan dipakai setiap kali menandatangani SPT atau dokumen pajak lain. Simpan kodenya dengan aman, seperti kata sandi.',
+'39|Alurnya':'Jangka waktu penyelesaian restitusi bergantung pada jalurnya: pemeriksaan paling lama 12 bulan, sedangkan pengembalian pendahuluan jauh lebih cepat. Pastikan nomor rekening yang dilaporkan benar.',
+'84|Sanksinya':'Makin lanjut tahap pemeriksaannya, makin berat sanksinya. Karena itu, mengungkapkan sendiri lebih awal hampir selalu lebih ringan daripada menunggu SKP atau proses pidana.',
+'61|Kesalahan umum':'Surat Teguran adalah tahap terakhir sebelum Surat Paksa. Menanggapinya dengan melunasi atau mengajukan angsuran lebih awal mencegah biaya dan tindakan penagihan berikutnya.',
+'62|Bila diabaikan':'Setiap tahap penagihan menambah biaya yang ditanggung Wajib Pajak. Melunasi utang secepatnya setelah Surat Paksa diterima adalah cara paling murah untuk menghentikan proses ini.',
+'64|Bila lelang tidak jadi':'Selama lelang belum terjadi, Wajib Pajak masih dapat menghentikannya dengan melunasi utang dan biaya penagihan. Setelah barang terjual, hasilnya diperhitungkan dengan utang pajak.',
+'65|Hak Penanggung Pajak':'Pencegahan bukan hukuman, melainkan cara memastikan Penanggung Pajak tidak meninggalkan Indonesia sebelum utangnya diselesaikan. Karena itu, pelunasan langsung mengakhirinya.',
+'67|Yang termasuk utang pajak':'Semua jenis tagihan ini menjadi dasar penagihan dan memiliki jatuh tempo pelunasan. Lewat dari jatuh tempo, utang dapat ditagih dengan Surat Teguran hingga Surat Paksa.',
+'68|Yang perlu disiapkan':'Permohonan yang lengkap dan diajukan sebelum jatuh tempo lebih mungkin disetujui. Selama permohonan diproses dan jadwalnya dipatuhi, penagihan aktif tidak dilakukan.',
+'69|Bedanya dengan penagihan biasa':'Penagihan seketika memangkas tahapan biasa karena ada risiko utang tidak tertagih. Wajib Pajak tetap dapat melunasi utangnya untuk menghentikan tindakan penagihan berikutnya.',
+'41|Sektor yang termasuk':'Sektor-sektor ini dikelola DJP karena objeknya luas, lintas daerah, atau terkait izin pemerintah pusat. Bumi dan bangunan di luar sektor ini termasuk PBB-P2 yang dikelola Pemda.',
+'42|Kesalahan umum':'Karena PBB-P2 pajak daerah, informasi tagihan, jatuh tempo, dan kanal pembayaran resmi ada di Bapenda atau situs Pemda. Simpan bukti bayar untuk keperluan jual beli dan balik nama.',
+'44|Kesalahan umum':'Data SPOP menjadi dasar penghitungan PBB. Data yang tidak sesuai dapat membuat PBB terlalu tinggi atau terlalu rendah, dan yang terakhir bisa berujung pada ketetapan dengan sanksi.',
+'45|Kesalahan umum':'Pengecualian bergantung pada penggunaan objek, bukan status pemiliknya. Karena itu, perubahan penggunaan perlu dilaporkan agar SPPT sesuai keadaan sebenarnya.',
+'46|Bila ditolak':'Penolakan pengurangan tidak menghapus kewajiban membayar PBB. Melunasi sebelum jatuh tempo menghindari denda selama upaya lain sedang ditempuh.',
+'47|Yang perlu disiapkan':'Keberatan yang tidak memenuhi syarat formal dapat dianggap bukan surat keberatan dan tidak dipertimbangkan. Karena itu, kelengkapan dan batas waktunya perlu diperhatikan.',
+'48|Angka kunci':'Dengan batas 24 bulan, denda keterlambatan PBB paling besar 48% dari pajak terutang. Membayar sebelum jatuh tempo sepenuhnya menghindari denda ini.',
+'49|Kewajiban Wajib Pajak':'Data produksi dan areal izin langsung memengaruhi besarnya PBB pertambangan. Laporan yang lengkap dan tepat waktu mencegah penetapan secara jabatan.',
+'86|Kewajiban Wajib Pajak':'Luas dan penggunaan areal menentukan nilai PBB perkebunan dan perhutanan. Melaporkan perubahan areal tepat waktu membuat SPPT sesuai dengan keadaan sebenarnya.',
+'71|Kesalahan umum':'Kode HS yang tepat menentukan tarif dan ketentuan impor lain. Bila ragu, penetapan klasifikasi sebelum impor dapat mencegah kekurangan bayar dan denda.',
+'72|Rumus singkat':'Bea masuk menjadi bagian dari nilai impor, sehingga PPN dan PPh 22 impor ikut dihitung dari jumlah yang sudah termasuk bea masuk. Karena itu, tarif bea masuk memengaruhi seluruh pungutan impor.',
+'74|Komoditas dengan tarif khusus':'Komoditas ini diberi perlakuan khusus untuk melindungi industri dalam negeri. Karena itu, pembebasan bea masuk sampai USD 3 tidak berlaku untuk sebagian di antaranya.',
+'75|Pembebasan vs keringanan':'Keduanya bertujuan meringankan beban impor untuk keperluan tertentu, seperti sosial, pendidikan, atau industri. Penyalahgunaan fasilitas dapat membuat bea masuk yang dibebaskan ditagih kembali beserta sanksi.',
+'75|Yang perlu disiapkan':'Permohonan yang lengkap mempercepat keputusan, sehingga barang tidak tertahan lama di pelabuhan. Ajukan sebelum barang tiba bila memungkinkan.',
+'76|Siapa yang menetapkan':'Penetapan didahului penyelidikan untuk membuktikan adanya kerugian industri dalam negeri. Bea masuk tambahan ini berlaku untuk jangka waktu tertentu dan dapat ditinjau ulang.',
+'77|Kesalahan umum':'Kesalahan data PIB dapat membuat barang masuk jalur merah, tertahan lebih lama, atau dikenai tagihan kekurangan bayar. Mencocokkan dokumen sebelum dikirim mencegah semua itu.',
+'78|Angka kunci':'Batas pembebasan dihitung dari nilai FOB barang pribadi yang dibawa. Kelebihannya saja yang dikenai bea masuk dan pajak, bukan seluruh nilai barang.',
+'78|Cara hitung kelebihan':'Kurs yang dipakai adalah kurs yang berlaku saat kedatangan. Simpan struk belanja sebagai bukti nilai barang.',
+'78|Yang perlu diperhatikan':'Barang yang jumlahnya tidak wajar untuk keperluan pribadi dapat dianggap barang dagangan, sehingga tidak mendapat pembebasan USD 500.',
+'79|Kesalahan umum':'Keberatan yang terlambat atau tanpa jaminan tidak akan dipertimbangkan. Siapkan dokumen pendukung sejak awal agar keberatan kuat.',
+'87|Kewajiban eksportir':'Bukti ekspor penting tidak hanya untuk Bea Cukai, tetapi juga untuk mendukung PPN 0% dan restitusi PPN. Simpan PEB dan dokumen pengapalan dengan rapi.'
+};
 const KP={35:[29,'16',['3','5']],36:[29,'27A']};
 
 /* tahun pajak berlakunya peraturan: [awal, akhir] — akhir null = sampai sekarang */
@@ -1355,7 +1558,7 @@ const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''
 const today=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
 const fmtD=t=>{if(!t)return '';const d=new Date(t+(t.length===10?'T00:00':''));return isNaN(d)?t:d.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})};
 let toastT;function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove('on'),2600)}
-const IC={cal:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/>',send:'<path d="M12 19V5M6 11l6-6 6 6"/><path d="M4 21h16"/>',spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>',stat:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',bulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>',grid:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M11 4v16"/>',check:'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',doc:'<path d="M5 4h14M5 9h14M5 14h14M5 19h9"/>',steps:'<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><path d="M6 7v10M11 5h9M11 19h9M11 12h6"/>',law:'<path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',chev:'<path d="m9 18 6-6-6-6"/>',back:'<path d="m15 18-6-6 6-6"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>',up:'<path d="m18 15-6-6-6 6"/>',dn:'<path d="m6 9 6 6 6-6"/>',bm:'<path d="M6 3h12v18l-6-4-6 4z"/>',share:'<path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>',pdf:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/>',calc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h2"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',vol:'<path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/>',hap:'<rect x="8" y="3" width="8" height="18" rx="2"/><path d="M4 8v8M20 8v8"/>',fx:'<rect x="3" y="5" width="12" height="14" rx="2"/><path d="M18.5 7.5v9M21.5 9.5v5"/>',db:'<ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',book:'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',help:'<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',info:'<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>',phone:'<rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 18h.01"/>',bank:'<path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10l10-7 10 7"/>',hist:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/>',shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v4M12 16h.01"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',note:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/>',copy:'<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>'};
+const IC={orang:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/>',gedung:'<rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3"/>',toko:'<path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5 11v10h14V11"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/>',persen:'<path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>',struk:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>',koin:'<circle cx="12" cy="12" r="9"/><path d="M14.6 9.4A2.6 2.6 0 0 0 12 8c-1.5 0-2.5.8-2.5 2s1 1.6 2.5 2 2.5.8 2.5 2-1 2-2.5 2a2.6 2.6 0 0 1-2.6-1.4M12 6.5V8M12 16v1.5"/>',kotak:'<path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/>',rumah:'<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>',truk:'<path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',jam:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',awas:'<path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4M12 17v.2"/>',gembok:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',ulang:'<path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/>',turun:'<path d="M3 6l6 6 4-4 8 8"/><path d="M15 16h6v-6"/>',ktp:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.4 1.7-2 3-2s2.5.6 3 2M14 10h4M14 13h3"/>',layar:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',daun:'<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19 14 10"/>',gunung:'<path d="M3 20 10 8l4 6 2-3 5 9z"/>',pin:'<path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',label:'<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/>',send:'<path d="M12 19V5M6 11l6-6 6 6"/><path d="M4 21h16"/>',spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>',stat:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',bulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>',grid:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M11 4v16"/>',check:'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',doc:'<path d="M5 4h14M5 9h14M5 14h14M5 19h9"/>',steps:'<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><path d="M6 7v10M11 5h9M11 19h9M11 12h6"/>',law:'<path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',chev:'<path d="m9 18 6-6-6-6"/>',back:'<path d="m15 18-6-6 6-6"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>',up:'<path d="m18 15-6-6-6 6"/>',dn:'<path d="m6 9 6 6 6-6"/>',bm:'<path d="M6 3h12v18l-6-4-6 4z"/>',share:'<path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>',pdf:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/>',calc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h2"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',vol:'<path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/>',hap:'<rect x="8" y="3" width="8" height="18" rx="2"/><path d="M4 8v8M20 8v8"/>',fx:'<rect x="3" y="5" width="12" height="14" rx="2"/><path d="M18.5 7.5v9M21.5 9.5v5"/>',db:'<ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',book:'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',help:'<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',info:'<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>',phone:'<rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 18h.01"/>',bank:'<path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10l10-7 10 7"/>',hist:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/>',shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v4M12 16h.01"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',note:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/>',copy:'<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>'};
 const ic=(n,s,f)=>`<svg width="${s||20}" height="${s||20}" viewBox="0 0 24 24" fill="${f?'currentColor':'none'}" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`;
 
 /* suara ketik (sintesis) & haptic — mengikuti preferensi seri kalkulator */
@@ -1408,6 +1611,11 @@ const sortH=(a,b)=>a._j.tingkat_hierarki-b._j.tingkat_hierarki||yr(b)-yr(a)||a.i
 const sortN=(a,b)=>yr(b)-yr(a)||b.id-a.id;
 function lastChange(p){const r=(IX.rTo[p.id]||[]).filter(r=>r.jenis_relasi==='MENGUBAH').map(r=>per(r.dari_id)).filter(Boolean).sort(sortN)[0];return r}
 function topLabel(p){const t=p._tops.filter(t=>t.induk_id);return (t.length?t:p._tops).slice(0,3).map(t=>t.induk_id?t.nama:t.kode).join(' · ')}
+const TOP_SW=new Set(['dan','atas','atau','yang','dari','dalam','pajak','tambahan','lain','bea']);
+function topNorm(j){return ' '+j.toLowerCase().replace(/pajak penghasilan/g,'pph').replace(/pajak pertambahan nilai/g,'ppn').replace(/(pajak )?(atas )?(penjualan )?(atas )?barang mewah/g,'ppnbm').replace(/pajak bumi dan bangunan/g,'pbb').replace(/[^a-z0-9]+/g,' ')+' '}
+function topSkor(t,j){let n=0,m=0;for(const w of t.nama.toLowerCase().split(/[^a-z0-9]+/)){if(!w||TOP_SW.has(w))continue;const b=/^\d+$/.test(w)?1.5:1;m+=b;if(/^\d+$/.test(w)||w.length<5?j.includes(' '+w+' '):j.includes(' '+w.slice(0,5)))n+=b}return m?n+n/m:0}
+function topUtama(p){if(p._tu!==undefined)return p._tu;const t=p._tops.filter(t=>t.induk_id),a=t.length?t:p._tops;if(!a.length)return p._tu=null;const j=topNorm((p.judul||'')+' '+(p.singkatan||''));let b=a[0],bs=0;a.forEach(t=>{const k=topSkor(t,j);if(k>bs+1e-9){bs=k;b=t}});return p._tu=b}
+function topTag(p){const x=topUtama(p);return x?`<span class="tp">${esc(x.induk_id?x.nama:x.kode)}</span>`:''}
 function kalkFor(p){if(KALK_PER[p.id])return KALK[KALK_PER[p.id]];const t=(IX.ptop[p.id]||[]).find(t=>KALK_TOPIK[t]);return t?KALK[KALK_TOPIK[t]]:null}
 
 /* ============ pencarian ============ */
@@ -1524,12 +1732,25 @@ $('fvB').addEventListener('dblclick',e=>{const p=e.target.closest('.fvp');if(p)p
 document.addEventListener('click',e=>{const it=e.target.closest('.lpi');if(!it)return;const cf=it.closest('.cf');if(cf&&!cf.classList.contains('cur'))return;
  const f=it.dataset.lp;if(!f)return;e.preventDefault();openForm(f)});
 
+/* ringkas nomor & judul untuk kartu daftar */
+function nmKartu(p){let n=(p.nomor_lengkap||'').trim();const k=p._j.kode;let m;
+ if(m=n.match(/^(?:PMK\s+)?(\d+[a-z]?)\/PMK\.[\d.]+\/(\d{4})$/i))return `PMK ${m[1]} Tahun ${m[2]}`;
+ if(m=n.match(/^(?:KMK\s+)?(\d+[a-z]?)\/KMK\.[\d.]+\/(\d{4})$/i))return `KMK ${m[1]} Tahun ${m[2]}`;
+ n=n.replace(/^PERPRES\b/,'Perpres').replace(/^KEPPRES\b/,'Keppres').replace(/^PERPPU\b/,'Perppu');
+ const pre=n.toUpperCase();if(pre.startsWith(k+' ')||pre.startsWith(k+'-')||/^(PER|KEP|SE|S)-/i.test(n)||/^(Perpres|Keppres|Perppu)\b/.test(n))return n;
+ return `${k} ${n}`}
+const JK_RE=/(peraturan pemerintah pengganti undang-undang|undang-undang|peraturan pemerintah|peraturan presiden|keputusan presiden|peraturan menteri keuangan|keputusan menteri keuangan|peraturan direktur jenderal (?:pajak|bea dan cukai)|keputusan direktur jenderal (?:pajak|bea dan cukai)|surat edaran direktur jenderal (?:pajak|bea dan cukai))\s+nomor\s+([0-9a-z.\-\/]+?)(?:\s+tahun\s+(\d{4}))?(?=[\s,;:)]|$)/gi;
+const JK_SG={'peraturan pemerintah pengganti undang-undang':'Perppu','undang-undang':'UU','peraturan pemerintah':'PP','peraturan presiden':'Perpres','keputusan presiden':'Keppres','peraturan menteri keuangan':'PMK','keputusan menteri keuangan':'KMK'};
+function judulKartu(t){return (t||'').replace(JK_RE,(all,j,no,th)=>{const jl=j.toLowerCase();let m;
+ if(/^(per|kep|se)-/i.test(no))return no.toUpperCase().replace(/^(PER|KEP|SE)/,x=>x)+(th?` Tahun ${th}`:'');
+ const sg=JK_SG[jl];if(!sg)return all;
+ if(th&&/^\d+[a-z]?$/i.test(no))return `${sg} ${no}/${th}`;
+ if(m=no.match(/^(\d+[a-z]?)\/(?:PMK|KMK)\.[\d.]+\/(\d{4})$/i))return `${sg} ${m[1]}/${m[2]}`;
+ return `${sg} ${no}`})}
 /* ============ kartu hasil ============ */
 function card(r,q){
- const p=r.p,lc=p.status==='Berlaku (diubah)'?lastChange(p):null,h=r.h||[];
- return `<button class="itm" data-open="${p.id}"${h.length?` data-pasal="${esc(h[0].nomor_pasal)}"`:''}><div class="bd"><span class="bj">${esc(p._j.kode)}</span><span class="bs ${stCls(p.status)}">${esc(p.status)}</span><span class="tp">${esc(topLabel(p))}</span></div>
- <h3>${esc(p.nomor_lengkap)}${p.singkatan&&p._j.kode==='UU'?` tentang ${esc(p.singkatan)}`:''}</h3><p>${esc(p.judul)}</p>
- ${lc?`<div class="chg">Terakhir diubah dengan ${esc(lc.nomor_lengkap)}${lc.singkatan?` (${esc(lc.singkatan)})`:''}</div>`:''}
+ const p=r.p,h=r.h||[];
+ return `<button class="itm" data-open="${p.id}"${h.length?` data-pasal="${esc(h[0].nomor_pasal)}"`:''}><div class="bd"><span class="nm"><h3>${esc(nmKartu(p))}${p.singkatan&&p._j.kode==='UU'?` tentang ${esc(p.singkatan)}`:''}</h3><i class="dot ${stCls(p.status)}" title="${esc(p.status)}" aria-label="${esc(p.status)}"></i></span>${topTag(p)}</div><p>${esc(judulKartu(p.judul))}</p>
  ${h.length?`<div class="hit">Cocok di ${h.length} pasal · buka ${esc(psLab(h[0].nomor_pasal))}</div>`:r.ix?'<div class="hit">Kata ini ada di isi pasalnya · ketuk untuk membuka</div>':''}</button>`;
 }
 const empty=(t,s,btn)=>`<div class="empty"><b>${t}</b>${s}${btn||''}</div>`;
@@ -1549,7 +1770,8 @@ function renderCari(){
 
  const r=search(S.q,S);
  $('resT').textContent=S.q?`Hasil pencarian · ${r.length}`:`Semua peraturan · ${r.length}`;
- $('res').innerHTML=r.length?bertahap($('res'),r,x=>card(x,S.q)):empty('Tidak ditemukan','Coba kata lain, misalnya "pajak gaji", "PER 11 2025", atau ubah filter Status dan Jenis.',S.st==='berlaku'||S.jn.length||S.top?'<button data-act="reset-f">Hapus semua filter</button>':'');
+ const rl=!norm(S.q)&&NW_ID!=null?r.filter(x=>x.p.id!==NW_ID):r;
+ $('res').innerHTML=rl.length?bertahap($('res'),rl,x=>card(x,S.q)):empty('Tidak ditemukan','Coba kata lain, misalnya "pajak gaji", "PER 11 2025", atau ubah filter Status dan Jenis.',S.st==='berlaku'||S.jn.length||S.top?'<button data-act="reset-f">Hapus semua filter</button>':'');
 }
 let qT;
 $('q').value=S.q;
@@ -1559,9 +1781,14 @@ $('qClr').addEventListener('click',()=>{S.q='';$('q').value='';renderCari();pers
 $('sortBtn').addEventListener('click',()=>{const o=['relevansi','terbaru','hierarki'];S.sort=o[(o.indexOf(S.sort)+1)%3];renderCari();persist();toast('Urut: '+S.sort)});
 /* kartu utama: peraturan terbaru */
 const tglP=p=>p.tgl_diundangkan||p.tgl_ditetapkan||p.tgl_berlaku||(p.tahun?p.tahun+'-01-01':'');
-function renderNw(){const l=DB.peraturan.slice().sort((a,b)=>tglP(b).localeCompare(tglP(a))||sortN(a,b)),p=l[0];if(!p)return;
- $('nwBig').innerHTML=`${esc(short(p))}<small class="nwj">${esc(p.judul)}</small>`;$('nwBig').onclick=()=>openPasal(p.id,null);
- const rel=(IX.rFrom[p.id]||[]).find(r=>r.jenis_relasi==='MENGUBAH'||r.jenis_relasi==='MENCABUT'),tg=per(rel?rel.ke_id:0);
+function judulHero(p,tg){const j=judulKartu(p.judul||'');if(!tg)return j;
+ const m=j.match(/^(?:perubahan|pencabutan|penggantian|ralat|tambahan)\b[^]*?\b(?:UU|PP|Perppu|Perpres|Keppres|PMK|KMK|PER-|KEP-|SE-|peraturan|keputusan|undang-undang)[^]*?\btentang\s+([^]+)$/i);
+ if(!m)return j;const t=m[1].trim();return t.charAt(0).toUpperCase()+t.slice(1)}
+var NW_ID=null;
+function nwTerbaru(){const c=(a,b)=>tglP(b).localeCompare(tglP(a))||sortN(a,b);let b=null;for(const x of DB.peraturan)if(!b||c(x,b)<0)b=x;return b}
+function renderNw(){const p=nwTerbaru();NW_ID=p?p.id:null;if(!p)return;
+  const rel=(IX.rFrom[p.id]||[]).find(r=>r.jenis_relasi==='MENGUBAH'||r.jenis_relasi==='MENCABUT'),tg=per(rel?rel.ke_id:0);
+ $('nwBig').innerHTML=`${esc(short(p))}<small class="nwj">${esc(judulHero(p,tg))}</small>`;$('nwBig').onclick=()=>openPasal(p.id,null);
  const tb=tglBerlaku(p);$('nwM1k').textContent='Berlaku sejak';$('nwM1v').textContent=tb.t?fmtD(tb.t):String(p.tahun||'—');$('nwM1').onclick=()=>openPasal(p.id,null);
  if(tg){$('nwM2k').textContent=rel.jenis_relasi==='MENCABUT'?'Mencabut':'Mengubah';$('nwM2v').textContent=short(tg);$('nwM2').onclick=()=>openPasal(tg.id,null)}
  else{$('nwM2k').textContent='Database';$('nwM2v').textContent=`${DB.peraturan.length} peraturan · v${DB.info_db.versi}`;$('nwM2').onclick=null}}
@@ -1634,9 +1861,9 @@ function tpHero(){const r=IX.top[S.topSel]||ROOTS()[0];if(!r)return;const kids=I
  const regs=DB.peraturan.filter(p=>(IX.ptop[p.id]||[]).some(t=>ids.has(t))||(p._root||[]).includes(r.id));
  const nB=regs.filter(p=>p.status==='Berlaku').length,nU=regs.filter(p=>p.status==='Berlaku (diubah)').length,nC=regs.filter(p=>p.status==='Dicabut').length,nT=regs.length;
  const seg=(n,c)=>n?`<i class="${c}" style="flex:${n}"></i>`:'';
- const stat=[nB&&`${nB} berlaku`,nU&&`${nU} diubah`,nC&&`${nC} dicabut`].filter(Boolean).join(' · ');
+ const stat=[nB&&`<i class="tdt b"></i>${nB} berlaku`,nU&&`<i class="tdt u"></i>${nU} diubah`,nC&&`<i class="tdt c"></i>${nC} dicabut`].filter(Boolean).join(' ');
  $('tpBig').innerHTML=`${esc(r.nama)}<small class="nwj">${esc(TPN[r.nama]||r.nama)} · ${kids.length} subtopik</small>`+
-  (nT?`<span class="tpst"><span class="tpbar">${seg(nB,'b')}${seg(nU,'u')}${seg(nC,'c')}</span><span class="tps">${nT} peraturan · ${stat}</span></span>`:'');
+  (nT?`<span class="tpst"><span class="tps">${nT} peraturan ${stat}</span></span>`:'');
  $('tpBig').onclick=()=>{const k=kids[0];if(k)openGuide(k.id,1)};
  const nw=regs.slice().sort((a,b)=>tglP(b).localeCompare(tglP(a)))[0];
  $('tpM1').querySelector('small').textContent=nw&&tglS(tglP(nw))?`Terbaru · ${tglS(tglP(nw))}`:'Peraturan terbaru';
@@ -1652,9 +1879,15 @@ function tpHero(){const r=IX.top[S.topSel]||ROOTS()[0];if(!r)return;const kids=I
 const SKEY={17:['5–35%','tarif Pasal 17'],23:['3 bentuk','dibebaskan, tidak dipungut, DTP'],25:['Platform','PPN dipungut platform'],27:['Bendahara','dan pemungut lain'],28:['Tiap masa','bagi PKP tertentu'],83:['Pungut sendiri','oleh penerima jasa'],
  32:['3–4 bulan','batas SPT Tahunan'],34:['Ps. 29','UU KUP'],84:['Sebelum SKP','batas pengungkapan'],68:['Ps. 9 (4)','UU KUP'],69:['Ps. 6','UU PPSP'],45:['Ps. 3','UU PBB'],46:['Ps. 19','UU PBB'],49:['P5L','dikelola DJP'],86:['P5L','dikelola DJP'],
  73:['KB · KITE','fasilitas utama'],75:['Ps. 25','UU Kepabeanan'],76:['BMAD','dan BMTP, BMI'],77:['4 jalur','pemeriksaan'],87:['PPN 0%','atas ekspor']};
-function subKey(tid,n){const g=IX.pand[tid];let v='',k='';if(g){const b=g.bagian.find(b=>b.a&&b.a.length);if(b){v=b.a[0][0];k=b.a[0][1]}}
- if(!v&&SKEY[tid])[v,k]=SKEY[tid];
- if(!v)return n?`<i class="skn"><small>${n} aturan</small></i>`:'';return `<i class="skv" title="${esc(k)}"><b>${esc(v)}</b><small>${esc(k.length>26?k.slice(0,25)+'…':k)}</small></i>`}
+function subKV(tid){const g=IX.pand[tid];let v='',k='';if(g){const b=g.bagian.find(b=>b.a&&b.a.length);if(b){v=b.a[0][0];k=b.a[0][1]}}
+ if(!v&&SKEY[tid])[v,k]=SKEY[tid];return [v,k]}
+function subKey(tid,n){const [v,k]=subKV(tid);return v?`<i class="skv" title="${esc(k)}"><b>${esc(v)}</b></i>`:''}
+const SUBIC={11:'orang',12:'kotak',13:'struk',14:'rumah',15:'cal',16:'gedung',17:'ktp',18:'toko',19:'globe',81:'turun',
+ 21:'persen',22:'struk',23:'shield',24:'label',25:'layar',26:'ulang',27:'bank',28:'koin',29:'rumah',83:'globe',
+ 31:'ktp',32:'doc',33:'koin',34:'search',35:'law',36:'struk',37:'layar',38:'book',39:'ulang',84:'check',
+ 61:'mail',62:'awas',63:'label',64:'law',65:'send',66:'gembok',67:'jam',68:'cal',69:'awas',85:'hist',
+ 41:'gunung',42:'rumah',43:'pin',44:'doc',45:'shield',46:'persen',47:'law',48:'koin',49:'gunung',86:'daun',
+ 71:'label',72:'koin',73:'shield',74:'kotak',75:'persen',76:'awas',77:'doc',78:'send',79:'law',87:'truk'};
 function renderTopik(){
  const roots=ROOTS(),tiles=[...roots.map(t=>({id:t.id,b:t.nama,s:`${(IX.kids[t.id]||[]).length} subtopik`})),...(DB.peraturan.some(p=>p.wilayah_id)?[{id:-1,b:'Perda',s:'Pilih wilayah'}]:[])];
  if(S.topSel===-1&&!DB.peraturan.some(p=>p.wilayah_id))S.topSel=roots[0].id;
@@ -1667,9 +1900,10 @@ function renderTopik(){
   const ws=DB.wilayah.filter(w=>w.tipe!=='Provinsi');
   $('subL').innerHTML=ws.length?ws.map(w=>{const n=DB.peraturan.filter(p=>p.wilayah_id===w.id).length;return `<button class="sub" data-wil="${w.id}"><span>${esc(w.nama)}</span><small>${n} peraturan</small>${chev}</button>`}).join(''):empty('Belum ada wilayah','');
   return}
- const r=IX.top[S.topSel]||roots[0];$('subT').textContent='Subtopik '+r.nama;$('subS').textContent='Ketuk untuk membaca panduan';
+ const r=IX.top[S.topSel]||roots[0];$('subT').textContent='Subtopik '+r.nama;$('subS').textContent=pandTahu()?'':'Ketuk untuk membaca panduan';
  $('subL').innerHTML=(IX.kids[r.id]||[]).map(t=>{const l=DB.peraturan.filter(p=>(IX.ptop[p.id]||[]).includes(t.id)).sort(sortH),n=l.length,k=KALK_TOPIK[t.id]?KALK[KALK_TOPIK[t.id]]:null;
-  return `<div class="acc" data-acc="${t.id}"><button class="sub" data-sub="${t.id}" aria-expanded="false"><span>${esc(t.nama)}</span>${IX.pand[t.id]?(()=>{const f=guideFresh(t.id);return f.baru.length||f.ubah.length?'<em class="nw">aturan baru</em>':''})():'<small>segera</small>'}${subKey(t.id,n)}${chev}</button>
+  const kv=subKV(t.id),cap=[kv[1],n?`${n} peraturan`:'',IX.pand[t.id]?'':'panduan segera'].filter(Boolean).join(' · ');
+  return `<div class="acc" data-acc="${t.id}"><button class="sub" data-sub="${t.id}" aria-expanded="false"><i class="sic">${ic(SUBIC[t.id]||'doc',17)}</i><span class="snm"><b>${esc(t.nama)}${IX.pand[t.id]?(()=>{const f=guideFresh(t.id);return f.baru.length||f.ubah.length?' <em class="nw">aturan baru</em>':''})():''}</b><small>${esc(cap)}</small></span>${subKey(t.id,n)}${chev}</button>
   </div>`}).join('');
  requestAnimationFrame(()=>requestAnimationFrame(fitSubs));
 }
@@ -1680,6 +1914,47 @@ $('subL').addEventListener('click',e=>{const b=e.target.closest('[data-sub],[dat
  if(b.dataset.sub){openGuide(+b.dataset.sub,1);return}
  else{const w=DB.wilayah.find(w=>w.id==b.dataset.wil);openList(w.nama,'Perda & Perkada',DB.peraturan.filter(p=>p.wilayah_id===w.id))}});
 
+/* ============ Tab Berita ============ */
+const BR={d:null,f:'',cur:null,t:0};
+const BRK={kebijakan:'Kebijakan',layanan:'Layanan',kegiatan:'Kegiatan'};
+const BR_CONTOH={contoh:true,berita:[
+ {id:'c1',instansi:'DJP',jenis:'Pengumuman',kategori:'layanan',tanggal:new Date().toISOString().slice(0,10),judul:'Contoh: Pemeliharaan Coretax pada akhir pekan',ringkasan:'Contoh ringkasan: layanan pembuatan kode billing dan pelaporan tidak dapat diakses selama pemeliharaan.',poin:['Contoh poin: rencanakan pembayaran dan pelaporan sebelum jadwal pemeliharaan'],topik:[37],url:'https://www.pajak.go.id/id/pengumuman',ai:true},
+ {id:'c2',instansi:'DJP',jenis:'Siaran pers',kategori:'kebijakan',tanggal:new Date(Date.now()-864e5).toISOString().slice(0,10),judul:'Contoh: Sosialisasi ketentuan pemeriksaan pajak terbaru',ringkasan:'Contoh ringkasan: DJP menjelaskan pokok-pokok ketentuan pemeriksaan kepada wajib pajak.',peraturan:['PMK 15/2025'],topik:[34],url:'https://www.pajak.go.id/id/siaran-pers',ai:true},
+ {id:'c3',instansi:'DJP',jenis:'Siaran pers',kategori:'kegiatan',tanggal:new Date(Date.now()-3*864e5).toISOString().slice(0,10),judul:'Contoh: Kanwil DJP menggelar edukasi pajak untuk UMKM',topik:[18],url:'https://www.pajak.go.id/id/siaran-pers'}]};
+function brTgl(t){if(!t)return'';const d=new Date(t.slice(0,10)+'T00:00'),n=new Date();n.setHours(0,0,0,0);const h=Math.round((n-d)/864e5);return h<=0?'Hari ini':h===1?'Kemarin':h<7?`${h} hari lalu`:tglS(t.slice(0,10))}
+function brMuat(paksa){
+ if(!BR.d){try{const c=lsGet('dbpp.berita');if(c){BR.d=JSON.parse(c);renderBerita()}}catch(_){}}
+ if(!paksa&&Date.now()-BR.t<10*6e4)return;BR.t=Date.now();
+ if(!UPD_BASE){if(!BR.d){BR.d=BR_CONTOH;renderBerita()}return}
+ fetch(UPD_BASE+'berita.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(j&&Array.isArray(j.berita)){BR.d=j;lsSet('dbpp.berita',JSON.stringify(j));renderBerita()}})
+  .catch(()=>{if(!BR.d){BR.d=UPD_URL?{berita:[],gagal:true}:BR_CONTOH;renderBerita()}})}
+function brTop(all){return all.find(b=>b.kategori==='kebijakan')||all[0]}
+function renderBerita(){const d=BR.d||{berita:[]},all=d.berita||[],top=brTop(all);
+ $('brUpd').textContent=d.contoh?'Contoh tampilan':d.diperbarui?'Diperbarui '+brTgl(d.diperbarui).toLowerCase():'';
+ $('brBig').innerHTML=top?`${esc(BRK[top.kategori]||'Berita')}<small class="nwj">${esc(top.judul)}</small>`:`Berita<small class="nwj">${d.gagal?'Belum bisa dimuat':'Belum ada berita'}</small>`;
+ $('brBig').onclick=top?()=>brBuka(top.id):null;
+ const mg=all.filter(b=>b.kategori==='kebijakan'&&b.tanggal&&Date.now()-new Date(b.tanggal)<30*864e5).length;$('brM1').textContent=mg?`${mg} dalam 30 hari`:'—';
+ const l=all.filter(b=>(BR.f?b.kategori===BR.f:b!==top));
+ $('brL').innerHTML=l.length?l.slice(0,80).map(brKartu).join(''):empty(d.gagal?'Berita belum bisa dimuat':'Belum ada berita',d.gagal?'Periksa koneksi internet, lalu buka tab ini lagi.':BR.f?'Belum ada berita di kategori ini.':'Berita dari DJP akan muncul di sini.')}
+function brKartu(b){const t=(b.topik||[]).map(i=>IX.top[i]).filter(Boolean)[0];
+ return `<button class="bri" data-brt="${esc(b.id)}"><span class="brm"><i class="brk ${esc(b.kategori||'')}">${esc(BRK[b.kategori]||'Berita')}</i>${esc([b.instansi,b.jenis,brTgl(b.tanggal)].filter(Boolean).join(' · '))}</span><b>${esc(b.judul)}</b>${b.ringkasan?`<p>${esc(b.ringkasan)}</p>`:''}${t?`<small>${esc(t.nama)}</small>`:''}</button>`}
+function brPer(x){const s=String(x||'').trim();let m=s.match(/^(UU|PP|PMK|KMK|Perpres|Perppu)\s*(?:No(?:mor)?\.?\s*)?(\d+[a-z]?)\s*(?:\/|\s+Tahun\s+)(\d{4})$/i);
+ if(m)return perCari(m[1].toUpperCase(),+m[2],+m[3])||null;
+ if(/^(PER|KEP|SE)-/i.test(s)){const u=s.toUpperCase().replace(/\s+/g,'');return DB.peraturan.find(p=>(p.nomor_lengkap||'').toUpperCase().replace(/\s+/g,'')===u)||null}return null}
+function brBuka(id){const b=((BR.d&&BR.d.berita)||[]).find(x=>x.id===id);if(!b)return;BR.cur=b;
+ $('brDC').textContent=[b.instansi,b.jenis,b.tanggal?fmtD(b.tanggal):''].filter(Boolean).join(' · ');$('brDT').textContent=b.judul;
+ const regs=[...new Set((b.peraturan||[]).map(brPer).filter(Boolean))],tops=(b.topik||[]).map(i=>IX.top[i]).filter(t=>t&&IX.pand[t.id]);
+ $('brDB').innerHTML=(b.ringkasan?`<p class="brr">${esc(b.ringkasan)}</p>`:`<p class="brr mute">Ringkasan belum tersedia untuk berita ini. Baca isi lengkapnya di sumber resmi.</p>`)
+  +(b.poin&&b.poin.length?`<div class="brs">Poin penting</div><ul class="gl">${b.poin.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')
+  +(regs.length?`<div class="brs">Peraturan terkait</div>${regs.map(p=>`<button class="pgl" data-bro="${p.id}"><span><b>${esc(nmKartu(p))}<i class="dot ${stCls(p.status)}"></i></b><small>${esc(p.judul)}</small></span>${ic('chev',14)}</button>`).join('')}`:'')
+  +(tops.length?`<div class="brs">Panduan terkait</div><div class="brtp">${tops.map(t=>`<button data-brg="${t.id}">${esc(t.nama)} ›</button>`).join('')}</div>`:'')
+  +`<p class="pgf">${b.ai?'Ringkasan dibuat AI dari sumber resmi dan bisa keliru. ':''}Cek berita aslinya sebelum dipakai.</p>`;
+ $('brSrc').hidden=!b.url;openKp('brD')}
+function bukaSumber(u){if(!u)return;try{const C=window.Capacitor;if(C&&C.isNativePlatform&&C.isNativePlatform()&&(!C.isPluginAvailable||C.isPluginAvailable('Browser'))){const B=(C.Plugins&&C.Plugins.Browser)||(C.registerPlugin&&C.registerPlugin('Browser'));if(B&&B.open){const r=B.open({url:u,toolbarColor:'#be123c'});if(r&&r.catch)r.catch(()=>window.open(u,'_blank','noopener'));return}}}catch(_){}window.open(u,'_blank','noopener')}
+$('segBr').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;BR.f=b.dataset.v;segSet($('segBr'),BR.f);renderBerita();$('brL').closest('.scr').scrollTop=0});
+$('brL').addEventListener('click',e=>{const b=e.target.closest('[data-brt]');if(b)brBuka(b.dataset.brt)});
+$('brDB').addEventListener('click',e=>{const o=e.target.closest('[data-bro]'),g=e.target.closest('[data-brg]');if(o){closeKp('brD');setTimeout(()=>openPasal(+o.dataset.bro,null,4),200)}else if(g){closeKp('brD');setTimeout(()=>openGuide(+g.dataset.brg,4),200)}});
+$('brSrc').addEventListener('click',()=>BR.cur&&bukaSumber(BR.cur.url));
 /* ============ Tab Kalender ============ */
 const AGJ=[['meeting','Meeting'],['sp2dk','Tanggapan SP2DK'],['keberatan','Keberatan'],['banding','Banding'],['lunas','Pelunasan SKP/STP'],['lain','Lainnya']];
 const AGB={sp2dk:{l:'Tanggal SP2DK terbit/dikirim/diterima (yang lebih dahulu)',add:d=>{d.setDate(d.getDate()+14);return d},n:'Batas tanggapan 14 hari sejak peristiwa yang lebih dahulu. Dapat diperpanjang paling lama 7 hari dengan pemberitahuan tertulis yang diterima KPP sebelum batas berakhir (PMK 111/2025).'},
@@ -1851,7 +2126,7 @@ function segSet(seg,v){seg.querySelectorAll('button[data-v]').forEach(b=>b.setAt
 function placeSth(seg){const b=seg.querySelector('button[aria-pressed=true]'),t=seg.querySelector('.sth');if(!b||!t)return;t.style.left=b.offsetLeft+'px';t.style.top=b.offsetTop+'px';t.style.width=b.offsetWidth+'px';t.style.height=b.offsetHeight+'px'}
 
 /* ============ navigasi tab + geser ============ */
-const track=$('track'),view=$('view'),N=4;
+const track=$('track'),view=$('view'),N=5;
 view.addEventListener('scroll',()=>{if(view.scrollLeft||view.scrollTop){view.scrollLeft=0;view.scrollTop=0}});
 function applyFx(){track.style.transition=S.fx==='slide'?'':'none'}
 function go(i,silent){
@@ -1860,7 +2135,7 @@ function go(i,silent){
  if(S.fx==='fade'&&prev!==i&&!silent){const s=track.querySelectorAll(":scope>.slide")[i];s&&s.animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'})}
  for(let j=0;j<N;j++){$('tab'+j).setAttribute('aria-selected',j===i);const sl=track.querySelectorAll(":scope>.slide")[j];if(sl)sl.inert=j!==i}
  $('thumb').style.transform=`translateX(${i*100}%)`;
- clearTimeout(go.t);go.t=setTimeout(()=>{if(S.slide===2)kalIntro();if(S.slide===3)renderSimpan();persist()},silent?0:440);
+ clearTimeout(go.t);go.t=setTimeout(()=>{if(S.slide===2)kalIntro();if(S.slide===3)renderSimpan();if(S.slide===4)brMuat();persist()},silent?0:440);
 }
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)});
 /* seret jari di atas tab: pilihan mengikuti jari */
@@ -1876,7 +2151,8 @@ $('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(
   if(!mode){if(Math.abs(dx)>10&&Math.abs(dx)>Math.abs(dy)*1.4){mode='x';try{view.setPointerCapture(id)}catch(_){}track.classList.add('drag')}else if(Math.abs(dy)>10){mode='y';return}else return}
   if(mode!=='x')return;let d=dx;if((S.slide===0&&d>0)||(S.slide===N-1&&d<0))d/=3;
   if(S.fx==='slide')track.style.transform=`translateX(calc(${-S.slide*100/N}% + ${d}px))`});
- const end=e=>{if(e.pointerId!==id)return;id=null;track.classList.remove('drag');if(mode==='x'){const dx=e.clientX-x0;if(Math.abs(dx)>w*.18)go(S.slide+(dx<0?1:-1));else go(S.slide,1)}mode=''};
+ const end=e=>{if(e.pointerId!==id)return;id=null;
+  track.classList.remove('drag');if(mode==='x'){const dx=e.clientX-x0;if(Math.abs(dx)>w*.18)go(S.slide+(dx<0?1:-1));else go(S.slide,1)}mode=''};
  view.addEventListener('pointerup',end);view.addEventListener('pointercancel',end)})();
 
 /* ============ panel daftar (subtopik / wilayah) ============ */
@@ -1906,8 +2182,18 @@ function guideFresh(tid){const g=IX.pand[tid],sejak=g&&g.diperbarui||'';if(!g)re
 function gPack(g){const m=document.createElement('section');m.className='cf gd';m.style.cssText='visibility:hidden;transform:none;pointer-events:none';$('cfs').appendChild(m);
  const fits=bs=>{m.innerHTML=gSecHTML(g,bs);const t=m.querySelector('.txt');const room=t.clientHeight;t.style.flex='none';t.style.height='auto';t.style.overflow='hidden';const h=t.scrollHeight;return h<=room*1.08};
  const out=[];let cur=[];for(const b of g.bagian){if(cur.length&&fits([...cur,b]))cur.push(b);else{if(cur.length)out.push(cur);cur=[b]}}if(cur.length)out.push(cur);m.remove();return out}
-const TQL={};function tqPick(g){if(!g)return g;return Object.assign({},g,{bagian:g.bagian.map(b=>{if(!b.pool||!b.pool.length)return b;let k=Math.floor(Math.random()*b.pool.length);if(b.pool.length>1&&k===TQL[g.topik_id])k=(k+1)%b.pool.length;TQL[g.topik_id]=k;return Object.assign({},b,{q:b.pool[k].q,ref:b.pool[k].ref})})})}
-function openGuide(tid,acc){const t=IX.top[tid];if(!t)return;const g=tqPick(IX.pand[tid]);
+const BAG_DROP={16:['Penyusutan'],18:['Cara bayar'],32:['Tidak dikenai denda','Bila tetap tidak lapor','Cara lapor']};
+const DASAR_ADD={34:[['PMK',15,2025,'Tata cara pemeriksaan pajak'],['PMK',177,2022,'Pemeriksaan bukti permulaan']],
+ 18:[['PMK',164,2023,'Tata cara pengenaan PPh final UMKM']],19:[['PMK',112,2025,'Tata cara penerapan P3B']],
+ 38:[['PMK',54,2021,'Pencatatan dan kriteria tertentu']],39:[['PMK',28,2026,'Pengembalian pendahuluan']],
+ 43:[['PMK',186,2019,'Klasifikasi dan penetapan NJOP'],['PMK',234,2022,'Perubahan klasifikasi NJOP']],
+ 85:[['PMK',117,2024,'Penghapusan piutang pajak']],79:[['PMK',51,2017,'Keberatan kepabeanan dan cukai'],['PMK',136,2022,'Perubahan keberatan kepabeanan']]};
+function perCari(k,n,t){return DB.peraturan.find(p=>p._j&&p._j.kode===k&&+p.nomor===n&&+p.tahun===t)}
+function dasarPlus(g){const x=DASAR_ADD[g.topik_id];if(!x)return g.dasar;const ada=new Set(g.dasar.map(d=>d[0]));const add=[];for(const[k,n,t,ket]of x){const p=perCari(k,n,t);if(p&&!ada.has(p.id))add.push([p.id,ket])}return g.dasar.concat(add)}
+const TQL={};function tqBag(g){const dr=BAG_DROP[g.topik_id];if(dr)g=Object.assign({},g,{bagian:g.bagian.filter(b=>!dr.includes(b.j))});const x=BAG_X[g.topik_id];if(!x||g.bagian.length>=5)return g.bagian;const ada=new Set(g.bagian.map(b=>b.j)),add=x.filter(b=>!ada.has(b.j)).slice(0,5-g.bagian.length),i=g.bagian.findIndex(b=>b.q);const a=g.bagian.slice();a.splice(i<0?a.length:i,0,...add);return a}
+function tqPick(g){if(!g)return g;return Object.assign({},g,{dasar:dasarPlus(g),bagian:tqBag(g).map(b=>{if(b.x&&CKP[g.topik_id])b=Object.assign({},b,{xp:CKP[g.topik_id]});if(BAG_E[g.topik_id+'|'+b.j])b=Object.assign({},b,{e:BAG_E[g.topik_id+'|'+b.j]});if(!b.pool||!b.pool.length)return b;let k=Math.floor(Math.random()*b.pool.length);if(b.pool.length>1&&k===TQL[g.topik_id])k=(k+1)%b.pool.length;TQL[g.topik_id]=k;return Object.assign({},b,{q:b.pool[k].q,ref:b.pool[k].ref})})})}
+function pandTahu(){try{return localStorage.getItem('dbpp.pandok')==='1'}catch(_){return false}}
+function openGuide(tid,acc){try{if(!pandTahu()){localStorage.setItem('dbpp.pandok','1');const e=$('subS');if(e)e.textContent=''}}catch(_){}const t=IX.top[tid];if(!t)return;const g=tqPick(IX.pand[tid]);
  const regs=DB.peraturan.filter(p=>(IX.ptop[p.id]||[]).includes(tid)).sort(sortN),fresh=guideFresh(tid);
  const dasar=g?g.dasar.map(([id,ket])=>typeof id==='number'?[per(id),ket]:[{teks:id},ket]).filter(x=>x[0]):regs.map(p=>[p,'']);
  const ada=new Set(dasar.map(x=>x[0].id)),lain=regs.filter(p=>!ada.has(p.id));
@@ -1920,33 +2206,45 @@ function openGuide(tid,acc){const t=IX.top[tid];if(!t)return;const g=tqPick(IX.p
 function kutip(kp){const[pid,no,ay]=kp,p=per(pid),u=(IX.pasal&&IX.pasal[pid]||DB.pasal.filter(x=>x.peraturan_id===pid)).find(x=>String(x.nomor_pasal)===String(no));if(!p||!u)return'';
  let L=u.isi.split('\n').filter(l=>!/^[@#]/.test(l));if(ay&&ay.length){const out=[];let on=false;for(const l of L){const m=l.match(/^\((\d+[a-z]?)\)/);if(m)on=ay.includes(m[1]);if(on)out.push(l)}L=out}
  return `<button class="gkp" data-open="${pid}"><small>Kutipan Pasal ${esc(no)}${ay&&ay.length?' ayat '+ay.map(a=>`(${a})`).join(', '):''} · ${esc(p.nomor_lengkap)}</small>${L.map(l=>`<p>${esc(l)}</p>`).join('')}<span>Buka peraturan ›</span></button>`}
+function tqLbl(r){if(!r)return'';if(typeof r[0]==='string')return r[0];const[pid,no,ay]=r,p=per(pid);if(!p)return'';return no?`Pasal ${no}${ay&&ay.length?' ayat '+ay.map(a=>`(${a})`).join(', '):''} · ${short(p)}`:short(p)}
+function tqUtama(b){const r=b.ref,pid=r&&typeof r[0]==='number'?r[0]:0,k=pid&&r[1]?kutip([pid,r[1],r[2]]):'';
+ if(k||!r)return `<div class="gq"><p>${esc(b.q)}</p></div>${r?tqRef(r):''}`;
+ return `<${pid?`button type="button" data-open="${pid}"`:'div'} class="gq gqb"><span><p>${esc(b.q)}</p><small>${esc(tqLbl(r))}${pid?' ›':''}</small></span></${pid?'button':'div'}>`}
+function tqLain(b){const o=(b.pool||[]).filter(x=>x.q!==b.q);if(!o.length)return'';
+ return `<div class="gqo"><small>Fakta lain</small>${o.map(x=>{const pid=x.ref&&typeof x.ref[0]==='number'?x.ref[0]:0;return `<${pid?`button type="button" data-open="${pid}"`:'div'} class="gqi"><p>${esc(x.q)}</p>${x.ref?`<span>${esc(tqLbl(x.ref))}${pid?' ›':''}</span>`:''}</${pid?'button':'div'}>`}).join('')}</div>`}
 function tqRef(r){const T=h=>{const m=h.match(/^(<button class="gkp"[^>]*>)([\s\S]*?)(<span>Buka peraturan ›<\/span><\/button>)$/);if(!m)return h;const ps=m[2].split('</p>');let n=0,out='';for(const x of ps){const len=x.replace(/<[^>]+>/g,'').length;if(n>420&&x.includes('<p>')){out+='<p>…</p>';break}out+=x+(x.includes('<p>')?'</p>':'');n+=len}return m[1]+out+m[3]};if(typeof r[0]==='string')return `<div class="gref"><small>Rujukan</small><b>${esc(r[0])}</b></div>`;
  const[pid,no,ay]=r,p=per(pid);if(!p)return'';if(no){const k=kutip([pid,no,ay]);if(k)return T(k)}
  const lbl=no?`Pasal ${no}${ay&&ay.length?' ayat '+ay.map(a=>`(${a})`).join(', '):''} · ${p.nomor_lengkap}`:p.nomor_lengkap;
  return `<button class="gref" data-open="${pid}"><small>Rujukan</small><b>${esc(lbl)}</b><span>${no?'Teks pasal belum ada di database · ':''}Buka peraturan ›</span></button>`}
 function gFit(el){const t=el.querySelector('.txt'),b=t&&t.querySelector('.gbx');if(!b)return;if(el.dataset.i==='0'&&!el.dataset.deck)return;
- const fl=b.classList.contains('fill');b.classList.remove('fill');b.style.removeProperty('--u');b.style.paddingTop='0';t.style.overflow='hidden';
+ const dh=!!b.querySelector(':scope>.pgl');if(dh){el.classList.remove('dcl','dc1','dnj')}
+ const fl=dh||b.classList.contains('fill');b.classList.remove('fill');b.style.removeProperty('--u');b.style.paddingTop='0';t.style.overflow='hidden';
  const U='min(calc(var(--apph,100dvh)/880),calc(100vw/369),1.12px)',room=t.clientHeight-18;let k=1;
+ {const ex=[...b.querySelectorAll('.gqi,.gxe')];if(ex.length){b.style.setProperty('--u',`calc(${U} * 0.9)`);for(let n=ex.length-1;n>=0&&b.scrollHeight>room;n--)ex[n].remove();const qo=b.querySelector('.gqo');if(qo&&!qo.querySelector('.gqi'))qo.remove();b.style.removeProperty('--u')}}
+ if(dh){for(const c of ['dcl','dc1','dnj']){if(b.scrollHeight<=room)break;b.style.setProperty('--u',`calc(${U} * 0.9)`);if(b.scrollHeight<=room){b.style.removeProperty('--u');break}b.style.removeProperty('--u');el.classList.add(c)}}
  const zmax=b.querySelector('.gq')&&b.children.length===1?1.5:1.25;for(let z=zmax;z>.84;z=Math.round((z-.05)*100)/100){if(z===1){b.style.removeProperty('--u')}else b.style.setProperty('--u',`calc(${U} * ${z})`);k=z;if(b.scrollHeight<=room)break}
- if(k===1)b.style.removeProperty('--u');t.style.overflow='';
+ if(k===1)b.style.removeProperty('--u');
+ t.style.overflow='';
  if(fl){b.classList.add('fill');return}{const gap=room-b.scrollHeight;if(gap>8)b.style.paddingTop=Math.round(gap/2)+'px'}}
 addEventListener('resize',()=>setTimeout(()=>document.querySelectorAll('.cf.gd').forEach(gFit),120));
-function gSecBody(b){return `${b.a?`<div class="gak">${b.a.map(z=>`<div><b>${esc(z[0])}</b><span>${esc(z[1])}</span></div>`).join('')}</div>`:''}${b.q?`<div class="gq"><i>${ic('info',18)}</i><p>${esc(b.q)}</p></div>${b.ref?tqRef(b.ref):''}`:''}${b.p?`<p class="gp">${esc(b.p)}</p>`:''}${b.l?`<ul class="gl">${b.l.map(z=>`<li>${esc(z)}</li>`).join('')}</ul>`:''}${b.t?`<div class="pgt">${b.t.map(r=>`<div><span>${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join('')}</div>`:''}${b.n?`<p class="pgn">${esc(b.n)}</p>`:''}${b.x?`<div class="gx">${b.j==='Contoh kasus'?'':'<small>Contoh kasus</small>'}<p>${esc(b.x)}</p></div>`:''}${b.kp?kutip(b.kp):''}`}
+function gSecBody(b){return `${b.a?`<div class="gak">${b.a.map(z=>`<div><b>${esc(z[0])}</b><span>${esc(z[1])}</span></div>`).join('')}</div>`:''}${b.q?tqUtama(b)+tqLain(b):''}${b.p?`<p class="gp">${esc(b.p)}</p>`:''}${b.l?`<ul class="gl">${b.l.map(z=>`<li>${esc(z)}</li>`).join('')}</ul>`:''}${b.t?`<div class="pgt">${b.t.map(r=>`<div><span>${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join('')}</div>`:''}${b.n?`<p class="pgn">${esc(b.n)}</p>`:''}${b.x?`<div class="gx">${b.j==='Contoh kasus'?'':'<small>Contoh kasus</small>'}<p>${esc(b.x)}</p></div>${b.xp?`<div class="gxp"><small>Penjelasan</small><p>${esc(b.xp)}</p></div>`:''}`:''}${b.kp?kutip(b.kp):''}${b.e?`<div class="gxp gxe"><small>Penjelasan</small><p>${esc(b.e)}</p></div>`:''}`}
 function gSecHTML(g,bs){return `<div class="shh"><div><small>${esc(g.judul)}</small><b>${esc(bs[0].j)}</b></div></div><div class="txt">${bs.map((b,k)=>(k?`<h4 class="gsh">${esc(b.j)}</h4>`:'')+gSecBody(b)).join('')}</div>`}
 function cfGuideCard(i){const x=CF.a[i],g=CF.g,t=CF.t,k=KALK_TOPIK[t.id]?KALK[KALK_TOPIK[t.id]]:null,el=document.createElement('section');
  el.className='cf gd';el.dataset.i=i;el.setAttribute('aria-roledescription','slide');
  let h='';
- if(x._g==='intro'){const fr=CF.fresh;h=`<div class="shh"><div><small>Panduan · ${esc(IX.top[t.induk_id].nama)}</small><b>${esc(g?g.judul:t.nama)}</b></div></div><div class="txt">${fr.baru.length||fr.ubah.length?`<button class="gnew" data-gops="${CF.a.length-1}"><b>${fr.baru.length?`Ada ${fr.baru.length} peraturan baru`:'Dasar hukum berubah'}</b><span>${esc([...fr.baru.map(p=>p.nomor_lengkap),...fr.ubah.map(p=>p.nomor_lengkap+' kini '+p.status.toLowerCase())].join(' · '))}</span><small>Isi panduan ditulis ${esc(fmtD(g?g.diperbarui:''))}; periksa apakah masih sesuai ›</small></button>`:''}${g?`<p class="gi1">${esc(g.intro)}</p><div class="gtoc">${CF.a.filter(y=>y._g==='sec').map((y,k)=>`<button data-gops="${k+1}"><span>${k+1}</span>${esc(y.bs.map(b=>b.j).join(' · '))}</button>`).join('')}<button data-gops="${CF.a.length-1}"><span>§</span>Dasar hukum</button></div>`:`<p class="nn" style="text-align:left">Panduan ${esc(t.nama)} sedang disiapkan. Sementara itu, lihat dasar hukumnya di kartu berikutnya.</p>`}
+ if(x._g==='intro'){const fr=CF.fresh;h=`<div class="shh"><div><small>Panduan · ${esc(IX.top[t.induk_id].nama)}</small><b>${esc(g?g.judul:t.nama)}</b></div></div><div class="txt">${fr.baru.length||fr.ubah.length?`<button class="gnew" data-gops="${CF.a.length-1}"><b>${fr.baru.length?`Ada ${fr.baru.length} peraturan baru`:'Dasar hukum berubah'}</b><span>${esc([...fr.baru.map(p=>p.nomor_lengkap),...fr.ubah.map(p=>p.nomor_lengkap+' kini '+p.status.toLowerCase())].join(' · '))}</span><small>Isi panduan ditulis ${esc(fmtD(g?g.diperbarui:''))}; periksa apakah masih sesuai ›</small></button>`:''}${g?`<p class="gi1">${esc(g.intro)}</p><div class="gtoc">${(()=>{let n=0;return CF.a.filter(y=>y._g==='sec').map((y,k)=>y.bs.map(b=>`<button data-gops="${k+1}"><span>${++n}</span>${esc(b.j)}</button>`).join('')).join('')})()}<button data-gops="${CF.a.length-1}"><span>§</span>Dasar hukum</button></div>`:`<p class="nn" style="text-align:left">Panduan ${esc(t.nama)} sedang disiapkan. Sementara itu, lihat dasar hukumnya di kartu berikutnya.</p>`}
   ${k?`<div class="acck" style="margin-top:12px">${kalkBtn(k,'Hitung di '+k.nama)}</div>`:''}
-  ${g?`<p class="pgf">${g.draf?'Draf panduan · ':''}Diperbarui ${esc(fmtD(g.diperbarui))} · bukan nasihat pajak.</p>`:''}<p class="nn">Geser ke kiri ›</p></div>`}
+  </div>`}
  else if(x._g==='sec'){h=gSecHTML(g,x.bs)}
- else{const row=(p,ket)=>p.teks?`<div class="pgl tx"><span><b>${esc(p.teks)}</b><small>${esc(ket)}</small></span></div>`:`<button class="pgl" data-open="${p.id}"><span><b>${esc(p.nomor_lengkap)}${x.fresh.baru.some(b=>b.id===p.id)?' <em class="nw">baru</em>':''}${p.status!=='Berlaku'?` <em class="st ${stCls(p.status)}">${esc(p.status)}</em>`:''}</b><small>${esc(ket||p.judul)}</small>${ket&&x.dasar.length+x.lain.length<=4?`<i class="pjd">${esc(p.judul)}</i>`:''}</span>${ic('chev',14)}</button>`;
-  h=`<div class="shh"><div><small>${esc(g?g.judul:t.nama)}</small><b>Dasar hukum</b></div></div><div class="txt">${x.dasar.map(([p,ket])=>row(p,ket)).join('')}${x.lain.length?`<div class="sec">Peraturan lain di subtopik ini</div>${x.lain.map(p=>row(p,'')).join('')}`:''}<p class="pgf">Ketuk untuk membuka ringkasan dan pasal peraturannya. Daftar ini diperbarui otomatis setiap ada peraturan baru di subtopik ${esc(t.nama)}.</p></div>`}
+ else{const row=(p,ket)=>p.teks?`<div class="pgl tx"><span><b>${esc(p.teks)}</b><small>${esc(ket)}</small></span></div>`:`<button class="pgl" data-open="${p.id}"><span><b>${esc(nmKartu(p))}<i class="dot ${stCls(p.status)}" title="${esc(p.status)}" aria-label="${esc(p.status)}"></i>${x.fresh.baru.some(b=>b.id===p.id)?' <em class="nw">baru</em>':''}</b><small>${esc(ket||p.judul)}</small>${ket?`<i class="pjd">${esc(p.judul)}</i>`:''}</span>${ic('chev',14)}</button>`;
+  h=`<div class="shh"><div><small>${esc(g?g.judul:t.nama)}</small><b>Dasar hukum</b></div></div><div class="txt">${x.dasar.map(([p,ket])=>row(p,ket)).join('')}${x.lain.length?`<div class="sec">Peraturan lain di subtopik ini</div>${x.lain.map(p=>row(p,'')).join('')}`:''}</div>`}
  el.innerHTML=h+'';const tx=el.querySelector('.txt');if(tx){const bx=document.createElement('div');bx.className='gbx'+'';while(tx.firstChild)bx.appendChild(tx.firstChild);tx.appendChild(bx)}$('cfs').appendChild(el);gFit(el);return el}
 function openRel(id){CFS.push({pid:CF.pid,guide:CF.guide,deck:CF.deck,da:CF.deck?CF.a:null,pos:Math.round(CF.pos),acc:$('cfs').dataset.p,q:dQ});dQ='';openPasal(id,null,$('cfs').dataset.p)}
 function cfBack(){const t=CFS.pop();dQ=t.q;if(t.deck)openDeck(t.deck,0,t.acc,null,t.da);else if(t.guide)openGuide(t.guide,t.acc);else openPasal(t.pid,null,t.acc);CF.pos=t.pos;cfLayout()}
 function cite(p){return `${p.nomor_lengkap} tentang ${p.judul}${p.url_sumber?` — ${p.url_sumber}`:''}`}
 function copy(t,msg){const ok=()=>toast(msg||'Disalin');try{navigator.clipboard.writeText(t).then(ok,()=>toast('Tidak bisa menyalin di sini'))}catch(e){toast('Tidak bisa menyalin di sini')}}
+/* ketentuan berlaku bertahap: buang label butir, abaikan butir tanpa isi (data lama dari pemotongan kalimat yang keliru) */
+function rinciB(p){const r=(p.berlaku_rinci||[]).map(x=>String(x).replace(/^(?:\(?[a-z0-9]{1,3}[.)]\s*)+/i,'').trim()).filter(x=>x.replace(/[^A-Za-z]/g,'').length>=12);return r.length>1?r:[]}
 const short=p=>p.singkatan&&p._j.kode==='UU'?`UU ${p.singkatan}`:`${p._j.kode} ${p.nomor||''}/${p.tahun||''}`.replace(/ \/$/,'');
 const REL_TXT={MENGUBAH:['Diubah dengan','Mengubah','chg'],MENCABUT:['Dicabut dengan','Mencabut','rev'],MENCABUT_SEBAGIAN:['Dicabut sebagian dengan','Mencabut sebagian','rev'],MERUJUK:['Dirujuk oleh','Merujuk','ref'],DIUJI_MATERI:['Diuji materi dalam','Menguji materi','ref']};
 function riwayat(p){
@@ -2050,7 +2348,7 @@ function tpLabel(p){const[a,b]=tpOf(p);if(!a)return'—';const st=p.status==='Be
 function cfSumCard(i){
  const p=per(CF.pid),r=IX.ring[p.id],tg=IX.tags[p.id]||[],inst=(DB.instansi.find(x=>x.id===p.instansi_id)||{}).nama||'—',ps=CF.a.slice(1),np=ps.length,on=BM.some(b=>b.id===p.id&&!b.ps);
  const rw=riwayat(p),tr=turunan(p),lp=(DB.lampiran||[]).filter(l=>l.peraturan_id===p.id),k=kalkFor(p),re=CF.re;
- const tb=tglBerlaku(p),info=[['Status',p.status],['Tahun pajak',tpLabel(p)],['Berlaku',(tb.t?fmtD(tb.t)+(tb.n?' ('+tb.n+')':''):tb.n||'—')+(p.berlaku_rinci&&p.berlaku_rinci.length?' · bertahap':'')]];
+ const tb=tglBerlaku(p),info=[['Status',p.status],['Tahun pajak',tpLabel(p)],['Berlaku',(tb.t?fmtD(tb.t)+(tb.n?' ('+tb.n+')':''):tb.n||'—')+(rinciB(p).length?' · bertahap':'')]];
  const hits=re?ps.map((x,j)=>[j+1,countHits(x.isi,re)]).filter(h=>h[1]):[];
  const sec=(t,h)=>h?`<div class="sec">${t}</div>${h}`:'';
  const el=document.createElement('section');el.className='cf sum';el.dataset.i=i;el.setAttribute('aria-roledescription','slide');el.setAttribute('aria-label','Ringkasan '+p.nomor_lengkap);
@@ -2058,7 +2356,7 @@ function cfSumCard(i){
  <div class="txt"><p class="sj">${esc(p.judul)}</p>
   <div class="sgl">${info.map(x=>`<div class="ir"><span>${x[0]}</span><span>${esc(x[1])}</span></div>`).join('')}</div>
  ${p.teks_ocr?'<p class="ocrn">Teks pasal peraturan ini dibaca dari naskah hasil pindaian (OCR), jadi mungkin ada salah baca. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}
- ${p.berlaku_rinci&&p.berlaku_rinci.length?sec('Mulai berlaku bertahap',`<ul class="brt">${p.berlaku_rinci.map(x=>`<li>${esc(x.replace(/^[a-z0-9]{1,3}[.)]\s+/i,''))}</li>`).join('')}</ul>`):''}
+ ${rinciB(p).length?sec('Mulai berlaku bertahap',`<ul class="brt">${rinciB(p).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`):''}
  ${sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>`:'<p class="nn">Belum ada ringkasan untuk peraturan ini.</p>')}
  ${sec('Riwayat aturan ini',rw.a.length?`<div class="tl">${rw.a.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan ini terhadap aturan lain',rw.b.length?`<div class="tl">${rw.b.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
@@ -2073,7 +2371,11 @@ function cfSumCard(i){
 function noteKey(i){return CF.pid+':'+CF.a[i].nomor_pasal}
 function noteBtn(i){const el=CF.els.get(i);if(!el)return;const on=!!((NOTES[noteKey(i)]||{}).t||'').trim(),b=el.querySelector('[data-nt]');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
 function openNote(i){const el=CF.els.get(i);if(!el)return;CF.noting=i;el.classList.add('noting');el.querySelector('.cnp').setAttribute('aria-hidden','false');
- const ta=el.querySelector('.cnp textarea');ta.tabIndex=0;setTimeout(()=>{try{ta.focus({preventScroll:true})}catch(_){}},380);haptic('light')}
+ const ta=el.querySelector('.cnp textarea');ta.tabIndex=0;
+ /* keyboard sudah terbuka (mis. dari kolom cari): pindahkan fokus seketika agar keyboard tidak turun-naik */
+ const ae=document.activeElement,kbd=ae&&ae!==ta&&ae.closest&&ae.closest('#ps .cf')&&/^(INPUT|TEXTAREA)$/.test(ae.tagName);
+ if(kbd){try{ta.focus({preventScroll:true})}catch(_){}setTimeout(()=>{window.__cfKbd&&window.__cfKbd(260)},400)}
+ else setTimeout(()=>{try{ta.focus({preventScroll:true})}catch(_){}},380);haptic('light')}
 function closeNote(){const i=CF.noting;CF.noting=null;const el=CF.els.get(i);if(!el)return;const ta=el.querySelector('.cnp textarea');ta.blur();ta.tabIndex=-1;
  el.classList.remove('noting');el.querySelector('.cnp').setAttribute('aria-hidden','true');if(ta.value.trim())toast('Catatan tersimpan di perangkat')}
 function cfLayout(){
@@ -2099,23 +2401,38 @@ function cfTween(k0,k1,key,dur,done){const t0=performance.now();cancelAnimationF
  const st=now=>{const k=Math.min(1,(now-t0)/dur),e=k<1?1-Math.pow(1-k,3):1;CFA[key]=k0+(k1-k0)*e;cfLayout();if(k<1)CFA.raf=requestAnimationFrame(st);else done&&done()};CFA.raf=requestAnimationFrame(st)}
 function cfIntro(){CFA.busy=false;CFA.sp=0;CFA.ap=0;cfLayout();cfTween(0,1,'ap',260,()=>cfTween(0,1,'sp',520))}
 function cfOutro(done){if(CFA.busy)return;CFA.busy=true;cancelAnimationFrame(cfRaf);CF.pos=Math.round(CF.pos);cfTween(CFA.sp,0,'sp',260,()=>cfTween(1,0,'ap',150,()=>{CFA.busy=false;CFA.sp=1;CFA.ap=1;done()}))}
+/* pindah kartu saat catatan terbuka: catatan menutup BERSAMAAN dengan pergeseran kartu, dengan durasi & kurva yang sama
+   (kartu lama memendek sambil bergeser ke samping). Bila keyboard terbuka, keyboard TETAP di tempat: fokus pindah antar-kolom
+   ketik (kolom catatan -> kotak cari kartu ini -> kotak cari kartu tujuan), tidak pernah lepas. t=null: tujuan belum diketahui (sedang digeser). */
+function cfTutupNote(dur,t){const el=CF.els.get(CF.noting),cv='cubic-bezier(.33,1,.68,1)';
+ if(el){const cnp=el.querySelector('.cnp');el.style.transition=`height ${dur}ms ${cv},top ${dur}ms ${cv},translate ${dur}ms ${cv}`;
+  if(cnp)cnp.style.transition=`height ${dur}ms ${cv},opacity ${Math.round(dur*.6)}ms ease,border-color ${dur}ms`;
+  setTimeout(()=>{el.style.transition='';if(cnp)cnp.style.transition=''},dur+80)}
+ const ae=document.activeElement,tetap=!!(ae&&ae.closest&&ae.closest('#ps .cf')&&/^(INPUT|TEXTAREA)$/.test(ae.tagName));
+ $('cfv').style.setProperty('--kd',dur+'ms');
+ if(tetap){const ci=el&&el.querySelector('.csb input');if(ci)ci.focus({preventScroll:true});closeNote();window.__cfKbd&&__cfKbd(dur);
+  if(t!=null)setTimeout(()=>cfFokusCari(t),dur+40)}
+ else{$('ps').classList.remove('kbup','kbsh');closeNote()}
+ return tetap}
+function cfFokusCari(t){const ne=CF.els.get(t),ni=ne&&ne.querySelector('.csb input');if(ni)ni.focus({preventScroll:true});window.__cfKbd&&__cfKbd(200)}
 function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.length-1,t));dur=dur||380;
  /* pindah kartu saat catatan terbuka: catatan menutup BERSAMAAN dengan pergeseran kartu, dengan durasi & kurva yang sama
     (kartu lama memendek sambil bergeser ke samping), dan geser kartu tidak terkunci */
- if(CF.noting!=null&&CF.noting!==t){const el=CF.els.get(CF.noting),cv='cubic-bezier(.33,1,.68,1)';
-  if(el){const cnp=el.querySelector('.cnp');el.style.transition=`height ${dur}ms ${cv},top ${dur}ms ${cv},translate ${dur}ms ${cv}`;
-   if(cnp)cnp.style.transition=`height ${dur}ms ${cv},opacity ${Math.round(dur*.6)}ms ease,border-color ${dur}ms`;
-   setTimeout(()=>{el.style.transition='';if(cnp)cnp.style.transition=''},dur+80)}
-  $('cfv').style.setProperty('--kd',dur+'ms');$('ps').classList.remove('kbup','kbsh');closeNote()}
+ if(CF.noting!=null&&CF.noting!==t)cfTutupNote(dur,t);
  const f=CF.pos,t0=performance.now();
  const st=now=>{const k=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-k,3);CF.pos=f+(t-f)*e;cfLayout();if(k<1)cfRaf=requestAnimationFrame(st)};cfRaf=requestAnimationFrame(st)}
 (function(){const v=$('cfv');let id=null,x0=0,y0=0,p0=0,mode='',hist=[];
- v.addEventListener('pointerdown',e=>{if(CFA.busy)return;if(CFA.sp<1||CFA.ap<1){cancelAnimationFrame(CFA.raf);CFA.sp=1;CFA.ap=1}if(CF.noting!=null||e.target.closest('textarea,[data-cp],[data-nt],[data-bm],[data-nx],[data-nd],[data-gops],.csb,a,.tli,.lpi'))return;cancelAnimationFrame(cfRaf);id=e.pointerId;x0=e.clientX;y0=e.clientY;p0=CF.pos;mode='';hist=[[performance.now(),e.clientX]]});
+ let kbTetap=false;
+ v.addEventListener('pointerdown',e=>{if(CFA.busy)return;if(CFA.sp<1||CFA.ap<1){cancelAnimationFrame(CFA.raf);CFA.sp=1;CFA.ap=1}if(e.target.closest('textarea,[data-cp],[data-nt],[data-bm],[data-nx],[data-nd],[data-gops],.csb,a,.tli,.lpi'))return;
+  cancelAnimationFrame(cfRaf);id=e.pointerId;x0=e.clientX;y0=e.clientY;p0=CF.pos;mode='';hist=[[performance.now(),e.clientX]]});
  v.addEventListener('pointermove',e=>{if(e.pointerId!==id)return;const dx=e.clientX-x0,dy=e.clientY-y0;
   if(!mode){if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){mode='x';try{v.setPointerCapture(id)}catch(_){}}else if(Math.abs(dy)>8){mode='y';return}else return}
-  if(mode!=='x')return;let p=p0-dx/CF.step;const n=CF.a.length-1;if(p<0)p=p/3;if(p>n)p=n+(p-n)/3;CF.pos=p;cfLayout();
+  if(mode!=='x')return;
+  if(CF.noting!=null){kbTetap=cfTutupNote(380,null)}   /* mulai digeser saat catatan terbuka: catatan menutup sambil kartu ikut jari */
+  let p=p0-dx/CF.step;const n=CF.a.length-1;if(p<0)p=p/3;if(p>n)p=n+(p-n)/3;CF.pos=p;cfLayout();
   hist.push([performance.now(),e.clientX]);if(hist.length>6)hist.shift()});
  const end=e=>{if(e.pointerId!==id)return;id=null;
+  if(kbTetap&&mode==='x'){kbTetap=false;setTimeout(()=>cfFokusCari(Math.round(CF.pos)),460)}
   if(mode==='x'){CF.dragAt=Date.now();const h=hist,a=h[0],b=h[h.length-1],vel=(b[1]-a[1])/Math.max(1,b[0]-a[0]);cfGo(Math.round(CF.pos-vel*220/CF.step))}
   else if(!mode&&e.type==='pointerup'){const c=e.target.closest('.cf');if(c&&!c.classList.contains('cur'))cfGo(+c.dataset.i);else if(Math.abs(CF.pos-Math.round(CF.pos))>.01)cfGo(Math.round(CF.pos))}
   else cfGo(Math.round(CF.pos));mode=''};
@@ -2132,9 +2449,11 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
   const g=e.target.closest('[data-gops]');if(g&&g.closest('.cf.cur')){cfGo(+g.dataset.gops);return}
   const mx=e.target.closest('[data-mx]');if(mx){csbSet('');const c=mx.closest('.cf');c&&c.querySelector('.csb input').focus();return}
   const mj=e.target.closest('[data-mn],[data-mp]');if(mj&&mj.closest('.cf.cur')){cfLompat(mj.hasAttribute('data-mn')?1:-1)}});
+ v.addEventListener('pointerdown',e=>{if(e.target.closest('.csb button,[data-nt]')&&document.activeElement&&/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)&&document.activeElement.closest('#ps .cf'))e.preventDefault()});
+ v.addEventListener('mousedown',e=>{const a=document.activeElement;if(e.target.closest('.csb button')||(e.target.closest('[data-nt]')&&a&&a.closest&&a.closest('#ps .cf')&&/^(INPUT|TEXTAREA)$/.test(a.tagName))||(a&&a.closest&&a.closest('#ps .cf')&&/^(INPUT|TEXTAREA)$/.test(a.tagName)&&!e.target.closest('textarea,input,button,a,[tabindex]')))e.preventDefault()});   /* menggeser/menekan kartu tidak menutup keyboard */
  let csbT;v.addEventListener('input',e=>{const inp=e.target.closest('.csb input');if(!inp)return;clearTimeout(csbT);csbT=setTimeout(()=>csbSet(inp.value.trim()),280)});
  v.addEventListener('keydown',e=>{const inp=e.target.closest('.csb input');if(!inp||e.key!=='Enter')return;e.preventDefault();clearTimeout(csbT);if(inp.value.trim()!==dQ)csbSet(inp.value.trim());cfLompat(1)});
- document.addEventListener('keydown',e=>{if(!$('ps').classList.contains('on')||e.target.closest('textarea,input')||CF.noting!=null)return;if(e.key==='ArrowRight')cfGo(Math.round(CF.pos)+1);if(e.key==='ArrowLeft')cfGo(Math.round(CF.pos)-1)});
+ document.addEventListener('keydown',e=>{if(!$('ps').classList.contains('on')||e.target.closest('textarea,input')||false)return;if(e.key==='ArrowRight')cfGo(Math.round(CF.pos)+1);if(e.key==='ArrowLeft')cfGo(Math.round(CF.pos)-1)});
  /* Keyboard bawaan, meniru kalkulator PPh 21:
     1) kotak cari/catatan disentuh -> kartu langsung naik ke atas lebih dulu (dianimasikan), tidak menunggu keyboard;
     2) baru bila keyboard (tinggi dari Android, atau layar browser yang mengecil) masih menutupi kolom, kartu dipendekkan secukupnya;
@@ -2247,7 +2566,7 @@ function openRemList(list,start){openDeck('ingat',start,2,null,list.map(x=>({_d:
 function cfDeckCard(i){const x=CF.a[i],el=document.createElement('section');el.className='cf gd';el.dataset.i=i;el.dataset.deck=1;el.setAttribute('aria-roledescription','slide');let h;
  if(x._d==='rsum'){h=`<div class="shh"><div><small>Pengingat pajak</small><b>Batas waktu terdekat</b></div></div><div class="txt"><div class="rml">${x.r.map((r,k)=>`<button data-gops="${k+1}"><i>${r.d.getDate()}<small>${BLN[r.d.getMonth()].slice(0,3)}</small></i><span>${esc(r.t)}<small>${esc(r.masa)}</small></span><em class="${r.hari<=3?'due':''}">${sisa(r.hari)}</em></button>`).join('')}</div><p class="pgn">Dihitung dari tanggal di perangkat. Batas yang jatuh pada Sabtu, Minggu, libur nasional, atau cuti bersama digeser ke hari kerja berikutnya (daftar libur tersedia untuk ${LIBUR_TH.join(' dan ')}).</p></div>`}
  else if(x._d==='rem'){const r=x.x;h=`<div class="shh"><div><small>${esc(r.k)} · ${esc(r.masa)}</small><b>${esc(r.t)}</b></div></div><div class="txt"><div class="rmd${r.hari<=3?' due':''}"><b>${r.hari===0?'0':r.hari}</b><span>${r.hari===0?'hari — batasnya hari ini':'hari lagi'}</span></div><div class="pgt"><div><span>Batas waktu</span><b>${fmtH(r.d)}</b></div>${r.raw&&ymd(r.raw)!==ymd(r.d)?`<div><span>Digeser dari</span><b>${r.raw.getDate()} ${BLN[r.raw.getMonth()]} (${libur(r.raw)?esc(libur(r.raw).slice(2)):HARI[r.raw.getDay()]})</b></div>`:''}</div><p class="gp" style="margin-top:12px">${esc(r.isi)}</p><div class="gx"><small>Bila terlambat</small><p>${esc(r.sank)}</p></div>${tqRef(r.ref)}</div>`}
- else{const t=IX.top[x.x.tid];h=`<div class="shh"><div><small>Tahukah kamu? · ${esc(t?IX.top[t.induk_id].nama:'')}</small><b>${esc(t?t.nama:'')}</b></div></div><div class="txt"><div class="gq"><i>${ic('info',18)}</i><p>${esc(x.x.q)}</p></div>${x.x.ref?tqRef(x.x.ref):''}<button class="gopen" data-guide="${x.x.tid}">Baca panduan ${esc(t?t.nama:'')} ›</button></div>`}
+ else{const t=IX.top[x.x.tid];h=`<div class="shh"><div><small>Tahukah kamu? · ${esc(t?IX.top[t.induk_id].nama:'')}</small><b>${esc(t?t.nama:'')}</b></div></div><div class="txt"><div class="gq"><p>${esc(x.x.q)}</p></div>${x.x.ref?tqRef(x.x.ref):''}<button class="gopen" data-guide="${x.x.tid}">Baca panduan ${esc(t?t.nama:'')} ›</button></div>`}
  el.innerHTML=h+'';const tx=el.querySelector('.txt');if(tx){const bx=document.createElement('div');bx.className='gbx';while(tx.firstChild)bx.appendChild(tx.firstChild);tx.appendChild(bx)}$('cfs').appendChild(el);gFit(el);return el}
 
 /* ===== Bezel: informasi bergilir ===== */

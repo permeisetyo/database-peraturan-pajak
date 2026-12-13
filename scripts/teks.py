@@ -48,7 +48,11 @@ def berlaku_rinci(pasal):
             b = baris.strip().lstrip('@#').strip()
             if not re.search(r'berlaku', b, re.I) or not re.search(r'\d{4}|tahun pajak', b, re.I): continue
             if PENUTUP.search(b) and not re.search(r'ketentuan', b, re.I): continue   # kalimat penutup = tanggal utama
-            b = re.split(r'(?<=[a-z0-9)])\.\s+(?=[A-Z])', b)[0].rstrip('.') + '.'   # satu kalimat saja
+            lab = re.match(r'^(?:\(?[a-z0-9]{1,3}[.)]\s+)+', b, re.I)        # label butir (a. / 2. / (1)) jangan dianggap akhir kalimat
+            lab, b = (lab.group(0), b[lab.end():]) if lab else ('', b)
+            b = re.split(r'(?<=[a-z0-9)]{2})\.\s+(?=[A-Z])', b)[0].rstrip('.') + '.'   # satu kalimat saja
+            if len(re.sub(r'[^A-Za-z]', '', b)) < 12: continue                 # hanya label/angka, tanpa isi
+            b = lab + b
             if len(b) < 600 and b not in out: out.append(b)
     return out if len(out) > 1 else []
 

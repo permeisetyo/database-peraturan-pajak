@@ -162,6 +162,7 @@ def main():
             if jkode.get(p['jenis_id']) == kode and str(p.get('nomor')) == str(nomor) and p.get('tahun') == tahun: return p
     nid = lambda tbl: max([x.get('id', 0) for x in db.get(tbl, [])] + [0]) + 1
     masuk = []
+    sebelum = json.dumps(db, ensure_ascii=False, sort_keys=True)   # pembanding: ada perubahan nyata atau tidak
     for s in sorted(os.listdir(INBOX)) if os.path.isdir(INBOX) else []:
         f = os.path.join(INBOX, s, 'meta.json')
         if not os.path.exists(f): continue
@@ -211,9 +212,12 @@ def main():
                 db['relasi_peraturan'].append({'id': nid('relasi_peraturan'), 'dari_id': dari, 'ke_id': ke, 'jenis_relasi': r['jenis_relasi'], 'pasal_terkait': None, 'catatan': None})
         masuk.append((s, p['nomor_lengkap'], bool(m.get('otomatis'))))
     hari = dt.date.today()
-    sebelum = json.dumps(db, ensure_ascii=False, sort_keys=True)
     nh = hapus_keliru(db, jkode)
     if nh: print(f'Entri keliru dihapus: {nh}')
+    ada = {p['nomor_lengkap'] for p in db['peraturan']}
+    for x in masuk:
+        if x[1] not in ada: shutil.rmtree(os.path.join(INBOX, x[0]), ignore_errors=True)
+    masuk = [x for x in masuk if x[1] in ada]   # entri keliru yang terbaca ulang tidak dihitung sebagai peraturan baru
     terapkan_tambahan(db)
     tetapkan_status(db)
     n = rapikan_semua_pasal()
@@ -248,6 +252,9 @@ def main():
     if os.path.isdir(os.path.join(ROOT, 'lampiran')):
         if os.path.exists(os.path.join(DIST, 'lampiran')): shutil.rmtree(os.path.join(DIST, 'lampiran'))
         shutil.copytree(os.path.join(ROOT, 'lampiran'), os.path.join(DIST, 'lampiran'), ignore=shutil.ignore_patterns('lampiran.json'))
+    brt = os.path.join(ROOT, 'data', 'berita.json')
+    if os.path.exists(brt):
+        shutil.copyfile(brt, os.path.join(DIST, 'berita.json'))
     app = os.path.join(ROOT, 'app', 'index.html')
     if os.path.exists(app):
         html = open(app, encoding='utf8').read()

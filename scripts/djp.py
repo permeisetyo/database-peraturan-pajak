@@ -50,6 +50,86 @@ def daftar(tipe, cursor=None, ukuran=50):
     return d.get('items', []), d.get('nextCursor')
 
 # ---------- naskah HTML -> baris -> pasal ----------
+def _label_ol(ol, i):
+    """Nomor butir <ol> yang dibuat tampilan (data-list), bukan tertulis di teks."""
+    jenis = (ol.get('data-list') or ol.get('type') or 'decimal').lower()
+    try: mulai = int(ol.get('start', 1))
+    except ValueError: mulai = 1
+    n = mulai + i
+    if jenis in ('lower-alpha', 'a', 'lower-latin'): return (chr(96 + n) if n <= 26 else 'a' + chr(96 + n - 26)) + '.'
+    if jenis in ('upper-alpha', 'A', 'upper-latin'): return chr(64 + n) + '.'
+    if 'roman' in jenis or jenis in ('i', 'I'):
+        r = ''; v = n
+        for k, sym in ((10, 'x'), (9, 'ix'), (5, 'v'), (4, 'iv'), (1, 'i')):
+            while v >= k: r += sym; v -= k
+        return (r.upper() if jenis.startswith('upper') or jenis == 'I' else r) + '.'
+    return f'{n}.'
+
+def _bersih(t):
+    return re.sub(r'\s+', ' ', (t or '').replace('\xa0', ' ')).strip()
+
+def baris_pb(naskah):
+    """Bentuk halaman baru pajak.go.id (pb-legal): judul pasal di div[data-subhead], ayat di <tr> (td[data-label]),
+    huruf/angka di <ol data-list> (nomornya dibuat tampilan), baris di dalam sel dipisah <br>."""
+    from bs4 import NavigableString, Tag
+    out = []
+
+    def tulis(gap, label, teks):
+        t = _bersih(teks)
+        if t or label: out.append((gap, label, t))
+
+    def alir(node, gap, label=''):
+        """Tulis isi sebuah wadah; teks pertama memakai label (mis. '(1)' atau 'a.')."""
+        buf, lab = [], [label]
+        def siram():
+            t = ''.join(buf); buf.clear()
+            if _bersih(t): tulis(gap, lab[0], t); lab[0] = ''
+        for ch in node.children:
+            if isinstance(ch, NavigableString):
+                buf.append(str(ch)); continue
+            if not isinstance(ch, Tag): continue
+            nm = ch.name
+            if nm == 'br': siram()
+            elif nm == 'ol':
+                siram()
+                if lab[0]: tulis(gap, lab[0], ''); lab[0] = ''
+                for i, li in enumerate(ch.find_all('li', recursive=False)):
+                    alir(li, gap + 1, _label_ol(ch, i))
+            elif nm == 'table':
+                siram(); tabel(ch, gap)
+            elif nm in ('div', 'p', 'section', 'blockquote'):
+                siram()
+                if ch.has_attr('data-subhead'): tulis(0, '', ch.get_text(' ')); continue
+                g = int(ch['data-indent']) if ch.has_attr('data-indent') and str(ch['data-indent']).isdigit() else gap
+                alir(ch, g)
+            elif nm in ('script', 'style', 'svg', 'button', 'form', 'input'): continue
+            else: buf.append(ch.get_text(' '))
+        siram()
+        if lab[0]: tulis(gap, lab[0], '')
+
+    def tabel(t, gap):
+        g0 = int(t['data-indent']) if t.has_attr('data-indent') and str(t['data-indent']).isdigit() else gap
+        for tr in t.find_all('tr'):
+            if tr.find_parent('table') is not t: continue
+            g, label = g0, ''
+            sel = tr.find_all(['td', 'th'], recursive=False)
+            isi = []
+            for td in sel:
+                if td.has_attr('data-gap') and not isi and not label: g += 1; continue
+                if td.has_attr('data-label') and not isi: label = _bersih(td.get_text(' ')); continue
+                isi.append(td)
+            if not isi:
+                if label: tulis(g, label, '')
+                continue
+            for j, td in enumerate(isi):
+                if _bersih(td.get_text(' ')) in (':', ''): 
+                    if j == len(isi) - 1 and label: tulis(g, label, '')
+                    continue
+                alir(td, g, label if label else ''); label = ''
+
+    alir(naskah, 0)
+    return out
+
 def baris(naskah):
     """Setiap <tr> jadi satu baris: (kedalaman, label, teks). Kolom kosong di depan (data-gap) = kedalaman."""
     out = []
@@ -175,7 +255,7 @@ def baca(href):
     for li in hero.select('ul li'):
         tgl = tanggal(li.get_text(' ', strip=True)) or tgl
     naskah = soup.find(id='naskah-peraturan')
-    rows = baris(naskah) if naskah else []
+    rows = (baris_pb(naskah) if naskah.select_one('.pb-legal,[data-subhead]') else baris(naskah)) if naskah else []
     pasal = pasal_dari_baris(rows) if rows else []
     tb, ket = berlaku(pasal)
     if not tb and ket and re.search(r'ditetapkan', ket, re.I): tb = tgl

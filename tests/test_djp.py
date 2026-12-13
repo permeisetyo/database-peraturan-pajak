@@ -28,3 +28,13 @@ def test_penutup():
     assert m['tgl_berlaku'] == '2025-01-01'
     assert {'PER-5/PJ/2017', 'PER-9/PJ/2020'} <= {x['kode'] for x in m['relasi'] if x['jenis_relasi'] == 'MENCABUT'}
     assert [p['nomor_pasal'] for p in m['_pasal']] == ['1', '3', '12', '13']
+
+def test_naskah_pb_legal_uu_lama():
+    """Bentuk halaman baru pajak.go.id: judul pasal di data-subhead, huruf/angka dari <ol data-list>."""
+    from bs4 import BeautifulSoup
+    import djp
+    s = BeautifulSoup(open(os.path.join(os.path.dirname(__file__), 'fixtures', 'djp_pb_uu36.html'), encoding='utf8').read(), 'html.parser')
+    ps = djp.pasal_dari_baris(djp.baris_pb(s.find(id='naskah-peraturan')))
+    assert [p['nomor_pasal'] for p in ps] == ['I', 'II']
+    assert '#Pasal 4' in ps[0]['isi'] and '    b. badan; dan' in ps[0]['isi'] and '      2. tidak menjalankan usaha.' in ps[0]['isi']
+    assert djp.berlaku(ps)[0] == '2009-01-01'

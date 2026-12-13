@@ -1,8 +1,8 @@
 {
  "info_db": {
-  "versi": "2026.12.12.2123",
-  "diperbarui": "2026-12-12",
-  "catatan": "Ditambahkan 1 peraturan: UU 123 Tahun 2021"
+  "versi": "2026.12.13.0336",
+  "diperbarui": "2026-12-13",
+  "catatan": "Ditambahkan 2 peraturan: PER-8/PJ/2025, UU 123 Tahun 2021"
  },
  "jenis_peraturan": [
   {
@@ -1753,7 +1753,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 8,
+   "berlaku_rinci": null
   },
   {
    "id": 42,
@@ -1803,7 +1805,9 @@
    "halaman": 53,
    "ditinjau": false,
    "status_jdih": "Berlaku",
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 6,
+   "berlaku_rinci": null
   },
   {
    "id": 44,
@@ -1986,7 +1990,9 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": "Berlaku",
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 7,
+   "berlaku_rinci": null
   },
   {
    "id": 51,
@@ -49835,7 +49841,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 10,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -50656,7 +50662,13 @@
    "halaman": 26,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 20,
+   "teks_ocr": true,
+   "berlaku_rinci": [
+    "Pada saat Peraturan Direktur Jenderal ini mulai berlaku, terhadap Keputusan Menteri mengenai fasilitas pembebasan atau keringanan bea masuk atau bea masuk ditanggung pemerintah yang diterbitkan sebelum tanggal 1 Januari 2022 dan telah dilakukan Pemotongan Kuota berdasarkan Peraturan Direktur Jenderal Bea dan Cukai Nomor PER-28/BC/2018 tentang Tata Laksana Pemotongan Kuota Barang Impor yang Mendapatkan Fasilitas Pembebasan atau Keringanan Bea Masuk, Pemotongan Kuota selanjutnya dilakukan berdasarkan Peraturan Direktur Jenderal ini.",
+    "Pada saat Peraturan Direktur Jenderal ini mulai berlaku, Peraturan Direktur Jenderal Bea dan Cukai Nomor PER- 28/BC/2018 tentang Tata Laksana Pemotongan Kuota Barang Impor yang Mendapatkan Fasilitas Pembebasan atau Keringanan Bea Masuk dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 1841,
@@ -50892,7 +50904,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 8,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -51211,7 +51223,13 @@
    "halaman": 41,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 25,
+   "teks_ocr": true,
+   "berlaku_rinci": [
+    "Pada saat Peraturan Direktur Jenderal ini mulai berlaku, Peraturan Direktur Jenderal Pajak Nomor 16/PJ/2013 tentang Izin Mengikuti Pendidikan di Luar Kedinasan bagi Pegawai di Lingkungan Direktorat Jenderal Pajak dan perubahannya dicabut dan dinyatakan tidak berlaku.",
+    "2."
+   ]
   },
   {
    "id": 1864,
@@ -52209,7 +52227,7 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": [
     "Permohonan persetujuan penilaian kembali aktiva tetap perusahaan untuk tujuan perpajakan yang diajukan sebelum berlakunya Peraturan Direktur Jenderal Pajak ini dilaksanakan dan diproses sesuai dengan Keputusan Direktur Jenderal Pajak Nomor KEP-519/PJ./2002 tentang Tata Cara dan Prosedur Pelaksanaan Penilaian Kembali Aktiva Tetap Perusahaan Untuk Tujuan Perpajakan.",
@@ -52458,7 +52476,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 9,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -53791,7 +53809,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 2,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -54531,7 +54549,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 7,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -55020,7 +55038,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 10,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -56929,7 +56947,15 @@
    "halaman": 110,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 44,
+   "teks_ocr": true,
+   "berlaku_rinci": [
+    "a.",
+    "b.",
+    "c.",
+    "Pada saat Peraturan Direktur Jenderal ini mulai berlaku, Peraturan Direktur Jenderal Bea dan Cukai Nomor PER- 2/BC/2011 tentang Pengelolaan Jaminan Dalam Rangka Kepabeanan dicabut dan dinyatakan tidak berlaku. |."
+   ]
   },
   {
    "id": 2082,
@@ -57217,7 +57243,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 8,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -57513,7 +57539,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 4,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -57567,7 +57593,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 2,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -58769,7 +58795,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 14,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -58837,7 +58863,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 22,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": [
     "(2) Penyampaian pemberitahuan untuk menyelenggarakan pembukuan dalam bahasa Indonesia dan satuan mata uang Rupiah sebelum berlakunya Peraturan Direktur Jenderal ini diselesaikan sesuai dengan ketentuan sebagaimana dimaksud dalam Keputusan Menteri Keuangan Nomor 543/KMK.04/2000;.",
     "(3) Penyampaian pemberitahuan atau pengajuan permohonan izin menyelenggarakan pembukuan dalam bahasa Indonesia dan satuan mata uang Dolar Amerika Serikat sebelum berlakunya Peraturan Direktur Jenderal ini diselesaikan sesuai dengan ketentuan sebagaimana dimaksud dalam Peraturan Direktur Jenderal Pajak Nomor PER-23/PJ/2015.",
@@ -60221,7 +60247,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 10,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -60567,7 +60593,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 9,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": [
     "a. sejak tanggal 2 Januari tahun 2019 sampai dengan Peraturan Direktur Jenderal ini diterbitkan, tetap berlaku dan berakhir dalam jangka waktu 1 (satu) bulan sejak berlakunya Peraturan Direktur Jenderal ini; dan.",
     "b.",
@@ -60626,7 +60652,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 11,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -60653,7 +60679,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 23,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -61868,7 +61894,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 2,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -62017,7 +62043,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 2,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -63980,7 +64006,7 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": null
   },
@@ -65387,7 +65413,7 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": [
     "(1) Permohonan penetapan sebagai daerah tertentu yang diajukan sebelum berlakunya Peraturan Direktur Jenderal Pajak ini dilaksanakan dan diproses sesuai dengan Keputusan Direktur Jenderal Pajak Nomor KEP-213/PJ/2001 tentang Perlakuan Perpajakan atas Penyediaan Makanan dan Minuman Bagi Seluruh Pegawai dan Penggantian atau Imbalan Sehubungan Dengan Pekerjaan atau Jasa yang Diberikan Dalam Bentuk Natura dan Kenikmatan di Daerah Tertentu Serta yang Berkaitan Dengan Pelaksanaan Pekerjaan yang Dapat Dikurangkan Dari Penghasilan Bruto Pemberi Kerja.",
@@ -65598,7 +65624,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 8,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -65749,7 +65775,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 7,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -66076,7 +66102,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 12,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -66890,7 +66916,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 15,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -66917,7 +66943,7 @@
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 20,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": null
   },
   {
@@ -66995,25 +67021,26 @@
    "tahun": 2025,
    "nomor_lengkap": "PER-8/PJ/2025",
    "singkatan": "",
-   "judul": "Ketentuan Pemberian Layanan Administrasi Perpajakan Tertentu dalam Rangka Pelaksanaan Sistem Inti Administrasi Perpajakan",
+   "judul": "Ketentuan pemberian layanan administrasi perpajakan tertentu dalam rangka pelaksanaan sistem inti administrasi perpajakan",
    "tgl_ditetapkan": "2025-05-21",
-   "tgl_diundangkan": "2025-05-21",
+   "tgl_diundangkan": null,
    "tgl_berlaku": "2025-05-21",
-   "ket_berlaku": null,
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
-   "url_sumber": "https://jdih.kemenkeu.go.id/dok/per-8pj2025",
-   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/c391f62b-eac4-47ec-8cc2-50e4fe748b13/PER-8_PJ_2025.pdf",
-   "sumber_id": 1,
-   "diperbarui": "2026-12-11",
-   "sumber_naskah": "Direktorat Jenderal Pajak",
-   "halaman": 92,
+   "url_sumber": "https://www.pajak.go.id/id/peraturan/Ar1PY6qdeX-per-8-pj-2025",
+   "file_pdf": "https://www.pajak.go.id/berkas/peraturan/Ar1PY6qdeX/naskah",
+   "sumber_id": 3,
+   "diperbarui": "2026-12-13",
+   "sumber_naskah": null,
+   "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
    "n_pasal": 148,
    "status": "Berlaku",
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "pembaca": 3
   },
   {
    "id": 2488,
@@ -102107,7 +102134,12 @@
    "wilayah_id": null,
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 12,
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/27ab9953-16e4-441e-a8c9-b7ffb85768f0/2026pmkeuangan062.pdf",
+   "tgl_berlaku": null,
+   "ket_berlaku": "setelah 14 (empat belas) hari terhitung sejak tanggal diundangkan",
+   "berlaku_rinci": null
   },
   {
    "id": 3825,
@@ -103885,7 +103917,12 @@
    "halaman": null,
    "ditinjau": false,
    "status_jdih": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 17,
+   "berlaku_rinci": [
+    "a.",
+    "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 51/PMK.010/2022 tentang Penetapan Tarif Bea Masuk dengan Skema User Specific Duty Free Scheme dalam Rangka Persetujuan antara Republik Indonesia dan Jepang mengenai suatu Kemitraan Ekonomi (Agreement between the Republic of Indonesia and Japan for an Economic Partnership) (Berita Negara Republik Indonesia Tahun 2022 Nomor 351), dicabut dan dinyatakan tidak berlaku."
+   ]
   },
   {
    "id": 3894,
@@ -134628,6 +134665,34 @@
    "pembaca": null,
    "berlaku_rinci": null,
    "status": "Berlaku"
+  },
+  {
+   "id": 5078,
+   "jenis_id": 8,
+   "nomor": "220/PJ",
+   "tahun": 2002,
+   "nomor_lengkap": "220/PJ/2002",
+   "singkatan": "",
+   "judul": "",
+   "instansi_id": 4,
+   "wilayah_id": null,
+   "url_sumber": "https://jdih.kemenkeu.go.id",
+   "sumber_id": 1,
+   "status": "Dicabut"
+  },
+  {
+   "id": 5079,
+   "jenis_id": 8,
+   "nomor": "316/PJ",
+   "tahun": 2002,
+   "nomor_lengkap": "316/PJ/2002",
+   "singkatan": "",
+   "judul": "",
+   "instansi_id": 4,
+   "wilayah_id": null,
+   "url_sumber": "https://jdih.kemenkeu.go.id",
+   "sumber_id": 1,
+   "status": "Dicabut"
   }
  ],
  "pasal": [],
@@ -146767,6 +146832,222 @@
    "jenis_relasi": "MENCABUT",
    "pasal_terkait": null,
    "catatan": null
+  },
+  {
+   "id": 1518,
+   "dari_id": 2487,
+   "ke_id": 1900,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1519,
+   "dari_id": 2487,
+   "ke_id": 2424,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1520,
+   "dari_id": 2487,
+   "ke_id": 2367,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1521,
+   "dari_id": 2487,
+   "ke_id": 2432,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1522,
+   "dari_id": 2487,
+   "ke_id": 2452,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1523,
+   "dari_id": 2487,
+   "ke_id": 1808,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1524,
+   "dari_id": 2487,
+   "ke_id": 1960,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1525,
+   "dari_id": 2487,
+   "ke_id": 2291,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1526,
+   "dari_id": 2487,
+   "ke_id": 2105,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1527,
+   "dari_id": 2487,
+   "ke_id": 2440,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1528,
+   "dari_id": 2487,
+   "ke_id": 1850,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1529,
+   "dari_id": 2487,
+   "ke_id": 2093,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1530,
+   "dari_id": 2487,
+   "ke_id": 2107,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1531,
+   "dari_id": 2487,
+   "ke_id": 2285,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1532,
+   "dari_id": 2487,
+   "ke_id": 2156,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1533,
+   "dari_id": 2487,
+   "ke_id": 2212,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1534,
+   "dari_id": 2487,
+   "ke_id": 2225,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1535,
+   "dari_id": 2487,
+   "ke_id": 1909,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1536,
+   "dari_id": 2487,
+   "ke_id": 2227,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1537,
+   "dari_id": 2487,
+   "ke_id": 1988,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1538,
+   "dari_id": 2487,
+   "ke_id": 2006,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1539,
+   "dari_id": 2487,
+   "ke_id": 2159,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1540,
+   "dari_id": 2487,
+   "ke_id": 2228,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1541,
+   "dari_id": 2487,
+   "ke_id": 2482,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1542,
+   "dari_id": 2487,
+   "ke_id": 2483,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1543,
+   "dari_id": 2487,
+   "ke_id": 5078,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1544,
+   "dari_id": 2487,
+   "ke_id": 5079,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
   }
  ],
  "peraturan_topik": [
@@ -157469,10 +157750,6 @@
   {
    "peraturan_id": 2483,
    "topik_id": 33
-  },
-  {
-   "peraturan_id": 2487,
-   "topik_id": 37
   },
   {
    "peraturan_id": 1865,
@@ -168573,6 +168850,10 @@
   {
    "peraturan_id": 6,
    "topik_id": 24
+  },
+  {
+   "peraturan_id": 2487,
+   "topik_id": 37
   }
  ],
  "ringkasan": [

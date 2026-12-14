@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.14.0123",
+  "versi": "2026.12.14.0257",
   "diperbarui": "2026-12-14",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -692,7 +692,7 @@
    "judul": "Susunan dalam satu naskah dari undang-undang republik indonesia nomor 7 tahun 1983 tentang pajak penghasilan sebagaimana telah diubah terakhir dengan undang-undang republik indonesia nomor 36 tahun 2008",
    "tgl_ditetapkan": "2008-09-23",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
+   "tgl_berlaku": "2009-01-01",
    "instansi_id": 1,
    "wilayah_id": null,
    "status": "Berlaku",
@@ -700,7 +700,7 @@
    "file_pdf": null,
    "sumber_id": 3,
    "diperbarui": "2026-12-12",
-   "ket_berlaku": null,
+   "ket_berlaku": "1 Januari 2009",
    "sumber_naskah": null,
    "penandatangan": null,
    "halaman": null,
@@ -708,7 +708,12 @@
    "ditinjau": false,
    "status_jdih": null,
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "(1) huruf b menjadi 25% (dua puluh lima persen) yang mulai berlaku sejak tahun pajak 2010.",
+    "(4) Apabila dalam tahun pajak berjalan diterbitkan surat ketetapan pajak untuk tahun pajak yang lalu, besarnya angsuran pajak dihitung kembali berdasarkan surat ketetapan pajak tersebut dan berlaku mulai bulan berikutnya setelah bulan penerbitan surat ketetapan pajak.",
+    "(8) berlaku sampai dengan tanggal 31 Desember 2010."
+   ],
+   "n_pasal": 2
   },
   {
    "id": 5,
@@ -748,7 +753,7 @@
    "judul": "Perubahan ketiga atas undang-undang nomor 8 tahun 1983 tentang pajak pertambahan nilai barang dan jasa dan pajak penjualan atas barang mewah",
    "tgl_ditetapkan": "2009-10-15",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
+   "tgl_berlaku": "2010-04-01",
    "instansi_id": 1,
    "wilayah_id": null,
    "status": "Berlaku",
@@ -756,7 +761,7 @@
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/vN1OXmKdJn/naskah",
    "sumber_id": 3,
    "diperbarui": "2026-12-12",
-   "ket_berlaku": null,
+   "ket_berlaku": "1 April 2010",
    "sumber_naskah": null,
    "penandatangan": null,
    "halaman": null,
@@ -764,7 +769,8 @@
    "ditinjau": false,
    "status_jdih": null,
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 1
   },
   {
    "id": 7,
@@ -17431,8 +17437,8 @@
    "judul": "Penetapan bandar udara yang memberikan pelayanan permintaan kembali pajak pertambahan nilai barang bawaan orang pribadi pemegang paspor luar negeri",
    "tgl_ditetapkan": "2011-08-25",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2011-09-01",
+   "ket_berlaku": "1 September 2011",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -17446,7 +17452,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 1
   },
   {
    "id": 618,
@@ -49783,7 +49790,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 25
   },
   {
    "id": 1807,
@@ -52782,8 +52790,8 @@
    "judul": "Bentuk, ukuran, prosedur pemberitahuan dalam rangka pembuatan, tata cara pengisian keterangan, tata cara pembetulan atau penggantian, dan tata cara pembatalan faktur pajak direktur jenderal pajak,",
    "tgl_ditetapkan": "2010-03-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-04-01",
+   "ket_berlaku": "1 April 2010",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -52797,7 +52805,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 19
   },
   {
    "id": 1923,
@@ -61994,8 +62003,8 @@
    "judul": "Pelaksanaan pengenaan pajak penghasilan pasal 25 bagi wajib pajak orang pribadi pengusaha tertentu",
    "tgl_ditetapkan": "2010-07-12",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-07-12",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -62009,7 +62018,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 7
   },
   {
    "id": 2291,
@@ -62720,8 +62730,8 @@
    "judul": "Perubahan dirjen pajak nomor PER-15/PJ./2009 tentang tempat PPN terutang bagi PKP yang dikukuhkan pada KPP wp besar atau KPP madya",
    "tgl_ditetapkan": "2009-06-08",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-06-08",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -62735,7 +62745,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 2319,
@@ -63286,8 +63297,8 @@
    "judul": "Petunjuk pelaksanaan pencatatan bagi wajib pajak orang pribadi",
    "tgl_ditetapkan": "2009-01-20",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-01-01",
+   "ket_berlaku": "1 Januari 2009",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -63301,7 +63312,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 7
   },
   {
    "id": 2341,
@@ -63792,8 +63804,8 @@
    "judul": "Pengembalian kelebihan pembayaran pajak yang seharusnya tidak terutang bagi wajib pajak luar negeri",
    "tgl_ditetapkan": "2010-08-09",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-08-09",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -63807,7 +63819,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 12
   },
   {
    "id": 2361,
@@ -63876,8 +63889,8 @@
    "judul": "Kebijakan pengelolaan keamanan informasi direktorat jenderal pajak",
    "tgl_ditetapkan": "2010-08-25",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-08-25",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -63891,7 +63904,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 6
   },
   {
    "id": 2364,
@@ -64092,8 +64106,8 @@
    "judul": "Pelaksanaan pengakuan sisa lebih yang diterima atau diperoleh badan atau lembaga nirlaba yang bergerak dalam bidang pendidikan dan/atau bidang penelitian dan pengembangan yang dikecualikan dari objek pajak penghasilan",
    "tgl_ditetapkan": "2009-07-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-07-24",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -64107,7 +64121,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 8
   },
   {
    "id": 2372,
@@ -64561,8 +64576,8 @@
    "judul": "Tata cara persiapan pengalihan BEA perolehan hak atas tanah dan bangunan sebagai pajak daerah",
    "tgl_ditetapkan": "2010-10-22",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-10-22",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -64576,7 +64591,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 11
   },
   {
    "id": 2390,
@@ -65079,8 +65095,8 @@
    "judul": "Registrasi ulang pengusaha kena pajak tahun 2012",
    "tgl_ditetapkan": "2012-02-03",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2012-02-03",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -65094,7 +65110,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 9
   },
   {
    "id": 2413,
@@ -65449,8 +65466,8 @@
    "judul": "Penunjukan pemotong, tata cara pemotongan, penyetoran dan pelaporan pajak penghasilan pasal 26 atas penghasilan dari penjualan atau pengalihan harta di indonesia, kecuali yang diatur dalam pasal 4 ayat (2) undang-undang pajak penghasilan yang diterima atau diperoleh wajib pajak luar negeri selain bentuk usaha tetap di indonesia",
    "tgl_ditetapkan": "2009-09-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-09-24",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -65464,7 +65481,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 7
   },
   {
    "id": 2427,
@@ -65506,8 +65524,8 @@
    "judul": "Tata cara pengajuan dan penyelesaian permohonan pengembalian kelebihan pembayaran pajak yang seharusnya tidak terutang berkaitan dengan sptnp,keputusan keberatan,putusan banding,atau putusan peninjauan kembali",
    "tgl_ditetapkan": "2010-11-29",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-11-29",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -65521,7 +65539,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 12
   },
   {
    "id": 2429,
@@ -66025,8 +66044,8 @@
    "judul": "Tata cara persiapan pengalihan pajak bumi dan bangunan perdesaan dan perkotaan sebagai pajak daerah",
    "tgl_ditetapkan": "2010-12-17",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-17",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -66040,7 +66059,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 9
   },
   {
    "id": 2451,
@@ -69472,7 +69492,7 @@
    "tgl_ditetapkan": "2011-07-11",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -69486,7 +69506,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 2585,
@@ -78424,8 +78445,8 @@
    "judul": "Perubahan kedua atas peraturan menteri keuangan nomor 620/PMK.03/2004 tentang jenis barang kena pajak yang tergolong mewah selain kendaraan bermotor yang dikenakan pajak penjualan atas barang mewah",
    "tgl_ditetapkan": "2008-10-07",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-10-07",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -78439,7 +78460,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 2927,
@@ -79650,7 +79672,7 @@
    "tgl_ditetapkan": "2011-08-25",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "setelah 90 (sembilan puluh) hari sejak tanggal diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -79664,7 +79686,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 29
   },
   {
    "id": 2972,
@@ -81204,8 +81227,8 @@
    "judul": "Sensus pajak nasional",
    "tgl_ditetapkan": "2011-09-12",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2012-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2012",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -81219,7 +81242,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 6
   },
   {
    "id": 3030,
@@ -82221,7 +82245,7 @@
    "tgl_ditetapkan": "2009-09-29",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -82235,7 +82259,11 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "(1) Terhadap kontrak yang ditandatangani sebelum tanggal 1 Agustus 2008 berlaku ketentuan sebagai berikut :.",
+    "Bagi Pengguna Jasa yang telah melakukan pemotongan Pajak Penghasilan atas pembayaran kontrak atau bagian dari kontrak untuk kontrak yang ditandatangani sebelum tanggal 1 Agustus 2008 sesuai dengan ketentuan perpajakan yang berlaku pada saat ditandatanganinya kontrak tersebut dan telah menerbitkan bukti pemotongan serta telah melaporkan dalam Surat Pemberitahuan Masa, atas bukti pemotongan tersebut tidak perlu dilakukan perubahan bukti pemotongan dan dianggap sudah benar."
+   ],
+   "n_pasal": 2
   },
   {
    "id": 3068,
@@ -83013,8 +83041,8 @@
    "judul": "Perubahan kedua atas peraturan menteri keuangan nomor 108/PMK.04/2008 tentang pelunasan cukai",
    "tgl_ditetapkan": "2009-10-16",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-01-01",
+   "ket_berlaku": "1 Januari 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -83028,7 +83056,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 3098,
@@ -86567,8 +86596,8 @@
    "judul": "Tata cara pelaporan surat pemberitahuan masa bagi wajib pajak dengan kriteria tertentu yang dapat melaporkan beberapa masa pajak dalam satu surat pemberitahuan masa",
    "tgl_ditetapkan": "2007-12-28",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-01-01",
+   "ket_berlaku": "1 Januari 2008",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -86582,7 +86611,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 6
   },
   {
    "id": 3230,
@@ -89338,7 +89368,7 @@
    "tgl_ditetapkan": "2011-12-12",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -89352,7 +89382,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 3336,
@@ -90140,7 +90171,7 @@
    "tgl_ditetapkan": "2009-12-11",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -90154,7 +90185,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 6
   },
   {
    "id": 3367,
@@ -99018,8 +99050,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan oleh industri pembuatan sorbitol untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -99033,7 +99065,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3708,
@@ -99251,8 +99284,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan guna pembuatan komponen untuk pembangkit listrik tenaga uap untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -99266,7 +99299,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3717,
@@ -99468,7 +99502,7 @@
    "tgl_ditetapkan": "2012-03-16",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -99482,7 +99516,13 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "Terhadap izin sebagai Kawasan Berikat yang telah diterbitkan sebelum berlakunya Peraturan Menteri ini yang tidak memenuhi persyaratan lokasi di kawasan industri atau di kawasan budidaya yang diperuntukan bagi kegiatan industri sebagaimana dimaksud dalam Pasal 4, dapat diberikan perpanjangan izin paling lama sampai dengan tanggal 31 Desember 2016 dengan tidak diberlakukan ketentuan sebagaimana dimaksud dalam Pasal 4 sepanjang memenuhi kriteria sekurangkurangnya:.",
+    "Terhadap Pengusaha Kawasan Berikat atau PDKB yang telah mendapatkan izin sebelum berlakunya Peraturan Menteri Keuangan Nomor 147/PMK.04/2011 tentang Kawasan Berikat, berlaku ketentuan sebagai berikut:.",
+    "a. Terhadap pemindahtanganan barang modal dari Kawasan Berikat ke tempat lain dalam daerah pabean yang diimpor sebelum berlakunya Peraturan Menteri Keuangan Nomor 147/PMK.04/2011 tentang Kawasan Berikat, tetap diberlakukan ketentuan pemindahtanganan sesuai Keputusan Menteri Keuangan Nomor 291/KMK.05/1997 tentang Kawasan Berikat sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 101/PMK.04/2005.",
+    "b. Batasan pengeluaran Hasil Produksi Kawasan Berikat ke tempat lain dalam daerah pabean untuk barang yang masih memerlukan proses lebih lanjut, tidak dapat berfungsi tanpa bantuan barang lainnya, dan/atau tidak dapat digunakan langsung oleh konsumen akhir (intermediate goods), berlaku ketentuan sesuai dengan Keputusan Menteri Keuangan Nomor 291/KMK.05/1997 tentang Kawasan Berikat sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 101/PMK.04/2005 sampai dengan tanggal 31 Desember 2014."
+   ],
+   "n_pasal": 2
   },
   {
    "id": 3725,
@@ -100512,8 +100552,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan guna pembuatan kawat ban (steel cord) untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -100527,7 +100567,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3765,
@@ -100787,8 +100828,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan guna pembuatan kabel serat optik untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -100802,7 +100843,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3776,
@@ -101182,8 +101224,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan guna pembuatan kemasan infus untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -101197,7 +101239,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3791,
@@ -101426,8 +101469,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan guna pembuatan komponen elektronika untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -101441,7 +101484,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3800,
@@ -101579,8 +101623,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan guna pembuatan alat tulis berupa ballpoint untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -101594,7 +101638,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3806,
@@ -101745,8 +101790,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan guna pembuatan bagian tertentu alat besar dan/atau perakitan alat besar oleh industri alat besar untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -101760,7 +101805,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3812,
@@ -101897,8 +101943,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan guna pembuatan peralatan telekomunikasi untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -101912,7 +101958,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3818,
@@ -102236,8 +102283,8 @@
    "judul": "BEA masuk ditanggung pemerintah atas impor barang dan bahan guna pembuatan karpet untuk tahun anggaran 2010",
    "tgl_ditetapkan": "2010-02-24",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-12-31",
+   "ket_berlaku": "diundangkan sampai dengan tanggal 31 Desember 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -102251,7 +102298,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3831,
@@ -102960,7 +103008,7 @@
    "tgl_ditetapkan": "2021-06-03",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -102974,7 +103022,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 35
   },
   {
    "id": 3860,
@@ -103095,7 +103144,7 @@
    "tgl_ditetapkan": "2021-06-03",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -103109,7 +103158,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 35
   },
   {
    "id": 3865,
@@ -108090,8 +108140,8 @@
    "judul": "Peraturan menteri keuangan tentang pemotongan pajak penghasilan pasal 26 atas penghasilan dari penjualan atau pengalihan harta di indonesia, kecuali yang diatur dalam pasal 4 ayat (2) undang-undang pajak penghasilan yang diterima atau diperoleh wajib pajak luar negeri selain bentuk usaha tetap di indonesia",
    "tgl_ditetapkan": "2009-04-22",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-04-22",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -108105,7 +108155,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 6
   },
   {
    "id": 4055,
@@ -109062,8 +109113,8 @@
    "judul": "Pajak pertambahan nilai ditanggung pemerintah atas subsidi bahan bakar minyak jenis tertentu dan liquefied petroleum gas (lpg) tabung 3 (tiga) kilogram bersubsidi tahun anggaran 2011",
    "tgl_ditetapkan": "2011-06-13",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2011-01-01",
+   "ket_berlaku": "1 Januari 2011 sampai dengan tanggal 31 Desember 2011",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -109077,7 +109128,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 7
   },
   {
    "id": 4091,
@@ -109278,8 +109330,8 @@
    "judul": "Perubahan atas peraturan menteri keuangan nomor 108/PMK.04/2008 tentang pelunasan cukai",
    "tgl_ditetapkan": "2009-01-30",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-02-01",
+   "ket_berlaku": "1 Februari 2009",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -109293,7 +109345,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 4099,
@@ -115721,8 +115774,8 @@
    "judul": "Perubahan pp 51 tahun 2008 pajak penghasilan atas penghasilan dari usaha jasa konstruksi",
    "tgl_ditetapkan": "2009-06-04",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-08-01",
+   "ket_berlaku": "1 Agustus 2008",
    "dimuat": null,
    "instansi_id": 2,
    "wilayah_id": null,
@@ -115736,7 +115789,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 4339,
@@ -116663,7 +116717,7 @@
    "tgl_ditetapkan": "2008-06-24",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 2,
    "wilayah_id": null,
@@ -116677,7 +116731,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 17
   },
   {
    "id": 4375,
@@ -117755,8 +117810,8 @@
    "judul": "Pajak penghasilan atas penghasilan dari usaha jasa konstruksi",
    "tgl_ditetapkan": "2008-07-20",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-01-01",
+   "ket_berlaku": "1 Januari 2008",
    "dimuat": null,
    "instansi_id": 2,
    "wilayah_id": null,
@@ -117770,7 +117825,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 12
   },
   {
    "id": 4417,
@@ -119921,8 +119977,8 @@
    "judul": "Tata cara pelaksanaan hak dan kewajiban perpajakan berdasarkan undang-undang nomor 6 tahun 1983 tentang ketentuan umum dan tata cara perpajakan sebagaimana telah beberapa kali diubah terakhir dengan undang-undang nomor 28 tahun 2007",
    "tgl_ditetapkan": "2007-12-28",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-01-01",
+   "ket_berlaku": "1 Januari 2008",
    "dimuat": null,
    "instansi_id": 2,
    "wilayah_id": null,
@@ -119936,7 +119992,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 37
   },
   {
    "id": 4501,
@@ -120617,8 +120674,8 @@
    "judul": "Informasi dan transaksi elektronik",
    "tgl_ditetapkan": "2008-04-21",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-01-01",
+   "ket_berlaku": "1 Januari 2009",
    "dimuat": null,
    "instansi_id": 1,
    "wilayah_id": null,
@@ -120632,7 +120689,12 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "(1) huruf b menjadi 25% (dua puluh lima persen) yang mulai berlaku sejak tahun pajak 2010.",
+    "(4) Apabila dalam tahun pajak berjalan diterbitkan surat ketetapan pajak untuk tahun pajak yang lalu, besarnya angsuran pajak dihitung kembali berdasarkan surat ketetapan pajak tersebut dan berlaku mulai bulan berikutnya setelah bulan penerbitan surat ketetapan pajak.",
+    "(8) berlaku sampai dengan tanggal 31 Desember 2010."
+   ],
+   "n_pasal": 2
   },
   {
    "id": 4526,
@@ -120891,7 +120953,7 @@
    "tgl_ditetapkan": "2009-03-25",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 1,
    "wilayah_id": null,
@@ -120905,7 +120967,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 4537,
@@ -121215,7 +121278,7 @@
    "tgl_ditetapkan": "2008-07-16",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 1,
    "wilayah_id": null,
@@ -121229,7 +121292,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 70
   },
   {
    "id": 4549,
@@ -121539,7 +121603,7 @@
    "tgl_ditetapkan": "2007-08-15",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": ":\n  a",
    "dimuat": null,
    "instansi_id": 1,
    "wilayah_id": null,
@@ -121553,7 +121617,8 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 4561,
@@ -121647,7 +121712,7 @@
    "tgl_ditetapkan": "2007-08-16",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 1,
    "wilayah_id": null,
@@ -121661,7 +121726,11 @@
    "status_jdih": null,
    "status": "Berlaku",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "Peraturan pelaksanaan dari Undang-Undang Nomor 1 Tahun 1995 tentang Perseroan Terbatas dinyatakan tetap berlaku sepanjang tidak betentangan atau belum diganti dengan yang baru berdasarkan Undang-Undang ini.",
+    "Pada saat Undang-Undang ini mulai berlaku, Undang-Undang Nomor 1 Tahun 1995 tentang Perseroan Terbatas (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 13, Tambahan Lembaran Negara Republik Indonesia Nomor 3587), dicabut dan dinyatakan tidak berlaku."
+   ],
+   "n_pasal": 161
   },
   {
    "id": 4565,
@@ -122037,8 +122106,8 @@
    "judul": "Penetapan wajib pajak dengan kriteria tertentu dan prosedur dalam rangka pengembalian pendahuluan kelebihan pembayaran pajak",
    "tgl_ditetapkan": "2008-01-18",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-01-01",
+   "ket_berlaku": "1 Januari 2008",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -122052,7 +122121,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 7
   },
   {
    "id": 4579,
@@ -122525,7 +122595,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 2
   },
   {
    "id": 4596,
@@ -123645,8 +123716,8 @@
    "judul": "Tata cara penatausahaan wajib pajak dan/atau pengusaha kena pajak dalam rangka pemindahan wajib pajak dan/atau pengusaha kena pajak ke kantor pelayanan pajak wajib pajak besar orang pribadi",
    "tgl_ditetapkan": "2009-04-07",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-04-07",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -123660,7 +123731,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 14
   },
   {
    "id": 4639,
@@ -123672,8 +123744,8 @@
    "judul": "Persyaratan dan tata cara pemberian izin penggunaan nilai buku atas pengalihan harta dalam rangka penggabungan, peleburan, atau pemekaran usaha",
    "tgl_ditetapkan": "2008-06-19",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-06-19",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -123687,7 +123759,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 11
   },
   {
    "id": 4640,
@@ -123699,8 +123772,8 @@
    "judul": "Pelaksanaan ketentuan peralihan peraturan pemerintah nomor 71 tahun 2008 tentang perubahan ketiga atas peraturan pemerintah nomor 48 tahun 1994 tentang pembayaran pajak penghasilan atas penghasilan dari pengalihan hak atas tanah dan/atau bangunan",
    "tgl_ditetapkan": "2009-04-20",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-04-20",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -123714,7 +123787,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 6
   },
   {
    "id": 4641,
@@ -123979,8 +124053,8 @@
    "judul": "Surat pemberitahuan tahunan pajak penghasilan wajib pajak orang pribadi beserta petunjuk pengisiannya",
    "tgl_ditetapkan": "2009-06-04",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-06-04",
+   "ket_berlaku": "ditetapkan dan diberlakukan untuk pengisian Surat Pemberitahuan Tahunan Pajak Penghasilan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -123994,7 +124068,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 4
   },
   {
    "id": 4651,
@@ -124145,8 +124220,8 @@
    "judul": "Surat pemberitahuan tahunan pajak penghasilan wajib pajak badan beserta petunjuk pengisiannya",
    "tgl_ditetapkan": "2009-07-02",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-07-02",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -124160,7 +124235,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 4
   },
   {
    "id": 4657,
@@ -124673,8 +124749,8 @@
    "judul": "Tata cara pemberian dan penetapan besaran kupon makanan dan/atau minuman bagi pegawai, kriteria dan tata cara penetapan daerah tertentu dan batasan mengenai sarana dan fasilitas di lokasi kerja",
    "tgl_ditetapkan": "2009-09-07",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-09-07",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -124687,8 +124763,12 @@
    "ditinjau": false,
    "status_jdih": null,
    "pembaca": 3,
-   "berlaku_rinci": null,
-   "status": "Berlaku"
+   "berlaku_rinci": [
+    "(1) Permohonan penetapan sebagai daerah tertentu yang diajukan sebelum berlakunya Peraturan Direktur Jenderal Pajak ini dilaksanakan dan diproses sesuai dengan Keputusan Direktur Jenderal Pajak Nomor KEP-213/PJ/2001 tentang Perlakuan Perpajakan atas Penyediaan Makanan dan Minuman Bagi Seluruh Pegawai dan Penggantian atau Imbalan Sehubungan Dengan Pekerjaan atau Jasa yang Diberikan Dalam Bentuk Natura dan Kenikmatan di Daerah Tertentu Serta yang Berkaitan Dengan Pelaksanaan Pekerjaan yang Dapat Dikurangkan Dari Penghasilan Bruto Pemberi Kerja.",
+    "Pada saat Peraturan Direktur Jenderal Pajak ini mulai berlaku, Keputusan Direktur Jenderal Pajak Nomor KEP-213/PJ./2001 tentang Perlakuan Perpajakan atas Penyediaan Makanan dan Minuman Bagi Seluruh Pegawai dan Penggantian atau Imbalan Sehubungan Dengan Pekerjaan atau Jasa yang Diberikan Dalam Bentuk Natura dan Kenikmatan di Daerah Tertentu Serta yang Berkaitan Dengan Pelaksanaan Pekerjaan yang Dapat Dikurangkan Dari Penghasilan Bruto Pemberi Kerja, dicabut dan dinyatakan tidak berlaku."
+   ],
+   "status": "Berlaku",
+   "n_pasal": 14
   },
   {
    "id": 4677,
@@ -125115,8 +125195,8 @@
    "judul": "Petunjuk pelaksanaan pembuatan jaminan dalam bentuk escrow account dan pelunasan pajak berikut sanksi administrasi berupa denda",
    "tgl_ditetapkan": "2009-12-17",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-12-17",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -125130,7 +125210,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 5
   },
   {
    "id": 4695,
@@ -125142,8 +125223,8 @@
    "judul": "Perubahan atas peraturan direktur jenderal pajak nomor per - 34/PJ/2009 tentang surat pemberitahuan tahunan pajak penghasilan wajib pajak orang pribadi beserta petunjuk pengisiannya",
    "tgl_ditetapkan": "2009-12-21",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-12-21",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -125157,7 +125238,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 2
   },
   {
    "id": 4696,
@@ -125473,8 +125555,8 @@
    "judul": "Tempat dan cara lain pengambilan SPT",
    "tgl_ditetapkan": "2009-02-04",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-02-04",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -125488,7 +125570,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 6
   },
   {
    "id": 4708,

@@ -317,6 +317,7 @@ em.nw{font:700 10.5px/1 var(--body);font-style:normal;color:#fff;background:#ea5
 .pgd>b{display:block;font:700 calc(var(--u)*11.5) var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
 .pgl{display:flex;align-items:center;gap:10px;width:100%;padding:9px 12px;margin-top:6px;border-radius:12px;background:var(--tile);text-align:left;color:var(--ink)}
 .pgl span{flex:1;min-width:0}.pgl b{display:block;font:700 13.5px var(--body)}.pgl small{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pgl svg{flex:none;color:var(--mute)}
+.big .bmb{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bri .brf{display:flex;align-items:center;gap:4px;margin:calc(var(--u)*6) calc(var(--u)*-6) calc(var(--u)*-6) 0}.bri .brf small{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bri .bra{flex:none;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;color:var(--mute)}.bri .bra.on{color:var(--acc)}.bri .bra:active{background:var(--line)}
 #brDbm,#brDsh{display:grid;place-items:center;padding:0}#brDbm.on{color:var(--acc)}#brDbm[hidden],#brDsh[hidden]{display:none}
@@ -367,8 +368,8 @@ em.nw{font:700 10.5px/1 var(--body);font-style:normal;color:#fff;background:#ea5
 .nt p{margin:3px 0 0;font-size:calc(var(--u)*13);color:var(--mute);line-height:1.4;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 </style>
 <article class="slide" data-p="3" aria-label="Simpan">
- <div class="hero"><div class="hh"><b>Tersimpan di perangkat</b><small>Aman saat database diperbarui</small></div><div class="big" id="bmBig"></div>
-  <div class="mini"><div><small>Catatan pasal</small><b id="ntN"></b></div><div><small>Terakhir disimpan</small><b id="bmLast"></b></div></div></div>
+ <div class="hero"><div class="hh"><b>Baru disimpan</b><small id="bmTgl"></small></div><button type="button" class="big kbig" id="bmBig"></button>
+  <div class="mini"><div><small>Bookmark</small><b id="bmN"></b></div><div><small>Catatan · Formulir</small><b id="ntN"></b></div></div></div>
  <div class="seg" id="segSv" style="grid-template-columns:1fr 1fr 1fr" role="tablist"><i class="sth"></i><button data-v="bm" aria-pressed="true">Bookmark</button><button data-v="nt" aria-pressed="false">Catatan</button><button data-v="fm" aria-pressed="false">Formulir</button></div>
  <div class="scr"><div class="list" id="svL"></div></div>
 </article>
@@ -2141,8 +2142,14 @@ function pasalCuplik(pid,ps){const x=(IX.pas[pid]||[]).find(x=>x.nomor_pasal===p
 function noteList(){return Object.entries(NOTES).filter(([k,v])=>v&&v.t&&v.t.trim()).map(([k,v])=>{const [pid,ps]=k.split(':');return{pid:+pid,ps,t:v.t,at:v.at||0}}).filter(n=>per(n.pid)).sort((a,b)=>b.at-a.at)}
 function renderSimpan(){
  const bm=BM.filter(b=>per(b.id)),nl=noteList();
- $('bmBig').innerHTML=`${bm.length+BRBM.length}<small>bookmark</small>`;$('ntN').textContent=nl.length+' catatan · '+Object.keys(FILES).length+' formulir';
- const last=Math.max(0,...bm.map(b=>b.at||0),...BRBM.map(b=>b.at||0),...nl.map(n=>n.at),...Object.values(FILES).map(f=>f.at||0));$('bmLast').textContent=last?new Date(last).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}):'—';
+ const baru=[...bm.map(x=>({x,at:x.at||0})),...BRBM.map(x=>({br:x,at:x.at||0}))].sort((a,b)=>b.at-a.at)[0];
+ const pb=baru&&!baru.br?per(baru.x.id):null;
+ const besar=!baru?'Belum ada':baru.br?'Berita':baru.x.ps?psLab(baru.x.ps):nmKartu(pb),
+  kecil=!baru?'Ketuk ikon pita di peraturan, pasal, atau berita untuk menyimpannya di sini.':baru.br?baru.br.judul:baru.x.ps?`${pb.nomor_lengkap} · ${pb.judul}`:pb.judul;
+ $('bmBig').innerHTML=`<span class="bmb">${esc(besar)}</span><small class="nwj">${esc(kecil)}</small>`;
+ $('bmTgl').textContent=baru&&baru.at?'Disimpan '+new Date(baru.at).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}):'';
+ $('bmBig').onclick=!baru?null:()=>{if(baru.br){BR.cur=baru.br;bukaSumber(baru.br.url,baru.br.judul,baru.br)}else{dQ='';openPasal(baru.x.id,baru.x.ps||null,S.slide)}};
+ $('bmN').textContent=(bm.length+BRBM.length)+' tersimpan';$('ntN').textContent=nl.length+' · '+Object.keys(FILES).length;
  segSet($('segSv'),S.sv);
  if(S.sv==='bm')$('svL').innerHTML=bm.length+BRBM.length?[...bm,...BRBM.map(x=>({_br:x,at:x.at}))].sort((a,b)=>(b.at||0)-(a.at||0)).map(b=>b._br?`<button class="nt" data-svbr="${esc(b._br.id)}"><small>${ic('bm',11,1)} Berita · ${esc([b._br.instansi,b._br.jenis,b._br.tanggal?brTgl(b._br.tanggal):''].filter(Boolean).join(' · '))}</small><b>${esc(b._br.judul)}</b><p>${esc((()=>{try{return new URL(b._br.url).hostname.replace(/^www\./,'')}catch(_){return ''}})())}</p></button>`:b.ps?`<button class="nt" data-note="${b.id}:${esc(b.ps)}"><small>${ic('bm',11,1)} ${esc(per(b.id).nomor_lengkap)}</small><b>${esc(psLab(b.ps))}</b><p>${esc(pasalCuplik(b.id,b.ps))}</p></button>`:card({p:per(b.id)}).replace('data-open=','data-cfo=')).join(''):empty('Belum ada bookmark','Ketuk ikon pita di kanan atas sebuah peraturan, di kartu pasal untuk menandai pasal tertentu, atau di kartu berita.');
  else if(S.sv==='fm'){const fl=Object.entries(FILES).sort((a,b)=>b[1].at-a[1].at).map(([file,v])=>Object.assign({file},v));$('svL').innerHTML=fl.length?`<div class="tl lpl">${fl.map(l=>lpItem(l,per(l.pid)?per(l.pid).nomor_lengkap:'')).join('')}</div>`:empty('Belum ada formulir','Buka peraturan yang punya lampiran, ketuk salah satu contoh formulir, lalu pilih Simpan. Formulir yang disimpan bisa dibuka tanpa internet.')}
@@ -2215,13 +2222,16 @@ function gPack(g){const m=document.createElement('section');m.className='cf gd';
  const fits=bs=>{m.innerHTML=gSecHTML(g,bs);const t=m.querySelector('.txt');const room=t.clientHeight;t.style.flex='none';t.style.height='auto';t.style.overflow='hidden';const h=t.scrollHeight;return h<=room*1.08};
  const out=[];let cur=[];for(const b of g.bagian){if(cur.length&&fits([...cur,b]))cur.push(b);else{if(cur.length)out.push(cur);cur=[b]}}if(cur.length)out.push(cur);m.remove();return out}
 const BAG_DROP={16:['Penyusutan'],18:['Cara bayar'],32:['Tidak dikenai denda','Bila tetap tidak lapor','Cara lapor']};
-const DASAR_ADD={34:[['PMK',15,2025,'Tata cara pemeriksaan pajak'],['PMK',177,2022,'Pemeriksaan bukti permulaan']],
+const DASAR_ADD={47:[['UU',14,2002,'Pengadilan Pajak']],34:[['PMK',15,2025,'Tata cara pemeriksaan pajak'],['PMK',177,2022,'Pemeriksaan bukti permulaan']],
  18:[['PMK',164,2023,'Tata cara pengenaan PPh final UMKM']],19:[['PMK',112,2025,'Tata cara penerapan P3B']],
  38:[['PMK',54,2021,'Pencatatan dan kriteria tertentu']],39:[['PMK',28,2026,'Pengembalian pendahuluan']],
  43:[['PMK',186,2019,'Klasifikasi dan penetapan NJOP'],['PMK',234,2022,'Perubahan klasifikasi NJOP']],
  85:[['PMK',117,2024,'Penghapusan piutang pajak']],79:[['PMK',51,2017,'Keberatan kepabeanan dan cukai'],['PMK',136,2022,'Perubahan keberatan kepabeanan']]};
 function perCari(k,n,t){return DB.peraturan.find(p=>p._j&&p._j.kode===k&&+p.nomor===n&&+p.tahun===t)}
-function dasarPlus(g){const x=DASAR_ADD[g.topik_id];if(!x)return g.dasar;const ada=new Set(g.dasar.map(d=>d[0]));const add=[];for(const[k,n,t,ket]of x){const p=perCari(k,n,t);if(p&&!ada.has(p.id))add.push([p.id,ket])}return g.dasar.concat(add)}
+/* dasar hukum yang ditulis sebagai teks (mis. "UU 14 Tahun 2002") dihubungkan ke peraturannya bila ada di database */
+const perNomor=n=>(DB.peraturan||[]).find(p=>p.nomor_lengkap===n);
+function dasarPlus(g0){const g={...g0,dasar:g0.dasar.map(d=>{if(typeof d[0]!=='string')return d;const p=perNomor(d[0]);return p?[p.id,d[1]]:d})};
+ const x=DASAR_ADD[g.topik_id];if(!x)return g.dasar;const ada=new Set(g.dasar.map(d=>d[0]));const add=[];for(const[k,n,t,ket]of x){const p=perCari(k,n,t);if(p&&!ada.has(p.id))add.push([p.id,ket])}return g.dasar.concat(add)}
 const TQL={};function tqBag(g){const dr=BAG_DROP[g.topik_id];if(dr)g=Object.assign({},g,{bagian:g.bagian.filter(b=>!dr.includes(b.j))});const x=BAG_X[g.topik_id];if(!x||g.bagian.length>=5)return g.bagian;const ada=new Set(g.bagian.map(b=>b.j)),add=x.filter(b=>!ada.has(b.j)).slice(0,5-g.bagian.length),i=g.bagian.findIndex(b=>b.q);const a=g.bagian.slice();a.splice(i<0?a.length:i,0,...add);return a}
 function tqPick(g){if(!g)return g;return Object.assign({},g,{dasar:dasarPlus(g),bagian:tqBag(g).map(b=>{if(b.x&&CKP[g.topik_id])b=Object.assign({},b,{xp:CKP[g.topik_id]});if(BAG_E[g.topik_id+'|'+b.j])b=Object.assign({},b,{e:BAG_E[g.topik_id+'|'+b.j]});if(!b.pool||!b.pool.length)return b;let k=Math.floor(Math.random()*b.pool.length);if(b.pool.length>1&&k===TQL[g.topik_id])k=(k+1)%b.pool.length;TQL[g.topik_id]=k;return Object.assign({},b,{q:b.pool[k].q,ref:b.pool[k].ref})})})}
 function pandTahu(){try{return localStorage.getItem('dbpp.pandok')==='1'}catch(_){return false}}

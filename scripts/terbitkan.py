@@ -129,6 +129,24 @@ def terapkan_tambahan(db):
         else: p.pop('teks_ocr', None)
         if info.get('pdf') and not p.get('file_pdf'): p['file_pdf'] = info['pdf']
 
+def terapkan_topik_tambahan(db):
+    """data/topik_tambahan.json: {nomor_lengkap: [id topik]} untuk peraturan yang topiknya tidak terdeteksi otomatis."""
+    f = os.path.join(ROOT, 'data', 'topik_tambahan.json')
+    if not os.path.exists(f): return 0
+    tamb = {k: v for k, v in json.load(open(f, encoding='utf8')).items() if not k.startswith('_')}
+    by = {p['nomor_lengkap']: p['id'] for p in db['peraturan']}
+    ada = {(x['peraturan_id'], x['topik_id']) for x in db['peraturan_topik']}
+    topik = {t['id'] for t in db['topik']}
+    n = 0
+    for nomor, ids in tamb.items():
+        pid = by.get(nomor)
+        if pid is None: print(f'Topik tambahan: {nomor} tidak ditemukan'); continue
+        for t in ids:
+            if t in topik and (pid, t) not in ada:
+                db['peraturan_topik'].append({'peraturan_id': pid, 'topik_id': t}); ada.add((pid, t)); n += 1
+    return n
+
+
 def perbaiki_berlaku(db):
     """Tanggal mulai berlaku utama dari kalimat penutup ('... ini mulai berlaku pada tanggal diundangkan'),
     bukan dari ketentuan bertahap; ketentuan bertahap disusun ulang. Peraturan yang ditinjau manual tidak disentuh."""
@@ -219,6 +237,8 @@ def main():
         if x[1] not in ada: shutil.rmtree(os.path.join(INBOX, x[0]), ignore_errors=True)
     masuk = [x for x in masuk if x[1] in ada]   # entri keliru yang terbaca ulang tidak dihitung sebagai peraturan baru
     terapkan_tambahan(db)
+    nt = terapkan_topik_tambahan(db)
+    if nt: print(f'Topik tambahan diterapkan: {nt} pasangan peraturan-topik')
     tetapkan_status(db)
     n = rapikan_semua_pasal()
     grup = {}

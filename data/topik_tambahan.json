@@ -1,0 +1,4 @@
+{
+ "_catatan": "Topik tambahan untuk peraturan yang tidak mendapat topik otomatis. Kunci = nomor_lengkap persis seperti di database; nilai = daftar id topik (lihat bagian 'topik' di db). Diterapkan setiap terbitkan.py berjalan.",
+ "UU 14 Tahun 2002": [35, 47, 79]
+}

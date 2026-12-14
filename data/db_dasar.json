@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.14.0257",
+  "versi": "2026.12.14.0507",
   "diperbarui": "2026-12-14",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -168879,6 +168879,18 @@
   {
    "peraturan_id": 2487,
    "topik_id": 37
+  },
+  {
+   "peraturan_id": 4532,
+   "topik_id": 35
+  },
+  {
+   "peraturan_id": 4532,
+   "topik_id": 47
+  },
+  {
+   "peraturan_id": 4532,
+   "topik_id": 79
   }
  ],
  "ringkasan": [

@@ -1,7 +1,7 @@
 {
  "info_db": {
-  "versi": "2026.12.13.2324",
-  "diperbarui": "2026-12-13",
+  "versi": "2026.12.14.0123",
+  "diperbarui": "2026-12-14",
   "catatan": "Perbaikan data dan teks pasal"
  },
  "jenis_peraturan": [
@@ -1165,7 +1165,7 @@
    "judul": "Ketentuan Perpajakan dalam rangka Pelaksanaan Sistem Inti Administrasi Perpajakan",
    "tgl_ditetapkan": null,
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
+   "tgl_berlaku": "2025-01-01",
    "instansi_id": 3,
    "wilayah_id": null,
    "status": "Berlaku (diubah)",
@@ -1173,7 +1173,7 @@
    "file_pdf": "https://jdih.kemenkeu.go.id/api/download/637047be-3dba-4347-aba1-98fa7fd5ab3f/2024pmkeuangan081.pdf",
    "sumber_id": 1,
    "diperbarui": null,
-   "ket_berlaku": "ditetapkan",
+   "ket_berlaku": "1 Januari 2025",
    "sumber_naskah": null,
    "penandatangan": null,
    "halaman": null,
@@ -69294,14 +69294,7 @@
    "status_jdih": null,
    "n_pasal": 6,
    "status": "Berlaku (diubah)",
-   "berlaku_rinci": [
-    "Peraturan Menteri 1n1 mulai berlaku pada tanggal 1 April 2022.",
-    "6. Untuk keperluan hukum, klasifikasi barang 6. For legal purposes, the classification of goods in dalam subpos dari suatu pos harus the subheadings of a heading shall be ditentukan berdasarkan uraian dari subpos determined according to the terms of those tersebut dan Catatan Subpos bersangkutan, subheadings and any related Subheading Notes serta Ketentuan di atas dengan penyesuaian and, mutatis mutandis, to the above Rules, on seperlunya, dengan pengertian bahwa hanya the understanding that only subheadings at the subpos yang setara yang dapat same level are comparable.",
-    "(4) atau kolom (5), tidak kurang dari than that shown against the cereal yang ditentukan untuk serealia yang concerned. bersangku tan.",
-    "moluska atau invertebrata air lainnya, atau molluscs or other aquatic invertebrates, or of dari serangga insects Catatan.",
-    "(2) Chemically modified polymers are to be harus diklasifikasikan dalam subpos classified in the subheading appropriate yang sesuai dengan polimer yang tidak to the unmodified polymer. dimodifikasi.",
-    "tulisan tangan, naskah ketikan dan rancangan typescripts and plans Catatan."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 2578,
@@ -77283,10 +77276,7 @@
    "status_jdih": null,
    "n_pasal": 49,
    "status": "Dicabut",
-   "berlaku_rinci": [
-    "Pasal50 Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Keuangan Nomor 133/PMK.03/2018 tentang Petunjuk Teknis Jabatan Fungsional Pemeriksa Pajak (Berita Negara Republik Indonesia Tahun 2018 Nomor 1370), dicabut dan dinyatakan tidak berlaku.",
-    "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan."
-   ]
+   "berlaku_rinci": null
   },
   {
    "id": 2883,

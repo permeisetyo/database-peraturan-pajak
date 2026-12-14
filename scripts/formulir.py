@@ -18,6 +18,58 @@ def slug(p, jk):
     return re.sub(r'[^a-z0-9]+', '-', f"{jk.get(p['jenis_id'], 'per')}-{p['nomor']}-{p['tahun']}".lower()).strip('-')
 
 
+def _unduh(url):
+    """Unduh satu PDF dengan sesi yang cocok untuk situsnya; None bila gagal atau bukan PDF."""
+    import djp, jdih, bpk
+    mod = djp if 'pajak.go.id' in url else bpk if 'bpk.go.id' in url else jdih
+    try:
+        r = mod.ambil(url)
+        if r.status_code == 200 and r.content[:5] == b'%PDF-': return r.content
+    except Exception as e:
+        print('    gagal', url, e)
+    return None
+
+
+def cari_pdf(p, td):
+    """Cari naskah + lampiran resmi berurutan: halaman pajak.go.id (naskah dan berkas lampirannya), file_pdf di database,
+    JDIH Kemenkeu, lalu JDIH BPK. Semua berkas dari satu sumber digabung menjadi satu PDF."""
+    from pypdf import PdfReader, PdfWriter
+    import djp, jdih, bpk
+    coba = []
+    def kandidat():
+        u = p.get('url_sumber') or ''
+        if 'pajak.go.id' in u and '/peraturan/' in u:
+            try:
+                m = djp.baca(u) or {}
+                us = [x for x in [m.get('pdf')] + [l.get('url') for l in m.get('lampiran_url') or []] if x]
+                if us: yield 'pajak.go.id', us
+            except Exception as e: print('    halaman pajak.go.id gagal', e)
+        if p.get('file_pdf'): yield 'file_pdf', [p['file_pdf']]
+        try:
+            m = jdih.baca(p['_kode'], p['nomor'], p['tahun']) if p.get('_kode') else None
+            if m and m.get('pdf'): yield 'JDIH Kemenkeu', [m['pdf']]
+        except Exception as e: print('    JDIH Kemenkeu gagal', e)
+        try:
+            u = bpk.cari_pdf(p.get('_kode'), p.get('nomor'), p.get('tahun'))
+            if u: yield 'JDIH BPK', [u]
+        except Exception as e: print('    JDIH BPK gagal', e)
+    for nama, urls in kandidat():
+        isi = [c for c in (_unduh(u) for u in urls) if c]
+        coba.append(f"{nama}: {len(isi)}/{len(urls)} berkas")
+        if not isi: continue
+        out = os.path.join(td, 'gabung.pdf')
+        if len(isi) == 1: open(out, 'wb').write(isi[0])
+        else:
+            w = PdfWriter()
+            for k, c in enumerate(isi):
+                fn = os.path.join(td, f'b{k}.pdf'); open(fn, 'wb').write(c)
+                for pg in PdfReader(fn).pages: w.add_page(pg)
+            w.write(out)
+        print(f'    sumber: {nama} ({len(isi)} berkas)')
+        return out, urls[0], coba
+    return None, None, coba
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--id', nargs='+', type=int, default=[20])
@@ -36,13 +88,9 @@ def main():
             with tempfile.TemporaryDirectory() as td:
                 pdf = a.pdf
                 if not pdf:
-                    import lengkapi, jdih
                     p['_kode'] = jk.get(p['jenis_id'])
-                    url = lengkapi.url_pdf(p); info['pdf'] = url
-                    if not url: raise ValueError('URL PDF tidak ditemukan')
-                    r = jdih.ambil(url); r.raise_for_status()
-                    if not r.content.startswith(b'%PDF'): raise ValueError('bukan PDF')
-                    pdf = os.path.join(td, 'n.pdf'); open(pdf, 'wb').write(r.content)
+                    pdf, info['pdf'], info['coba'] = cari_pdf(p, td)
+                    if not pdf: raise ValueError('PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK')
                 if os.path.isdir(folder): shutil.rmtree(folder)
                 hasil = PL.pecah(pdf, folder, pid, f'lampiran/{s}/')
             for h in hasil: h['jenis'] = 'formulir'

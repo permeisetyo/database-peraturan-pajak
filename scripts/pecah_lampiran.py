@@ -11,7 +11,7 @@ Menulis folder_keluaran/NN.pdf dan folder_keluaran/lampiran.json
 import glob, json, os, re, subprocess, sys
 from pypdf import PdfReader, PdfWriter
 
-JUDUL = re.compile(r'^(?:(\d+)\.\s+)?(CONTOH (?:FORMAT|PERHITUNGAN|PENGHITUNGAN)\b.*)$')
+JUDUL = re.compile(r'^(?:(\d+|[A-Z]{1,4}|[IVXL]+)\.\s+)?((?:CONTOH )?(?:FORMAT|BENTUK|FORMULIR)\b.*|CONTOH (?:PERHITUNGAN|PENGHITUNGAN|SURAT)\b.*)$')
 STOP = re.compile(r'^(KEMENTERIAN|DIREKTORAT|KANTOR|KOP|NOMOR|SURAT KETERANGAN|\(|\[|YTH|PERIHAL|SIFAT|LAMPIRAN)')
 KELOMPOK = re.compile(r'^([A-Z]\.\d+\.)\s+(CONTOH .*)$')
 
@@ -39,7 +39,7 @@ def cari(pdf):
     for h in range(1, n + 1):
         bs = teks_halaman(pdf, h)
         if mulai_lampiran is None:
-            if any(b == 'LAMPIRAN' for b in bs[:4]): mulai_lampiran = h
+            if any(re.match(r'^LAMPIRAN\b', b) for b in bs[:6]): mulai_lampiran = h
             else: continue
         for i, b in enumerate(bs[:30]):           # judul formulir selalu di bagian atas halaman
             m = KELOMPOK.match(b)

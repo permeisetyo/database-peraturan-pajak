@@ -2392,8 +2392,8 @@ function lampMulai(t){
 function tanpaLampiran(t){if(!t||t.endsWith(LAMP_NOTE)||/\[Lampiran tidak ditampilkan/.test(t.slice(-120)))return t;const k=lampMulai(t);return k<0?t:t.slice(0,k).replace(/\s+$/,'')+LAMP_NOTE}
 function potongIsi(t,n){if(t.length<=n)return n;const k=t.lastIndexOf('\n',n);return k>n*.6?k:n}
 function isiBertahap(el,isi){isi=tanpaLampiran(isi);
- if(/\[Lampiran tidak ditampilkan karena berupa tabel panjang/.test(isi.slice(-120))){const pid=CF.pid;setTimeout(()=>trfIsi(el,pid),0);
-  return fmtIsi(isi.replace(/\s*\[Lampiran tidak ditampilkan[^\]]*\]\s*$/,''),CF.re)+`<div class="trf" data-trf><p class="trfm">Memuat tabel tarif lampiran…</p></div>`}if(isi.length<=ISI_POTONG*1.5){el._sisa='';return fmtIsi(isi,CF.re)}const c=potongIsi(isi,ISI_POTONG);el._sisa=isi.slice(c);return fmtIsi(isi.slice(0,c),CF.re)+lanjBtn(el)}
+ if(/\[Lampiran tidak ditampilkan karena berupa tabel panjang/.test(isi.slice(-120))){
+  return fmtIsi(isi.replace(/\s*\[Lampiran tidak ditampilkan[^\]]*\]\s*$/,''),CF.re)+`<div class="trf"><p class="trfm" style="margin-top:0">Lampiran peraturan ini berupa tabel tarif. Tabelnya ditampilkan tersendiri di kartu ringkasan.</p><button class="lanj" data-kesum>Buka tabel tarif</button></div>`}if(isi.length<=ISI_POTONG*1.5){el._sisa='';return fmtIsi(isi,CF.re)}const c=potongIsi(isi,ISI_POTONG);el._sisa=isi.slice(c);return fmtIsi(isi.slice(0,c),CF.re)+lanjBtn(el)}
 /* ===== lampiran tabel tarif (kode HS × tarif per tahun) yang disusun ulang dari PDF resmi: tarif/<id>.json ===== */
 const TRF={};
 async function trfMuat(pid){if(TRF[pid]!==undefined)return TRF[pid];const k='tarif/'+pid+'.json';
@@ -2407,7 +2407,7 @@ function trfBaris(x,kol){if(x.g)return `<p class="trfg">${esc(x.g)}</p>`;
 async function trfIsi(el,pid){const box=el.querySelector('[data-trf]');if(!box)return;const j=await trfMuat(pid);if(!box.isConnected)return;
  if(!j||!j.baris||!j.baris.length){box.innerHTML=`<p class="trfm">Lampiran berupa tabel tarif yang panjang dan belum bisa disusun dari naskah. Lihat naskah resmi.</p>`;return}
  const pos=j.baris.filter(x=>x.hs),kol=j.kolom,rentang=kol.length>1?`${kol[0]}–${kol[kol.length-1]}`:kol[0];
- box.innerHTML=`<div class="trfk"><b>Lampiran · tabel tarif</b><small>${pos.length.toLocaleString('id-ID')} pos tarif · ${esc(rentang)}</small></div>
+ box.innerHTML=`<div class="trfk"><small>${pos.length.toLocaleString('id-ID')} pos tarif · ${esc(rentang)}</small></div>
  <label class="trfq">${ic('search',15)}<input type="search" inputmode="search" placeholder="Cari kode HS atau uraian barang" autocomplete="off"></label>
  <div class="trfl"></div>${j.gagal&&j.gagal.length?`<p class="trfm">${j.gagal.length.toLocaleString('id-ID')} pos tarif tidak bisa disusun otomatis dari naskah (mis. ${j.gagal.slice(0,3).map(g=>esc(g.hs)+' hal. '+g.h).join(', ')}). Untuk pos tersebut, lihat naskah resmi.</p>`:''}
  <p class="trfm">Disusun otomatis dari PDF naskah resmi${j.halaman?` (hal. ${j.halaman[0]}–${j.halaman[1]})`:''}. Cocokkan dengan naskah resmi sebelum digunakan.</p>`;
@@ -2432,6 +2432,7 @@ function cfCard(i){
  el._m=-1;
  csbFill(el);$('cfs').appendChild(el);return el;
 }
+$('cfs').addEventListener('click',e=>{const k=e.target.closest('[data-kesum]');if(!k)return;cfGo(0);setTimeout(()=>{const t=document.querySelector('#cfs .cf.sum [data-trf]');if(t)t.scrollIntoView({block:'start',behavior:'smooth'})},450)});
 $('cfs').addEventListener('click',e=>{const b=e.target.closest('[data-lanj]');if(!b)return;const el=b.closest('.cf');if(!el||!el._sisa)return;
  const c=potongIsi(el._sisa,ISI_POTONG),t=el._sisa.slice(0,c);el._sisa=el._sisa.slice(c);b.insertAdjacentHTML('beforebegin',fmtIsi(t,CF.re));b.outerHTML=lanjBtn(el)});
 /* lompat antar kata yang dicari, melintasi kartu pasal */
@@ -2470,6 +2471,7 @@ function tglBerlaku(p){const k=(p.ket_berlaku||'').toLowerCase(),du=p.tgl_diunda
 function tpLabel(p){const[a,b]=tpOf(p);if(!a)return'—';const st=p.status==='Belum berlaku';return st?`mulai ${a}`:`${a} – ${b?b:'sekarang'}`}
 function cfSumCard(i){
  const p=per(CF.pid),r=IX.ring[p.id],tg=IX.tags[p.id]||[],inst=(DB.instansi.find(x=>x.id===p.instansi_id)||{}).nama||'—',ps=CF.a.slice(1),np=ps.length,on=BM.some(b=>b.id===p.id&&!b.ps);
+ const adaTrf=ps.slice(-2).some(x=>{const t=x.isi||'';return /berupa tabel panjang/.test(t.slice(-160))||lampMulai(t)>=0});
  const rw=riwayat(p),tr=turunan(p),lp=(DB.lampiran||[]).filter(l=>l.peraturan_id===p.id),k=kalkFor(p),re=CF.re;
  const tb=tglBerlaku(p),info=[['Status',p.status],['Tahun pajak',tpLabel(p)],['Berlaku',(tb.t?fmtD(tb.t)+(tb.n?' ('+tb.n+')':''):tb.n||'—')+(rinciB(p).length?' · bertahap':'')]];
  const hits=re?ps.map((x,j)=>[j+1,countHits(x.isi,re)]).filter(h=>h[1]):[];
@@ -2481,6 +2483,7 @@ function cfSumCard(i){
  ${p.teks_ocr?'<p class="ocrn">Teks pasal peraturan ini dibaca dari naskah hasil pindaian (OCR), jadi mungkin ada salah baca. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}
  ${rinciB(p).length?sec('Mulai berlaku bertahap',`<ul class="brt">${rinciB(p).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`):''}
  ${sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>${r.poin_penting?`<ul class="rkp">${String(r.poin_penting).split('\n').filter(x=>x.trim()).map(x=>`<li>${esc(x.trim())}</li>`).join('')}</ul>`:''}${r.oleh==='tulis'?'<p class="nn">Ringkasan ini bukan teks resmi. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}`:'<p class="nn">Belum ada ringkasan untuk peraturan ini.</p>')}
+ ${adaTrf?`<div class="sec">Lampiran · tabel tarif</div><div class="trf" data-trf><p class="trfm">Memuat tabel tarif…</p></div>`:''}
  ${sec('Riwayat aturan ini',rw.a.length?`<div class="tl">${rw.a.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan ini terhadap aturan lain',rw.b.length?`<div class="tl">${rw.b.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan induk',tr.up.length?`<div class="tl">${tr.up.map(o=>tli(o,'Dilaksanakan dari','ref')).join('')}</div>`:'')}
@@ -2489,7 +2492,7 @@ function cfSumCard(i){
 
  ${k?`<div class="lnk">`:''}${k?(k.url?`<a href="${esc(k.url)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`:`<a href="#" data-act="kalk" data-k="${esc(k.nama)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`):''}${k?'</div>':''}
  ${np?`<p class="nn">Geser ke kiri untuk membaca pasal ›</p>`:''}</div>${np?csbHtml():''}`;
- csbFill(el);$('cfs').appendChild(el);return el;
+ csbFill(el);$('cfs').appendChild(el);if(adaTrf)setTimeout(()=>trfIsi(el,p.id),0);return el;
 }
 function noteKey(i){return CF.pid+':'+CF.a[i].nomor_pasal}
 function noteBtn(i){const el=CF.els.get(i);if(!el)return;const on=!!((NOTES[noteKey(i)]||{}).t||'').trim(),b=el.querySelector('[data-nt]');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}

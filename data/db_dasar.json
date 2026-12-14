@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.14.1936",
+  "versi": "2026.12.14.2143",
   "diperbarui": "2026-12-14",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -170204,6 +170204,18 @@
    "jenis": "naskah"
   },
   {
+   "peraturan_id": 4150,
+   "gambar": 4,
+   "kelompok": "",
+   "nomor_form": null,
+   "judul": "Lampiran naskah asli (tabel tarif)",
+   "halaman": "hlm. 6–9",
+   "file": "lampiran/tarif-4150/01.pdf",
+   "ukuran": 52955,
+   "url": null,
+   "jenis": "naskah"
+  },
+  {
    "peraturan_id": 3066,
    "gambar": 27,
    "kelompok": "",
@@ -170416,6 +170428,18 @@
    "halaman": "hlm. 1–318",
    "file": "lampiran/tarif-2057/01.pdf",
    "ukuran": 5173054,
+   "url": null,
+   "jenis": "naskah"
+  },
+  {
+   "peraturan_id": 4133,
+   "gambar": 106,
+   "kelompok": "",
+   "nomor_form": null,
+   "judul": "Lampiran naskah asli (tabel tarif)",
+   "halaman": "hlm. 5–110",
+   "file": "lampiran/tarif-4133/01.pdf",
+   "ukuran": 1072487,
    "url": null,
    "jenis": "naskah"
   },

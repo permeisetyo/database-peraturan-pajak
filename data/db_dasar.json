@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.14.1432",
+  "versi": "2026.12.14.1448",
   "diperbarui": "2026-12-14",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -169074,6 +169074,216 @@
    "peraturan_id": 12,
    "isi": "Undang-undang Pajak Daerah dan Retribusi Daerah yang menetapkan jenis pajak provinsi dan kabupaten/kota serta retribusi daerah secara tertutup (closed list). Undang-undang ini mengalihkan PBB perdesaan-perkotaan dan BPHTB ke daerah. Telah dicabut dan diganti dengan UU 1/2022 tentang HKPD.",
    "poin_penting": "Pajak provinsi: pajak kendaraan bermotor, bea balik nama kendaraan bermotor, bahan bakar kendaraan bermotor, air permukaan, dan pajak rokok.\nPajak kabupaten/kota: hotel, restoran, hiburan, reklame, penerangan jalan, mineral bukan logam dan batuan, parkir, air tanah, sarang burung walet, PBB perdesaan dan perkotaan, serta BPHTB.\nDaerah tidak boleh memungut pajak di luar jenis yang ditetapkan undang-undang.\nPengalihan BPHTB mulai 2011 dan PBB-P2 paling lambat 2014.\nPengawasan peraturan daerah tentang pajak oleh pemerintah pusat.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 16,
+   "isi": "Peraturan pelaksana UU HPP di bidang PPh. Mengatur ulang banyak ketentuan PPh sekaligus: natura dan kenikmatan, PPh final UMKM, biaya yang boleh dikurangkan, penghasilan yang dikecualikan, serta fasilitas tertentu. Menggantikan sebagian ketentuan PP 94/2010 dan mencabut PP 23/2018.",
+   "poin_penting": "Natura dan kenikmatan menjadi objek PPh bagi penerima dan dapat dibiayakan pemberi kerja, dengan pengecualian tertentu (misalnya makanan untuk seluruh pegawai, natura di daerah tertentu).\nPPh final UMKM 0,5% bagi peredaran bruto sampai Rp4,8 miliar setahun; orang pribadi tidak dikenai pajak atas peredaran bruto sampai Rp500 juta.\nJangka waktu tarif 0,5%: paling lama 7 tahun pajak bagi orang pribadi, 4 tahun bagi koperasi/CV/firma/BUMDes, dan 3 tahun bagi perseroan terbatas.\nDividen dan penghasilan tertentu dari luar negeri dikecualikan dari objek PPh bila diinvestasikan di Indonesia dalam jangka waktu tertentu.\nSisa lebih badan sosial/keagamaan dan bantuan sosial dikecualikan dari objek PPh dengan syarat tertentu.\nPengaturan biaya yang boleh dikurangkan, penyusutan, amortisasi, serta penggabungan, peleburan, dan pemekaran usaha.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 19,
+   "isi": "Peraturan pelaksana UU KUP setelah UU HPP, menggantikan PP 74/2011. Mengatur tata cara pelaksanaan hak dan pemenuhan kewajiban perpajakan secara menyeluruh, dari pendaftaran sampai penyidikan.",
+   "poin_penting": "Pendaftaran NPWP dan pengukuhan PKP; NIK digunakan sebagai NPWP orang pribadi.\nPenyampaian SPT, pembetulan, dan pengungkapan ketidakbenaran.\nPengembalian kelebihan pembayaran pajak, termasuk pengembalian pendahuluan.\nSanksi denda 30% bila keberatan ditolak atau dikabulkan sebagian, dan 60% bila banding ditolak atau dikabulkan sebagian.\nPembetulan, pengurangan, penghapusan, dan pembatalan ketetapan maupun sanksi.\nPemeriksaan bukti permulaan, penyidikan, dan penghentian penyidikan; kuasa Wajib Pajak dan rahasia jabatan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 18,
+   "isi": "Peraturan pelaksana UU PPN setelah UU Cipta Kerja dan UU HPP, menggantikan PP 1/2012. Mengatur penerapan PPN dan PPnBM, termasuk pengkreditan pajak masukan, faktur pajak, dan PPN dengan besaran tertentu.",
+   "poin_penting": "PPN dengan besaran tertentu (PPN final) untuk jenis penyerahan tertentu, dihitung dari persentase tertentu peredaran usaha.\nPengkreditan pajak masukan, termasuk pedoman 80% untuk pajak masukan sebelum dikukuhkan sebagai PKP.\nKetentuan faktur pajak, termasuk dokumen tertentu yang kedudukannya dipersamakan dengan faktur pajak.\nSaat dan tempat terutang PPN, serta pemusatan tempat terutang.\nPenyerahan aset yang menurut tujuan semula tidak untuk diperjualbelikan dan pengalihan dalam rangka restrukturisasi usaha.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 14,
+   "isi": "Mengatur tarif pemotongan PPh Pasal 21 dengan tarif efektif rata-rata (TER) yang berlaku mulai 1 Januari 2024. Pemotongan bulanan cukup memakai persentase dari penghasilan bruto, sedangkan penghitungan akhir tahun tetap memakai tarif Pasal 17 UU PPh.",
+   "poin_penting": "Tarif efektif bulanan dibagi tiga kategori menurut status PTKP awal tahun: kategori A (TK/0, TK/1, K/0), B (TK/2, TK/3, K/1, K/2), dan C (K/3).\nTarif efektif harian untuk pegawai tidak tetap yang dibayar harian.\nPada masa pajak terakhir (Desember atau bulan berhenti), PPh 21 dihitung dengan tarif Pasal 17 atas penghasilan setahun, dikurangi PPh yang sudah dipotong.\nBerlaku juga bagi pejabat negara, PNS, anggota TNI/Polri, dan pensiunannya.\nRincian tarif tiap kategori tercantum dalam Lampiran A–D.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4511,
+   "isi": "Peraturan pelaksana klaster perpajakan UU Cipta Kerja. Mengatur perlakuan PPh, PPN, dan KUP untuk mendukung kemudahan berusaha.",
+   "poin_penting": "Dividen dan penghasilan tertentu dikecualikan dari objek PPh bila diinvestasikan di Indonesia.\nWNA yang menjadi subjek pajak dalam negeri dikenai PPh hanya atas penghasilan dari Indonesia selama 4 tahun pajak, dengan syarat keahlian tertentu.\nSisa lebih lembaga pendidikan dan litbang tertentu yang ditanamkan kembali paling lama 4 tahun bukan objek PPh.\nPengkreditan pajak masukan sebelum dikukuhkan sebagai PKP dengan pedoman 80%.\nSanksi administrasi bunga berbasis suku bunga acuan ditambah persentase tertentu, dibagi 12.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4399,
+   "isi": "Menetapkan barang dan jasa tertentu yang atas impor, penyerahan, atau pemanfaatannya dibebaskan dari PPN, serta yang PPN atau PPnBM-nya tidak dipungut. Menggabungkan berbagai fasilitas PPN yang sebelumnya tersebar di beberapa peraturan pemerintah.",
+   "poin_penting": "Dibebaskan PPN: antara lain vaksin, buku pelajaran umum dan kitab suci, serta barang untuk penanganan bencana nasional.\nDibebaskan PPN atas barang strategis: misalnya mesin dan peralatan pabrik, makanan ternak, bibit, air bersih, listrik (kecuali rumah tangga dengan daya tertentu), dan rumah tertentu.\nJasa tertentu yang dibebaskan, misalnya jasa kebandarudaraan dan kepelabuhanan tertentu untuk angkutan internasional.\nPPN atau PPnBM tidak dipungut atas alat angkutan tertentu (kapal, pesawat, kereta api) beserta suku cadangnya.\nFasilitas gugur dan PPN wajib dibayar bila barang dipindahtangankan atau digunakan tidak sesuai tujuan dalam jangka waktu tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 31,
+   "isi": "Perubahan kedua PP 51/2008 tentang PPh final atas penghasilan dari usaha jasa konstruksi, menyesuaikan dengan UU Jasa Konstruksi dan UU HPP.",
+   "poin_penting": "PPh final 1,75% untuk pekerjaan konstruksi oleh penyedia jasa dengan sertifikat badan usaha kualifikasi kecil atau sertifikat kompetensi kerja perseorangan.\nPPh final 4% untuk pekerjaan konstruksi oleh penyedia jasa tanpa sertifikat.\nPPh final 2,65% untuk pekerjaan konstruksi oleh penyedia jasa lainnya, dan untuk pekerjaan konstruksi terintegrasi yang bersertifikat (4% bila tanpa sertifikat).\nPPh final 3,5% untuk jasa konsultansi konstruksi yang bersertifikat, dan 6% bila tanpa sertifikat.\nSelisih kurs dari kegiatan jasa konstruksi termasuk dalam nilai kontrak yang dikenai PPh final.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4416,
+   "isi": "Mengatur PPh final atas penghasilan dari usaha jasa konstruksi bagi penyedia jasa orang pribadi dan badan. Tarifnya telah diubah dengan PP 40/2009 dan PP 9/2022.",
+   "poin_penting": "Tarif awal: 2% untuk pelaksanaan konstruksi oleh penyedia jasa berkualifikasi usaha kecil, 4% bila tanpa kualifikasi, dan 3% untuk penyedia jasa lainnya.\nPerencanaan dan pengawasan konstruksi: 4% bila memiliki kualifikasi usaha dan 6% bila tidak.\nPPh dipotong oleh pengguna jasa yang merupakan pemotong pajak, atau disetor sendiri oleh penyedia jasa.\nDasar pengenaan: jumlah pembayaran, tidak termasuk PPN.\nTarif yang berlaku sekarang mengikuti PP 9/2022.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4338,
+   "isi": "Perubahan PP 51/2008 yang mengatur masa transisi PPh atas jasa konstruksi untuk kontrak yang ditandatangani sebelum 1 Agustus 2008.",
+   "poin_penting": "Pembayaran kontrak lama yang dilakukan sampai 31 Desember 2008 dikenai PPh menurut ketentuan sebelumnya (umum atau final sesuai kualifikasi).\nPembayaran mulai 1 Januari 2009 atas kontrak lama tersebut dikenai PPh final menurut PP 51/2008.\nMenambahkan Pasal 10A–10C tentang perlakuan peralihan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4512,
+   "isi": "Mengatur PPh final atas bunga obligasi yang diterima Wajib Pajak dalam negeri dan BUT, menggantikan PP 16/2009 beserta perubahannya.",
+   "poin_penting": "Tarif PPh final 10% atas bunga dan diskonto obligasi, termasuk sukuk dan obligasi daerah.\nDasar pengenaan: bunga bruto sesuai masa kepemilikan, atau selisih lebih harga jual/nilai nominal atas harga perolehan untuk diskonto.\nTidak berlaku bagi dana pensiun yang disahkan Menteri Keuangan/OJK dan bagi bank (bank dikenai tarif umum).\nDipotong oleh penerbit, kustodian, perusahaan efek, dealer, atau bank selaku perantara; obligasi pemerintah yang ditatausahakan di BI-SSSS disetor sendiri.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4290,
+   "isi": "Menurunkan tarif PPh badan dalam negeri dan BUT serta memberi pengurangan tarif bagi perseroan terbuka, sebagai pelaksanaan Perppu 1/2020 di masa pandemi.",
+   "poin_penting": "Tarif PPh badan 22% untuk tahun pajak 2020 dan 2021, dan 20% mulai 2022; tarif 2022 kemudian diubah menjadi tetap 22% oleh UU HPP.\nPerseroan terbuka memperoleh tarif 3% lebih rendah bila paling sedikit 40% saham disetor diperdagangkan di bursa Indonesia.\nSyarat tambahan: saham dimiliki paling sedikit 300 pihak, masing-masing kurang dari 5%, dan dipenuhi paling singkat 183 hari dalam setahun.\nPemegang saham yang punya hubungan istimewa dan pembelian kembali saham tidak dihitung.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4252,
+   "isi": "Memberi PPh final dengan tarif rendah atas penghasilan bunga dari penempatan devisa hasil ekspor sumber daya alam (DHE SDA) di instrumen keuangan dalam negeri.",
+   "poin_penting": "Berlaku untuk penempatan DHE SDA pada instrumen perbankan Indonesia, instrumen LPEI, atau instrumen moneter Bank Indonesia.\nTarif valuta asing: 0% untuk penempatan lebih dari 6 bulan, 2,5% untuk 6 bulan, 7,5% untuk 3 sampai kurang dari 6 bulan, dan 10% untuk kurang dari 3 bulan.\nTarif lebih rendah bila dana dikonversi ke rupiah: 0%, 2,5%, atau 5% sesuai jangka waktu.\nDananya harus berasal dari rekening khusus DHE SDA.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4308,
+   "isi": "Mengatur PPh final atas penghasilan dari pengalihan hak atas tanah dan/atau bangunan serta perjanjian pengikatan jual beli (PPJB) beserta perubahannya.",
+   "poin_penting": "Tarif umum 2,5% dari jumlah bruto nilai pengalihan.\nTarif 1% untuk rumah sederhana dan rumah susun sederhana oleh pengusaha yang usaha pokoknya pengalihan tanah/bangunan.\nTarif 0% untuk pengalihan kepada pemerintah atau BUMN/BUMD dengan penugasan khusus untuk pengadaan tanah bagi kepentingan umum.\nPengalihan meliputi penjualan, tukar-menukar, pelepasan hak, lelang, hibah, waris, atau cara lain yang disepakati.\nPengecualian tertentu, misalnya orang pribadi berpenghasilan di bawah PTKP dengan nilai pengalihan tertentu, serta hibah kepada keluarga sedarah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4309,
+   "isi": "Mengatur PPh final atas penghasilan dari persewaan tanah dan/atau bangunan, termasuk penghasilan pemegang hak atas tanah dalam skema Bangun Guna Serah.",
+   "poin_penting": "Tarif PPh final 10% dari jumlah bruto nilai persewaan.\nTermasuk penghasilan dari skema Bangun Guna Serah: pembayaran berkala, bangunan yang diserahkan, dan bagi hasil.\nTidak termasuk jasa penginapan beserta akomodasinya (seperti hotel).\nDipotong oleh penyewa yang ditunjuk sebagai pemotong pajak; selain itu disetor sendiri oleh pemilik.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4318,
+   "isi": "Mengatur PPh final atas harta bersih yang diperlakukan atau dianggap sebagai penghasilan terkait UU Pengampunan Pajak, yaitu harta yang belum dilaporkan dan ditemukan fiskus.",
+   "poin_penting": "Berlaku bagi peserta pengampunan pajak yang harta bersihnya kurang diungkapkan, dan bukan peserta yang hartanya belum dilaporkan di SPT.\nTarif PPh final 25% bagi badan, 30% bagi orang pribadi, dan 12,5% bagi Wajib Pajak tertentu (misalnya berpenghasilan di bawah batas tertentu).\nPajak terutang ditambah sanksi administrasi sesuai UU Pengampunan Pajak atau UU KUP.\nWajib Pajak dapat membayar sendiri sebelum diterbitkan surat ketetapan pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4458,
+   "isi": "Mengatur tarif PPh Pasal 21 final atas pembayaran sekaligus berupa uang pesangon, uang manfaat pensiun, tunjangan hari tua, dan jaminan hari tua.",
+   "poin_penting": "Uang pesangon: 0% sampai Rp50 juta, 5% di atas Rp50 juta–Rp100 juta, 15% di atas Rp100 juta–Rp500 juta, dan 25% di atas Rp500 juta.\nUang manfaat pensiun, THT, dan JHT sekaligus: 0% sampai Rp50 juta dan 5% di atasnya.\nTarif dikenakan atas penghasilan bruto dan bersifat final.\nPembayaran yang dicicil atau dialihkan diatur tersendiri; pemotong adalah pemberi kerja, pengelola dana pesangon, dana pensiun, atau BPJS.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4351,
+   "isi": "Mengatur PPh Pasal 21 final 2,5% bagi pegawai di industri alas kaki dan tekstil padat karya berorientasi ekspor, sebagai insentif sementara.",
+   "poin_penting": "Berlaku bagi pegawai dengan penghasilan kena pajak setahun paling banyak Rp50 juta.\nPemberi kerja: industri alas kaki dan/atau tekstil, mempekerjakan minimal 2.000 pegawai, ekspor minimal 50% penjualan, menanggung PPh 21 pegawai, dan punya perjanjian kerja bersama.\nTidak sedang memanfaatkan fasilitas Pasal 31A UU PPh atau fasilitas lain tertentu.\nBerlaku untuk masa pajak Juli 2016 sampai Desember 2017.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4477,
+   "isi": "Mengatur perlakuan PPh bagi Badan Penyelenggara Jaminan Sosial (BPJS Kesehatan dan BPJS Ketenagakerjaan).",
+   "poin_penting": "BPJS adalah subjek pajak badan dalam negeri.\nObjek PPh: dana operasional yang diambil dari Dana Jaminan Sosial, hasil investasi aset BPJS, dan sumber lain aset BPJS.\nBukan objek PPh: iuran yang menjadi aset Dana Jaminan Sosial dan hasil investasi aset Dana Jaminan Sosial.\nAset BPJS dan aset Dana Jaminan Sosial dicatat dan dilaporkan terpisah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4438,
+   "isi": "Mengatur zakat atau sumbangan keagamaan yang sifatnya wajib yang dapat dikurangkan dari penghasilan bruto.",
+   "poin_penting": "Zakat atas penghasilan oleh orang pribadi muslim atau badan milik muslim, dibayarkan ke BAZNAS atau LAZ yang dibentuk/disahkan pemerintah.\nSumbangan keagamaan wajib bagi pemeluk agama lain yang diakui, dibayarkan ke lembaga keagamaan yang dibentuk/disahkan pemerintah.\nBila tidak dibayarkan ke lembaga resmi tersebut, tidak dapat dikurangkan.\nBerlaku untuk pembayaran sejak 1 Januari 2009.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4514,
+   "isi": "Mengatur jenis sumbangan dan biaya yang dapat dikurangkan dari penghasilan bruto sampai jumlah tertentu.",
+   "poin_penting": "Sumbangan penanggulangan bencana nasional, penelitian dan pengembangan di Indonesia, pembangunan infrastruktur sosial, fasilitas pendidikan, dan pembinaan olahraga.\nJumlah sumbangan yang dapat dikurangkan paling banyak 5% dari penghasilan neto tahun sebelumnya.\nSyarat: punya penghasilan neto pada tahun sebelumnya, sumbangan tidak menyebabkan rugi, didukung bukti, dan penerima bukan pihak yang punya hubungan istimewa.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4516,
+   "isi": "Mengatur penghitungan penghasilan kena pajak dan pelunasan PPh dalam tahun berjalan sebagai pelaksanaan UU 36/2008. Sebagian ketentuannya telah diganti oleh PP 55/2022.",
+   "poin_penting": "Penghasilan yang dikecualikan dari objek pajak, misalnya bantuan dan sumbangan tertentu.\nBiaya yang boleh dan tidak boleh dikurangkan dari penghasilan bruto.\nPenyusutan, amortisasi, dan penilaian persediaan.\nPelunasan pajak dalam tahun berjalan melalui pihak lain dan angsuran.\nPenerapan perjanjian penghindaran pajak berganda, pembukuan terpisah, dan perubahan tahun buku.\nFasilitas pembebasan atau pengurangan PPh badan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4375,
+   "isi": "Perubahan PP 94/2010 yang memperkenalkan fasilitas super deduction dan investment allowance untuk mendorong investasi, vokasi, dan riset.",
+   "poin_penting": "Investment allowance: pengurangan penghasilan neto 60% dari nilai investasi aktiva tetap pada industri padat karya tertentu, dibebankan 6 tahun.\nSuper deduction vokasi: pengurangan penghasilan bruto paling tinggi 200% dari biaya praktik kerja, pemagangan, dan pembelajaran.\nSuper deduction riset: pengurangan penghasilan bruto paling tinggi 300% dari biaya penelitian dan pengembangan tertentu di Indonesia.\nRincian kegiatan dan biaya diatur dengan Peraturan Menteri Keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4496,
+   "isi": "Mengatur fasilitas PPh (tax allowance) untuk penanaman modal di bidang usaha atau daerah tertentu.",
+   "poin_penting": "Pengurangan penghasilan neto 30% dari nilai investasi aktiva tetap berwujud, dibebankan 5% per tahun selama 6 tahun.\nPenyusutan dan amortisasi dipercepat.\nPPh atas dividen kepada subjek pajak luar negeri 10% atau tarif lebih rendah menurut P3B.\nKompensasi kerugian lebih lama dari 5 tahun, sampai 10 tahun dengan syarat tertentu (misalnya ekspor minimal 30%).\nBidang usaha dan daerah yang berhak tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4478,
+   "isi": "Mengatur PPnBM atas kendaraan bermotor, dengan tarif yang dikaitkan dengan jenis kendaraan, kapasitas mesin, konsumsi bahan bakar, dan emisi.",
+   "poin_penting": "Tarif PPnBM kendaraan bermotor berkisar 15% sampai 70%.\nKendaraan rendah emisi (LCEV/LCGC), hybrid, dan listrik mendapat tarif atau dasar pengenaan yang lebih ringan.\nTarif lebih rendah untuk kendaraan angkutan umum dan keperluan tertentu.\nTelah diubah dengan PP 74/2021.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4486,
+   "isi": "Perubahan PP 73/2019 tentang PPnBM kendaraan bermotor yang mengatur ulang dasar pengenaan pajak, terutama untuk kendaraan rendah emisi dan listrik.",
+   "poin_penting": "Tarif 15% dengan dasar pengenaan pajak sebagian dari harga jual (misalnya 40% atau 46⅔%) untuk kendaraan tertentu.\nKendaraan listrik berbasis baterai dikenai PPnBM 15% dengan dasar pengenaan 0% dari harga jual, sehingga efektif nol.\nPenyesuaian ketentuan untuk kendaraan hybrid dan program kendaraan bermotor hemat energi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4440,
+   "isi": "Mengatur PPnBM atas barang mewah selain kendaraan bermotor.",
+   "poin_penting": "Tarif 20% untuk hunian mewah seperti rumah mewah, apartemen, kondominium, dan town house dengan harga tertentu.\nTarif 40% untuk balon udara, peluru senjata api, dan barang sejenis.\nTarif 50% untuk pesawat udara selain angkutan niaga, senjata api, dan barang sejenis.\nTarif 75% untuk kapal pesiar mewah, yacht, dan sejenisnya, kecuali untuk kepentingan negara atau angkutan umum.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4159,
+   "isi": "Peraturan pelaksana UU PPN (UU 42/2009). Telah dicabut dan digantikan PP 44/2022.",
+   "poin_penting": "Pengukuhan Pengusaha Kena Pajak.\nBarang dan jasa kena pajak serta dasar pengenaan pajak.\nPengkreditan pajak masukan bagi pengusaha yang melakukan penyerahan terutang dan tidak terutang.\nSaat dan tempat terutang PPN, serta ketentuan faktur pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4482,
+   "isi": "Peraturan pelaksana UU KUP (setelah UU 28/2007) tentang tata cara pelaksanaan hak dan pemenuhan kewajiban perpajakan. Telah digantikan PP 50/2022.",
+   "poin_penting": "Pendaftaran dan penghapusan NPWP serta pencabutan pengukuhan PKP, termasuk sebab-sebabnya.\nPenyampaian SPT, pembetulan, dan pengembalian kelebihan pembayaran.\nPemeriksaan, keberatan, dan penghentian penyidikan.\nKompensasi kerugian dan contoh penghitungan sanksi dalam penjelasan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4297,
+   "isi": "Mewajibkan instansi pemerintah, lembaga, asosiasi, dan pihak lain memberikan data dan informasi yang berkaitan dengan perpajakan kepada Direktorat Jenderal Pajak.",
+   "poin_penting": "Data yang diberikan: kekayaan atau harta, utang, penghasilan, biaya, dan transaksi keuangan serta kegiatan ekonomi.\nPihak yang wajib memberi data ditetapkan dengan Peraturan Menteri Keuangan beserta jenis dan tata caranya.\nTujuannya mengawasi kepatuhan dalam sistem self assessment.\nSanksi bagi pihak yang tidak memberikan data sesuai UU KUP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4289,
+   "isi": "Mengatur fasilitas pembebasan bea meterai atas dokumen tertentu, sebagai pelaksanaan UU 10/2020.",
+   "poin_penting": "Dokumen untuk penanganan bencana alam dan kegiatan sosial atau keagamaan nonkomersial.\nDokumen dalam rangka program pemerintah dan pelaksanaan perjanjian internasional.\nDokumen perwakilan negara asing dan organisasi internasional, dengan asas timbal balik.\nPembebasan dapat bersifat sementara atau selamanya; rinciannya diatur dengan Peraturan Menteri Keuangan.",
    "oleh": "tulis",
    "draf": false
   }

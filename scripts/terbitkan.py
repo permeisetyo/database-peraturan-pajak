@@ -143,6 +143,19 @@ def terapkan_lampiran_tarif(db):
     db['lampiran'] = [x for x in db.get('lampiran', []) if x.get('file') not in files] + baru
     return len(baru)
 
+def terapkan_formulir(db):
+    """Formulir hasil scripts/formulir.py (data/formulir/<id>.json) dimasukkan ke tabel lampiran untuk menu Formulir."""
+    d = os.path.join(ROOT, 'data', 'formulir')
+    if not os.path.isdir(d): return 0
+    baru = []
+    for fn in os.listdir(d):
+        if not re.match(r'^\d+\.json$', fn): continue
+        try: baru += [l for l in json.load(open(os.path.join(d, fn), encoding='utf8')) if os.path.exists(os.path.join(ROOT, l['file']))]
+        except Exception: pass
+    pids = {l['peraturan_id'] for l in baru}
+    db['lampiran'] = [x for x in db.get('lampiran', []) if not (x['peraturan_id'] in pids and x.get('jenis') == 'formulir')] + baru
+    return len(baru)
+
 def terapkan_ringkasan_tulis(db):
     """data/ringkasan_tulis.json: ringkasan yang ditulis dari naskah (bukan teks resmi). Menggantikan ringkasan lama
     untuk peraturan yang sama; ditandai oleh='tulis' supaya aplikasi memberi catatan "cocokkan dengan naskah resmi"."""
@@ -264,6 +277,8 @@ def main():
     terapkan_tambahan(db)
     nt = terapkan_topik_tambahan(db)
     nr = terapkan_ringkasan_tulis(db)
+    nf = terapkan_formulir(db)
+    if nf: print(f'Formulir: {nf}')
     nl = terapkan_lampiran_tarif(db)
     if nl: print(f'Lampiran tabel tarif: {nl} naskah')
     if nr: print(f'Ringkasan tertulis: {nr} peraturan')

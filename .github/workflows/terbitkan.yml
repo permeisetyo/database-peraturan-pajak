@@ -6,6 +6,7 @@ on:
     paths:
       - 'inbox/**/meta.json'
       - 'data/db_dasar.json'
+      - 'data/ringkasan_tulis.json'
       - 'app/index.html'
   workflow_dispatch:
 

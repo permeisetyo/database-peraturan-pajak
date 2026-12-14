@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.14.2143",
+  "versi": "2026.12.14.2240",
   "diperbarui": "2026-12-14",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -168918,12 +168918,6 @@
  ],
  "ringkasan": [
   {
-   "peraturan_id": 29,
-   "draf": true,
-   "isi": "PMK 71/2026 mengubah sebagian PMK 118/2024. Perubahannya menyentuh penelitian keberatan, pengurangan atau penghapusan sanksi administratif (termasuk denda administratif PBB), dan pengurangan atau pembatalan ketetapan yang tidak benar.",
-   "poin_penting": "Pasal 14 ayat (2) huruf h: dalam penelitian keberatan, DJP dapat melaksanakan pertukaran informasi dengan otoritas pajak negara atau yurisdiksi mitra.\nPasal 16 ayat (5): surat tanggapan hasil penelitian keberatan disampaikan paling lama 10 hari kerja setelah Surat Pemberitahuan Untuk Hadir dikirim.\nPasal 21A (baru): merinci sanksi dan denda administratif yang dapat dikurangkan atau dihapuskan; sanksi dalam STP berdasarkan Pasal 25 ayat (9), Pasal 27 ayat (5d) dan (5f) UU KUP dikecualikan.\nPasal 23 ayat (6), (7), (9): pembayaran diperhitungkan lebih dulu ke pokok pajak; kelebihannya baru ke sanksi atau denda.\nPasal 27A (baru): untuk mendorong perekonomian, DJP dapat mengurangi atau menghapus sanksi atas permohonan yang diajukan paling lama 2 tahun sejak PMK ini berlaku.\nPasal 32 ayat (2): persyaratan permohonan pengurangan atau pembatalan ketetapan yang tidak benar.\nPasal II: permohonan atas STP tersebut yang sudah diterima sebelum PMK ini berlaku dan belum diputus, diselesaikan dengan PMK 118/2024."
-  },
-  {
    "peraturan_id": 1,
    "isi": "Undang-undang induk tata cara perpajakan: mengatur hak dan kewajiban Wajib Pajak serta kewenangan fiskus, mulai dari pendaftaran NPWP, penyampaian SPT, pembayaran, penetapan ketetapan pajak, penagihan, keberatan dan banding, pembukuan dan pemeriksaan, sampai sanksi administrasi dan pidana. Naskah ini adalah teks asli tahun 1983; isinya telah diubah berkali-kali, terakhir melalui UU HPP (UU 7/2021) dan UU Cipta Kerja.",
    "poin_penting": "Sistem self assessment: Wajib Pajak menghitung, membayar, dan melaporkan sendiri pajaknya.\nKewajiban mendaftar untuk memperoleh NPWP serta mengisi dan menyampaikan SPT dengan benar, lengkap, dan jelas.\nFiskus dapat menerbitkan SKPKB, SKPKBT, SKPLB, SKPN, dan STP berdasarkan pemeriksaan atau keterangan lain.\nUpaya hukum: keberatan ke Direktur Jenderal Pajak, lalu banding ke lembaga peradilan pajak.\nKewajiban pembukuan/pencatatan, kewajiban memberi data saat pemeriksaan, dan kerahasiaan data Wajib Pajak.\nKetentuan pidana bagi yang tidak menyampaikan SPT, menyampaikan SPT tidak benar, atau tidak menyetorkan pajak yang dipotong/dipungut.\nUntuk ketentuan yang berlaku sekarang, baca bersama perubahan-perubahannya (UU 9/1994, UU 16/2000, UU 28/2007, UU 11/2020, UU 7/2021).",
@@ -169284,6 +169278,1210 @@
    "peraturan_id": 4289,
    "isi": "Mengatur fasilitas pembebasan bea meterai atas dokumen tertentu, sebagai pelaksanaan UU 10/2020.",
    "poin_penting": "Dokumen untuk penanganan bencana alam dan kegiatan sosial atau keagamaan nonkomersial.\nDokumen dalam rangka program pemerintah dan pelaksanaan perjanjian internasional.\nDokumen perwakilan negara asing dan organisasi internasional, dengan asas timbal balik.\nPembebasan dapat bersifat sementara atau selamanya; rinciannya diatur dengan Peraturan Menteri Keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 20,
+   "isi": "Peraturan induk administrasi perpajakan untuk Coretax (Sistem Inti Administrasi Perpajakan), berlaku mulai 1 Januari 2025. Menyatukan dalam satu PMK ketentuan pendaftaran, pembayaran, pelaporan, pemotongan/pemungutan, faktur pajak, dan layanan administrasi lain yang sebelumnya tersebar di puluhan PMK.",
+   "poin_penting": "Pendaftaran memakai NIK sebagai NPWP orang pribadi, NPWP 16 digit, dan NITKU untuk tempat kegiatan usaha.\nPembayaran dengan kode billing, termasuk deposit pajak yang dapat dipakai untuk membayar berbagai jenis pajak.\nSPT Masa PPh Unifikasi dan SPT Masa PPh 21/26 disampaikan lewat Coretax; bukti potong dibuat elektronik.\nFaktur pajak elektronik dibuat di Coretax; aturan penggantian, pembatalan, dan dokumen yang dipersamakan dengan faktur pajak.\nJatuh tempo pembayaran pajak masa diseragamkan paling lambat tanggal 15 bulan berikutnya, dan pelaporan paling lambat tanggal 20.\nTelah diubah beberapa kali, antara lain dengan PMK 54/2025 dan PMK 1/2026.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 28,
+   "isi": "Mengatur tata cara pembetulan, keberatan, pengurangan atau penghapusan sanksi, serta pengurangan atau pembatalan ketetapan pajak yang tidak benar, menggantikan beberapa PMK sebelumnya. Telah diubah sebagian dengan PMK 71/2026.",
+   "poin_penting": "Pembetulan atas salah tulis, salah hitung, atau kekeliruan penerapan ketentuan dalam surat ketetapan atau keputusan.\nKeberatan diajukan paling lama 3 bulan sejak ketetapan dikirim, dengan syarat melunasi paling sedikit jumlah yang disetujui dalam pembahasan akhir hasil pemeriksaan.\nPajak yang belum dibayar saat keberatan diajukan tertangguh penagihannya sampai satu bulan setelah keputusan keberatan.\nPermohonan pengurangan atau penghapusan sanksi administrasi yang timbul karena kekhilafan atau bukan karena kesalahan Wajib Pajak.\nPermohonan pengurangan atau pembatalan SKP dan STP yang tidak benar, termasuk syarat dan jangka waktunya.\nBila DJP tidak memberi keputusan dalam jangka waktu yang ditetapkan, permohonan dianggap dikabulkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 24,
+   "isi": "Mengatur tata cara penagihan pajak atas utang pajak yang tidak dilunasi, sebagai pelaksanaan UU Penagihan Pajak dengan Surat Paksa. Mencakup teguran, surat paksa, penyitaan, lelang, pencegahan, penyanderaan, dan pemblokiran rekening.",
+   "poin_penting": "Penanggung pajak meliputi pengurus, pemegang saham mayoritas (lebih dari 50%), dan pihak lain yang bertanggung jawab atas utang pajak badan.\nPenagihan seketika dan sekaligus dalam keadaan tertentu, misalnya penanggung pajak akan meninggalkan Indonesia atau hak penagihan akan daluwarsa.\nPenyitaan barang bergerak dan tidak bergerak, serta pemblokiran rekening di lembaga jasa keuangan.\nPencegahan ke luar negeri dan penyanderaan dapat dilakukan setelah 14 hari sejak surat paksa diberitahukan, dengan syarat tertentu.\nLembaga jasa keuangan wajib memberitahukan seluruh rekening keuangan penanggung pajak yang diminta.\nLelang barang sitaan dan penggunaan hasilnya untuk melunasi utang pajak dan biaya penagihan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 22,
+   "isi": "Mengatur perlakuan PPh atas penggantian atau imbalan dalam bentuk natura dan/atau kenikmatan yang diterima pegawai, sebagai pelaksanaan PP 55/2022. Natura menjadi objek PPh bagi penerima dan dapat dibiayakan oleh pemberi kerja, dengan pengecualian tertentu.",
+   "poin_penting": "Pengecualian: makanan dan minuman untuk seluruh pegawai, atau dengan nilai sampai Rp2 juta per pegawai per bulan.\nPengecualian: natura di daerah tertentu (terpencil), natura karena keharusan pekerjaan (misalnya seragam dan alat keselamatan), dan natura dari APBN/APBD.\nPengecualian: bingkisan hari raya, peralatan olahraga, dan kenikmatan tertentu sampai batas nilai yang ditetapkan.\nNatura dengan masa manfaat lebih dari 1 tahun dibebankan melalui penyusutan atau amortisasi.\nNilai natura dihitung berdasarkan nilai pasar, dan kenikmatan berdasarkan biaya yang dikeluarkan pemberi kerja.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 23,
+   "isi": "Mengatur penyusutan harta berwujud dan amortisasi harta tak berwujud untuk keperluan PPh, termasuk pengelompokan harta, metode, dan saat mulainya penyusutan.",
+   "poin_penting": "Harta bukan bangunan: kelompok 1 (4 tahun, tarif garis lurus 25%), kelompok 2 (8 tahun, 12,5%), kelompok 3 (16 tahun, 6,25%), dan kelompok 4 (20 tahun, 5%).\nMetode saldo menurun berganda: kelompok 1 sampai 4 dengan tarif 50%, 25%, 12,5%, dan 10%.\nBangunan permanen disusutkan 20 tahun (5%) dan bangunan tidak permanen 10 tahun (10%), hanya dengan garis lurus.\nBangunan permanen dengan masa manfaat lebih dari 20 tahun dapat disusutkan sesuai masa manfaat sebenarnya berdasarkan pembukuan.\nAmortisasi harta tak berwujud dan biaya tertentu mengikuti kelompok masa manfaat yang sama.\nSaat mulainya penyusutan dapat diajukan berbeda dengan persetujuan DJP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 15,
+   "isi": "Petunjuk pelaksanaan pemotongan PPh Pasal 21/26 atas penghasilan sehubungan dengan pekerjaan, jasa, atau kegiatan orang pribadi, yang berlaku mulai 1 Januari 2024 bersama tarif efektif rata-rata (TER).",
+   "poin_penting": "Biaya jabatan 5% dari penghasilan bruto, paling banyak Rp6 juta setahun atau Rp500 ribu sebulan.\nBiaya pensiun 5% dari penghasilan bruto, paling banyak Rp2,4 juta setahun atau Rp200 ribu sebulan.\nPegawai tetap: TER bulanan Januari–November, lalu tarif Pasal 17 di masa pajak terakhir.\nPegawai tidak tetap: TER harian, atau TER bulanan bila dibayar bulanan dan di atas batas tertentu.\nBukan pegawai: tarif Pasal 17 atas 50% penghasilan bruto.\nMengatur juga pemotongan bagi peserta kegiatan, mantan pegawai, peserta program pensiun, dan PPh 26 bagi orang pribadi luar negeri.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 21,
+   "isi": "Mengatur penerapan tarif PPN 12% mulai 1 Januari 2025. Tarif penuh 12% hanya untuk barang mewah yang dikenai PPnBM, sedangkan barang dan jasa lainnya memakai dasar pengenaan nilai lain 11/12 sehingga beban PPN-nya tetap setara 11%.",
+   "poin_penting": "Barang mewah yang dikenai PPnBM: PPN = 12% × harga jual atau nilai impor.\nBarang dan jasa selain itu: PPN = 12% × nilai lain sebesar 11/12 dari harga jual, nilai impor, atau penggantian.\nMasa transisi untuk barang mewah: 1–31 Januari 2025 masih memakai nilai lain 11/12.\nBarang dan jasa yang dibebaskan PPN tetap dibebaskan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3045,
+   "isi": "Mengatur tata cara pemeriksaan pajak untuk menguji kepatuhan atau tujuan lain, menggantikan ketentuan pemeriksaan sebelumnya. Memperkenalkan tiga jenis pemeriksaan dengan jangka waktu berbeda.",
+   "poin_penting": "Jenis pemeriksaan: lengkap (paling lama 5 bulan), terfokus (3 bulan), dan spesifik (1 bulan), dihitung sejak surat pemberitahuan pemeriksaan disampaikan sampai SPHP.\nPembahasan akhir hasil pemeriksaan dan pelaporan paling lama 30 hari kerja sejak SPHP disampaikan.\nPerpanjangan sampai 4 bulan untuk Wajib Pajak yang terindikasi transfer pricing atau rekayasa transaksi.\nHak Wajib Pajak: meminta tanda pengenal pemeriksa, menerima SPHP, memberi tanggapan, dan mengikuti pembahasan akhir.\nKewajiban Wajib Pajak: memperlihatkan dan meminjamkan buku, catatan, dan dokumen, serta memberi akses data elektronik.\nPenangguhan pemeriksaan bila dilakukan pemeriksaan bukti permulaan, dan pemeriksaan ulang bila ada data baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3171,
+   "isi": "Mengatur tata cara penyidikan tindak pidana di bidang perpajakan oleh PPNS Direktorat Jenderal Pajak, dari dimulainya penyidikan sampai penyerahan berkas ke penuntut umum.",
+   "poin_penting": "Surat pemberitahuan dimulainya penyidikan disampaikan paling lama 7 hari setelah surat perintah penyidikan terbit.\nSurat panggilan diterima saksi atau tersangka paling lambat 3 hari sebelum pemeriksaan.\nPenahanan hanya untuk tindak pidana yang diancam pidana penjara 5 tahun atau lebih.\nPencegahan ke luar negeri, berlaku paling lama 6 bulan dan dapat diperpanjang satu kali.\nPenggeledahan, penyitaan, dan pemblokiran harta untuk pemulihan kerugian pendapatan negara.\nPenghentian penyidikan untuk kepentingan penerimaan negara setelah pelunasan pajak dan sanksinya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2739,
+   "isi": "Mengatur tata cara pengembalian pendahuluan kelebihan pembayaran pajak (restitusi dipercepat) tanpa pemeriksaan, bagi Wajib Pajak kriteria tertentu, persyaratan tertentu, dan PKP berisiko rendah.",
+   "poin_penting": "Wajib Pajak kriteria tertentu: tepat waktu menyampaikan SPT, tidak punya tunggakan, laporan keuangan wajar tanpa pengecualian 3 tahun berturut-turut, dan tidak pernah dipidana pajak dalam 5 tahun.\nWajib Pajak persyaratan tertentu: orang pribadi dengan lebih bayar sampai Rp100 juta, serta badan atau PKP dengan peredaran dan lebih bayar sampai batas tertentu (misalnya lebih bayar sampai Rp1 miliar).\nPKP berisiko rendah: antara lain perusahaan terbuka, BUMN/BUMD, mitra utama kepabeanan, dan produsen tertentu.\nKeputusan penetapan Wajib Pajak kriteria tertentu diterbitkan paling lama 30 hari kerja setelah permohonan diterima.\nPengembalian pendahuluan tidak menghapus hak DJP untuk memeriksa kemudian.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3837,
+   "isi": "Mengatur konsultan pajak dan pihak lain yang dapat bertindak sebagai kuasa Wajib Pajak, termasuk perizinan, kewajiban, pengawasan, dan sanksi.",
+   "poin_penting": "Izin konsultan pajak tingkat A, B, dan C sesuai sertifikat dan cakupan Wajib Pajak yang dapat dilayani.\nSyarat izin: sertifikat konsultan pajak, NPWP, anggota asosiasi terdaftar, tidak berstatus pegawai pemerintah, dan tidak pernah dipidana dengan ancaman 5 tahun atau lebih.\nMantan pegawai Kementerian Keuangan baru dapat menjadi konsultan setelah lewat 5 tahun sejak pensiun atau berhenti.\nPihak lain selain konsultan dapat menjadi kuasa dengan syarat pengalaman, misalnya 1 tahun dalam 3 tahun terakhir.\nKewajiban pendidikan profesional berkelanjutan dan pelaporan tahunan; sanksi teguran, pembekuan, sampai pencabutan izin.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2666,
+   "isi": "Mengatur nilai lain sebagai dasar pengenaan PPN dan PPN dengan besaran tertentu, menyesuaikan dengan tarif PPN 12% dan nilai lain 11/12.",
+   "poin_penting": "Nilai lain untuk berbagai penyerahan, misalnya pemakaian sendiri, pemberian cuma-cuma, film cerita, dan voucher.\nPPN besaran tertentu untuk penyerahan tertentu, misalnya 1,1% dari harga jual (10% × 11/12 × 12%) untuk kegiatan tertentu.\nPPN hasil tembakau 9,9% dari harga jual eceran.\nKetentuan faktur pajak bagi kerja sama operasi (KSO) dan anggotanya.\nTelah diubah dengan PMK 53/2025.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2690,
+   "isi": "Mengatur pengawasan kepatuhan Wajib Pajak oleh DJP melalui penelitian data, permintaan penjelasan, dan kunjungan, sebelum dilakukan pemeriksaan atau tindakan lain.",
+   "poin_penting": "Surat permintaan penjelasan atas data dan/atau keterangan (SP2DK) kepada Wajib Pajak.\nTanggapan disampaikan paling lama 14 hari dan dapat diperpanjang 7 hari.\nPembahasan dengan Account Representative dituangkan dalam berita acara.\nTindak lanjut: pembetulan SPT, usulan pemeriksaan, pemeriksaan bukti permulaan, atau penghentian pengawasan bila penjelasan diterima.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2697,
+   "isi": "Mengatur tata cara penerapan persetujuan penghindaran pajak berganda (P3B/tax treaty), termasuk syarat memperoleh tarif treaty dan pencegahan penyalahgunaan.",
+   "poin_penting": "Wajib Pajak luar negeri menyerahkan Formulir DGT yang sah untuk memperoleh tarif P3B; periode berlaku paling lama 12 bulan.\nPengesahan formulir khusus paling lambat 10 hari kalender sejak permohonan lengkap.\nSyarat beneficial owner: penerima harus pihak yang sebenarnya menikmati manfaat penghasilan.\nUji penyalahgunaan P3B (principal purpose test) dan ketentuan anti-penyalahgunaan lainnya.\nKetentuan pengkreditan pajak luar negeri bagi Wajib Pajak dalam negeri.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2711,
+   "isi": "Mengatur perlakuan PPh atas bantuan atau sumbangan, termasuk zakat dan sumbangan keagamaan yang wajib, serta harta hibahan bagi pemberi dan penerima.",
+   "poin_penting": "Bantuan, sumbangan, dan harta hibahan dikecualikan dari objek PPh bagi penerima tertentu, misalnya keluarga sedarah satu derajat, badan keagamaan, pendidikan, dan sosial, sepanjang tidak ada hubungan usaha.\nZakat atau sumbangan keagamaan wajib yang dibayarkan ke lembaga resmi dapat dikurangkan dari penghasilan bruto.\nSumbangan tertentu (bencana, litbang, infrastruktur sosial, pendidikan, olahraga) dapat dikurangkan paling banyak 5% dari penghasilan neto tahun sebelumnya.\nLembaga penerima wajib melaporkan penerimaan dan penggunaan secara elektronik, per triwulan atau tahunan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2923,
+   "isi": "Mengatur pajak minimum global (Pilar Dua OECD/GloBE) bagi grup perusahaan multinasional, agar laba di setiap yurisdiksi dikenai pajak efektif paling sedikit 15%.",
+   "poin_penting": "Berlaku bagi grup multinasional dengan peredaran bruto konsolidasi paling sedikit EUR750 juta dalam 2 dari 4 tahun terakhir.\nTarif minimum 15%; kekurangannya dipungut sebagai pajak tambahan (top-up tax).\nTiga mekanisme: Income Inclusion Rule (IIR), Undertaxed Payment Rule (UTPR), dan Domestic Minimum Top-up Tax (DMTT).\nPelaporan GloBE Information Return (GIR) dan pemberitahuan entitas pelapor.\nSafe harbour dan pengecualian tertentu, misalnya entitas pemerintah dan dana pensiun.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4044,
+   "isi": "Mengatur tata cara penerbitan surat ketetapan pajak (SKPKB, SKPKBT, SKPLB, SKPN) dan surat tagihan pajak (STP), termasuk SKP PBB dan pajak karbon.",
+   "poin_penting": "SKP diterbitkan berdasarkan pemeriksaan atau karena SPT tidak disampaikan setelah ditegur.\nSKPKBT diterbitkan bila ditemukan data baru setelah SKP sebelumnya.\nSTP diterbitkan atas pajak yang tidak atau kurang dibayar, sanksi administrasi, dan pelanggaran kewajiban faktur pajak.\nSTP atas denda tertentu dapat diterbitkan paling lama 5 tahun sejak saat terutang.\nKetentuan SKP PBB dan STP pajak karbon.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4031,
+   "isi": "Mengatur tata cara penilaian untuk tujuan perpajakan oleh penilai DJP, misalnya untuk menentukan NJOP PBB, nilai harta dalam pemeriksaan, dan nilai barang sitaan.",
+   "poin_penting": "Lingkup: penilaian NJOP PBB, nilai harta untuk pemeriksaan atau penagihan, dan nilai lain yang dibutuhkan undang-undang perpajakan.\nPenilaian dilakukan paling lama 3 bulan sejak surat perintah penilaian.\nPendekatan penilaian: pendekatan data pasar, pendekatan biaya, dan pendekatan pendapatan.\nPermintaan bantuan penilaian harus dilengkapi latar belakang, tujuan, dan data objek.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3133,
+   "isi": "Mengatur tata cara pengenaan PPh final 0,5% bagi Wajib Pajak dengan peredaran bruto tertentu (UMKM), sebagai pelaksanaan PP 55/2022.",
+   "poin_penting": "Tarif PPh final 0,5% dari peredaran bruto bulanan, bagi peredaran bruto sampai Rp4,8 miliar setahun.\nOrang pribadi dengan peredaran bruto sampai Rp500 juta setahun tidak dikenai PPh atas bagian peredaran tersebut.\nBerlaku untuk orang pribadi dan badan (koperasi, CV, firma, PT, perseroan perorangan, BUMDes) dalam jangka waktu terbatas.\nWajib Pajak dapat memilih memakai tarif umum dengan menyampaikan pemberitahuan paling lambat akhir tahun pajak.\nPPh disetor sendiri atau dipotong/dipungut pihak lain; SPT Masa PPh Unifikasi paling lama 20 hari setelah masa pajak berakhir.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2696,
+   "isi": "Mengatur NPWP bagi orang pribadi, badan, dan instansi pemerintah, termasuk penggunaan NIK sebagai NPWP dan format NPWP 16 digit.",
+   "poin_penting": "Orang pribadi penduduk memakai NIK sebagai NPWP.\nOrang pribadi bukan penduduk, badan, dan instansi pemerintah memakai NPWP 16 digit.\nNomor Identitas Tempat Kegiatan Usaha (NITKU) untuk cabang atau tempat usaha yang terpisah dari tempat tinggal atau kedudukan.\nNPWP diberikan berdasarkan permohonan atau secara jabatan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3207,
+   "isi": "Mengatur tata cara pemeriksaan bukti permulaan untuk mendapatkan bukti adanya dugaan tindak pidana di bidang perpajakan, sebelum penyidikan.",
+   "poin_penting": "Pemeriksaan bukti permulaan terbuka atau tertutup; yang tertutup paling lama 12 bulan dan dapat diperpanjang 12 bulan.\nBahan bukti yang diminta harus diserahkan paling lama 14 hari kalender.\nWajib Pajak dapat mengungkapkan ketidakbenaran perbuatannya dengan melunasi pajak beserta sanksi.\nHasilnya dapat berupa usulan penyidikan, penghentian, atau penerbitan ketetapan pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4026,
+   "isi": "Peraturan pelaksana UU Bea Meterai 10/2020, mengatur pembayaran, pemungutan, meterai elektronik, dan pemeteraian kemudian.",
+   "poin_penting": "Bea meterai Rp10.000 atas dokumen tertentu, termasuk dokumen yang menyebut penerimaan uang lebih dari Rp5 juta.\nBentuk meterai: meterai tempel, meterai elektronik, dan meterai dalam bentuk lain (teraan dan komputerisasi).\nPemungut bea meterai atas dokumen tertentu (misalnya bank dan penerbit dokumen dalam jumlah banyak) wajib memungut, menyetor, dan melaporkan.\nIzin pembubuhan meterai teraan dan komputerisasi bagi Wajib Pajak yang patuh.\nPemeteraian kemudian untuk dokumen yang akan digunakan sebagai alat bukti.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4011,
+   "isi": "Mengatur pembentukan cadangan piutang tak tertagih yang boleh dikurangkan dari penghasilan bruto bagi usaha tertentu, seperti bank, sewa guna usaha, pembiayaan, dan asuransi.",
+   "poin_penting": "Berlaku bagi bank, lembaga pembiayaan, perusahaan asuransi, penjaminan, dan usaha sejenis.\nPembentukan cadangan mengikuti ketentuan otoritas (OJK) dan dikurangi nilai agunan.\nNilai agunan yang dikurangkan: 100% untuk agunan likuid dan 75% untuk agunan lainnya.\nSaldo cadangan yang tidak terpakai menjadi penghasilan pada tahun berikutnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4032,
+   "isi": "Mengatur perlakuan perpajakan atas kerja sama operasi (KSO), baik KSO sebagai Wajib Pajak sendiri maupun anggotanya.",
+   "poin_penting": "KSO yang memenuhi kriteria wajib mendaftarkan diri untuk memperoleh NPWP paling lama 1 bulan setelah pendirian atau saat tertentu.\nPembagian penghasilan dan biaya antara KSO dan anggota untuk keperluan PPh.\nKewajiban PPN dan faktur pajak oleh KSO dan oleh anggota yang menjadi PKP.\nKewajiban pemotongan atau pemungutan PPh oleh KSO.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2858,
+   "isi": "Mengatur pemberian pengurangan Pajak Bumi dan Bangunan sektor P5L (perkebunan, perhutanan, pertambangan, dan sektor lainnya) yang dikelola pusat.",
+   "poin_penting": "Pengurangan karena kondisi tertentu objek (misalnya lahan tidak produktif) atau kesulitan likuiditas (rugi komersial 2 tahun).\nBesaran pengurangan paling tinggi 75%, atau sampai 100% dalam keadaan tertentu seperti bencana.\nPermohonan diajukan paling lama 3 bulan sejak SPPT diterima, atau 1 bulan sejak SKP PBB atau keputusan pembetulan diterima.\nWajib Pajak harus memenuhi permintaan data paling lama 15 hari kerja.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2742,
+   "isi": "Mengatur tata cara penghapusan piutang pajak yang tidak dapat atau tidak optimal ditagih lagi.",
+   "poin_penting": "Alasan penghapusan antara lain: penanggung pajak meninggal tanpa warisan, tidak dapat ditemukan, hak penagihan daluwarsa, atau sebab lain yang ditetapkan.\nPiutang sampai Rp100 juta per ketetapan dapat dihapus oleh Direktur Jenderal Pajak atas nama Menteri.\nPiutang di atas batas tersebut dihapus dengan keputusan Menteri.\nPenelitian setempat atau administrasi dilakukan sebelum penghapusan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3780,
+   "isi": "Mengatur pemungutan PPN atas transaksi digital luar negeri yang dibayar lewat sistem pembayaran, dengan pihak lain (penerbit atau penyelenggara pembayaran) sebagai pemungut.",
+   "poin_penting": "Pemungut: pihak lain yang terhubung ke sistem SPP-TDLN, misalnya penerbit kartu atau penyelenggara pembayaran.\nData transaksi dikonfirmasi ke penyelenggara SPP-TDLN paling lambat saat pembayaran diotorisasi.\nPPN yang dipungut disetor dengan kode akun pajak tertentu.\nBukti pungutan dipersamakan dengan faktur pajak.\nAda periode pengembangan sistem bagi penerbit sebelum kewajiban berlaku penuh.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3667,
+   "isi": "Menunjuk penyelenggara perdagangan melalui sistem elektronik (marketplace) yang memakai rekening escrow sebagai pemungut PPh Pasal 22 atas penghasilan pedagang dalam negeri.",
+   "poin_penting": "Tarif PPh Pasal 22 sebesar 0,5% dari peredaran bruto pedagang dalam negeri.\nPedagang dengan peredaran bruto sampai Rp500 juta setahun menyampaikan surat pernyataan dan tidak dipungut.\nBila peredaran melebihi Rp500 juta, pedagang wajib menyampaikan informasi paling lambat akhir bulan saat batas terlampaui.\nPPh yang dipungut dapat menjadi bagian pelunasan PPh final UMKM atau kredit pajak.\nPengecualian bagi transaksi tertentu, misalnya jasa ekspedisi, penjualan pulsa tertentu, dan pengalihan hak atas tanah dan/atau bangunan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3873,
+   "isi": "Memberi insentif PPh Pasal 21 ditanggung pemerintah (DTP) atas penghasilan peserta program pemagangan lulusan perguruan tinggi.",
+   "poin_penting": "Penghasilan peserta pemagangan dari program pemerintah tidak dipotong PPh 21 karena ditanggung pemerintah.\nPemotong pajak membuat bukti potong dan laporan realisasi setiap masa pajak paling lambat tanggal 20 bulan berikutnya.\nLaporan masa Oktober–Desember 2025 paling lambat 20 Februari 2026; pembetulan paling lambat 31 Januari 2027.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 33,
+   "isi": "Mengatur ketentuan kepabeanan, cukai, dan pajak atas impor barang kiriman, termasuk barang belanja online dari luar negeri.",
+   "poin_penting": "Barang kiriman dengan nilai pabean sampai FOB USD3 dibebaskan bea masuk, tetapi tetap dikenai PPN.\nBarang kiriman di atas USD3 sampai USD1.500 dikenai bea masuk 7,5%, PPN, dan PPnBM bila ada; PPh impor tidak dipungut.\nTarif bea masuk khusus lebih tinggi untuk komoditas tertentu, misalnya tas, sepatu, dan tekstil.\nPenyelenggara pos dan PPMSE wajib menyampaikan data katalog elektronik dan invoice.\nPembebasan untuk barang pribadi penumpang, hadiah, dan kiriman pekerja migran sampai batas tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2235,
+   "isi": "Mengatur tata cara penyampaian, penerimaan, dan pengolahan Surat Pemberitahuan (SPT) Masa dan Tahunan melalui sistem administrasi DJP (Coretax), termasuk batas waktu dan perpanjangan.",
+   "poin_penting": "SPT Tahunan PPh orang pribadi paling lama 3 bulan, dan badan paling lama 4 bulan, setelah akhir tahun pajak.\nPerpanjangan penyampaian SPT Tahunan paling lama 2 bulan dengan pemberitahuan; bila DJP tidak menjawab dalam jangka waktu tertentu, perpanjangan dianggap diterima.\nKetentuan awal dan akhir kewajiban SPT orang pribadi dan badan (misalnya lahir, pindah, meninggal, bubar).\nSPT disampaikan secara elektronik melalui Portal Wajib Pajak atau saluran lain yang terintegrasi.\nPenelitian kelengkapan dan pengolahan SPT, termasuk SPT yang dianggap tidak disampaikan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2420,
+   "isi": "Mengatur pengakuan penghasilan dan biaya serta penghitungan penghasilan kena pajak tahun pajak 2025 bagi Wajib Pajak yang membukukan kontrak asuransi berdasarkan standar akuntansi kontrak asuransi (PSAK 117).",
+   "poin_penting": "Berlaku bagi Wajib Pajak, terutama perusahaan asuransi, yang membukukan kontrak asuransi berdasarkan standar akuntansi kontrak asuransi.\nPenghasilan kena pajak = penghasilan bruto dikurangi biaya untuk mendapatkan, menagih, dan memelihara penghasilan.\nUntuk tahun pajak 2025, pengakuan penghasilan dan biaya memakai prinsip standar dan ketentuan yang berlaku pada tahun 2024, serta ketentuan PPh tahun 2025.\nPenghitungan disertai rekonsiliasi dari laporan keuangan tahun 2025.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2448,
+   "isi": "Peraturan teknis pelaksanaan pajak minimum global (GloBE) dari PMK 136/2024: pendaftaran Wajib Pajak GloBE, SPT Tahunan PPh IIR/UTPR/DMTT, GloBE Information Return (GIR), dan notifikasi.",
+   "poin_penting": "Tarif minimum 15% sesuai aturan GloBE.\nPermohonan penambahan status Wajib Pajak GloBE paling lambat 9 bulan setelah akhir tahun pengenaan GloBE pertama.\nSPT Tahunan PPh GloBE disampaikan melalui Portal Wajib Pajak dan dapat diperpanjang.\nBentuk, isi, dan tata cara penyampaian GIR dan notifikasi entitas pelapor.\nPembayaran pajak tambahan (top-up tax) dan pembetulan SPT GloBE.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1835,
+   "isi": "Petunjuk teknis pembuatan faktur pajak setelah PMK 131/2024 (PPN 12% dengan nilai lain 11/12), termasuk masa transisi.",
+   "poin_penting": "Faktur pajak memakai dasar pengenaan 11/12 dari harga jual dengan tarif 12% untuk barang dan jasa umum.\nUntuk barang mewah, faktur memakai harga jual penuh dan tarif 12%.\nMasa transisi 1 Januari–31 Maret 2025: faktur yang telanjur dibuat dengan perhitungan berbeda tidak dikenai sanksi dan tidak perlu diganti.\nKetentuan bagi penjual eceran kepada pembeli dengan karakteristik konsumen akhir.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1870,
+   "isi": "Mengatur pelaksanaan pertukaran informasi perpajakan dengan negara atau yurisdiksi mitra berdasarkan perjanjian internasional.",
+   "poin_penting": "Informasi berasal dari pelaksanaan kewajiban perpajakan, instansi dan pihak lain, lembaga jasa keuangan (akses informasi keuangan), dan sumber lain sesuai kewenangan.\nBentuk pertukaran: berdasarkan permintaan, secara spontan, dan secara otomatis.\nDirektur Jenderal Pajak berwenang melaksanakan pertukaran dengan pejabat berwenang negara mitra secara resiprokal.\nKerahasiaan dan penggunaan informasi yang dipertukarkan hanya untuk kepentingan perpajakan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1916,
+   "isi": "Mengatur batasan kriteria dan penunjukan pelaku usaha PMSE (perdagangan melalui sistem elektronik) sebagai pemungut PPN atas pemanfaatan barang tidak berwujud dan jasa digital dari luar negeri, misalnya layanan streaming dan aplikasi.",
+   "poin_penting": "PPN dikenakan atas pemanfaatan produk digital dari luar daerah pabean di dalam daerah pabean melalui PMSE.\nPelaku usaha yang memenuhi batasan nilai transaksi atau jumlah pengakses ditunjuk sebagai pemungut dengan keputusan DJP.\nPenunjukan juga dapat diajukan sendiri; keputusan diterbitkan paling lama 10 hari kerja.\nPPN disetor paling lambat akhir bulan berikutnya dan dilaporkan secara berkala.\nBukti pungut dipersamakan dengan faktur pajak dan dapat dikreditkan oleh PKP pembeli.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1976,
+   "isi": "Peraturan teknis penunjukan marketplace (PPMSE) yang memakai rekening escrow sebagai pemungut PPh Pasal 22 atas penghasilan pedagang dalam negeri, pelaksanaan PMK 37/2025.",
+   "poin_penting": "Kriteria pemungut: PPMSE yang menampung penghasilan pedagang di rekening escrow dan memenuhi batasan nilai transaksi atau jumlah pengakses.\nPenunjukan dengan keputusan DJP, termasuk atas permohonan; keputusan diterbitkan paling lama 1 bulan.\nPPh 22 yang telanjur dipungut sebelum penunjukan wajib disetor.\nDokumen tagihan elektronik dipersamakan dengan bukti pungut PPh 22.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2009,
+   "isi": "Menetapkan pemindahan tempat terdaftar Wajib Pajak, orang pribadi, dan badan tertentu ke KPP Wajib Pajak Besar, KPP Khusus, dan KPP Madya.",
+   "poin_penting": "Wajib Pajak yang tercantum dalam lampiran dipindahkan ke KPP baru sesuai keputusan Direktur Jenderal Pajak.\nKPP baru menerbitkan surat pindah, surat keterangan terdaftar, dan kartu NPWP.\nKanwil lama memberi tahu Wajib Pajak paling lama 1 bulan setelah keputusan.\nHak dan kewajiban perpajakan dilaksanakan di KPP baru mulai tanggal yang ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2034,
+   "isi": "Mengatur tindak lanjut DJP atas data konkret, yaitu data yang dapat langsung dipakai menghitung kewajiban pajak dengan pengujian sederhana, sehingga dapat langsung diterbitkan ketetapan tanpa pemeriksaan biasa.",
+   "poin_penting": "Data konkret: faktur pajak yang sudah disetujui sistem tetapi tidak dilaporkan di SPT Masa PPN, dan bukti potong/pungut PPh yang tidak dilaporkan penerbitnya.\nTermasuk bukti transaksi seperti kompensasi PPN yang tidak didukung, pengkreditan pajak masukan yang tidak sesuai, dan PPN disetor di muka yang kurang dibayar.\nTermasuk penghasilan yang tidak atau kurang dilaporkan berdasarkan bukti potong yang dimiliki DJP, dan insentif yang dimanfaatkan tidak sesuai ketentuan.\nTindak lanjut: permintaan pembetulan SPT, lalu pemeriksaan dengan prosedur sederhana bila tidak dibetulkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2055,
+   "isi": "Mengatur penonaktifan akses pembuatan faktur pajak bagi PKP yang tidak memenuhi kewajiban perpajakan tertentu, serta cara mengaktifkannya kembali.",
+   "poin_penting": "Kriteria antara lain: tidak memotong/memungut pajak 3 bulan berturut-turut, tidak menyampaikan SPT Masa PPN 3 bulan berturut-turut atau 6 masa dalam setahun.\nJuga bila punya tunggakan pajak tertentu, misalnya di atas Rp250 juta (KPP Pratama) atau Rp1 miliar (KPP lain).\nPenonaktifan didahului pemberitahuan kepada PKP.\nAkses dibuka kembali setelah PKP menyampaikan klarifikasi dengan bukti pemenuhan kewajiban, seperti bukti potong, tanda terima SPT, atau bukti pelunasan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2113,
+   "isi": "Mengatur tata cara penyampaian dan penanganan pengaduan pelayanan perpajakan di lingkungan DJP.",
+   "poin_penting": "Pengaduan memuat minimal nama dan kontak pelapor, pihak terlapor, waktu dan uraian kejadian.\nDJP meneliti kelengkapan; bila tidak ditanggapi dalam 14 hari, pengaduan dianggap lengkap.\nPelapor melengkapi kekurangan paling lama 30 hari.\nPengaduan ditindaklanjuti paling lama 30 hari kerja, dan hasilnya disampaikan paling lama 14 hari setelah selesai.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2144,
+   "isi": "Mengatur penentuan status subjek pajak dalam negeri dan luar negeri bagi orang pribadi dan badan, termasuk WNI dan WNA.",
+   "poin_penting": "Orang pribadi menjadi subjek pajak dalam negeri bila bertempat tinggal di Indonesia, berada di Indonesia lebih dari 183 hari dalam 12 bulan, atau berniat tinggal di Indonesia.\nBukti niat tinggal antara lain VITAS atau ITAS lebih dari 183 hari, atau kontrak kerja di Indonesia lebih dari 183 hari.\nWNI yang berada di luar Indonesia lebih dari 183 hari dalam 12 bulan dan memenuhi syarat tertentu dapat menjadi subjek pajak luar negeri.\nContoh penghitungan 183 hari tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2185,
+   "isi": "Mengatur tata cara penyitaan dan penjualan saham yang diperdagangkan di pasar modal milik penanggung pajak dalam rangka penagihan pajak.",
+   "poin_penting": "Penyitaan saham melalui pemblokiran rekening efek bekerja sama dengan perusahaan efek dan bank kustodian.\nJurusita membuat berita acara sita yang ditandatangani para pihak.\nPenjualan saham sitaan dilakukan melalui bursa efek oleh perusahaan efek.\nHasil penjualan dipakai untuk melunasi utang pajak dan biaya penagihan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2195,
+   "isi": "Mengatur pemberian rekomendasi atau permohonan DJP untuk membatasi atau memblokir layanan publik tertentu bagi penanggung pajak yang menunggak, sebagai upaya penagihan.",
+   "poin_penting": "Berlaku bagi Wajib Pajak dengan utang pajak berkekuatan hukum tetap paling sedikit Rp100 juta yang sudah ditagih dengan surat paksa.\nLayanan yang dapat dibatasi antara lain layanan kepabeanan, perizinan, dan layanan publik lain sesuai kesepakatan dengan instansi terkait.\nRekomendasi disampaikan paling lama 3 hari kerja setelah usulan KPP disetujui.\nPembukaan blokir setelah utang dilunasi atau syarat lain terpenuhi, diusulkan paling lama 7 hari kerja.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2447,
+   "isi": "Petunjuk pelaksanaan pengembalian pendahuluan kelebihan pembayaran pajak bagi Wajib Pajak kriteria tertentu, persyaratan tertentu, dan PKP berisiko rendah.",
+   "poin_penting": "PKP berisiko rendah antara lain perusahaan terbuka, BUMN/BUMD, anak usaha BUMN dengan kepemilikan lebih dari 50%, mitra utama kepabeanan, dan produsen atau distributor tertentu.\nTermasuk special purpose company yang sahamnya dimiliki DIRE paling kurang 99,9%.\nPenetapan sebagai PKP berisiko rendah paling lama 15 hari kerja setelah permohonan lengkap.\nTata cara permohonan, penelitian, dan penerbitan keputusan pengembalian pendahuluan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1804,
+   "isi": "Petunjuk pelaksanaan pemeriksaan bukti permulaan tindak pidana di bidang perpajakan (PMK 177/2022).",
+   "poin_penting": "Peminjaman bahan bukti; bila tidak diterima dalam 14 hari diterbitkan peringatan I, lalu peringatan II setelah 7 hari.\nPemberitahuan hasil pemeriksaan bukti permulaan paling lama 1 bulan setelah panggilan klarifikasi.\nWajib Pajak dapat mengungkapkan ketidakbenaran perbuatan dengan melunasi pajak dan sanksi.\nBahan bukti dikembalikan paling lama 1 bulan setelah penyidikan dimulai atau pemeriksaan dihentikan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1864,
+   "isi": "Mengatur teknis pembayaran dan penyetoran pajak serta pengembalian kelebihan pembayaran pajak dalam rangka Coretax (PMK 81/2024).",
+   "poin_penting": "Pembayaran dengan kode billing, termasuk deposit pajak.\nPemindahbukuan atas kesalahan pembayaran, dengan keputusan atau penolakan dalam jangka waktu tertentu.\nPengembalian kelebihan pembayaran pajak yang seharusnya tidak terutang dan saldo deposit pajak.\nKetentuan peralihan dari sistem lama.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2334,
+   "isi": "Mengatur administrasi pemungutan dan pelaporan PPN atas penyerahan hasil tembakau oleh pengusaha pabrik dan importir.",
+   "poin_penting": "PPN hasil tembakau dengan besaran tertentu: 9,9% dikali harga jual eceran mulai 1 April 2022.\nMenjadi 10,7% dikali harga jual eceran saat tarif PPN 12% diberlakukan sesuai UU HPP.\nPPN dipungut pengusaha pabrik/importir saat pemesanan pita cukai.\nPelaporan dan dokumen yang dipersamakan dengan faktur pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2446,
+   "isi": "Mengatur penggunaan NIK sebagai NPWP orang pribadi, NPWP format 16 digit, dan NITKU dalam layanan administrasi perpajakan.",
+   "poin_penting": "Orang pribadi penduduk memakai NIK sebagai NPWP.\nWajib Pajak lain memakai NPWP 16 digit.\nNITKU dipakai untuk cabang atau tempat kegiatan usaha.\nDaftar layanan administrasi yang memakai format baru dan jadwal penerapannya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1898,
+   "isi": "Mengatur penunjukan penyedia printer meterai teraan digital (MTD) yang dapat dipakai untuk membubuhkan bea meterai.",
+   "poin_penting": "Pemohon harus badan hukum Indonesia, ber-NPWP, memiliki surat keterangan fiskal, dan tidak pernah dipidana di bidang perpajakan atau teknologi informasi.\nPemohon menyampaikan rencana pengembangan aplikasi MTD sesuai petunjuk teknis DJP.\nUji coba dan perbaikan dapat dilakukan berulang paling lama 6 bulan.\nPenunjukan sebagai penyedia dengan keputusan Direktur Jenderal Pajak; ada kewajiban pelaporan dan sanksi pencabutan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4109,
+   "isi": "Memberi insentif PPN ditanggung pemerintah (DTP) atas pembelian rumah tapak dan satuan rumah susun baru oleh orang pribadi sepanjang tahun 2026.",
+   "poin_penting": "Berlaku untuk rumah atau rusun baru yang siap huni dengan harga jual paling banyak Rp5 miliar.\nPPN DTP 100% atas bagian harga jual sampai Rp2 miliar; bagian di atas Rp2 miliar tetap dikenai PPN.\nSyarat waktu: AJB atau PPJB lunas di hadapan notaris dan serah terima nyata antara 1 Januari dan 31 Desember 2026.\nFaktur pajak dengan kode 07 untuk bagian yang ditanggung pemerintah dan kode 04 untuk bagian lainnya.\nSetiap orang pribadi hanya mendapat insentif untuk satu unit; pembatalan transaksi lama untuk membeli ulang tidak berhak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3881,
+   "isi": "Memberi insentif tambahan PPN ditanggung pemerintah atas pembelian rumah tapak dan satuan rumah susun baru oleh orang pribadi untuk periode Juli–Desember 2025.",
+   "poin_penting": "Rumah atau rusun baru siap huni dengan harga jual paling banyak Rp5 miliar.\nPPN DTP 100% atas bagian harga jual sampai Rp2 miliar.\nSyarat: AJB atau PPJB lunas dan serah terima nyata antara 1 Juli dan 31 Desember 2025.\nFaktur pajak dengan kode 07 dan kode 04; SPT Masa PPN dapat diperlakukan sebagai laporan realisasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2775,
+   "isi": "Memberi insentif PPN ditanggung pemerintah atas penyerahan mobil listrik berbasis baterai roda empat dan bus listrik tertentu yang memenuhi tingkat komponen dalam negeri (TKDN), untuk masa pajak Januari–Desember 2025.",
+   "poin_penting": "Mobil listrik roda empat dan bus tertentu dengan TKDN paling rendah 40%: PPN DTP sebesar 10% dari harga jual.\nBus listrik dengan TKDN tertentu yang lebih rendah: PPN DTP sebesar 5% dari harga jual.\nSisa PPN di luar bagian DTP tetap dibayar pembeli.\nFaktur pajak dibuat dengan kode dan keterangan khusus PPN DTP; realisasinya dilaporkan dalam SPT Masa PPN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3891,
+   "isi": "Mengatur PPN atas kegiatan membangun sendiri (KMS) bangunan oleh orang pribadi atau badan yang hasilnya dipakai sendiri atau pihak lain, sebagai pelaksanaan UU HPP.",
+   "poin_penting": "Dikenakan atas bangunan dengan luas paling sedikit 200 m² untuk tempat tinggal atau tempat usaha.\nPPN terutang dengan besaran tertentu: 20% dikali tarif PPN dikali jumlah biaya yang dikeluarkan (tidak termasuk tanah).\nPembangunan bertahap dianggap satu kesatuan bila jarak antartahap tidak lebih dari 2 tahun.\nPPN terutang di tempat bangunan didirikan dan disetor paling lambat tanggal 15 bulan berikutnya.\nMenggantikan ketentuan KMS lama (PMK 163/2012).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3129,
+   "isi": "Ketentuan lama tentang batasan dan tata cara pengenaan PPN atas kegiatan membangun sendiri, menggantikan PMK 39/2010. Ketentuan yang berlaku sekarang mengikuti PMK 61/2022.",
+   "poin_penting": "Dasar pengenaan pajak 20% dari jumlah biaya untuk membangun, tidak termasuk perolehan tanah.\nBangunan berupa konstruksi utama dari kayu, beton, baja, atau sejenisnya, untuk tempat tinggal atau usaha, dengan luas tertentu.\nPembangunan bertahap dianggap satu kesatuan bila jarak antartahap tidak lebih dari 2 tahun.\nPPN terutang di tempat bangunan didirikan; teguran dan imbauan bila tidak disetor.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3905,
+   "isi": "Mengatur PPN atas penyerahan LPG tertentu, yaitu LPG 3 kg bersubsidi, oleh Pertamina dan penyalurnya (agen dan pangkalan).",
+   "poin_penting": "PPN atas bagian harga LPG tertentu yang tidak disubsidi dihitung dengan besaran tertentu.\nPengaturan terpisah untuk penyerahan oleh badan usaha penyedia, agen, dan pangkalan.\nContoh penghitungan besaran tertentu tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3924,
+   "isi": "Mengatur PPN dengan besaran tertentu atas penyerahan barang hasil pertanian tertentu (misalnya hasil perkebunan, tanaman pangan, dan kehutanan) oleh PKP, sebagai pilihan selain mekanisme normal.",
+   "poin_penting": "PPN = 10% × tarif PPN × harga jual, sehingga efektif 1,1% (tarif 11%) atau 1,2% (tarif 12%).\nPKP yang memilih besaran tertentu tidak dapat mengkreditkan pajak masukan.\nPilihan diberitahukan paling lambat saat SPT Masa PPN pertama, dan berlaku minimal satu tahun.\nRincian barang hasil pertanian tertentu tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3932,
+   "isi": "Mengatur PPN dengan besaran tertentu atas penyerahan kendaraan bermotor bekas oleh PKP yang usahanya jual beli kendaraan bekas.",
+   "poin_penting": "PPN 1,1% dari harga jual mulai 1 April 2022, dan 1,2% saat tarif PPN 12% berlaku (10% dari tarif PPN).\nPajak masukan atas perolehan kendaraan bekas tidak dapat dikreditkan.\nFaktur pajak tetap dibuat dan dilaporkan dalam SPT Masa PPN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3947,
+   "isi": "Mengatur PPN dengan besaran tertentu atas penyerahan jasa agen asuransi, pialang asuransi, dan pialang reasuransi.",
+   "poin_penting": "Jasa agen asuransi: PPN = 10% × tarif PPN × komisi atau imbalan.\nJasa pialang asuransi dan reasuransi: PPN = 20% × tarif PPN × komisi atau imbalan.\nPerusahaan asuransi dapat ditunjuk memungut PPN atas jasa agen asuransi.\nPajak masukan terkait tidak dapat dikreditkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3794,
+   "isi": "Mengatur PPN dan PPh atas transaksi perdagangan aset kripto, menggantikan PMK 68/2022. Aset kripto kini dipersamakan dengan surat berharga sehingga penyerahannya tidak dikenai PPN.",
+   "poin_penting": "Penyerahan aset kripto tidak dikenai PPN karena dipersamakan dengan surat berharga.\nPPN tetap dikenakan atas jasa penyediaan sarana elektronik (bursa/platform) dan jasa verifikasi transaksi oleh penambang (mining), dengan besaran tertentu.\nPPh Pasal 22 final 0,21% dari nilai transaksi melalui penyelenggara perdagangan dalam negeri.\nPPh Pasal 22 final 1% untuk transaksi melalui penyelenggara luar negeri atau yang disetor sendiri.\nPenyelenggara yang memenuhi kriteria ditunjuk sebagai pemungut dan wajib menyetor dan melaporkannya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3965,
+   "isi": "Mengatur PPh dan PPN atas penyelenggaraan teknologi finansial (fintech), termasuk pinjaman berbasis teknologi (P2P lending), pembayaran, dan layanan sejenis.",
+   "poin_penting": "Bunga pinjaman yang diterima pemberi pinjaman dalam negeri dipotong PPh Pasal 23 sebesar 15% dari jumlah bruto.\nBunga kepada pemberi pinjaman luar negeri dipotong PPh Pasal 26 sebesar 20% atau tarif P3B.\nPenyelenggara fintech ditunjuk sebagai pemotong PPh atas bunga.\nPPN atas jasa penyelenggaraan fintech, misalnya jasa pembayaran, penyelesaian investasi, dan layanan pinjam meminjam.\nContoh penghitungan tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3990,
+   "isi": "Mengatur PPN dengan besaran tertentu atas penyerahan jasa kena pajak tertentu, seperti jasa biro perjalanan, pengiriman paket, dan distribusi voucer.",
+   "poin_penting": "Paket perjalanan ke tempat tujuan wisata: PPN = 10% × tarif PPN × harga jual paket.\nPaket perjalanan tertentu lainnya, misalnya ibadah keagamaan: PPN = 5% × tarif PPN × harga jual paket.\nJasa pengiriman paket, jasa pengurusan transportasi (freight forwarding), dan jasa perantara tertentu memakai besaran tertentu.\nLayanan distribusi voucer dan program loyalitas pelanggan diatur tersendiri.\nPajak masukan atas jasa tersebut tidak dapat dikreditkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3866,
+   "isi": "Mengatur tata cara pemberian pembebasan PPN atau PPN dan PPnBM atas barang dan jasa tertentu (pelaksanaan PP 49/2022), termasuk Surat Keterangan Bebas (SKB).",
+   "poin_penting": "Pembebasan diberikan dengan Surat Keterangan Bebas yang diterbitkan kepala KPP.\nPermohonan diteliti dalam jangka waktu tertentu; SKB diterbitkan paling lama 1 bulan sejak permohonan diterima lengkap.\nBila barang dipindahtangankan atau jasa dialihmanfaatkan dalam 4 tahun, PPN yang dibebaskan wajib dibayar.\nPembebasan tertentu berlaku langsung tanpa SKB, misalnya untuk kebutuhan pokok.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4045,
+   "isi": "Mengatur tata cara pemberian fasilitas PPN atau PPN dan PPnBM, serta fasilitas PPh tertentu, untuk proyek pemerintah yang dibiayai hibah atau pinjaman luar negeri.",
+   "poin_penting": "Kontraktor utama menyampaikan pemberitahuan; surat keterangan kontraktor utama terbit paling lama 5 hari kerja.\nRegistrasi barang dan jasa yang mendapat fasilitas.\nSurat Keterangan Tidak Dipungut (SKTD) berlaku sampai 31 Desember tahun diterbitkan.\nSurat Keterangan Fasilitas PPh diterbitkan paling lama 5 hari kerja setelah permohonan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3701,
+   "isi": "Mengatur PPN atas penyerahan agunan yang diambil alih (AYDA) oleh kreditur kepada pembeli agunan.",
+   "poin_penting": "Penyerahan agunan oleh kreditur (misalnya bank) kepada pembeli dikenai PPN dengan besaran tertentu.\nBesaran tertentu: 10% × tarif PPN × dasar pengenaan berupa harga jual agunan.\nPPN disetor paling lambat akhir bulan berikutnya, sebelum SPT Masa PPN disampaikan.\nKreditur tidak dapat mengkreditkan pajak masukan atas perolehan agunan tersebut.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3770,
+   "isi": "Mengatur PPh dan PPN atas penjualan atau penyerahan emas perhiasan, emas batangan, perhiasan bukan emas, batu permata, dan jasa terkait, oleh pabrikan dan pedagang.",
+   "poin_penting": "PPh Pasal 22 sebesar 0,25% dari harga jual emas perhiasan atau emas batangan oleh pabrikan dan pedagang emas.\nPPN besaran tertentu atas emas perhiasan oleh pabrikan: 10% × tarif PPN × harga jual, atau 15% × tarif PPN bila dijual kepada konsumen akhir tertentu.\nPPN besaran tertentu atas emas perhiasan oleh pedagang, berbeda bila pedagang memiliki faktur pajak perolehan.\nPenyerahan emas batangan tertentu dibebaskan dari PPN sesuai ketentuan.\nPengecualian pemungutan PPh 22 bagi pihak tertentu, misalnya pembeli dengan surat keterangan bebas.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3497,
+   "isi": "Memberi insentif PPN ditanggung pemerintah atas jasa angkutan udara niaga berjadwal dalam negeri kelas ekonomi untuk periode tertentu tahun anggaran 2026, terutama musim libur.",
+   "poin_penting": "PPN DTP 100% atas tarif dasar (base fare) dan fuel surcharge tiket kelas ekonomi dalam negeri.\nBerlaku untuk tiket yang dibeli dan penerbangan yang dilaksanakan dalam periode yang ditetapkan.\nMaskapai membuat faktur pajak dan menyampaikan daftar rincian transaksi PPN DTP sebagai laporan realisasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2914,
+   "isi": "Mengatur PPnBM ditanggung pemerintah atas penyerahan mobil listrik berbasis baterai roda empat tertentu yang diproduksi dari kendaraan CKD, sebagai insentif kendaraan listrik.",
+   "poin_penting": "PPnBM atas mobil listrik roda empat tertentu dari perakitan dalam negeri (CKD) ditanggung pemerintah.\nModel kendaraan yang berhak ditetapkan dalam surat persetujuan dan dapat disesuaikan.\nPKP membuat faktur pajak dengan keterangan PPnBM DTP dan melaporkannya dalam SPT Masa PPN sebagai laporan realisasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3246,
+   "isi": "Mengatur pedoman pengkreditan pajak masukan bagi PKP yang melakukan penyerahan yang terutang pajak dan sekaligus penyerahan yang dibebaskan (tidak terutang) PPN.",
+   "poin_penting": "Pajak masukan yang jelas terkait penyerahan terutang dapat dikreditkan penuh; yang terkait penyerahan dibebaskan tidak dapat dikreditkan.\nPajak masukan yang tidak dapat diketahui penggunaannya dikreditkan secara proporsional dengan rumus tertentu.\nPenghitungan kembali pajak masukan di akhir tahun buku dan penyesuaian setelah jangka waktu tertentu.\nJangka waktu penyesuaian: 1 tahun (masa manfaat sampai 1 tahun), 4 tahun (barang selain tanah dan bangunan dengan masa manfaat lebih dari 1 tahun), dan 10 tahun (tanah dan bangunan).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4063,
+   "isi": "Menetapkan tarif bea masuk preferensi atas barang impor dari Kanada dalam rangka Persetujuan Kemitraan Ekonomi Komprehensif Indonesia–Kanada (ICA-CEPA), berlaku mulai 1 Desember 2026.",
+   "poin_penting": "Tarif per pos HS tercantum dalam lampiran, dengan kolom tarif yang menurun bertahap per tahun sampai 2040 dan seterusnya.\nTarif kolom pertama berlaku sampai 31 Desember 2026, lalu kolom berikutnya berlaku setiap 1 Januari tahun berikutnya.\nKlasifikasi barang mengikuti BTKI yang berlaku.\nTarif preferensi hanya dapat dinikmati bila syarat ketentuan asal barang dipenuhi sesuai PMK 84/2026.\nLampiran tabel tarif dapat dilihat di bagian Lampiran kartu ini.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4067,
+   "isi": "Mengatur tata cara pengenaan tarif bea masuk preferensi ICA-CEPA atas barang impor dari Kanada, terutama ketentuan asal barang dan verifikasinya.",
+   "poin_penting": "Tarif preferensi diberikan bila barang memenuhi ketentuan asal barang (rules of origin) dan ketentuan prosedural.\nBukti asal berupa Deklarasi Asal Barang (DAB) ICA-CEPA yang dibuat eksportir atau produsen.\nBerlaku untuk importir umum, TPB, kawasan bebas, dan KEK.\nVerifikasi asal barang: eksportir atau produsen menjawab paling lama 45 hari, dapat diperpanjang 90 hari.\nKunjungan verifikasi (verification visit) diminta paling lambat 60 hari sebelum pelaksanaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3002,
+   "isi": "Mengatur ketentuan kepabeanan di bidang ekspor, dari pemberitahuan pabean ekspor sampai pemuatan, termasuk konsolidasi barang ekspor.",
+   "poin_penting": "Pemberitahuan Pabean Ekspor (PEB) disampaikan paling cepat 7 hari sebelum perkiraan ekspor dan paling lambat sebelum barang masuk kawasan pabean.\nUntuk barang curah, kendaraan bermotor tertentu, dan barang tertentu lainnya, PEB boleh disampaikan sebelum keberangkatan sarana pengangkut.\nPEB dapat disampaikan berkala dengan periode paling lama 1 bulan untuk eksportir tertentu.\nPenetapan konsolidator ekspor berlaku 5 tahun.\nPemeriksaan pabean atas barang ekspor dilakukan secara selektif berdasarkan manajemen risiko.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2722,
+   "isi": "Mengatur penagihan utang kepabeanan dan cukai (bea masuk, bea keluar, cukai, denda, dan bunga) yang tidak dilunasi, dari surat teguran sampai lelang.",
+   "poin_penting": "Penanggung utang meliputi pengurus dan pemegang saham mayoritas (lebih dari 50%).\nSurat tagihan, teguran, surat paksa, penyitaan, pemblokiran rekening, dan lelang.\nLembaga jasa keuangan wajib memberitahukan nomor rekening dan saldo harta penanggung utang yang diminta.\nPencegahan, penyanderaan, dan pemblokiran akses kepabeanan sebagai upaya penagihan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2708,
+   "isi": "Mengatur audit kepabeanan dan audit cukai untuk menguji kepatuhan importir, eksportir, dan pengusaha barang kena cukai.",
+   "poin_penting": "Jenis audit: audit umum, audit khusus, dan audit investigasi.\nPeriode audit umum 21 bulan sampai akhir bulan sebelum surat tugas, dan dapat diperpanjang paling lama 10 tahun.\nPelaksanaan audit diselesaikan paling lama 3 bulan.\nAuditee wajib menyerahkan data, membuka akses, dan memberi keterangan.\nHasil audit dapat berupa penetapan tagihan bea masuk, cukai, atau sanksi administrasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4025,
+   "isi": "Mengatur penelitian ulang atas pemberitahuan pabean impor dan ekspor yang sudah lewat, untuk menguji kebenaran tarif dan nilai pabean.",
+   "poin_penting": "Penelitian ulang dilakukan atas pemberitahuan pabean yang telah lebih dari 30 hari sejak tanggal pendaftaran.\nPenelitian ulang dilakukan dalam jangka waktu 2 tahun sejak tanggal pendaftaran pemberitahuan pabean.\nImportir atau eksportir dapat diminta menyerahkan data, dokumen, contoh barang, dan keterangan.\nHasilnya dapat berupa penetapan kembali tarif dan nilai pabean, yang dapat diajukan keberatan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2804,
+   "isi": "Mengatur penundaan atau pengangsuran pembayaran utang di bidang kepabeanan dan cukai bagi pihak yang mengalami kesulitan keuangan.",
+   "poin_penting": "Permohonan diajukan paling lambat sebelum surat paksa diberitahukan.\nKepala kantor meneliti kondisi keuangan, termasuk melalui wawancara dan peninjauan lokasi.\nWajib menyerahkan jaminan paling sedikit sebesar utang ditambah bunga.\nBila keputusan tidak diterbitkan dalam jangka waktu yang ditentukan, permohonan dianggap disetujui.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3149,
+   "isi": "Mengatur jaminan dalam kegiatan kepabeanan dan cukai, seperti jaminan bank, customs bond, jaminan tunai, dan jaminan perusahaan.",
+   "poin_penting": "Bentuk jaminan: tunai, bank garansi, customs bond, jaminan dari lembaga keuangan, dan jaminan perusahaan (corporate guarantee).\nJaminan perusahaan hanya untuk pihak tertentu, misalnya Mitra Utama Kepabeanan atau AEO, dengan laporan keuangan wajar tanpa pengecualian 2 tahun terakhir.\nJaminan dalam rangka banding dengan masa berlaku tertentu, misalnya 13 bulan sejak surat banding diterima Pengadilan Pajak.\nPersetujuan atau penolakan permohonan paling lama 10 hari kerja.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3004,
+   "isi": "Mengatur pengembalian bea masuk yang telah dibayar atas impor bahan baku untuk diolah, dirakit, atau dipasang pada barang yang kemudian diekspor (KITE Pengembalian).",
+   "poin_penting": "Badan usaha harus ditetapkan sebagai Perusahaan KITE Pengembalian dengan kriteria tertentu.\nPemeriksaan dokumen dan lokasi, lalu pemaparan proses bisnis paling lambat 3 hari kerja.\nPengembalian diberikan atas bea masuk dan bea masuk tambahan bahan yang diekspor kembali dalam bentuk hasil produksi.\nMonitoring dan evaluasi, serta sanksi pencabutan bila tidak memenuhi kewajiban.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1954,
+   "isi": "Mengatur tata cara pengajuan dan penyelesaian keberatan di bidang kepabeanan dan cukai melalui Portal DJBC.",
+   "poin_penting": "Keberatan atas penetapan pejabat bea dan cukai diajukan paling lama 60 hari sejak tanggal penetapan.\nKeberatan atas surat tagihan cukai (STCK-1) diajukan paling lama 30 hari sejak diterima.\nWajib menyerahkan jaminan sebesar tagihan, dengan masa penjaminan paling singkat 60 hari.\nKeberatan diajukan secara elektronik 24 jam sehari, 7 hari seminggu.\nPemohon dapat menyampaikan tambahan alasan dan bukti sebelum keputusan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2920,
+   "isi": "Perubahan PMK 51/2017 tentang keberatan di bidang kepabeanan dan cukai, terutama untuk penyampaian elektronik.",
+   "poin_penting": "Keberatan atas penetapan diajukan paling lama 60 hari, dan atas surat tagihan paling lama 30 hari.\nTambahan alasan, penjelasan, dan bukti dapat disampaikan secara elektronik.\nKeputusan keberatan disampaikan secara elektronik melalui Portal DJBC.\nKetentuan bila portal mengalami gangguan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3184,
+   "isi": "Perubahan PMK 218/2019 tentang pembebasan bea masuk dan/atau tidak dipungut pajak atas impor barang untuk kegiatan usaha hulu minyak dan gas bumi serta panas bumi.",
+   "poin_penting": "Barang impor yang mendapat fasilitas dapat dipindahtangankan setelah 2 tahun sejak tanggal pemberitahuan pabean impor.\nKeputusan pembebasan berlaku 12 bulan atau sampai berakhirnya kontrak/izin.\nKewajiban laporan realisasi impor dan pemindahtanganan.\nFormat keputusan dan laporan diperbarui.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3528,
+   "isi": "Mengatur ketentuan kepabeanan atas impor barang pindahan milik WNI atau WNA yang pindah ke Indonesia.",
+   "poin_penting": "Barang pindahan dibebaskan bea masuk bagi WNI yang tinggal di luar negeri paling singkat 12 bulan dan pindah kembali ke Indonesia.\nJuga bagi WNA yang bekerja atau belajar di Indonesia dengan visa dan izin tinggal terbatas paling singkat 12 bulan.\nBarang tiba paling lama 90 hari sebelum atau sesudah kedatangan pemilik, dan dikirim dari negara yang sama.\nBarang harus barang pakai sendiri, bukan untuk diperdagangkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4154,
+   "isi": "Mengatur pembebasan bea masuk dan/atau cukai atas impor barang kiriman hadiah atau hibah untuk keperluan ibadah umum, amal, sosial, kebudayaan, atau penanggulangan bencana.",
+   "poin_penting": "Permohonan diteliti secara administrasi dan substansi, masing-masing paling lama 5 hari kerja.\nKeputusan pembebasan berlaku 60 hari sejak ditetapkan.\nJangka waktu pengimporan paling lama 1 tahun sejak keputusan.\nBarang tidak boleh diperdagangkan atau dipindahtangankan untuk tujuan komersial.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3199,
+   "isi": "Mengatur pembebasan bea masuk atas impor kembali barang yang sebelumnya telah diekspor, misalnya barang yang ditolak pembeli, untuk perbaikan, atau barang pameran.",
+   "poin_penting": "Impor kembali dilakukan paling lama 2 tahun sejak tanggal ekspor; lebih dari itu harus dibuktikan dengan dokumen seperti kontrak.\nBarang harus sama dengan barang yang diekspor, dibuktikan dengan dokumen pendukung.\nKeputusan pembebasan paling lama 3 hari kerja dan berlaku 30 hari.\nDiajukan melalui sistem komputer pelayanan secara elektronik.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2847,
+   "isi": "Mengatur Mitra Utama Kepabeanan (MITA), yaitu importir atau eksportir bereputasi tinggi yang mendapat kemudahan pelayanan kepabeanan.",
+   "poin_penting": "Syarat: ada kegiatan impor/ekspor dalam 6 bulan terakhir, tingkat kepatuhan tinggi, dan sistem pengendalian internal yang baik.\nFasilitas: jalur pemeriksaan lebih cepat, pelayanan khusus, dan kemudahan lain.\nPersetujuan atau penolakan permohonan paling lambat 10 hari kerja.\nStatus dapat dicabut bila tidak menindaklanjuti hasil monitoring dalam 30 hari atau mendapat peringatan 3 kali dalam 6 bulan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3195,
+   "isi": "Mengatur tempat penyelenggaraan pameran berikat (TPPB), yaitu tempat pameran dengan fasilitas penangguhan bea masuk dan tidak dipungut pajak atas barang impor untuk dipamerkan.",
+   "poin_penting": "Barang impor untuk pameran mendapat penangguhan bea masuk dan tidak dipungut PDRI.\nJangka waktu barang di TPPB tetap paling lama 9 bulan sejak pemasukan; untuk TPPB tidak tetap lebih singkat.\nPengelola harus PKP, tidak bergerak di bidang perdagangan, dan tidak pernah dipidana kepabeanan, perpajakan, atau cukai dalam 10 tahun.\nPemeriksaan lokasi dan pemaparan sebelum penetapan, masing-masing dalam beberapa hari kerja.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3414,
+   "isi": "Mengatur tata cara kesepakatan harga transfer (Advance Pricing Agreement/APA) antara Wajib Pajak dan DJP, baik unilateral maupun bilateral dengan otoritas pajak negara mitra P3B.",
+   "poin_penting": "APA menetapkan kriteria dan harga wajar transaksi afiliasi untuk periode tertentu, paling lama 5 tahun pajak, dan dapat diberlakukan surut (roll-back).\nHubungan istimewa antara lain penyertaan modal paling rendah 25%, penguasaan, atau hubungan keluarga.\nPermohonan diajukan 12 sampai 6 bulan sebelum periode APA dimulai.\nAPA bilateral diberitahukan ke otoritas mitra P3B paling lama 1 bulan setelah permohonan diterima.\nWajib Pajak wajib menyampaikan laporan tahunan pelaksanaan APA.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3645,
+   "isi": "Mengatur kriteria bentuk usaha tetap (BUT) bagi orang pribadi atau badan asing yang menjalankan usaha di Indonesia.",
+   "poin_penting": "BUT ada bila terdapat tempat usaha yang tetap dan digunakan menjalankan usaha, atau melalui agen tidak bebas.\nProyek konstruksi, instalasi, atau perakitan, serta pemberian jasa, menjadi BUT bila melewati jangka waktu tertentu (umumnya lebih dari 60 hari dalam 12 bulan, atau sesuai P3B).\nOrang pribadi asing adalah yang tidak tinggal di Indonesia atau berada di Indonesia tidak lebih dari 183 hari dalam 12 bulan.\nBUT wajib mendaftar NPWP paling lama 1 bulan setelah mulai menjalankan usaha.\nKetentuan dalam P3B berlaku bila mengatur lain.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3776,
+   "isi": "Mengatur tata cara prosedur persetujuan bersama (Mutual Agreement Procedure/MAP) dengan otoritas pajak negara mitra P3B untuk menyelesaikan sengketa penerapan P3B, misalnya pajak berganda akibat koreksi transfer pricing.",
+   "poin_penting": "MAP dapat diminta oleh Wajib Pajak dalam negeri, WNI, atau otoritas pajak negara mitra.\nPermintaan MAP tidak menunda kewajiban membayar pajak dan pelaksanaan penagihan.\nDJP meneliti permintaan lalu meneruskan ke otoritas mitra atau menolaknya.\nHasil perundingan dituangkan dalam persetujuan bersama dan ditindaklanjuti dengan keputusan DJP.\nMAP dapat berjalan bersamaan dengan keberatan atau banding, dengan ketentuan tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2873,
+   "isi": "Mengatur fasilitas pengurangan PPh badan (tax holiday) bagi penanaman modal baru pada industri pionir.",
+   "poin_penting": "Penanaman modal baru paling sedikit Rp100 miliar pada industri pionir.\nPengurangan PPh badan 100% untuk investasi paling sedikit Rp500 miliar, dan 50% untuk investasi Rp100 miliar sampai kurang dari Rp500 miliar.\nJangka waktu: 5 tahun (Rp500 miliar–<Rp1 triliun), 7 tahun (Rp1 triliun–<Rp5 triliun), dan seterusnya sampai 20 tahun untuk investasi sangat besar.\nSetelah masa fasilitas, ada masa transisi 2 tahun dengan pengurangan lebih kecil.\nPermohonan diajukan melalui sistem OSS.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3069,
+   "isi": "Mengatur pengurangan penghasilan bruto (super deduction) paling tinggi 300% atas biaya penelitian dan pengembangan tertentu di Indonesia.",
+   "poin_penting": "Pengurangan 100% dari biaya litbang yang dikeluarkan, ditambah tambahan paling tinggi 200%.\nTambahan 50% bila litbang menghasilkan paten atau hak PVT yang didaftarkan di Indonesia, dan 25% bila didaftarkan juga di luar negeri.\nTambahan 100% bila litbang mencapai tahap komersialisasi.\nTambahan dapat juga diberikan bila bekerja sama dengan lembaga litbang pemerintah atau perguruan tinggi.\nWajib Pajak menyampaikan proposal dan laporan kegiatan litbang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2846,
+   "isi": "Mengatur pengurangan penghasilan bruto (super deduction) paling tinggi 200% atas biaya penyelenggaraan praktik kerja, pemagangan, dan pembelajaran untuk pengembangan SDM berbasis kompetensi.",
+   "poin_penting": "Pengurangan 100% dari biaya yang dikeluarkan, ditambah tambahan paling tinggi 100%.\nBiaya meliputi fasilitas fisik tempat pelatihan, instruktur, barang/bahan praktik, honor peserta, dan sertifikasi.\nKerja sama dengan SMK, perguruan tinggi vokasi, atau balai latihan kerja dengan perjanjian kerja sama.\nWajib Pajak menyampaikan pemberitahuan dan laporan; harus memiliki surat keterangan fiskal.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3109,
+   "isi": "Mengatur fasilitas pengurangan penghasilan neto (investment allowance) 60% atas penanaman modal baru atau perluasan usaha pada industri padat karya tertentu.",
+   "poin_penting": "Pengurangan penghasilan neto 60% dari nilai investasi aktiva tetap berwujud, termasuk tanah, dibebankan selama 6 tahun (10% per tahun).\nBerlaku untuk industri padat karya sesuai kriteria PP 45/2019 (antara lain menyerap tenaga kerja dalam jumlah besar).\nPermohonan bersamaan dengan pendaftaran NIB atau sesudahnya melalui OSS.\nPemeriksaan lapangan paling lama 45 hari kerja; laporan realisasi tahunan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2663,
+   "isi": "Peraturan pelaksana PP 78/2019 tentang fasilitas PPh (tax allowance) untuk penanaman modal di bidang usaha dan daerah tertentu.",
+   "poin_penting": "Pengurangan penghasilan neto 30% dari nilai investasi aktiva tetap, dibebankan 5% per tahun selama 6 tahun.\nPenyusutan dan amortisasi dipercepat, misalnya kelompok I dengan masa manfaat 2 tahun (50% per tahun).\nPPh dividen kepada subjek pajak luar negeri 10% atau lebih rendah sesuai P3B.\nTambahan kompensasi kerugian 1 tahun untuk tiap syarat, misalnya di kawasan industri/berikat, energi terbarukan, atau ekspor tertentu, sampai paling lama 10 tahun.\nPermohonan melalui OSS; ada kewajiban laporan realisasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3484,
+   "isi": "Mengatur perlakuan perpajakan, kepabeanan, dan cukai di kawasan ekonomi khusus (KEK).",
+   "poin_penting": "Tax holiday bagi kegiatan utama di KEK dengan penanaman modal paling sedikit Rp100 miliar, jangka waktu sesuai nilai investasi sampai 20 tahun.\nTax allowance bagi kegiatan utama yang tidak mendapat tax holiday.\nPPN dan PPnBM tidak dipungut atas penyerahan barang dan jasa tertentu di dalam dan ke KEK.\nPenangguhan bea masuk dan pembebasan cukai tertentu atas barang yang dimasukkan ke KEK.\nKewajiban pencatatan, pelaporan, dan sanksi bila fasilitas disalahgunakan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3615,
+   "isi": "Mengatur batasan kegiatan dan jenis jasa kena pajak yang atas ekspornya dikenai PPN tarif 0%.",
+   "poin_penting": "Ekspor jasa kena pajak dikenai PPN dengan tarif 0%.\nJasa yang melekat pada barang bergerak (maklon, perbaikan dan perawatan, freight forwarding untuk ekspor), jasa konsultansi konstruksi atas bangunan di luar negeri, serta jasa yang dimanfaatkan di luar negeri seperti teknologi informasi, litbang, persewaan pesawat/kapal untuk rute internasional, dan berbagai jasa konsultansi.\nSyarat: ada perjanjian tertulis, bukti pembayaran, dan pemanfaatan jasa di luar daerah pabean.\nPengusaha wajib membuat faktur pajak dengan dokumen pendukung ekspor jasa.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3270,
+   "isi": "Mengatur pelaksanaan pengkreditan pajak atas penghasilan dari luar negeri (foreign tax credit) bagi Wajib Pajak dalam negeri.",
+   "poin_penting": "Pajak yang dibayar atau terutang di luar negeri dapat dikreditkan terhadap PPh terutang di Indonesia.\nBatas kredit dihitung per negara (per country limitation).\nKredit pajak tidak melebihi PPh terutang di Indonesia atas penghasilan tersebut.\nWajib Pajak melampirkan bukti pembayaran pajak luar negeri dan laporan keuangan atau dokumen terkait.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3158,
+   "isi": "Menetapkan besarnya perbandingan utang dan modal (debt to equity ratio/DER) untuk keperluan penghitungan PPh.",
+   "poin_penting": "DER paling tinggi 4:1; biaya pinjaman atas utang yang melebihi rasio tidak dapat dibiayakan.\nDikecualikan antara lain bank, lembaga pembiayaan, asuransi, pertambangan migas tertentu, dan infrastruktur tertentu.\nUtang dan modal dihitung dari saldo rata-rata.\nWajib Pajak dengan utang luar negeri wajib melaporkan utangnya kepada DJP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3806,
+   "isi": "Mengatur penggunaan nilai buku atas pengalihan harta dalam penggabungan, peleburan, pemekaran, atau pengambilalihan usaha, sehingga tidak timbul keuntungan kena pajak saat restrukturisasi.",
+   "poin_penting": "Penggunaan nilai buku memerlukan persetujuan DJP.\nSyarat: lulus uji tujuan bisnis (business purpose test), yaitu restrukturisasi bukan terutama untuk menghindari pajak.\nPermohonan dilengkapi dokumen; kekurangan dilengkapi paling lama 14 hari kerja.\nBila keputusan tidak terbit dalam jangka waktu tertentu, permohonan dianggap disetujui.\nKerugian fiskal pihak yang bergabung tidak dapat dikompensasikan kepada pihak penerima.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3384,
+   "isi": "Mengatur dokumen penentuan harga transfer (transfer pricing documentation) yang wajib disimpan Wajib Pajak yang bertransaksi dengan pihak afiliasi.",
+   "poin_penting": "Dokumen induk (master file) dan dokumen lokal (local file) wajib bagi Wajib Pajak dengan peredaran bruto lebih dari Rp50 miliar, atau transaksi afiliasi lebih dari Rp20 miliar (barang) atau Rp5 miliar (jasa, bunga, royalti).\nJuga wajib bila bertransaksi dengan pihak afiliasi di negara bertarif lebih rendah dari Indonesia.\nLaporan per negara (country-by-country report) bagi entitas induk grup dengan peredaran konsolidasi paling sedikit Rp11 triliun.\nDokumen tersedia paling lama 4 bulan setelah akhir tahun pajak; ikhtisarnya dilampirkan pada SPT Tahunan.\nBila tidak dipenuhi, Wajib Pajak dianggap tidak menerapkan prinsip kewajaran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2640,
+   "isi": "Mengatur penetapan saat diperolehnya dividen (deemed dividend) oleh Wajib Pajak dalam negeri atas penyertaan modal pada badan usaha di luar negeri yang sahamnya tidak diperdagangkan di bursa (aturan CFC).",
+   "poin_penting": "Berlaku untuk penyertaan langsung atau tidak langsung paling rendah 50% pada badan usaha luar negeri nonbursa.\nDividen dianggap diterima pada bulan keempat setelah batas waktu SPT di negara tersebut, atau bulan ketujuh setelah tahun pajak berakhir.\nDasar penghitungan adalah laba setelah pajak sesuai porsi kepemilikan.\nDeemed dividend 5 tahun ke belakang dapat diperhitungkan saat dividen sebenarnya dibagikan; pajak luar negeri dapat dikreditkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3369,
+   "isi": "Mengatur pemotongan PPh final atas bunga deposito dan tabungan serta diskonto Sertifikat Bank Indonesia, termasuk tarif khusus deposito devisa hasil ekspor (DHE).",
+   "poin_penting": "Tarif umum 20% dari jumlah bruto bagi Wajib Pajak dalam negeri dan BUT; 20% atau tarif P3B bagi Wajib Pajak luar negeri.\nDeposito DHE dalam valuta asing: 10% (1 bulan), 7,5% (3 bulan), 2,5% (6 bulan), dan 0% (lebih dari 6 bulan).\nDeposito DHE yang dikonversi ke rupiah: 7,5% (1 bulan), 5% (3 bulan), dan 0% (6 bulan atau lebih).\nPengecualian: bunga sampai batas tertentu (misalnya simpanan sampai Rp7,5 juta), bunga yang diterima bank, dan dana pensiun tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3954,
+   "isi": "Mengatur perlakuan PPh atas beasiswa dan atas sisa lebih yang diterima badan atau lembaga nirlaba di bidang pendidikan dan litbang.",
+   "poin_penting": "Biaya beasiswa dapat dikurangkan dari penghasilan bruto pemberi, dan bukan objek PPh bagi penerima, dengan syarat tertentu.\nPenerima beasiswa tidak boleh punya hubungan usaha, kepemilikan, atau penguasaan dengan pemberi.\nSisa lebih lembaga pendidikan dan litbang bukan objek pajak bila ditanamkan kembali dalam sarana dan prasarana paling lama 4 tahun, atau dalam dana abadi.\nLembaga wajib mencatat dan melaporkan penggunaan sisa lebih.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2960,
+   "isi": "Menetapkan jenis jasa lain yang atas imbalannya dipotong PPh Pasal 23 sebesar 2%.",
+   "poin_penting": "Daftar puluhan jenis jasa, misalnya jasa penilai, akuntansi, hukum, arsitektur, konsultan, desain, pengeboran migas, perantara, pengiriman (freight forwarding), dan penyelenggaraan kegiatan.\nTarif PPh 23 sebesar 2% dari jumlah bruto, tidak termasuk PPN.\nTarif lebih tinggi 100% bila penerima tidak memiliki NPWP.\nJasa yang sudah dipotong PPh 21 atau dikenai PPh final tidak termasuk.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3244,
+   "isi": "Mengatur klasifikasi objek pajak dan tata cara penetapan NJOP untuk PBB sektor perkebunan, perhutanan, pertambangan, dan sektor lainnya (P5L).",
+   "poin_penting": "NJOP bumi dan bangunan ditetapkan per sektor dengan klasifikasi objek pajak.\nNJOP tubuh bumi tertentu dapat ditetapkan Rp0 dalam keadaan tertentu, misalnya pendapatan bersih kurang dari ketentuan.\nSPPT diterbitkan paling lama 5 tahun setelah tahun pajak berakhir.\nPBB dilunasi paling lambat 6 bulan sejak SPPT diterima; bila tidak, diterbitkan STP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2877,
+   "isi": "Mengatur kawasan berikat, yaitu tempat penimbunan berikat untuk menimbun barang impor dan barang dari dalam negeri guna diolah, yang hasilnya terutama untuk ekspor.",
+   "poin_penting": "Barang yang dimasukkan mendapat penangguhan bea masuk, pembebasan cukai, dan tidak dipungut PPN/PPnBM serta PPh impor.\nIzin kawasan berikat melalui pemeriksaan lokasi dan pemaparan yang singkat (beberapa hari kerja).\nHasil produksi dapat dijual ke dalam negeri (TLDDP) dengan batas tertentu dan dengan membayar bea masuk serta pajak.\nKewajiban IT inventory, CCTV, dan pelaporan; sanksi pembekuan dan pencabutan izin.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3082,
+   "isi": "Mengatur gudang berikat, yaitu tempat penimbunan berikat untuk menimbun barang impor (dapat disertai kegiatan sederhana) dalam jangka waktu tertentu untuk dikeluarkan kembali.",
+   "poin_penting": "Barang di gudang berikat mendapat penangguhan bea masuk dan tidak dipungut pajak dalam rangka impor.\nJenis: penyelenggara gudang berikat, pengusaha gudang berikat, dan pengusaha dan penyelenggara gudang berikat (PDGB).\nIzin melalui pemeriksaan lokasi dan pemaparan dalam beberapa hari kerja.\nBarang dapat ditimbun dalam jangka waktu tertentu; stock opname wajib bila lokasi sebelumnya sudah berisi barang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2612,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk canai lantaian dari besi atau baja bukan paduan dari Republik Rakyat Tiongkok, India, Rusia, Kazakhstan, Belarusia, Taiwan, dan Thailand, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 18 pos tarif, antara lain 7208.10.00, 7208.25.00, 7208.26.00.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2828,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk sirop fruktosa, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 1 pos tarif, antara lain 1702.60.20.\nBesaran BMTP: 24% (tahun pertama), 22% (tahun kedua), dan 20% (tahun ketiga).\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku; masa berlakunya kemungkinan sudah berakhir, cek status terbarunya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2950,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk ubin keramik, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 14 pos tarif, antara lain 6907.30, 6907.40, 6907.21.91.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 2 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2951,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk biaxially oriented polyethylene terephthalate dari India, Republik Rakyat Tiongkok, dan Thailand, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 3 pos tarif, antara lain ex3920.62.10, ex3920.62.91, ex3920.62.99.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2976,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk pakaian dan aksesori pakaian, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 8 pos tarif, antara lain 6117.10.10, 6117.10.90, 6214.30.10.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3043,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk hot rolled coil of other alloy (HRC alloy) dari Republik Rakyat Tiongkok, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 1 pos tarif, antara lain 7225.30.90.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3057,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk paku, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 1 pos tarif, antara lain 7317.00.10.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku; masa berlakunya kemungkinan sudah berakhir, cek status terbarunya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3088,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk kertas sigaret dan kertas plug wrap non-porous, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 3 pos tarif, antara lain 4813.20.00, 4813.90.10, 4813.90.90.\nBesaran BMTP: Rp4.000.000/ton (tahun pertama) dan Rp3.961.950/ton (tahun kedua).\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3160,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk i dan H section, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 2 pos tarif, antara lain ex7228.70.10, ex7228.70.90.\nBesaran BMTP: 17% (tahun pertama) dan 16,75% (tahun kedua).\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 2 tahun sejak mulai berlaku; masa berlakunya kemungkinan sudah berakhir, cek status terbarunya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3194,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk expansible polystyrene (EPS), karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 1 pos tarif, antara lain 3903.11.10.\nBesaran BMTP: Rp2.452.711/ton (tahun pertama), Rp2.428.184/ton (tahun kedua), lalu turun lagi di tahun ketiga.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku; masa berlakunya kemungkinan sudah berakhir, cek status terbarunya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3360,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk nylon film dari Republik Rakyat Tiongkok, Thailand, dan Taiwan, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 2 pos tarif, antara lain ex3920.92.10, ex3920.92.99.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 4 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3481,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk keramik tableware, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 3 pos tarif, antara lain 6911.10.00, 6911.90.00, 6912.00.00.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku; masa berlakunya kemungkinan sudah berakhir, cek status terbarunya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3585,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk expansible polystyrene, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 1 pos tarif, antara lain 3903.11.10.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3609,
+   "isi": "Mengubah PMK 103 Tahun 2024 tentang Pengenaan Bea Masuk Antidumping Terhadap Impor Produk Canai Lantaian dari besi atau baja bukan paduan dari Republik Rakyat Tiongkok, India, Rusia, Kaz.",
+   "poin_penting": "Isi perubahan menyesuaikan ketentuan pengenaan bea masuk tambahan dalam PMK yang diubah, misalnya besaran tarif, daftar negara atau perusahaan, atau jangka waktu.\nBaca bersama PMK yang diubah untuk ketentuan lengkapnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3618,
+   "isi": "Mengenakan bea masuk antidumping sementara (BMADS) atas impor produk canai lantaian dari besi atau baja bukan paduan dari Wuhan Iron and Steel, Co., Ltd., Republik Rakyat Tiongkok, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 18 pos tarif, antara lain 7208.10.00, 7208.25.00, 7208.26.00.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 6 bulan sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3659,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk tirai (termasuk gorden), kerai dalam, kelambu tempat tidur (bed valance), dan barang perabot lainnya, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 8 pos tarif, antara lain 6303.12.00, 6303.19.90, 6303.91.00.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 2 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3668,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk benang (selain benang jahit), karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 6 pos tarif, antara lain 5509.22.00, 5509.32.00, 5509.51.00.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 2 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3694,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk lisin, ester dan garamnya untuk pakan ternak (feed grade) dari Republik Rakyat Tiongkok, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 1 pos tarif, antara lain ex2922.41.00.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3696,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk kertas karton dupleks dari Republik Korea, Malaysia, dan Taiwan, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 2 pos tarif, antara lain ex4810.32.90, ex4810.92.90.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3735,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk tirai (termasuk gorden), kerai dalam, kelambu tempat tidur (bed valance), dan barang perabot lainnya, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 8 pos tarif, antara lain 6303.12.00, 6303.19.90, 6303.91.00.\nBesaran BMTP: Rp22.717/kg (tahun pertama), Rp16.595/kg (tahun kedua), lalu turun lagi di tahun ketiga.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3748,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk benang (selain benang jahit), karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 6 pos tarif, antara lain 5509.22.00, 5509.32.00, 5509.51.00.\nBesaran BMTP: Rp766/kg (tahun pertama), Rp553/kg (tahun kedua), dan Rp340/kg (tahun ketiga).\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3771,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk kain, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Pos tarif dan uraian barang tercantum dalam peraturan.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3779,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk karpet dan tekstil penutup lantai lainnya, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Pos tarif dan uraian barang tercantum dalam peraturan.\nBesaran BMTP: Rp74.461/m² (tahun pertama), Rp71.058/m² (tahun kedua), lalu turun lagi di tahun ketiga.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3880,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk biaxially oriented polypropylene (BOPP) dari Malaysia dan Republik Rakyat Tiongkok, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 3 pos tarif, antara lain 3920.20.10, ex3920.20.91, ex3920.20.99.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3938,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk canai lantaian dari besi atau baja bukan paduan yang disepuh atau dilapisi dengan timah dari Republik Rakyat Tiongkok, Republik Korea, dan Taiwan, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 2 pos tarif, antara lain 7210.12.10, 7210.12.90.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3948,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk benang kapas, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 27 pos tarif, antara lain 5204.11.10, 5204.19.00, 5204.20.00.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3983,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk ubin keramik dari Republik Rakyat Tiongkok, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 11 pos tarif, antara lain 6907.21.24, 6907.21.91, 6907.21.92.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3992,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk h section dan I section dari Republik Rakyat Tiongkok, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 4 pos tarif, antara lain 7216.33.11, 7216.33.19, 7216.32.10.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4009,
+   "isi": "Mengubah PMK 10/PMK.010/2021 tentang Pengenaan Bea Masuk Tindakan Pengamanan terhadap Impor Produk Karpet dan Tekstil Penutup Lantai Lainnya;.",
+   "poin_penting": "Isi perubahan menyesuaikan ketentuan pengenaan bea masuk tambahan dalam PMK yang diubah, misalnya besaran tarif, daftar negara atau perusahaan, atau jangka waktu.\nBaca bersama PMK yang diubah untuk ketentuan lengkapnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4039,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk wol terak (slag wool) dan wol batuan (rock wool), karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 2 pos tarif, antara lain ex6806.10.00, ex6806.90.00.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4102,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk hot rolled plate dari Republik Rakyat Tiongkok, Singapura, dan Ukraina, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 2 pos tarif, antara lain 7208.51.00, 7208.52.00.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4137,
+   "isi": "Mengenakan bea masuk antidumping (BMAD) atas impor produk biaxially oriented polypropylene (BOPP) dari Thailand dan Vietnam, karena barang tersebut terbukti dijual dengan harga dumping dan merugikan industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 3 pos tarif, antara lain 3920.20.10, ex3920.20.91, ex3920.20.99.\nBesaran bea masuk antidumping per negara dan per perusahaan eksportir tercantum dalam lampiran.\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA yang berlaku.\nBerlaku selama 5 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4150,
+   "isi": "Mengenakan bea masuk tindakan pengamanan (safeguard) atas impor produk kain tenunan, karena lonjakan impor menimbulkan atau mengancam kerugian serius bagi industri dalam negeri.",
+   "poin_penting": "Barang yang dikenai: 16 pos tarif, antara lain 5208.21.00, 5208.22.00, 5208.31.90.\nBesaran BMTP per periode tercantum dalam peraturan atau lampirannya, dan umumnya menurun setiap tahun.\nDikenakan terhadap impor dari semua negara, kecuali negara berkembang tertentu yang tercantum dalam lampiran (wajib dibuktikan dengan surat keterangan asal).\nMerupakan tambahan dari bea masuk umum (MFN) atau bea masuk preferensi FTA.\nBerlaku selama 3 tahun sejak mulai berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 29,
+   "isi": "Mengubah PMK 118/2024 tentang pembetulan, keberatan, pengurangan, penghapusan, dan pembatalan di bidang perpajakan, terutama soal penelitian keberatan serta permohonan pengurangan atau penghapusan sanksi administratif.",
+   "poin_penting": "Dalam penelitian keberatan, DJP kini juga dapat melakukan pertukaran informasi dengan otoritas pajak negara atau yurisdiksi mitra.\nPermintaan buku, data, atau keterangan dalam penelitian keberatan wajib dipenuhi paling lama 15 hari kerja; permintaan kedua paling lama 10 hari kerja.\nSurat tanggapan atas hasil penelitian keberatan disampaikan paling lama 10 hari kerja setelah Surat Pemberitahuan Untuk Hadir dikirim.\nPasal 21A merinci sanksi dan denda administratif PBB yang dapat dikurangkan atau dihapuskan, dari SKP, STP, SKP PBB, dan STP PBB.\nPasal 27A: untuk mendorong perekonomian nasional, DJP dapat mengurangi atau menghapus sanksi administratif atas permohonan yang diajukan paling lama 2 tahun sejak PMK ini berlaku.\nPersyaratan permohonan pengurangan atau pembatalan SKP, SPPT, atau SKP PBB yang tidak benar ikut disesuaikan, begitu pula lampiran huruf C (contoh format surat).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 30,
+   "isi": "Perubahan keempat PMK 81/2024 (Coretax). Fokusnya pada penggunaan nilai buku atas pengalihan harta dalam penggabungan, peleburan, pemekaran, atau pengambilalihan usaha.",
+   "poin_penting": "Ketentuan nilai buku untuk merger, peleburan, pemekaran, dan pengambilalihan usaha (Pasal 392–394 dan 405) diubah.\nPermohonan nilai buku diajukan paling lama 6 bulan setelah tanggal efektif, dan harus memenuhi uji tujuan bisnis (business purpose test) serta syarat Surat Keterangan Fiskal.\nMenteri mengevaluasi ketentuan nilai buku paling lama 3 tahun sejak PMK ini diundangkan; evaluasinya dimandatkan kepada DJP dan Direktorat Jenderal Strategi Ekonomi dan Fiskal (Pasal 406A).\nKeputusan nilai buku yang terbit sebelum PMK ini tetap berlaku, sedangkan permohonan yang belum diputus diproses menurut aturan peralihan.\nDefinisi dalam Pasal 1 angka 135 dan 222 juga diubah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2985,
+   "isi": "Mengatur tata cara pemungutan, pemotongan, dan penyetoran Pajak Rokok, termasuk bagian untuk penegakan hukum kepabeanan dan cukai serta bagi hasil ke daerah.",
+   "poin_penting": "Tarif Pajak Rokok 10% dari cukai rokok; dasar pengenaannya adalah cukai yang ditetapkan atas rokok.\nRokok mencakup sigaret, cerutu, rokok daun, dan rokok elektrik; tembakau iris dan hasil pengolahan tembakau lainnya tidak termasuk.\nPajak Rokok dipungut Kantor Bea dan Cukai bersamaan dengan pemungutan cukai rokok.\nKekurangan pembayaran Pajak Rokok wajib dilunasi paling lama 30 hari kalender sejak surat pemberitahuan kekurangan pembayaran disampaikan.\nDaerah mengalokasikan paling sedikit 50% penerimaan Pajak Rokok bagiannya untuk kegiatan yang ditentukan penggunaannya, termasuk 37,5% dari total bagian daerah untuk dukungan program Jaminan Kesehatan.\nGubernur menyalurkan bagi hasil ke kabupaten/kota paling lama 7 hari kerja sejak Pajak Rokok diterima di RKUD provinsi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3451,
+   "isi": "Mengatur siapa yang dapat menjadi kuasa wajib pajak dan tata cara kuasa menjalankan hak serta kewajiban perpajakan wajib pajak.",
+   "poin_penting": "Kuasa dapat berupa Konsultan Pajak, Pihak Lain yang memiliki Surat Keterangan Terdaftar, atau Keluarga sampai derajat kedua.\nWajib pajak tetap bertanggung jawab atas hak dan kewajiban yang dikuasakan.\nKonsultan Pajak dan Pihak Lain harus terdaftar di sistem DJP; yang sedang dikenai pembekuan atau pencabutan izin/SKT tidak dapat ditunjuk.\nPensiunan atau mantan PNS Kemenkeu baru dapat menjadi kuasa setelah lewat 5 tahun sejak pensiun atau diberhentikan, dan tidak pernah dijatuhi hukuman disiplin berat atas pelanggaran tertentu.\nSurat Kuasa Khusus dibuat elektronik atau kertas, bermeterai, dan memuat identitas para pihak, status kuasa, urusan yang dikuasakan, serta masa berlakunya.\nKuasa Keluarga melampirkan kartu keluarga atau surat pernyataan hubungan keluarga; kuasa elektronik memerlukan persetujuan akses Portal Wajib Pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3688,
+   "isi": "PPN atas tiket pesawat niaga berjadwal dalam negeri kelas ekonomi ditanggung pemerintah untuk musim mudik Lebaran 2026.",
+   "poin_penting": "PPN DTP 100% atas tarif dasar (base fare) dan fuel surcharge.\nPembelian tiket 10 Februari – 29 Maret 2026, untuk penerbangan 14 – 29 Maret 2026.\nMaskapai menyampaikan daftar rincian transaksi PPN DTP paling lambat 31 Mei 2026; bila ada kendala sistem, langsung ke KPP paling lambat 30 Juni 2026.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3719,
+   "isi": "PPN atas tiket pesawat niaga berjadwal dalam negeri kelas ekonomi ditanggung pemerintah untuk periode libur sekolah pertengahan 2026.",
+   "poin_penting": "PPN DTP 100% atas tarif dasar (base fare) dan fuel surcharge.\nPembelian tiket sejak PMK berlaku sampai 5 Juli 2026, untuk penerbangan 24 Juni – 5 Juli 2026.\nMaskapai menyampaikan daftar rincian transaksi PPN DTP paling lambat 30 September 2026.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4020,
+   "isi": "PPN atas tiket pesawat niaga berjadwal dalam negeri kelas ekonomi ditanggung pemerintah untuk periode Natal dan Tahun Baru 2026/2027.",
+   "poin_penting": "PPN DTP 100% atas tarif dasar (base fare) dan fuel surcharge.\nPembelian tiket 20 Oktober 2026 – 10 Januari 2027, untuk penerbangan 22 Desember 2026 – 10 Januari 2027.\nMaskapai menyampaikan daftar rincian transaksi PPN DTP paling lambat 31 Maret 2027.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3225,
+   "isi": "PPN atas tiket pesawat niaga berjadwal dalam negeri kelas ekonomi ditanggung pemerintah untuk periode Lebaran 2025.",
+   "poin_penting": "PPN DTP atas tiket yang dibeli sejak PMK berlaku sampai 7 April 2025, untuk penerbangan 24 Maret – 7 April 2025.\nMaskapai menyampaikan daftar rincian transaksi PPN DTP paling lambat 30 Juni 2025.\nPeriode insentif sudah lewat.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3658,
+   "isi": "PPN atas tiket pesawat niaga berjadwal dalam negeri kelas ekonomi ditanggung pemerintah untuk periode libur sekolah 2025.",
+   "poin_penting": "PPN DTP atas tiket yang dibeli sejak PMK berlaku sampai 31 Juli 2025, untuk penerbangan 5 Juni – 31 Juli 2025.\nMaskapai menyampaikan daftar rincian transaksi PPN DTP paling lambat 30 September 2025.\nPeriode insentif sudah lewat.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3787,
+   "isi": "PPN ditanggung pemerintah atas sumbangan pakaian jadi dari pengusaha kawasan berikat untuk korban bencana Sumatera (Aceh, Sumatera Utara, Sumatera Barat) November 2025.",
+   "poin_penting": "PPN DTP 100%, untuk Masa Pajak Desember 2025 sampai Februari 2026.\nMencakup PPN atas penyerahan dan PPN yang wajib dilunasi saat barang dikeluarkan dari kawasan berikat ke tempat lain dalam daerah pabean.\nSumbangan diserahkan kepada kementerian yang membidangi urusan dalam negeri.\nFaktur pajak wajib mencantumkan keterangan \"PPN DITANGGUNG PEMERINTAH BERDASARKAN PMK …\"; faktur yang dilaporkan di SPT Masa PPN menjadi laporan realisasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2357,
+   "isi": "Menetapkan badan dan lembaga penerima zakat atau sumbangan keagamaan wajib yang dapat dikurangkan dari penghasilan bruto. Daftarnya ada di lampiran.",
+   "poin_penting": "Zakat atas penghasilan yang dibayar ke BAZ/LAZ resmi, dan sumbangan keagamaan wajib untuk agama selain Islam yang dibayar ke lembaga keagamaan resmi, dapat dikurangkan dari penghasilan bruto.\nLembaga yang izin operasionalnya dicabut oleh Kementerian Agama dikeluarkan dari daftar; pembayaran setelah pencabutan tidak dapat dikurangkan.\nMencabut PER-6/PJ/2011 dan PER-04/PJ/2022 beserta perubahannya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2578,
+   "isi": "Insentif PPh Pasal 21 ditanggung pemerintah (DTP) tahun 2025 bagi pegawai di industri padat karya tertentu.",
+   "poin_penting": "Berlaku bagi pemberi kerja di industri alas kaki, tekstil dan pakaian jadi, furnitur, serta kulit dan barang dari kulit, dengan KLU sesuai lampiran.\nPegawai tetap: penghasilan bruto tetap dan teratur tidak lebih dari Rp10 juta sebulan.\nPegawai tidak tetap: upah rata-rata tidak lebih dari Rp500 ribu sehari, atau tidak lebih dari Rp10 juta sebulan.\nPPh 21 DTP dibayarkan tunai kepada pegawai saat pembayaran penghasilan dan tidak dihitung sebagai penghasilan kena pajak.\nKelebihan pembayaran yang berasal dari PPh 21 DTP tidak dapat dikembalikan atau dikompensasikan.\nPemanfaatan dilaporkan lewat SPT Masa PPh 21/26 Januari–Desember 2025; penyampaian atau pembetulannya diakui sepanjang paling lambat 31 Januari 2026.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2579,
+   "isi": "Mengubah PMK 10/2025 tentang PPh Pasal 21 DTP 2025 dengan menambahkan sektor pariwisata.",
+   "poin_penting": "Pemberi kerja di bidang pariwisata ditambahkan sebagai penerima insentif, dengan KLU sesuai lampiran.\nInsentif untuk industri alas kaki, tekstil, furnitur, dan kulit tetap berlaku Masa Pajak Januari–Desember 2025.\nInsentif untuk sektor pariwisata berlaku Masa Pajak Oktober–Desember 2025.\nKetentuan pembayaran tunai, bukti potong, dan pelaporan dalam Pasal 5 ikut ditambah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2870,
+   "isi": "PPN ditanggung pemerintah atas penyerahan rumah tapak dan satuan rumah susun baru tahun 2025.",
+   "poin_penting": "Harga jual paling banyak Rp5 miliar; PPN DTP dihitung atas bagian harga jual sampai Rp2 miliar.\nPPN DTP 100% untuk BAST 1 Januari – 30 Juni 2025, dan 50% untuk BAST 1 Juli – 31 Desember 2025.\nRumah harus baru, siap huni, memiliki kode identitas rumah, dan pertama kali diserahkan oleh pengembang.\nSatu orang pribadi untuk satu rumah tapak atau satu satuan rumah susun; WNA ber-NPWP dapat memanfaatkan sesuai aturan kepemilikan.\nBAST wajib didaftarkan pengembang di aplikasi kementerian perumahan dan/atau BP Tapera paling lama akhir bulan berikutnya setelah serah terima.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3802,
+   "isi": "Mengatur pemungutan PPh Pasal 22 atas impor, ekspor komoditas tambang, pembelian oleh instansi pemerintah dan BUMN, serta penjualan atau pembelian oleh industri tertentu. Berlaku mulai 1 Agustus 2025.",
+   "poin_penting": "Impor: 10% atau 7,5% untuk barang tertentu, 2,5% dengan API, 7,5% tanpa API, 0,5% untuk kedelai, gandum, dan tepung terigu, serta 0,25% untuk emas batangan.\nEkspor batubara, mineral logam, dan mineral bukan logam dikenai 1,5% dari nilai ekspor.\nPembelian oleh instansi pemerintah dan BUMN/badan usaha tertentu dikenai 1,5% dari harga pembelian di luar PPN.\nPenjualan semen 0,25%, kertas 0,1%, baja 0,3%, kendaraan bermotor 0,45%, dan obat 0,3%.\nBBM ke SPBU dikenai 0,25% atau 0,3%; BBG dan pelumas 0,3%.\nPembelian hasil pertanian dan sejenisnya oleh industri atau eksportir 0,25%; pembelian emas batangan oleh bank bulion 0,25%.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2646,
+   "isi": "Petunjuk teknis akses informasi keuangan untuk kepentingan perpajakan, meliputi rekening keuangan (CRS) dan aset kripto (CARF).",
+   "poin_penting": "Lembaga keuangan dan penyedia jasa aset kripto pelapor CARF wajib melaporkan informasi rekening keuangan atau aset kripto secara otomatis.\nLaporan disampaikan paling lambat 30 April setiap tahun melalui Portal Wajib Pajak; bila jatuh pada hari libur, digeser ke hari kerja berikutnya.\nPendaftaran sebagai lembaga keuangan pelapor CRS atau PJAK pelapor CARF paling lambat akhir bulan kedua tahun berikutnya setelah kriteria terpenuhi.\nIdentifikasi pengguna aset kripto lama dilakukan paling lambat 31 Desember 2026.\nPermintaan informasi dari DJP wajib dipenuhi paling lama 1 bulan sejak permintaan diterima.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1935,
+   "isi": "Menetapkan Piagam Wajib Pajak (Taxpayers' Charter), yaitu pernyataan hak dan kewajiban wajib pajak. Isi piagam tercantum di lampiran.",
+   "poin_penting": "Isi hak dan kewajiban ada di lampiran; batang tubuh hanya menetapkan piagam.\nBerlaku sejak tanggal ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2487,
+   "isi": "Ketentuan layanan administrasi perpajakan tertentu dalam rangka Coretax. Peraturan ini menjadi aturan pelaksana sejumlah layanan dalam PMK 81/2024.",
+   "poin_penting": "Mengatur pemberian Surat Keterangan Fiskal, perubahan metode pembukuan atau tahun buku, serta izin pembukuan berbahasa Inggris dan dalam dolar AS.\nMengatur permohonan nilai buku untuk penggabungan, peleburan, pemekaran, atau pengambilalihan usaha, dan penilaian kembali aktiva tetap.\nMengatur pembebasan dari pemotongan/pemungutan PPh oleh pihak lain dan berbagai surat keterangan bebas (antara lain PPh 22 impor emas batangan dan bunga deposito Dana Pensiun).\nMengatur pengecualian PPh atas pengalihan hak atas tanah dan/atau bangunan, serta layanan lain yang dirinci dalam ruang lingkupnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1865,
+   "isi": "Mengubah PER-10/PJ/2024 tentang pembayaran dan penyetoran pajak serta pengembalian kelebihan pembayaran pajak di Coretax.",
+   "poin_penting": "Kode billing berlaku 336 jam (14 × 24 jam) sejak diterbitkan, lalu kedaluwarsa bila tidak dipakai.\nKode billing yang belum dipakai dan belum kedaluwarsa kini dapat dibatalkan sendiri oleh wajib pajak.\nSetelah kedaluwarsa atau dibatalkan, wajib pajak dapat membuat kode billing baru.\nKetentuan tujuan pemindahbukuan (Pasal 7) disesuaikan, termasuk ke pembayaran SPT sejak Masa/Tahun Pajak 2025, Bea Meterai, dan Deposit Pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1990,
+   "isi": "Mengubah PER-6/PJ/2025 tentang pengembalian pendahuluan untuk Wajib Pajak Kriteria Tertentu, Wajib Pajak Persyaratan Tertentu, PKP Berisiko Rendah, serta SPC/KIK.",
+   "poin_penting": "Menegaskan Pajak Masukan yang dapat diperhitungkan dalam kelebihan pembayaran: yang telah dikreditkan dan tercantum dalam faktur pajak yang dilaporkan penjualnya, dokumen yang dipersamakan, atau PPN yang dibayar sendiri.\nKredit pajak yang tidak memenuhi syarat tersebut tidak diperhitungkan.\nKetentuan pengembalian pendahuluan PPN untuk SPC atau KIK sebagai PKP berisiko rendah pada masa perolehan real estat (Pasal 7) disesuaikan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3808,
+   "isi": "Perubahan kedua PMK 48/2023 tentang PPh dan PPN atas emas perhiasan, emas batangan, dan batu permata. Berlaku 1 Agustus 2025.",
+   "poin_penting": "PPh 22 tidak dipungut atas penjualan emas perhiasan atau emas batangan kepada konsumen akhir, wajib pajak PPh final UMKM yang menyerahkan surat keterangan, atau pemegang SKB PPh 22.\nPengecualian juga berlaku untuk penjualan emas batangan kepada usaha bulion yang telah berizin OJK.\nPengecualian tersebut berlaku tanpa perlu surat keterangan bebas.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3814,
+   "isi": "Mengubah PMK 11/2025 tentang nilai lain sebagai DPP dan besaran tertentu PPN, terutama untuk jasa agen asuransi, pialang asuransi, dan kegiatan membangun sendiri. Berlaku 1 Agustus 2025.",
+   "poin_penting": "PPN atas komisi agen asuransi: 10% × 11/12 × tarif PPN × komisi.\nPPN atas komisi pialang asuransi atau reasuransi: 20% × 11/12 × tarif PPN × komisi.\nPPN kegiatan membangun sendiri: 20% × 11/12 × tarif PPN × biaya membangun (tanpa biaya tanah), atau efektif sekitar 2,2%.\nKomisi dihitung sebelum dipotong PPh atau pungutan lain.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3825,
+   "isi": "Perubahan ketiga PMK 81/2024 (Coretax). Ketentuan PPh Pasal 22 dan perpajakan aset kripto dikeluarkan dari PMK 81/2024 karena kini diatur dalam peraturan tersendiri.",
+   "poin_penting": "Bagian tentang PPh Pasal 22 (Pasal 217–225) dihapus dari PMK 81/2024; ketentuannya kini ada di PMK 51/2025.\nBagian tentang PPN dan PPh atas transaksi aset kripto (Pasal 340–369) dihapus.\nSejumlah definisi terkait (Pasal 1 angka 199–206) dan lampiran yang berkaitan ikut dihapus.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2465,
+   "isi": "Mengubah PER-04/PJ/2018 tentang tata cara pendaftaran lembaga keuangan dalam rangka pertukaran informasi keuangan otomatis (AEOI).",
+   "poin_penting": "Perubahan data lembaga keuangan pelapor atau nonpelapor dapat diajukan atas permohonan atau dilakukan secara jabatan.\nData yang dapat diubah antara lain kategori, jenis, kegiatan usaha, jenis rekening yang dikecualikan, identitas lembaga, dan identitas petugas pelaksana.\nPermohonan disampaikan lewat laman DJP dengan Formulir Pendaftaran, atau langsung atau lewat pos ke KPP/KP2KP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3861,
+   "isi": "Menetapkan badan atau perwakilan lembaga internasional yang tidak dikenakan PBB-P2 dan BPHTB.",
+   "poin_penting": "Objek PBB-P2 milik badan atau perwakilan lembaga internasional dalam lampiran tidak dikenakan PBB-P2.\nBPHTB tidak dikenakan bila lembaga tersebut tidak menjalankan usaha atau kegiatan di luar fungsi dan tugasnya.\nMencabut PMK 147/PMK.07/2010 dan 148/PMK.07/2010.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4073,
+   "isi": "Pedoman penilaian PBB-P2 bagi pemerintah daerah: objek pajak, penilaian massal dan individual, serta penetapan NJOP.",
+   "poin_penting": "Kawasan perkebunan, perhutanan, dan pertambangan bukan objek PBB-P2 karena merupakan kewenangan pemerintah pusat.\nNJOP bumi dinilai lewat Nilai Indikasi Rata-rata (NIR) per zona nilai tanah; NJOP bangunan lewat Daftar Biaya Komponen Bangunan (DBKB).\nKepala daerah menetapkan NJOP setiap 3 tahun, kecuali objek tertentu yang dapat ditetapkan setiap tahun.\nDasar pengenaan PBB-P2 ditetapkan 20% sampai 100% dari NJOP setelah dikurangi NJOP tidak kena pajak.\nLampiran memuat teknik penilaian dan contoh perhitungan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 25,
+   "isi": "Ketentuan umum pajak daerah dan retribusi daerah, sebagai pelaksanaan UU HKPD.",
+   "poin_penting": "Pajak provinsi: PKB, BBNKB, PAB, PAP, PBBKB, Pajak Rokok, dan Opsen Pajak MBLB.\nPajak kabupaten/kota: PBB-P2, BPHTB, PBJT (makanan/minuman, tenaga listrik, perhotelan, parkir, kesenian dan hiburan), Reklame, PAT, MBLB, Sarang Burung Walet, serta Opsen PKB dan Opsen BBNKB.\nMengatur masa dan saat terutang pajak, tata cara pemungutan, pemeriksaan, penagihan, keberatan, dan insentif fiskal daerah.\nInsentif fiskal daerah ditetapkan dengan Peraturan Kepala Daerah dan diberitahukan kepada DPRD.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4335,
+   "isi": "Pemungutan Pajak Barang dan Jasa Tertentu (PBJT) atas tenaga listrik oleh pemerintah daerah.",
+   "poin_penting": "Objeknya konsumsi tenaga listrik oleh pengguna akhir; subjeknya konsumen tenaga listrik.\nDikecualikan antara lain konsumsi instansi pemerintah, perwakilan asing (asas timbal balik), rumah ibadah, dan panti sosial.\nTarif paling tinggi 10%; untuk industri dan pertambangan migas dari sumber lain paling tinggi 3%; listrik yang dihasilkan sendiri paling tinggi 1,5%.\nKetentuan rinci ditetapkan dalam Peraturan Daerah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3878,
+   "isi": "Batasan rumah umum, pondok boro, asrama mahasiswa dan pelajar, serta rumah pekerja yang dibebaskan dari PPN berdasarkan PP 49/2022.",
+   "poin_penting": "Rumah umum dan rumah pekerja: luas bangunan 21–36 m², luas tanah 60–200 m², dan harga jual tidak melebihi batasan di lampiran.\nHarus rumah pertama bagi masyarakat berpenghasilan rendah, ditempati sendiri, dan tidak dipindahtangankan selama 4 tahun.\nRumah umum wajib memiliki kode identitas rumah dari aplikasi kementerian perumahan dan/atau BP Tapera.\nPondok boro dan asrama mahasiswa dan pelajar dibebaskan bila diserahkan kepada koperasi, sekolah atau universitas, atau pemerintah, dengan pemberitahuan pemanfaatan fasilitas.\nFaktur pajak memuat keterangan \"PPN DIBEBASKAN BERDASARKAN PP NOMOR 49 Tahun 2022\"; bila syarat tidak terpenuhi atau rumah dialihkan dalam 4 tahun, PPN terutang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4153,
+   "isi": "Kriteria dan rincian barang kebutuhan pokok yang sangat dibutuhkan rakyat banyak, sebagaimana dirinci dalam lampiran.",
+   "poin_penting": "Jenisnya: beras dan gabah, jagung, sagu, kedelai, garam konsumsi, daging, telur, susu, buah-buahan, sayur-sayuran, ubi-ubian, bumbu-bumbuan, gula konsumsi, dan ikan.\nRincian dapat disesuaikan atas usulan kementerian pembina sektor.\nDitetapkan sebelum UU HPP; perlakuan PPN atas barang kebutuhan pokok sekarang perlu dibaca bersama ketentuan fasilitas PPN yang berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3918,
+   "isi": "PPN atas penyerahan hasil tembakau dengan nilai lain sebagai DPP.",
+   "poin_penting": "PPN dikenakan atas penyerahan hasil tembakau oleh produsen dalam negeri atau importir.\nDPP nilai lain: 100/(100+t) × harga jual eceran, dengan t tarif PPN.\nPPN terutang 9,9% × HJE sejak 1 April 2022, dan 10,7% × HJE saat tarif PPN 12% diberlakukan.\nBila PPN atas hasil tembakau impor telah dilunasi, tidak dikenakan lagi PPN impor.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3937,
+   "isi": "PPN atas penyerahan pupuk bersubsidi untuk sektor pertanian.",
+   "poin_penting": "PPN atas bagian harga yang disubsidi dibayar pemerintah; atas bagian yang tidak disubsidi dibayar pembeli.\nDPP menggunakan nilai lain, dengan formula terpisah untuk bagian bersubsidi dan tidak bersubsidi.\nHarga eceran tertinggi mengacu pada ketetapan menteri pertanian.",
    "oleh": "tulis",
    "draf": false
   }

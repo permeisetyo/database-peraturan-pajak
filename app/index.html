@@ -486,6 +486,8 @@ html[data-theme=dark] .kp.cfx{background:radial-gradient(120% 70% at 50% 40%,rgb
 .trft{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .trft i{font-style:normal;display:flex;flex-direction:column;align-items:center;min-width:calc(var(--u)*46);padding:3px 5px;border-radius:8px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font:700 calc(var(--u)*12) var(--body);font-variant-numeric:tabular-nums}
 .trft i small{font:600 calc(var(--u)*9.5) var(--body);color:var(--mute)}
+.fvl .fvp{min-height:60vw;background:var(--tile)}
+.trfa{display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;margin-bottom:10px;border-radius:12px;background:var(--acc-soft);color:var(--acc-ink);text-align:left;font:700 calc(var(--u)*13.5) var(--body)}.trfa span{flex:1;display:flex;flex-direction:column;gap:2px}.trfa small{font:500 calc(var(--u)*11.5) var(--body);opacity:.8}.trfa i{font-style:normal;font-size:18px;opacity:.7}
 .trfm{margin:8px 2px 0;font-size:calc(var(--u)*12);line-height:1.45;color:var(--mute)}
 .rkp{margin:10px 0 0;padding-left:1.15em;display:grid;gap:7px}.rkp li{line-height:1.5;font-size:calc(var(--u)*13.5)}.rkp li::marker{color:var(--acc)}
 .lanj{display:block;width:100%;margin:10px 0 4px;padding:12px;border-radius:12px;background:var(--acc-soft);color:var(--acc-ink);font:700 calc(var(--u)*13) var(--body)}
@@ -1734,10 +1736,15 @@ function openForm(file){$('fv').querySelector('.fvs').dataset.p=$('ps').classLis
  const n=l.gambar||0,base=file.replace(/\.pdf$/,'');
  $('fvB').innerHTML=n?Array.from({length:n},(_,k)=>`<div class="fvp"><img alt="Halaman ${k+1}" data-src="${esc(base)}-p${k+1}.png"><span>${k+1}/${n}</span></div>`).join(''):'<p class="fvm">Pratinjau belum tersedia untuk formulir ini. Gunakan Unduh untuk membuka PDF-nya.</p>';
  $('fvB').scrollTop=0;$('fv').classList.add('on');lockBase();
- let gagal=0;$('fvB').querySelectorAll('img').forEach(im=>{cached(im.dataset.src).then(b=>{im.src=URL.createObjectURL(b)}).catch(()=>{if(!gagal++)$('fvB').insertAdjacentHTML('afterbegin','<p class="fvm">Pratinjau formulir belum bisa dimuat. Periksa koneksi internet, lalu buka lagi.</p>');im.parentNode.remove()})});
+ let gagal=0;const muat=im=>{if(im._m)return;im._m=1;cached(im.dataset.src).then(b=>{if(!im._m)return;im.src=URL.createObjectURL(b);im.onload=()=>{im.parentNode.style.minHeight=im.parentNode.offsetHeight+'px'}}).catch(()=>{im._m=0;if(!gagal++)$('fvB').insertAdjacentHTML('afterbegin','<p class="fvm">Pratinjau belum bisa dimuat. Periksa koneksi internet, lalu buka lagi.</p>')})};
+ const lepas=im=>{if(!im._m)return;im._m=0;if(im.src.startsWith('blob:'))URL.revokeObjectURL(im.src);im.removeAttribute('src')};
+ if(FV.io)FV.io.disconnect();
+ /* naskah panjang (ratusan halaman): halaman dimuat saat mendekati layar dan dilepas lagi saat jauh, supaya hemat memori */
+ if(n>8&&'IntersectionObserver' in window){$('fvB').classList.add('fvl');FV.io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?muat(e.target):lepas(e.target)),{root:$('fvB'),rootMargin:'1600px 0px'});$('fvB').querySelectorAll('img').forEach(im=>FV.io.observe(im))}
+ else{$('fvB').classList.remove('fvl');$('fvB').querySelectorAll('img').forEach(muat)}
 }
 function fvState(){const sv=!!FILES[FV.file];$('fvD').innerHTML=sv?`${ic('x',16)}Hapus unduhan`:`<span style="font-size:17px;line-height:0">⤓</span>Unduh`;$('fvD').classList.toggle('pri',!sv);$('fvOk').hidden=!sv}
-function closeForm(){$('fv').classList.remove('on');lockBase();$('fvB').querySelectorAll('img[src^="blob:"]').forEach(i=>URL.revokeObjectURL(i.src));if(S.slide===3)renderSimpan();refreshLp()}
+function closeForm(){if(FV&&FV.io){FV.io.disconnect();FV.io=null}$('fv').classList.remove('on');lockBase();$('fvB').querySelectorAll('img[src^="blob:"]').forEach(i=>URL.revokeObjectURL(i.src));if(S.slide===3)renderSimpan();refreshLp()}
 function refreshLp(){document.querySelectorAll('.lpi').forEach(x=>{const f=x.dataset.lp,l=findLamp(f)||Object.assign({file:f},FILES[f]||{});const n=document.createElement('div');n.innerHTML=lpItem(Object.assign({pid:l.peraturan_id},l),x.closest('#svL')?((per(l.pid||l.peraturan_id)||{}).nomor_lengkap||''):'');x.replaceWith(n.firstElementChild)})}
 async function fvDownload(){const file=FV.file,l=FV.l;
  if(FILES[file]){delete FILES[file];saveFiles();IDB.del(file).catch(()=>{});for(let k=1;k<=(l.gambar||0);k++)IDB.del(file.replace(/\.pdf$/,'')+'-p'+k+'.png').catch(()=>{});fvState();toast('Formulir dihapus dari perangkat');return}
@@ -2396,6 +2403,7 @@ function isiBertahap(el,isi){isi=tanpaLampiran(isi);
   return fmtIsi(isi.replace(/\s*\[Lampiran tidak ditampilkan[^\]]*\]\s*$/,''),CF.re)+`<div class="trf"><p class="trfm" style="margin-top:0">Lampiran peraturan ini berupa tabel tarif. Tabelnya ditampilkan tersendiri di kartu ringkasan.</p><button class="lanj" data-kesum>Buka tabel tarif</button></div>`}if(isi.length<=ISI_POTONG*1.5){el._sisa='';return fmtIsi(isi,CF.re)}const c=potongIsi(isi,ISI_POTONG);el._sisa=isi.slice(c);return fmtIsi(isi.slice(0,c),CF.re)+lanjBtn(el)}
 /* ===== lampiran tabel tarif (kode HS × tarif per tahun) yang disusun ulang dari PDF resmi: tarif/<id>.json ===== */
 const TRF={};
+const namaSitus=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(_){return''}};
 async function trfMuat(pid){if(TRF[pid]!==undefined)return TRF[pid];const k='tarif/'+pid+'.json';
  let j=null;try{const c=await IDB.get(k).catch(()=>null);if(c)j=c}catch(_){}
  if(!j){try{const b=await ambilBerkas(k);j=JSON.parse(await b.text());IDB.put(k,j).catch(()=>{})}catch(_){j=null}}
@@ -2405,9 +2413,15 @@ const trfV=v=>/^\d+(?:[.,]\d+)?$/.test(v)?v+'%':esc(v);
 function trfBaris(x,kol){if(x.g)return `<p class="trfg">${esc(x.g)}</p>`;
  return `<div class="trfr"><div class="trfh"><b>${esc(x.hs)}</b><span>${esc(x.u||'')}</span></div><div class="trft">${x.t.map((v,i)=>`<i><small>${esc(kol[i])}</small>${trfV(v)}</i>`).join('')}</div></div>`}
 async function trfIsi(el,pid){const box=el.querySelector('[data-trf]');if(!box)return;const j=await trfMuat(pid);if(!box.isConnected)return;
- if(!j||!j.baris||!j.baris.length){box.innerHTML=`<p class="trfm">Lampiran berupa tabel tarif yang panjang dan belum bisa disusun dari naskah. Lihat naskah resmi.</p>`;return}
+ const p=per(pid)||{},asli=p.url_sumber&&/^https?:/.test(p.url_sumber)&&!/^https?:\/\/[^/]+\/?$/.test(p.url_sumber)?p.url_sumber:(j&&j.pdf)||p.file_pdf||'';
+ const la=(j&&j.lampiran&&j.lampiran.file)?(findLamp(j.lampiran.file)||j.lampiran):null;
+ const lnk=la?`<button class="trfa" data-lpbuka="${esc(la.file)}">${ic('doc',15)}<span>Lihat naskah asli lampiran<small>${esc(la.halaman||'')}${la.gambar?` · ${la.gambar} halaman`:''}</small></span><i>›</i></button>`
+  :asli?`<button class="trfa" data-naskah="${esc(asli)}">${ic('ext',15)}<span>Buka naskah asli lampiran<small>${esc(namaSitus(asli))}</small></span><i>›</i></button>`:'';
+ box.onclick=e=>{const b=e.target.closest('[data-naskah]');if(b){e.preventDefault();bukaSumber0(b.dataset.naskah);return}
+  const f=e.target.closest('[data-lpbuka]');if(f){e.preventDefault();if(!findLamp(f.dataset.lpbuka)&&la){DB.lampiran=(DB.lampiran||[]).concat([la])}openForm(f.dataset.lpbuka)}};
+ if(!j||!j.baris||!j.baris.length){box.innerHTML=lnk+`<p class="trfm">Lampiran berupa tabel tarif yang panjang dan belum bisa disusun dari naskah. Lihat naskah asli lampiran di atas.</p>`;return}
  const pos=j.baris.filter(x=>x.hs),kol=j.kolom,rentang=kol.length>1?`${kol[0]}–${kol[kol.length-1]}`:kol[0];
- box.innerHTML=`<div class="trfk"><small>${pos.length.toLocaleString('id-ID')} pos tarif · ${esc(rentang)}</small></div>
+ box.innerHTML=lnk+`<div class="trfk"><small>${pos.length.toLocaleString('id-ID')} pos tarif · ${esc(rentang)}</small></div>
  <label class="trfq">${ic('search',15)}<input type="search" inputmode="search" placeholder="Cari kode HS atau uraian barang" autocomplete="off"></label>
  <div class="trfl"></div>${j.gagal&&j.gagal.length?`<p class="trfm">${j.gagal.length.toLocaleString('id-ID')} pos tarif tidak bisa disusun otomatis dari naskah (mis. ${j.gagal.slice(0,3).map(g=>esc(g.hs)+' hal. '+g.h).join(', ')}). Untuk pos tersebut, lihat naskah resmi.</p>`:''}
  <p class="trfm">Disusun otomatis dari PDF naskah resmi${j.halaman?` (hal. ${j.halaman[0]}–${j.halaman[1]})`:''}. Cocokkan dengan naskah resmi sebelum digunakan.</p>`;
@@ -2488,7 +2502,7 @@ function cfSumCard(i){
  ${sec('Aturan ini terhadap aturan lain',rw.b.length?`<div class="tl">${rw.b.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan induk',tr.up.length?`<div class="tl">${tr.up.map(o=>tli(o,'Dilaksanakan dari','ref')).join('')}</div>`:'')}
  ${sec('Aturan pelaksana · '+tr.down.length,tr.down.length?`<div class="tl">${tr.down.map(o=>tli(o,o._j.nama)).join('')}</div>`:'')}
- ${sec('Lampiran · '+lp.length+(lp.some(l=>l.file)?' formulir · ketuk untuk membuka':''),lp.length?lampHTML(lp):'')}
+ ${sec('Lampiran · '+lp.length+(lp.some(l=>l.file)?(lp.every(l=>l.jenis==='naskah')?' · ketuk untuk membuka':' formulir · ketuk untuk membuka'):''),lp.length?lampHTML(lp):'')}
 
  ${k?`<div class="lnk">`:''}${k?(k.url?`<a href="${esc(k.url)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`:`<a href="#" data-act="kalk" data-k="${esc(k.nama)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`):''}${k?'</div>':''}
  ${np?`<p class="nn">Geser ke kiri untuk membaca pasal ›</p>`:''}</div>${np?csbHtml():''}`;

@@ -193,6 +193,36 @@ def kandidat(db):
     return out
 
 
+def awal_lampiran(pdf, cadangan=None):
+    """Halaman pertama lampiran: halaman yang diawali kata LAMPIRAN (dicari di 40 halaman pertama)."""
+    from pypdf import PdfReader
+    rd = PdfReader(pdf)
+    for i, pg in enumerate(rd.pages[:40], 1):
+        try: t = (pg.extract_text() or '')[:400]
+        except Exception: t = ''
+        if re.search(r'^\s*LAMPIRAN\b', t, re.M) and i > 1: return i, len(rd.pages)
+    return (cadangan or 1), len(rd.pages)
+
+
+def gambar_lampiran(pdf, pid, mulai, akhir):
+    """Halaman lampiran naskah asli dijadikan berkas lampiran aplikasi (PDF + gambar per halaman), sama seperti
+    pratinjau formulir: lampiran/tarif-<id>/01.pdf dan 01-p1.png, 01-p2.png, ..."""
+    from pypdf import PdfReader, PdfWriter
+    import pecah_lampiran as PL
+    keluar = os.path.join(ROOT, 'lampiran', f'tarif-{pid}')
+    if os.path.isdir(keluar):
+        for fn in os.listdir(keluar): os.remove(os.path.join(keluar, fn))
+    os.makedirs(keluar, exist_ok=True)
+    rd = PdfReader(pdf); w = PdfWriter()
+    for h in range(mulai, akhir + 1): w.add_page(rd.pages[h - 1])
+    w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+    p = os.path.join(keluar, '01.pdf')
+    with open(p, 'wb') as fh: w.write(fh)
+    n = PL.gambar(p, os.path.join(keluar, '01'))
+    return {'peraturan_id': pid, 'gambar': n, 'kelompok': '', 'nomor_form': None, 'judul': 'Lampiran naskah asli (tabel tarif)',
+            'halaman': f'hlm. {mulai}–{akhir}', 'file': f'lampiran/tarif-{pid}/01.pdf', 'ukuran': os.path.getsize(p), 'url': None, 'jenis': 'naskah'}
+
+
 def unduh(url, ke):
     import jdih
     r = jdih.ambil(url); r.raise_for_status()
@@ -227,8 +257,18 @@ def main():
                     if not url: raise ValueError('URL PDF tidak ditemukan')
                     pdf = os.path.join(td, 'n.pdf'); unduh(url, pdf)
                 r = susun(pdf)
-            if not r: raise ValueError('tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?)')
-            r = dict({'id': p['id'], 'peraturan': p.get('nomor_lengkap'), 'pdf': info.get('pdf')}, **r)
+                # halaman asli lampiran untuk penampil di aplikasi (juga bila tabelnya tidak bisa disusun)
+                try:
+                    m, n = awal_lampiran(pdf, (r or {}).get('halaman', [None])[0] if r and r.get('halaman') else None)
+                    lamp = gambar_lampiran(pdf, p['id'], m, n); info['lampiran'] = lamp['halaman'] + f", {lamp['gambar']} gambar"
+                except Exception as e:
+                    lamp = None; print('  ! gambar lampiran gagal:', e)
+            if not r:
+                if lamp:
+                    json.dump({'id': p['id'], 'peraturan': p.get('nomor_lengkap'), 'pdf': info.get('pdf'), 'kolom': [], 'baris': [], 'gagal': [], 'halaman': None, 'lampiran': lamp},
+                              open(os.path.join(KELUAR, f"{p['id']}.json"), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+                raise ValueError('tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?)' + (' — halaman asli lampiran tetap disimpan' if lamp else ''))
+            r = dict({'id': p['id'], 'peraturan': p.get('nomor_lengkap'), 'pdf': info.get('pdf'), 'lampiran': lamp}, **r)
             json.dump(r, open(os.path.join(KELUAR, f"{p['id']}.json"), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
             nb = sum(1 for x in r['baris'] if 'hs' in x)
             info.update(ok=True, kolom=r['kolom'], baris=nb, judul_kelompok=len(r['baris']) - nb, gagal=len(r['gagal']),

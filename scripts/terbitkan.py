@@ -129,6 +129,20 @@ def terapkan_tambahan(db):
         else: p.pop('teks_ocr', None)
         if info.get('pdf') and not p.get('file_pdf'): p['file_pdf'] = info['pdf']
 
+def terapkan_lampiran_tarif(db):
+    """Halaman asli lampiran tabel tarif (scripts/tarif.py) dimasukkan ke tabel lampiran, tampil seperti formulir."""
+    d = os.path.join(ROOT, 'data', 'tarif')
+    if not os.path.isdir(d): return 0
+    baru = []
+    for fn in os.listdir(d):
+        if not re.match(r'^\d+\.json$', fn): continue
+        try: l = json.load(open(os.path.join(d, fn), encoding='utf8')).get('lampiran')
+        except Exception: l = None
+        if l and os.path.exists(os.path.join(ROOT, l['file'])): baru.append(l)
+    files = {l['file'] for l in baru}
+    db['lampiran'] = [x for x in db.get('lampiran', []) if x.get('file') not in files] + baru
+    return len(baru)
+
 def terapkan_ringkasan_tulis(db):
     """data/ringkasan_tulis.json: ringkasan yang ditulis dari naskah (bukan teks resmi). Menggantikan ringkasan lama
     untuk peraturan yang sama; ditandai oleh='tulis' supaya aplikasi memberi catatan "cocokkan dengan naskah resmi"."""
@@ -250,6 +264,8 @@ def main():
     terapkan_tambahan(db)
     nt = terapkan_topik_tambahan(db)
     nr = terapkan_ringkasan_tulis(db)
+    nl = terapkan_lampiran_tarif(db)
+    if nl: print(f'Lampiran tabel tarif: {nl} naskah')
     if nr: print(f'Ringkasan tertulis: {nr} peraturan')
     if nt: print(f'Topik tambahan diterapkan: {nt} pasangan peraturan-topik')
     tetapkan_status(db)

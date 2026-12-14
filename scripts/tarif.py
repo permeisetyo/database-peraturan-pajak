@@ -66,6 +66,26 @@ def batas_uraian(words, batas_bawah):
     return None
 
 
+def celah_kolom(words, atas, x_hs, kiri_tarif):
+    """Batas kolom uraian Indonesia | Inggris tanpa kepala tabel: celah vertikal terlebar (tidak dilewati kata mana pun)
+    di antara kolom kode HS dan kolom tarif. Kata dalam satu sel tidak pernah menyeberangi garis kolom."""
+    zona = [w for w in words if w['top'] >= atas - 3 and w['x0'] > x_hs + 30 and w['x1'] < kiri_tarif - 2 and not HS.match(w['text'])]
+    if len(zona) < 20: return None
+    lo, hi = int(min(w['x0'] for w in zona)), int(max(w['x1'] for w in zona)) + 1
+    isi = [0] * (hi - lo + 1)
+    for w in zona:
+        for x in range(int(w['x0']) - lo, int(w['x1']) - lo + 1): isi[x] += 1
+    best = (0, None); i = 0
+    while i < len(isi):
+        if isi[i] == 0:
+            j = i
+            while j < len(isi) and isi[j] == 0: j += 1
+            if j - i > best[0] and i > 15 and j < len(isi) - 15: best = (j - i, lo + (i + j) / 2)
+            i = j
+        else: i += 1
+    return best[1] if best[0] >= 3 else None
+
+
 def baca_halaman(pg, nomor, keadaan):
     words = pg.extract_words(x_tolerance=1.5, y_tolerance=2, keep_blank_chars=False, use_text_flow=False)
     if not words: return []
@@ -73,6 +93,9 @@ def baca_halaman(pg, nomor, keadaan):
     if len(hs_kata) < 2: return []
     atas = min(w['top'] for w in hs_kata)
     k = kolom_tahun(words, atas)
+    baku = keadaan.get('baku')
+    # kepala tabel halaman ini tidak lengkap (mis. halaman pertama, kepala bertingkat): pakai kepala yang paling umum
+    if baku and (not k or len(k['kol']) != len(baku['kol'])): k = baku
     if k: keadaan['kolom'] = k; keadaan['batas_en'] = batas_uraian(words, atas) or keadaan.get('batas_en')
     k = keadaan.get('kolom')
     if not k: return []
@@ -82,7 +105,7 @@ def baca_halaman(pg, nomor, keadaan):
     xs = sorted(w['x0'] for w in hs_kata if w['x1'] < kiri_tarif)
     if not xs: return []
     x_hs = xs[len(xs) // 2]
-    batas_en = keadaan.get('batas_en')
+    batas_en = keadaan.get('batas_en') or celah_kolom(words, atas, x_hs, kiri_tarif)
     hasil = []; cur = None
     for b in baris_kata([w for w in words if w['top'] >= atas - 3]):
         hs = next((w for w in b['w'] if HS.match(w['text']) and abs(w['x0'] - x_hs) < 25), None)
@@ -114,10 +137,29 @@ def baca_halaman(pg, nomor, keadaan):
     return hasil
 
 
+def kepala_baku(d, mulai=1):
+    """Lintasan pertama: kepala tabel (kolom tahun) yang paling sering muncul di seluruh halaman."""
+    from collections import Counter
+    hit = Counter(); contoh = {}
+    for n, pg in enumerate(d.pages, 1):
+        if n < mulai: continue
+        try:
+            words = pg.extract_words(x_tolerance=1.5, y_tolerance=2, keep_blank_chars=False, use_text_flow=False)
+            hs = [w for w in words if HS.match(w['text'])]
+            if len(hs) < 2: continue
+            k = kolom_tahun(words, min(w['top'] for w in hs))
+        except Exception: continue
+        if k:
+            kunci = tuple(c['label'] for c in k['kol']); hit[kunci] += 1; contoh.setdefault(kunci, k)
+        pg.flush_cache() if hasattr(pg, 'flush_cache') else None
+    return contoh[hit.most_common(1)[0][0]] if hit else None
+
+
 def susun(pdf, mulai=1):
     import pdfplumber
     keadaan = {}; semua = []; hal = []
     with pdfplumber.open(pdf) as d:
+        keadaan['baku'] = kepala_baku(d, mulai)
         for n, pg in enumerate(d.pages, 1):
             if n < mulai: continue
             try: r = baca_halaman(pg, n, keadaan)

@@ -129,6 +129,17 @@ def terapkan_tambahan(db):
         else: p.pop('teks_ocr', None)
         if info.get('pdf') and not p.get('file_pdf'): p['file_pdf'] = info['pdf']
 
+def terapkan_ringkasan_tulis(db):
+    """data/ringkasan_tulis.json: ringkasan yang ditulis dari naskah (bukan teks resmi). Menggantikan ringkasan lama
+    untuk peraturan yang sama; ditandai oleh='tulis' supaya aplikasi memberi catatan "cocokkan dengan naskah resmi"."""
+    f = os.path.join(ROOT, 'data', 'ringkasan_tulis.json')
+    if not os.path.exists(f): return 0
+    baru = {r['peraturan_id']: dict(r, oleh='tulis', draf=False) for r in json.load(open(f, encoding='utf8'))}
+    ada = {p['id'] for p in db['peraturan']}
+    baru = {k: v for k, v in baru.items() if k in ada}
+    db['ringkasan'] = [r for r in db.get('ringkasan', []) if r['peraturan_id'] not in baru] + list(baru.values())
+    return len(baru)
+
 def terapkan_topik_tambahan(db):
     """data/topik_tambahan.json: {nomor_lengkap: [id topik]} untuk peraturan yang topiknya tidak terdeteksi otomatis."""
     f = os.path.join(ROOT, 'data', 'topik_tambahan.json')
@@ -238,6 +249,8 @@ def main():
     masuk = [x for x in masuk if x[1] in ada]   # entri keliru yang terbaca ulang tidak dihitung sebagai peraturan baru
     terapkan_tambahan(db)
     nt = terapkan_topik_tambahan(db)
+    nr = terapkan_ringkasan_tulis(db)
+    if nr: print(f'Ringkasan tertulis: {nr} peraturan')
     if nt: print(f'Topik tambahan diterapkan: {nt} pasangan peraturan-topik')
     tetapkan_status(db)
     n = rapikan_semua_pasal()

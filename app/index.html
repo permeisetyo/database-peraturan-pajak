@@ -487,6 +487,7 @@ html[data-theme=dark] .kp.cfx{background:radial-gradient(120% 70% at 50% 40%,rgb
 .trft i{font-style:normal;display:flex;flex-direction:column;align-items:center;min-width:calc(var(--u)*46);padding:3px 5px;border-radius:8px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font:700 calc(var(--u)*12) var(--body);font-variant-numeric:tabular-nums}
 .trft i small{font:600 calc(var(--u)*9.5) var(--body);color:var(--mute)}
 .trfm{margin:8px 2px 0;font-size:calc(var(--u)*12);line-height:1.45;color:var(--mute)}
+.rkp{margin:10px 0 0;padding-left:1.15em;display:grid;gap:7px}.rkp li{line-height:1.5;font-size:calc(var(--u)*13.5)}.rkp li::marker{color:var(--acc)}
 .lanj{display:block;width:100%;margin:10px 0 4px;padding:12px;border-radius:12px;background:var(--acc-soft);color:var(--acc-ink);font:700 calc(var(--u)*13) var(--body)}
 .cf .txt{padding-bottom:16px;-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),transparent);mask-image:linear-gradient(#000 calc(100% - 22px),transparent)}
 .cf.cur .txt{user-select:text;-webkit-user-select:text}
@@ -1957,7 +1958,9 @@ function brMuat(paksa){
  fetch(UPD_BASE+'berita.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(j&&Array.isArray(j.berita)){BR.d=j;lsSet('dbpp.berita',JSON.stringify(j));renderBerita()}})
   .catch(()=>{if(!BR.d){BR.d=UPD_URL?{berita:[],gagal:true}:BR_CONTOH;renderBerita()}})}
 function brTop(all){return all.find(b=>b.kategori==='kebijakan')||all[0]}
-function renderBerita(){const d=BR.d||{berita:[]},all=d.berita||[],top=brTop(all);
+/* berita yang halamannya galat di pajak.go.id (mis. 500) dilewati: disembunyikan 3 hari, lalu dicoba lagi */
+let BRRUSAK=lsJ('dbpp.brrusak',{});(()=>{const t=Date.now();let u=0;for(const k in BRRUSAK)if(t-BRRUSAK[k]>3*864e5){delete BRRUSAK[k];u=1}if(u)lsSet('dbpp.brrusak',JSON.stringify(BRRUSAK))})();
+function renderBerita(){const d=BR.d||{berita:[]},all=(d.berita||[]).filter(b=>!b.url||!BRRUSAK[b.url]),top=brTop(all);
  $('brUpd').textContent=d.contoh?'Contoh tampilan':d.diperbarui?'Diperbarui '+brTgl(d.diperbarui).toLowerCase():'';
  $('brBig').innerHTML=top?`${esc(BRK[top.kategori]||'Berita')}<small class="nwj">${esc(top.judul)}</small>`:`Berita<small class="nwj">${d.gagal?'Belum bisa dimuat':'Belum ada berita'}</small>`;
  $('brBig').onclick=top?()=>brBuka(top.id):null;
@@ -1997,6 +2000,8 @@ function bukaSumber(u,judul,b,daftar,indeks){if(!u)return;try{const C=window.Cap
  if(K&&K.open){brBacaDengar(K);BR.baca=b||null;BR.bacaDaftar=daftar&&daftar.length?daftar:(b?[b]:[]);const r=K.open({url:u,judul:judul||'',dark:document.documentElement.dataset.theme==='dark',warna:'#be123c',bookmark:!!(b&&b.url),tersimpan:brBmOn(b),tgl:b&&b.tanggal?new Date(String(b.tanggal).slice(0,10)+'T00:00').toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}):'',daftar:daftar&&daftar.length>1?daftar.map(x=>({url:x.url,judul:x.judul,tgl:x.tanggal?new Date(String(x.tanggal).slice(0,10)+'T00:00').toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}):'',tersimpan:brBmOn(x)})):null,indeks:daftar&&daftar.length>1?indeks:0});if(r&&r.catch)r.catch(()=>bukaSumber0(u));return}
  return bukaSumber0(u)}}catch(_){}window.open(u,'_blank','noopener')}
 function brBacaDengar(K){if(brBacaDengar.ok||!K.addListener)return;brBacaDengar.ok=1;
+ K.addListener('buang',e=>{const u=e&&e.url;if(!u)return;BR.bacaDaftar=(BR.bacaDaftar||[]).filter(x=>x.url!==u);BRRUSAK[u]=Date.now();lsSet('dbpp.brrusak',JSON.stringify(BRRUSAK));BR.perluRender=1});
+ K.addListener('tutup',()=>{if(BR.perluRender){BR.perluRender=0;setTimeout(renderBerita,450)}});
  K.addListener('pindah',e=>{const b=(BR.bacaDaftar||[])[e&&e.indeks];if(b){BR.baca=b;BR.cur=b}});
  K.addListener('bookmark',e=>{const b=(e&&e.url&&(BR.bacaDaftar||[]).find(x=>x.url===e.url))||BR.baca;if(b){brBmSet(b,!!(e&&e.on));toast(e&&e.on?'Berita disimpan · lihat di tab Simpan':'Berita dihapus dari simpanan')}})}
 function bukaSumber0(u){try{const C=window.Capacitor;if(C&&(!C.isPluginAvailable||C.isPluginAvailable('Browser'))){const B=(C.Plugins&&C.Plugins.Browser)||(C.registerPlugin&&C.registerPlugin('Browser'));if(B&&B.open){const r=B.open({url:u,toolbarColor:'#be123c'});if(r&&r.catch)r.catch(()=>window.open(u,'_blank','noopener'));return}}}catch(_){}window.open(u,'_blank','noopener')}
@@ -2475,7 +2480,7 @@ function cfSumCard(i){
   <div class="sgl">${info.map(x=>`<div class="ir"><span>${x[0]}</span><span>${esc(x[1])}</span></div>`).join('')}</div>
  ${p.teks_ocr?'<p class="ocrn">Teks pasal peraturan ini dibaca dari naskah hasil pindaian (OCR), jadi mungkin ada salah baca. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}
  ${rinciB(p).length?sec('Mulai berlaku bertahap',`<ul class="brt">${rinciB(p).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`):''}
- ${sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>`:'<p class="nn">Belum ada ringkasan untuk peraturan ini.</p>')}
+ ${sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>${r.poin_penting?`<ul class="rkp">${String(r.poin_penting).split('\n').filter(x=>x.trim()).map(x=>`<li>${esc(x.trim())}</li>`).join('')}</ul>`:''}${r.oleh==='tulis'?'<p class="nn">Ringkasan ini bukan teks resmi. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}`:'<p class="nn">Belum ada ringkasan untuk peraturan ini.</p>')}
  ${sec('Riwayat aturan ini',rw.a.length?`<div class="tl">${rw.a.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan ini terhadap aturan lain',rw.b.length?`<div class="tl">${rw.b.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan induk',tr.up.length?`<div class="tl">${tr.up.map(o=>tli(o,'Dilaksanakan dari','ref')).join('')}</div>`:'')}

@@ -58,7 +58,7 @@ def rapikan_semua_pasal():
     for fn in os.listdir(PASAL):
         fp = os.path.join(PASAL, fn); a = json.load(open(fp, encoding='utf8'))
         lama = json.dumps(a, ensure_ascii=False); bersih_judul(a)
-        for x in a: x['isi'] = TEKS.bersih_ocr(x.get('isi') or '')
+        for x in a: x['isi'] = TEKS.potong_lampiran(TEKS.bersih_ocr(x.get('isi') or ''))
         if json.dumps(a, ensure_ascii=False) != lama:
             json.dump(a, open(fp, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':')); n += 1
     return n

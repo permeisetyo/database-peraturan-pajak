@@ -120,3 +120,17 @@ def pecah_diktum(teks):
         if s: cur['isi'] = (cur['isi'] + ' ' + s).strip() if cur['isi'] and not re.match(r'^([a-z]|\d+)\.\s', s) else (cur['isi'] + '\n' + s).strip()
     for x in out: x['isi'] = re.sub(r'[ \t]+', ' ', x['isi']).strip()
     return [x for x in out if x['isi']]
+
+
+_PENUTUP_RE = re.compile(r'(BERITA|LEMBARAN)\s+NEGARA\s+REPUBLIK\s+INDONESIA\s+TAHUN\s+\d{4}\s+NOMOR\s+\d+', re.I)
+LAMPIRAN_DIPOTONG = '\n\n[Lampiran tidak ditampilkan karena terlalu panjang. Lihat naskah resmi.]'
+
+
+def potong_lampiran(teks, batas=150000):
+    """Pasal penutup yang ikut memuat seluruh lampiran hasil OCR (mis. tabel tarif, jutaan karakter) dipotong
+    setelah keterangan pengundangan "BERITA/LEMBARAN NEGARA ... TAHUN ... NOMOR ...". Hanya untuk teks > batas."""
+    if not teks or len(teks) <= batas or teks.endswith(LAMPIRAN_DIPOTONG): return teks
+    d = teks.find('Ditetapkan di')
+    m = _PENUTUP_RE.search(teks, d if d >= 0 else 0)
+    if not m or m.end() > batas: return teks
+    return teks[:m.end()].rstrip() + LAMPIRAN_DIPOTONG

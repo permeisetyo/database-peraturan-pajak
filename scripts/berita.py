@@ -159,13 +159,14 @@ def main():
             item = b or {'id': hashlib.sha1(u.encode()).hexdigest()[:12], 'url': u, 'instansi': instansi, 'jenis': jenis}
             item.update({'judul': judul, 'tanggal': d['tanggal'] or item.get('tanggal') or dt.date.today().isoformat(),
                          'diambil': item.get('diambil') or dt.date.today().isoformat()})
-            item['kategori'] = (ai or {}).get('kategori') or kategori_kw(judul, jenis)
-            item['topik'] = (ai or {}).get('topik') or topik_kw(judul, topik)
+            item['kategori'] = (ai or {}).get('kategori') or item.get('kategori') or kategori_kw(judul, jenis)
+            item['topik'] = (ai or {}).get('topik') or item.get('topik') or topik_kw(judul, topik)
             if ai:
                 item.update({'ringkasan': ai['ringkasan'], 'poin': ai['poin'], 'peraturan': ai['peraturan'], 'ai': True})
             ada[u] = item; baru += 1
             print('  +', item['tanggal'], judul[:80], '(ringkasan AI)' if ai else '')
     semua = sorted(ada.values(), key=lambda b: (b.get('tanggal') or '', b.get('diambil') or ''), reverse=True)[:SIMPAN]
+    for b in semua: b.pop('isi', None)   # bersihkan teks isi dari versi sebelumnya, bila ada
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({'diperbarui': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'), 'berita': semua},
               open(OUT, 'w', encoding='utf8'), ensure_ascii=False, indent=1)

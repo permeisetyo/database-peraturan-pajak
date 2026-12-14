@@ -36,6 +36,9 @@ def cari_pdf(p, td):
     from pypdf import PdfReader, PdfWriter
     import djp, jdih, bpk
     coba = []
+    lokal = os.path.join(ROOT, 'naskah', f"{p['id']}.pdf")   # PDF yang diunggah manual: naskah/<id>.pdf
+    if os.path.exists(lokal):
+        print('    sumber: naskah/ (unggahan manual)'); return lokal, 'naskah/' + os.path.basename(lokal), ['unggahan manual']
     def kandidat():
         u = p.get('url_sumber') or ''
         if 'pajak.go.id' in u and '/peraturan/' in u:

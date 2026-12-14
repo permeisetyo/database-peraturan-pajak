@@ -123,14 +123,37 @@ def pecah_diktum(teks):
 
 
 _PENUTUP_RE = re.compile(r'(BERITA|LEMBARAN)\s+NEGARA\s+REPUBLIK\s+INDONESIA\s+TAHUN\s+\d{4}\s+NOMOR\s+\d+', re.I)
-LAMPIRAN_DIPOTONG = '\n\n[Lampiran tidak ditampilkan karena terlalu panjang. Lihat naskah resmi.]'
+LAMPIRAN_DIPOTONG = '\n\n[Lampiran tidak ditampilkan karena berupa tabel panjang. Lihat naskah resmi.]'
 
 
 def potong_lampiran(teks, batas=150000):
-    """Pasal penutup yang ikut memuat seluruh lampiran hasil OCR (mis. tabel tarif, jutaan karakter) dipotong
-    setelah keterangan pengundangan "BERITA/LEMBARAN NEGARA ... TAHUN ... NOMOR ...". Hanya untuk teks > batas."""
-    if not teks or len(teks) <= batas or teks.endswith(LAMPIRAN_DIPOTONG): return teks
-    d = teks.find('Ditetapkan di')
-    m = _PENUTUP_RE.search(teks, d if d >= 0 else 0)
-    if not m or m.end() > batas: return teks
-    return teks[:m.end()].rstrip() + LAMPIRAN_DIPOTONG
+    """Lampiran (mis. tabel tarif bea masuk hasil OCR) yang ikut masuk ke teks pasal penutup dipotong:
+    setelah keterangan pengundangan "BERITA/LEMBARAN NEGARA ... TAHUN ... NOMOR ...", atau di judul LAMPIRAN
+    setelah "Ditetapkan di", atau tepat sebelum tabel (>= 12 kode HS dalam 2.500 karakter). Sama dengan app (lampMulai)."""
+    if not teks or len(teks) < 1500 or teks.rstrip().endswith(']') and '[Lampiran tidak ditampilkan' in teks[-150:]: return teks
+    # dipotong hanya bila sisanya memang lampiran tabel (atau teks raksasa) — Penjelasan PP/UU tidak ikut terpotong
+    tabel = lambda k: len(re.findall(r'\b\d{4}\.\d{2}(?:\.\d{2})?\b', teks[k:k + 60000])) >= 12
+    sisa = lambda k: k >= 0 and len(teks) - k > 800 and (len(teks) > batas or tabel(k))
+    k = -1
+    d = re.search(r'Ditetapkan\s+di\b', teks, re.I)
+    if d:
+        m = _PENUTUP_RE.search(teks, d.start())
+        if m and sisa(m.end()): k = m.end()
+        else:
+            l = re.compile(r'\bLAMPIRAN\b').search(teks, d.start())
+            if l and sisa(l.start()): k = l.start()
+    if k < 0:
+        pos = []
+        for m in re.finditer(r'\b\d{4}\.\d{2}(?:\.\d{2})?\b', teks):
+            pos.append(m.start())
+            if len(pos) >= 12 and m.start() - pos[-12] < 2500:
+                k0 = pos[-12]; w0 = max(0, k0 - 1500); w = teks[w0:k0]
+                h = re.search(r'\bLAMPIRAN\b|(?:\b(?:19|20)\d{2}\s+){3,}|(?:\(\d{1,2}\)\s*){4,}', w)
+                if h: c = w0 + h.start()
+                else:
+                    e = max(w.rfind('.\n'), w.rfind('. '))
+                    c = w0 + e + 1 if e >= 0 else k0
+                if sisa(c): k = c
+                break
+    if k < 0: return teks
+    return teks[:k].rstrip() + LAMPIRAN_DIPOTONG

@@ -33,6 +33,12 @@ jobs:
       - name: Pasang alat PDF
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - run: pip install -q -r requirements.txt
+      - name: Cek skrip
+        run: |
+          for f in scripts/formulir.py scripts/pecah_lampiran.py scripts/lengkapi.py scripts/jdih.py scripts/terbitkan.py; do
+            test -f "$f" || { echo "::error::$f belum ada di repo. Unggah folder scripts dari perbarui-repo-12."; exit 1; }
+          done
+          grep -q terapkan_formulir scripts/terbitkan.py || { echo "::error::scripts/terbitkan.py masih versi lama. Unggah ulang dari perbarui-repo-12."; exit 1; }
       - name: Pecah formulir
         run: python scripts/formulir.py --id ${{ inputs.id || '20 28 2487 4026 2858 2720 4673 3866 1804 3575 2722 33' }}
       - name: Buat paket
@@ -42,7 +48,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data lampiran
-          git diff --cached --quiet || (git commit -q -m "Formulir $(date -u +%F\ %H:%M)" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Formulir $(date -u +%F\ %H:%M)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; echo "push ditolak, coba lagi ($i)"; sleep $((i*5)); done
+          exit 1
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

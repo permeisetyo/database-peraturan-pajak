@@ -476,7 +476,18 @@ html[data-theme=dark] .kp.cfx{background:radial-gradient(120% 70% at 50% 40%,rgb
 .cf{position:absolute;left:50%;top:max(0px,calc((100% - var(--ch) - 70px) / 2));width:var(--cw);height:var(--ch);margin-left:calc(var(--cw) / -2);display:flex;flex-direction:column;padding:14px 14px 0;background:var(--card);border-radius:22px;box-shadow:0 22px 50px rgb(0 0 0/.55);will-change:transform;cursor:grab}
 .cf .shd{position:absolute;inset:0;border-radius:inherit;background:#000;opacity:0;pointer-events:none}
 .cf:not(.cur) .txt{overflow:hidden}.cf:not(.cur) .cn,.cf:not(.cur) .mnv{pointer-events:none}
-.cf .txt .lanj{display:block;width:100%;margin:10px 0 4px;padding:12px;border-radius:12px;background:var(--acc-soft);color:var(--acc-ink);font:700 calc(var(--u)*13) var(--body)}
+.cf .txt .trf{margin:14px 0 4px;padding:12px;border-radius:16px;background:var(--tile);box-shadow:inset 0 0 0 1px var(--line)}
+.trfk{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}.trfk b{font:800 calc(var(--u)*14) var(--head)}.trfk small{color:var(--mute);font:600 calc(var(--u)*11.5) var(--body)}
+.trfq{display:flex;align-items:center;gap:8px;padding:9px 11px;border-radius:12px;background:var(--card);color:var(--mute);box-shadow:inset 0 0 0 1px var(--line);margin-bottom:8px}
+.trfq input{flex:1;min-width:0;border:0;outline:0;background:none;color:var(--ink);font:500 calc(var(--u)*14) var(--body)}
+.trfg{margin:12px 2px 4px;font:700 calc(var(--u)*12.5)/1.35 var(--body);color:var(--acc-ink)}
+.trfr{padding:9px 2px;border-top:1px solid var(--line)}
+.trfh{display:flex;gap:8px;align-items:baseline}.trfh b{flex:none;font:800 calc(var(--u)*13.5) var(--head);font-variant-numeric:tabular-nums}.trfh span{font-size:calc(var(--u)*13);line-height:1.4}
+.trft{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.trft i{font-style:normal;display:flex;flex-direction:column;align-items:center;min-width:calc(var(--u)*46);padding:3px 5px;border-radius:8px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font:700 calc(var(--u)*12) var(--body);font-variant-numeric:tabular-nums}
+.trft i small{font:600 calc(var(--u)*9.5) var(--body);color:var(--mute)}
+.trfm{margin:8px 2px 0;font-size:calc(var(--u)*12);line-height:1.45;color:var(--mute)}
+.lanj{display:block;width:100%;margin:10px 0 4px;padding:12px;border-radius:12px;background:var(--acc-soft);color:var(--acc-ink);font:700 calc(var(--u)*13) var(--body)}
 .cf .txt{padding-bottom:16px;-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),transparent);mask-image:linear-gradient(#000 calc(100% - 22px),transparent)}
 .cf.cur .txt{user-select:text;-webkit-user-select:text}
 .kp.fvx{z-index:56;display:flex;align-items:stretch;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 10px) 10px calc(env(safe-area-inset-bottom,0px) + 10px)}
@@ -2375,7 +2386,33 @@ function lampMulai(t){
  return -1}
 function tanpaLampiran(t){if(!t||t.endsWith(LAMP_NOTE)||/\[Lampiran tidak ditampilkan/.test(t.slice(-120)))return t;const k=lampMulai(t);return k<0?t:t.slice(0,k).replace(/\s+$/,'')+LAMP_NOTE}
 function potongIsi(t,n){if(t.length<=n)return n;const k=t.lastIndexOf('\n',n);return k>n*.6?k:n}
-function isiBertahap(el,isi){isi=tanpaLampiran(isi);if(isi.length<=ISI_POTONG*1.5){el._sisa='';return fmtIsi(isi,CF.re)}const c=potongIsi(isi,ISI_POTONG);el._sisa=isi.slice(c);return fmtIsi(isi.slice(0,c),CF.re)+lanjBtn(el)}
+function isiBertahap(el,isi){isi=tanpaLampiran(isi);
+ if(/\[Lampiran tidak ditampilkan karena berupa tabel panjang/.test(isi.slice(-120))){const pid=CF.pid;setTimeout(()=>trfIsi(el,pid),0);
+  return fmtIsi(isi.replace(/\s*\[Lampiran tidak ditampilkan[^\]]*\]\s*$/,''),CF.re)+`<div class="trf" data-trf><p class="trfm">Memuat tabel tarif lampiran…</p></div>`}if(isi.length<=ISI_POTONG*1.5){el._sisa='';return fmtIsi(isi,CF.re)}const c=potongIsi(isi,ISI_POTONG);el._sisa=isi.slice(c);return fmtIsi(isi.slice(0,c),CF.re)+lanjBtn(el)}
+/* ===== lampiran tabel tarif (kode HS × tarif per tahun) yang disusun ulang dari PDF resmi: tarif/<id>.json ===== */
+const TRF={};
+async function trfMuat(pid){if(TRF[pid]!==undefined)return TRF[pid];const k='tarif/'+pid+'.json';
+ let j=null;try{const c=await IDB.get(k).catch(()=>null);if(c)j=c}catch(_){}
+ if(!j){try{const b=await ambilBerkas(k);j=JSON.parse(await b.text());IDB.put(k,j).catch(()=>{})}catch(_){j=null}}
+ return TRF[pid]=j}
+const trfNorm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const trfV=v=>/^\d+(?:[.,]\d+)?$/.test(v)?v+'%':esc(v);
+function trfBaris(x,kol){if(x.g)return `<p class="trfg">${esc(x.g)}</p>`;
+ return `<div class="trfr"><div class="trfh"><b>${esc(x.hs)}</b><span>${esc(x.u||'')}</span></div><div class="trft">${x.t.map((v,i)=>`<i><small>${esc(kol[i])}</small>${trfV(v)}</i>`).join('')}</div></div>`}
+async function trfIsi(el,pid){const box=el.querySelector('[data-trf]');if(!box)return;const j=await trfMuat(pid);if(!box.isConnected)return;
+ if(!j||!j.baris||!j.baris.length){box.innerHTML=`<p class="trfm">Lampiran berupa tabel tarif yang panjang dan belum bisa disusun dari naskah. Lihat naskah resmi.</p>`;return}
+ const pos=j.baris.filter(x=>x.hs),kol=j.kolom,rentang=kol.length>1?`${kol[0]}–${kol[kol.length-1]}`:kol[0];
+ box.innerHTML=`<div class="trfk"><b>Lampiran · tabel tarif</b><small>${pos.length.toLocaleString('id-ID')} pos tarif · ${esc(rentang)}</small></div>
+ <label class="trfq">${ic('search',15)}<input type="search" inputmode="search" placeholder="Cari kode HS atau uraian barang" autocomplete="off"></label>
+ <div class="trfl"></div>${j.gagal&&j.gagal.length?`<p class="trfm">${j.gagal.length.toLocaleString('id-ID')} pos tarif tidak bisa disusun otomatis dari naskah (mis. ${j.gagal.slice(0,3).map(g=>esc(g.hs)+' hal. '+g.h).join(', ')}). Untuk pos tersebut, lihat naskah resmi.</p>`:''}
+ <p class="trfm">Disusun otomatis dari PDF naskah resmi${j.halaman?` (hal. ${j.halaman[0]}–${j.halaman[1]})`:''}. Cocokkan dengan naskah resmi sebelum digunakan.</p>`;
+ const L=box.querySelector('.trfl'),q=box.querySelector('input');let n=40,hasil=j.baris;
+ const tampil=()=>{L.innerHTML=hasil.length?hasil.slice(0,n).map(x=>trfBaris(x,kol)).join('')+(hasil.length>n?`<button class="lanj" data-trfm>Tampilkan lebih banyak · ${(hasil.length-n).toLocaleString('id-ID')} lagi</button>`:''):`<p class="trfm">Tidak ada pos tarif yang cocok.</p>`};
+ const cari=()=>{const v=trfNorm(q.value).trim();n=40;
+  if(!v){hasil=j.baris}else{const dg=v.replace(/[^0-9]/g,''),angka=/^[\d.\s]+$/.test(v);
+   hasil=j.baris.filter(x=>x.hs&&(angka?x.hs.replace(/\./g,'').startsWith(dg):trfNorm(x.u).includes(v)||x.hs.includes(v)))}
+  tampil()};
+ q.addEventListener('input',cari);L.addEventListener('click',e=>{if(e.target.closest('[data-trfm]')){n+=60;tampil()}});tampil()}
 const lanjBtn=el=>el._sisa?`<button class="lanj" data-lanj>Tampilkan lanjutan · sisa ${Math.ceil(el._sisa.length/1000).toLocaleString('id-ID')} rb karakter</button>`:'';
 function cfCard(i){
  if(CF.deck)return cfDeckCard(i);

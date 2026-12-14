@@ -272,6 +272,11 @@ def main():
     if os.path.isdir(os.path.join(ROOT, 'lampiran')):
         if os.path.exists(os.path.join(DIST, 'lampiran')): shutil.rmtree(os.path.join(DIST, 'lampiran'))
         shutil.copytree(os.path.join(ROOT, 'lampiran'), os.path.join(DIST, 'lampiran'), ignore=shutil.ignore_patterns('lampiran.json'))
+    # lampiran tabel tarif yang disusun ulang dari PDF (scripts/tarif.py): diunduh aplikasi saat pasalnya dibuka
+    trf = os.path.join(ROOT, 'data', 'tarif')
+    if os.path.isdir(trf):
+        if os.path.exists(os.path.join(DIST, 'tarif')): shutil.rmtree(os.path.join(DIST, 'tarif'))
+        shutil.copytree(trf, os.path.join(DIST, 'tarif'))
     brt = os.path.join(ROOT, 'data', 'berita.json')
     if os.path.exists(brt):
         shutil.copyfile(brt, os.path.join(DIST, 'berita.json'))

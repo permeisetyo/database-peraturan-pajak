@@ -1,0 +1,53 @@
+name: Susun tabel tarif
+
+# Lampiran tabel tarif bea masuk (kode HS x tarif per tahun) disusun ulang dari PDF naskah resmi,
+# lalu diterbitkan ke GitHub Pages (dist/tarif/<id>.json) untuk ditampilkan di kartu pasal aplikasi.
+# Jalan sendiri tiap hari untuk peraturan baru; bisa juga dijalankan manual (Actions → Susun tabel tarif → Run workflow).
+on:
+  schedule:
+    - cron: '43 20 * * *'
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'ID peraturan (pisahkan dengan spasi; kosongkan = semua yang belum diproses)'
+        default: ''
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: data-peraturan
+  cancel-in-progress: false
+
+jobs:
+  tarif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q -r requirements.txt
+      - name: Susun tabel tarif dari PDF
+        run: |
+          if [ -n "${{ inputs.id }}" ]; then python scripts/tarif.py --id ${{ inputs.id }}; else python scripts/tarif.py; fi
+      - name: Buat paket
+        run: python scripts/terbitkan.py
+      - name: Simpan ke repositori
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -q -m "Tabel tarif $(date -u +%F\ %H:%M)" && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

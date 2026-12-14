@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.14.0507",
+  "versi": "2026.12.14.0924",
   "diperbarui": "2026-12-14",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -930,7 +930,7 @@
    "judul": "Pajak daerah dan retribusi daerah",
    "tgl_ditetapkan": "2009-09-15",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
+   "tgl_berlaku": "2010-01-01",
    "instansi_id": 1,
    "wilayah_id": null,
    "status": "Dicabut",
@@ -938,7 +938,7 @@
    "file_pdf": null,
    "sumber_id": 3,
    "diperbarui": "2026-12-12",
-   "ket_berlaku": null,
+   "ket_berlaku": "1 Januari 2010",
    "sumber_naskah": null,
    "penandatangan": null,
    "halaman": null,
@@ -946,7 +946,8 @@
    "ditinjau": false,
    "status_jdih": null,
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 185
   },
   {
    "id": 13,
@@ -52063,7 +52064,13 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "a. penetapan pemusatan tempat Pajak Pertambahan Nilai terutang berdasarkan Surat Keputusan Direktur Jenderal Pajak Nomor KEP-128/PJ./2003 tentang Penetapan Satu Tempat atau Lebih Sebagai Tempat Terutang Pajak Pertambahan Nilai Bagi Wajib Pajak Selain yang Terdaftar di Kantor Pelayanan Pajak Wajib Pajak Besar, dinyatakan tetap berlaku sampai habis masa berlakunya;.",
+    "b. terhadap permohonan pemusatan tempat Pajak Pertambahan Nilai terutang berdasarkan Surat Keputusan Direktur Jenderal Pajak Nomor KEP-128/PJ./2003 tentang Penetapan Satu Tempat atau Lebih Sebagai Tempat Terutang Pajak Pertambahan Nilai Bagi Wajib Pajak Selain yang Terdaftar di Kantor Pelayanan Pajak Wajib Pajak Besar yang belum diberi keputusan sampai dengan berlakunya Peraturan Direktur Jenderal Pajak ini, permohonan Pengusaha Kena Pajak dianggap sebagai pemberitahuan pemusatan yang disampaikan tanggal 1 April 2010 dan diproses dengan Peraturan Direktur Jenderal Pajak ini;.",
+    "d. Keputusan Direktur Jenderal Pajak Nomor KEP-128/PJ./2003 tentang Penetapan satu Tempat atau Lebih Sebagai Tempat Terutang Pajak Pertambahan Nilai Bagi Wajib Pajak Selain yang Terdaftar di Kantor Pelayanan Pajak Wajib Pajak Besar, dicabut dan dinyatakan tidak berlaku.",
+    "Peraturan Direktur Jenderal Pajak ini berlaku mulai tanggal 1 April 2010."
+   ],
+   "n_pasal": 15
   },
   {
    "id": 1895,
@@ -53258,8 +53265,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2009-09-30",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-11-01",
+   "ket_berlaku": "1 November 2009",
    "dimuat": null,
    "file_pdf": null,
    "diperbarui": "2026-12-12",
@@ -53269,7 +53276,11 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "(1) Pada saat berlakunya Peraturan Direktur Jenderal Pajak ini, Keputusan Direktur Jenderal Pajak Nomor KEP-108/PJ.1/1996 tentang Bentuk Formulir Pemotongan/Pemungutan Pajak Penghasilan sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Direktur Jenderal Pajak Nomor PER-42/PJ/2008 dinyatakan tetap berlaku, kecuali Bentuk Formulir Surat Pemberitahuan Masa Pajak Penghasilan dan Bukti Pemotongan/Pemungutan Pajak Penghasilan sebagaimana ditetapkan dalam Peraturan Direktur Jenderal Pajak ini.",
+    "(2) Pada saat ditetapkannya Peraturan Direktur Jenderal Pajak ini, Peraturan Direktur Jenderal Pajak Nomor PER-43/PJ/2009 dinyatakan dicabut dan tidak berlaku."
+   ],
+   "n_pasal": 7
   },
   {
    "id": 1941,
@@ -55367,8 +55378,8 @@
    "judul": "Perubahan peraturan direktur jenderal pajak nomor PER-43/PJ/2008 tentang pojok pajak dan mobil pajak",
    "tgl_ditetapkan": "2009-02-25",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-02-25",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -55382,7 +55393,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 2020,
@@ -55641,8 +55653,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2010-05-04",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-05-04",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/Ar1Pn42leX/naskah",
    "diperbarui": "2026-12-12",
@@ -55652,7 +55664,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 8
   },
   {
    "id": 2030,
@@ -57154,7 +57167,7 @@
    "tgl_ditetapkan": "2008-12-31",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "maka:\n  a",
    "dimuat": null,
    "file_pdf": null,
    "diperbarui": "2026-12-12",
@@ -57164,7 +57177,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 2091,
@@ -58210,8 +58224,8 @@
    "judul": "Perubahan atas peraturan direktur jenderal pajak nomor PER-38/PJ/2009 tentang bentuk formulir surat setoran pajak",
    "tgl_ditetapkan": "2010-04-22",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-04-22",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -58225,7 +58239,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 2134,
@@ -58663,8 +58678,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2010-12-31",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2011-01-01",
+   "ket_berlaku": "1 Januari 2011",
    "dimuat": null,
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/0y1BX7Llk5/naskah",
    "diperbarui": "2026-12-12",
@@ -58674,7 +58689,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 2151,
@@ -59867,8 +59883,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2012-03-30",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2012-03-30",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/oyl6ae9dm6/naskah",
    "diperbarui": "2026-12-12",
@@ -59878,7 +59894,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 12
   },
   {
    "id": 2199,
@@ -60422,8 +60439,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2009-07-07",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-07-07",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "file_pdf": null,
    "diperbarui": "2026-12-12",
@@ -60433,7 +60450,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 8
   },
   {
    "id": 2220,
@@ -60449,8 +60467,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2008-12-16",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-03-01",
+   "ket_berlaku": "sejak 1 Maret 2009",
    "dimuat": null,
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/DVd7WxVdOM/naskah",
    "diperbarui": "2026-12-12",
@@ -60460,7 +60478,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 11
   },
   {
    "id": 2221,
@@ -61225,8 +61244,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2008-09-09",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-09-09",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/o0lEXGRdDZ/naskah",
    "diperbarui": "2026-12-12",
@@ -61236,7 +61255,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 4
   },
   {
    "id": 2250,
@@ -62588,8 +62608,8 @@
    "judul": "Surat keterangan domisili bagi subjek pajak dalam negeri indonesia dalam rangka penerapan persetujuan penghindaran pajak berganda",
    "tgl_ditetapkan": "2010-07-28",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-07-28",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -62603,7 +62623,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 8
   },
   {
    "id": 2314,
@@ -63393,8 +63414,8 @@
    "judul": "Pedoman penggunaan metode dan teknik pemeriksaan untuk menguji kepatuhan pemenuhan kewajiban perpajakan",
    "tgl_ditetapkan": "2012-02-03",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2012-02-03",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -63408,7 +63429,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 7
   },
   {
    "id": 2345,
@@ -63998,8 +64020,8 @@
    "judul": "Penerapan prinsip kewajaran dan kelaziman usaha dalam transaksi antara wajib pajak dengan pihak yang mempunyai hubungan istimewa",
    "tgl_ditetapkan": "2010-09-06",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-09-06",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -64013,7 +64035,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 24
   },
   {
    "id": 2368,
@@ -64990,7 +65013,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 2408,
@@ -66983,8 +67007,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2008-12-04",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-01-01",
+   "ket_berlaku": "1 Januari 2009",
    "dimuat": null,
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/DVd7WEadOM/naskah",
    "diperbarui": "2026-12-12",
@@ -66994,7 +67018,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 2486,
@@ -74325,7 +74350,7 @@
    "tgl_ditetapkan": "2011-01-19",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -74339,7 +74364,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 2770,
@@ -76508,7 +76534,7 @@
    "tgl_ditetapkan": "2011-12-15",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "file_pdf": null,
    "diperbarui": "2026-12-12",
@@ -76518,7 +76544,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 2853,
@@ -79645,7 +79672,7 @@
    "tgl_ditetapkan": "2010-08-20",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -79659,7 +79686,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 2971,
@@ -81445,7 +81473,7 @@
    "tgl_ditetapkan": "2010-01-25",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -81459,7 +81487,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 3038,
@@ -84402,8 +84431,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2009-04-22",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-01-01",
+   "ket_berlaku": "ditetapkan dan mempunyai daya laku surut terhitung sejak tanggal 1 Januari 2009",
    "dimuat": null,
    "file_pdf": null,
    "diperbarui": "2026-12-12",
@@ -84413,7 +84442,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 8
   },
   {
    "id": 3147,
@@ -85005,7 +85035,7 @@
    "tgl_ditetapkan": "2011-05-03",
    "tgl_diundangkan": null,
    "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "ket_berlaku": "diundangkan",
    "dimuat": null,
    "file_pdf": null,
    "diperbarui": "2026-12-12",
@@ -85015,7 +85045,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 3170,
@@ -87708,8 +87739,8 @@
    "judul": "Batasan jumlah peredaran usaha, jumlah penyerahan, dan jumlah lebih bayar bagi wajib pajak yang memenuhi persyaratan tertentu yang dapat diberikan pengembalian pendahuluan kelebihan pajak",
    "tgl_ditetapkan": "2007-12-28",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-01-01",
+   "ket_berlaku": "1 Januari 2008",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -87723,7 +87754,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 8
   },
   {
    "id": 3272,
@@ -87893,8 +87925,8 @@
    "judul": "Tata cara penghitungan dan pemberian imbalan bunga",
    "tgl_ditetapkan": "2007-12-28",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-01-01",
+   "ket_berlaku": "1 Januari 2008",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -87908,7 +87940,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 7
   },
   {
    "id": 3279,
@@ -88267,8 +88300,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2009-03-27",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2009-05-01",
+   "ket_berlaku": "1 Mei 2009",
    "dimuat": null,
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/A03RXEBdO9/naskah",
    "diperbarui": "2026-12-12",
@@ -88278,7 +88311,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 3293,
@@ -90980,8 +91014,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2007-08-30",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2001-01-01",
+   "ket_berlaku": "ditetapkan dan mempunyai daya laku surut terhitung sejak tanggal 1 Januari 2001",
    "dimuat": null,
    "file_pdf": null,
    "diperbarui": "2026-12-12",
@@ -90991,7 +91025,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 2
   },
   {
    "id": 3398,
@@ -92531,8 +92566,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2011-04-04",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2012-01-01",
+   "ket_berlaku": "1 Januari 2012",
    "dimuat": null,
    "file_pdf": null,
    "diperbarui": "2026-12-12",
@@ -92542,7 +92577,11 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": [
+    "Dengan berlakunya Peraturan Menteri Keuangan ini, penetapan besarnya PBB terutang untuk Tahun Pajak 2011 dan untuk tahun sebelumnya, tetap menggunakan NJOPTKP sebagaimana diatur dalam Keputusan Menteri Keuangan Nomor 201/KMK.04/2000 tentang Penyesuaian Besarnya Nilai Jual Objek Pajak Tidak Kena Pajak sebagai Dasar Penghitungan Pajak Bumi dan Bangunan.",
+    "Pada saat Peraturan Menteri Keuangan ini mulai berlaku, Keputusan Menteri Keuangan Nomor 201/KMK.04/2000 tentang Penyesuaian Besarnya Nilai Jual Objek Pajak Tidak Kena Pajak sebagai Dasar Penghitungan Pajak Bumi dan Bangunan, dicabut dan dinyatakan tidak berlaku."
+   ],
+   "n_pasal": 7
   },
   {
    "id": 3457,
@@ -96419,8 +96458,8 @@
    "sumber_id": 3,
    "tgl_ditetapkan": "2010-04-05",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-04-01",
+   "ket_berlaku": "1 April 2010",
    "dimuat": null,
    "file_pdf": "https://www.pajak.go.id/berkas/peraturan/XJdYXLn1ga/naskah",
    "diperbarui": "2026-12-12",
@@ -96430,7 +96469,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 6
   },
   {
    "id": 3606,
@@ -98054,8 +98094,8 @@
    "judul": "Tata cara pembuatan dan tata cara pembetulan atau penggantian faktur pajak",
    "tgl_ditetapkan": "2010-02-22",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2010-04-01",
+   "ket_berlaku": "1 April 2010",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -98069,7 +98109,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 10
   },
   {
    "id": 3671,
@@ -99257,8 +99298,8 @@
    "judul": "Penggunaan nilai buku atas pengalihan harta dalam rangka penggabungan, peleburan, atau pemekaran usaha",
    "tgl_ditetapkan": "2008-03-13",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2008-03-13",
+   "ket_berlaku": "ditetapkan",
    "dimuat": null,
    "instansi_id": 3,
    "wilayah_id": null,
@@ -99272,7 +99313,8 @@
    "status_jdih": null,
    "status": "Dicabut",
    "pembaca": 3,
-   "berlaku_rinci": null
+   "berlaku_rinci": null,
+   "n_pasal": 9
   },
   {
    "id": 3716,
@@ -125528,8 +125570,8 @@
    "judul": "Surat pemberitahuan tahunan pajak penghasilan wajib pajak badan, surat pemberitahuan tahunan pajak penghasilan wajib pajak orang pribadi, dan surat pemberitahuan tahunan pajak penghasilan pasal 21 tahun 2007 beserta petunjuk pengisiannya",
    "tgl_ditetapkan": "2007-05-16",
    "tgl_diundangkan": null,
-   "tgl_berlaku": null,
-   "ket_berlaku": null,
+   "tgl_berlaku": "2007-05-16",
+   "ket_berlaku": "ditetapkan dan diberlakukan untuk pengisian Surat Pemberitahuan (SPT) Tahunan Pajak Pengha",
    "dimuat": null,
    "instansi_id": 4,
    "wilayah_id": null,
@@ -125543,7 +125585,8 @@
    "status_jdih": null,
    "pembaca": 3,
    "berlaku_rinci": null,
-   "status": "Berlaku"
+   "status": "Berlaku",
+   "n_pasal": 5
   },
   {
    "id": 4707,

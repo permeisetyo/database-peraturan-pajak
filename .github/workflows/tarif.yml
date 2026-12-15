@@ -34,7 +34,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Pasang alat PDF
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils qpdf
       - run: pip install -q -r requirements.txt
       - name: Susun tabel tarif dari PDF
         run: |
@@ -46,7 +46,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data lampiran
-          git diff --cached --quiet || (git commit -q -m "Tabel tarif $(date -u +%F\ %H:%M)" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Tabel tarif $(date -u +%F\ %H:%M)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; echo "push ditolak, coba lagi ($i)"; sleep $((i*5)); done
+          exit 1
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -181,6 +181,17 @@ def terapkan_formulir(db):
 
 def norm_kode(k): return re.sub(r'[^a-z0-9]', '', (k or '').lower())
 
+def terapkan_ringkasan_ekstrak(db):
+    """Ringkasan ekstraktif (kalimat pasal apa adanya) untuk peraturan yang belum punya ringkasan tertulis maupun
+    ringkasan lain. Ditandai oleh='ekstrak' supaya aplikasi memberi catatan bahwa ringkasan disusun otomatis."""
+    import ringkas_ekstrak as RE
+    pd = os.path.join(ROOT, 'data', 'pasal')
+    if not os.path.isdir(pd): return 0
+    ada = {r['peraturan_id'] for r in db.get('ringkasan', []) if r.get('oleh') != 'ekstrak'}
+    baru = [dict(r, oleh='ekstrak', draf=False) for r in RE.buat(db, pd, kecuali=ada)]
+    db['ringkasan'] = [r for r in db.get('ringkasan', []) if r.get('oleh') != 'ekstrak'] + baru
+    return len(baru)
+
 def terapkan_ringkasan_tulis(db):
     """data/ringkasan_tulis.json: ringkasan yang ditulis dari naskah (bukan teks resmi). Menggantikan ringkasan lama
     untuk peraturan yang sama; ditandai oleh='tulis' supaya aplikasi memberi catatan "cocokkan dengan naskah resmi"."""
@@ -308,6 +319,8 @@ def main():
     terapkan_tambahan(db)
     nt = terapkan_topik_tambahan(db)
     nr = terapkan_ringkasan_tulis(db)
+    ne = terapkan_ringkasan_ekstrak(db)
+    if ne: print(f'Ringkasan ekstraktif: {ne} peraturan')
     nf = terapkan_formulir(db)
     if nf: print(f'Formulir: {nf}')
     nl = terapkan_lampiran_tarif(db)

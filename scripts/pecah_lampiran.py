@@ -11,13 +11,29 @@ Menulis folder_keluaran/NN.pdf dan folder_keluaran/lampiran.json
 import glob, json, os, re, subprocess, sys
 from pypdf import PdfReader, PdfWriter
 
-JUDUL = re.compile(r'^(?:(\d+|[A-Z]{1,4}|[IVXL]+)\.\s+)?((?:CONTOH )?(?:FORMAT|BENTUK|FORMULIR)\b.*|CONTOH (?:PERHITUNGAN|PENGHITUNGAN|SURAT)\b.*)$')
+JUDUL = re.compile(r'^(?:((?:\d+|[A-Z]{1,4}|[IVXL]+)(?:\.\d+)*)\.\s+)?((?:CONTOH )?(?:FORMAT|BENTUK|FORMULIR)\b.*|CONTOH (?:PERHITUNGAN|PENGHITUNGAN|SURAT)\b.*)$')
 STOP = re.compile(r'^(KEMENTERIAN|DIREKTORAT|KANTOR|KOP|NOMOR|SURAT KETERANGAN|\(|\[|YTH|PERIHAL|SIFAT|LAMPIRAN)')
 KELOMPOK = re.compile(r'^([A-Z]\.\d+\.)\s+(CONTOH .*)$')
 
+def ocr_atas(pdf, n):
+    """Halaman hasil pindaian (tanpa lapisan teks): OCR bagian atas halaman saja, tempat judul formulir berada."""
+    import shutil, tempfile
+    if not shutil.which('tesseract'): return ''
+    from PIL import Image
+    with tempfile.TemporaryDirectory() as td:
+        awal = os.path.join(td, 'h')
+        subprocess.run(['pdftoppm', '-r', '150', '-gray', '-f', str(n), '-l', str(n), '-singlefile', '-png', pdf, awal], capture_output=True)
+        if not os.path.exists(awal + '.png'): return ''
+        im = Image.open(awal + '.png'); w, h = im.size
+        im.crop((0, 0, w, int(h * .45))).save(awal + 'c.png')
+        r = subprocess.run(['tesseract', awal + 'c.png', 'stdout', '-l', 'ind+eng', '--psm', '4'], capture_output=True, text=True)
+        if r.returncode: r = subprocess.run(['tesseract', awal + 'c.png', 'stdout', '--psm', '4'], capture_output=True, text=True)
+        return r.stdout
+
 def teks_halaman(pdf, n):
     out = subprocess.run(['pdftotext', '-layout', '-f', str(n), '-l', str(n), pdf, '-'], capture_output=True, text=True).stdout
-    return [re.sub(r'\s+', ' ', l).strip() for l in out.split('\n') if l.strip()]
+    if len(out.strip()) < 20: out = ocr_atas(pdf, n)
+    return [re.sub(r'\s+', ' ', l).strip(' |_-—') for l in out.split('\n') if l.strip(' |_-—')]
 
 def kapital(s):
     huruf = [c for c in s if c.isalpha()]
@@ -27,15 +43,15 @@ def ambil_judul(baris, i):
     """Gabungkan judul yang terpotong ke beberapa baris (selama baris berikutnya huruf kapital)."""
     t = baris[i]
     for b in baris[i + 1:i + 14]:
-        if not kapital(b) or JUDUL.match(b) or KELOMPOK.match(b) or re.match(r'^\d+\.', b) or STOP.match(b): break
+        if not kapital(b) or JUDUL.match(b) or KELOMPOK.match(b) or re.match(r'^(\d+|[A-Z]{1,4})(\.\d+)*\.\s', b) or STOP.match(b): break
         t += ' ' + b
     return t
 
 def baris_sebelum(bs, i): return bs[i - 1].strip().upper()
 
-def cari(pdf):
+def cari(pdf, dari_awal=False):
     n = len(PdfReader(pdf).pages)
-    mulai_lampiran = None; forms = []; kel = ''
+    mulai_lampiran = 1 if dari_awal else None; forms = []; kel = ''
     for h in range(1, n + 1):
         bs = teks_halaman(pdf, h)
         if mulai_lampiran is None:
@@ -43,13 +59,17 @@ def cari(pdf):
             else: continue
         for i, b in enumerate(bs[:30]):           # judul formulir selalu di bagian atas halaman
             m = KELOMPOK.match(b)
-            if m: kel = m.group(1).rstrip('.'); continue
+            # "C.4. CONTOH FORMAT DOKUMEN ..." adalah judul kelompok hanya bila di bawahnya ada judul formulir lain
+            if m and any(JUDUL.match(x) and not KELOMPOK.match(x) for x in bs[i + 1:30]): kel = m.group(1).rstrip('.'); continue
             m = JUDUL.match(b)
+            if m and re.fullmatch(r'(CONTOH )?(FORMAT|BENTUK|FORMULIR)( FORMULIR)?', m.group(2).strip()): continue   # judul bagian, bukan formulir
             if m and kapital(b) and not (i and baris_sebelum(bs, i) == 'PETUNJUK PENGISIAN'):
                 judul = ambil_judul(bs, i)
                 judul = JUDUL.match(judul).group(2)
                 if forms and forms[-1]['hal_awal'] == h: break
                 forms.append({'kelompok': kel, 'nomor': m.group(1), 'judul': judul, 'hal_awal': h}); break
+    if not forms and not dari_awal and mulai_lampiran is None:
+        return cari(pdf, True)   # berkas lampiran saja / hasil pindaian tanpa kata LAMPIRAN terbaca
     for i, f in enumerate(forms):
         f['hal_akhir'] = (forms[i + 1]['hal_awal'] - 1) if i + 1 < len(forms) else n
     return forms
@@ -70,15 +90,31 @@ def gambar(pdf, awal):
         Image.open(fn).convert('L').quantize(8).save(f'{awal}-p{k}.png', optimize=True); os.remove(fn)
     return len(fs)
 
+def potong(pdf, rd, awal, akhir, keluar):
+    """Salin halaman awal..akhir ke berkas baru. pypdf dulu; bila gagal (mis. gambar JBIG2 hasil pindaian), pakai qpdf
+    atau pdfseparate+pdfunite dari poppler."""
+    import shutil, tempfile
+    try:
+        w = PdfWriter()
+        for h in range(awal, akhir + 1): w.add_page(rd.pages[h - 1])
+        try: w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+        except Exception: pass
+        with open(keluar, 'wb') as fh: w.write(fh)
+        return
+    except Exception as e:
+        print('    pypdf gagal, pakai alat lain:', str(e)[:80])
+    if shutil.which('qpdf'):
+        subprocess.run(['qpdf', pdf, '--pages', pdf, f'{awal}-{akhir}', '--', keluar], check=True); return
+    with tempfile.TemporaryDirectory() as td:
+        subprocess.run(['pdfseparate', '-f', str(awal), '-l', str(akhir), pdf, os.path.join(td, 'h%d.pdf')], check=True)
+        subprocess.run(['pdfunite'] + [os.path.join(td, f'h{h}.pdf') for h in range(awal, akhir + 1)] + [keluar], check=True)
+
 def pecah(pdf, keluar, pid=None, awalan=''):
     os.makedirs(keluar, exist_ok=True)
     rd = PdfReader(pdf); hasil = []
     for i, f in enumerate(cari(pdf), 1):
-        w = PdfWriter()
-        for h in range(f['hal_awal'], f['hal_akhir'] + 1): w.add_page(rd.pages[h - 1])
-        w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
         nama = f'{i:02d}.pdf'; p = os.path.join(keluar, nama)
-        with open(p, 'wb') as fh: w.write(fh)
+        potong(pdf, rd, f['hal_awal'], f['hal_akhir'], p)
         n_img = gambar(p, os.path.join(keluar, nama[:-4]))
         hasil.append({'peraturan_id': pid, 'gambar': n_img, 'kelompok': f['kelompok'], 'nomor_form': f['nomor'], 'judul': rapikan(f['judul']),
                       'halaman': f"hlm. {f['hal_awal']}" + (f"–{f['hal_akhir']}" if f['hal_akhir'] > f['hal_awal'] else ''),

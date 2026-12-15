@@ -117,6 +117,29 @@ def hapus_keliru(db, jkode):
         if os.path.exists(f): os.remove(f)
     return len(buang)
 
+# entri ganda: {id_dibuang: id_dipertahankan}, beserta perbaikan label entri yang dipertahankan
+GABUNG = {1834: 1804,   # PER-1/PJ/2024 tercatat dua kali: 1834 (JDIH, tanpa teks) dan 1804 (pajak.go.id, 17 pasal)
+          2419: 4673}   # PER-5/PJ/2025: 2419 (JDIH, tanpa teks) dan 4673 (pajak.go.id, 20 pasal, tercatat sebagai KEP)
+LABEL = {4673: {'jenis_id': 7, 'nomor': '5/PJ', 'nomor_lengkap': 'PER-5/PJ/2025', 'instansi_id': 4},
+         1804: {'nomor': '1/PJ', 'nomor_lengkap': 'PER-1/PJ/2024', 'instansi_id': 4,
+                'file_pdf': 'https://jdih.kemenkeu.go.id/api/download/5903a779-ab98-4695-8f36-6aa7d5151fdf/PER1PJ2024.pdf'}}
+
+def gabung_ganda(db):
+    ada = {p['id'] for p in db['peraturan']}; n = 0
+    for buang, tetap in GABUNG.items():
+        if buang not in ada or tetap not in ada: continue
+        db['peraturan'] = [p for p in db['peraturan'] if p['id'] != buang]
+        for r in db['relasi_peraturan']:
+            if r['dari_id'] == buang: r['dari_id'] = tetap
+            if r['ke_id'] == buang: r['ke_id'] = tetap
+        db['relasi_peraturan'] = [r for r in db['relasi_peraturan'] if r['dari_id'] != r['ke_id']]
+        for t in ('peraturan_topik', 'ringkasan', 'lampiran', 'peraturan_tag', 'pasal'):
+            db[t] = [x for x in db.get(t, []) if x.get('peraturan_id') != buang]
+        n += 1
+    for p in db['peraturan']:
+        if p['id'] in LABEL: p.update(LABEL[p['id']])
+    return n
+
 def terapkan_tambahan(db):
     """Teks pasal hasil tahap 'lengkapi' (tarik_massal/lengkapi.py): jumlah pasal, penanda OCR, berlaku bertahap."""
     tamb = json.load(open(os.path.join(ROOT, 'data', 'teks_tambahan.json'), encoding='utf8')) if os.path.exists(os.path.join(ROOT, 'data', 'teks_tambahan.json')) else {}
@@ -156,12 +179,18 @@ def terapkan_formulir(db):
     db['lampiran'] = [x for x in db.get('lampiran', []) if not (x['peraturan_id'] in pids and x.get('jenis') == 'formulir')] + baru
     return len(baru)
 
+def norm_kode(k): return re.sub(r'[^a-z0-9]', '', (k or '').lower())
+
 def terapkan_ringkasan_tulis(db):
     """data/ringkasan_tulis.json: ringkasan yang ditulis dari naskah (bukan teks resmi). Menggantikan ringkasan lama
     untuk peraturan yang sama; ditandai oleh='tulis' supaya aplikasi memberi catatan "cocokkan dengan naskah resmi"."""
     f = os.path.join(ROOT, 'data', 'ringkasan_tulis.json')
     if not os.path.exists(f): return 0
-    baru = {r['peraturan_id']: dict(r, oleh='tulis', draf=False) for r in json.load(open(f, encoding='utf8'))}
+    kd = {norm_kode(p.get('nomor_lengkap')): p['id'] for p in db['peraturan']}
+    baru = {}
+    for r in json.load(open(f, encoding='utf8')):
+        pid = r.get('peraturan_id') or kd.get(norm_kode(r.get('kode')))   # boleh dirujuk dengan nomor, mis. "SE-1/PJ/2024"
+        if pid: baru[pid] = dict({k: v for k, v in r.items() if k != 'kode'}, peraturan_id=pid, oleh='tulis', draf=False)
     ada = {p['id'] for p in db['peraturan']}
     baru = {k: v for k, v in baru.items() if k in ada}
     db['ringkasan'] = [r for r in db.get('ringkasan', []) if r['peraturan_id'] not in baru] + list(baru.values())
@@ -269,6 +298,8 @@ def main():
         masuk.append((s, p['nomor_lengkap'], bool(m.get('otomatis'))))
     hari = dt.date.today()
     nh = hapus_keliru(db, jkode)
+    ng = gabung_ganda(db)
+    if ng: print(f'Entri ganda digabung: {ng}')
     if nh: print(f'Entri keliru dihapus: {nh}')
     ada = {p['nomor_lengkap'] for p in db['peraturan']}
     for x in masuk:

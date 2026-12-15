@@ -18,6 +18,13 @@ def slug(p, jk):
     return re.sub(r'[^a-z0-9]+', '-', f"{jk.get(p['jenis_id'], 'per')}-{p['nomor']}-{p['tahun']}".lower()).strip('-')
 
 
+# Tautan resmi yang ditemukan manual untuk peraturan yang tautan di database-nya sudah mati.
+SUMBER_MANUAL = {
+    1804: ['https://www.pajak.go.id/sites/default/files/Lampiran_PER1PJ2024.pdf',            # PER-1/PJ/2024: lampiran saja
+           'https://jdih.kemenkeu.go.id/api/download/5903a779-ab98-4695-8f36-6aa7d5151fdf/PER1PJ2024.pdf'],  # cadangan: naskah lengkap
+}
+
+
 def _unduh(url):
     """Unduh satu PDF dengan sesi yang cocok untuk situsnya; None bila gagal atau bukan PDF."""
     import djp, jdih, bpk
@@ -36,10 +43,12 @@ def cari_pdf(p, td):
     from pypdf import PdfReader, PdfWriter
     import djp, jdih, bpk
     coba = []
-    lokal = os.path.join(ROOT, 'naskah', f"{p['id']}.pdf")   # PDF yang diunggah manual: naskah/<id>.pdf
-    if os.path.exists(lokal):
+    nama = [str(p['id']), re.sub(r'[^a-z0-9]+', '-', str(p.get('nomor_lengkap') or '').lower()).strip('-')]
+    lokal = next((os.path.join(ROOT, 'naskah', n + '.pdf') for n in nama if os.path.exists(os.path.join(ROOT, 'naskah', n + '.pdf'))), '')
+    if lokal:   # PDF yang diunggah manual: naskah/<id>.pdf atau naskah/<nomor>.pdf, mis. naskah/se-1-pj-2024.pdf
         print('    sumber: naskah/ (unggahan manual)'); return lokal, 'naskah/' + os.path.basename(lokal), ['unggahan manual']
     def kandidat():
+        for u in SUMBER_MANUAL.get(p['id'], []): yield 'tautan manual', [u]
         u = p.get('url_sumber') or ''
         if 'pajak.go.id' in u and '/peraturan/' in u:
             try:
@@ -75,15 +84,18 @@ def cari_pdf(p, td):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--id', nargs='+', type=int, default=[20])
+    ap.add_argument('--id', nargs='+', default=['20'])   # ID angka atau nomor, mis. SE-1/PJ/2024
     ap.add_argument('--pdf')
     a = ap.parse_args()
     db = json.load(open(DB, encoding='utf8'))
     by = {p['id']: p for p in db['peraturan']}; jk = {j['id']: j['kode'] for j in db['jenis_peraturan']}
     os.makedirs(KELUAR, exist_ok=True); lap = []
-    for pid in a.id:
+    nk = lambda k: re.sub(r'[^a-z0-9]', '', str(k).lower())
+    bykode = {nk(p.get('nomor_lengkap')): p['id'] for p in db['peraturan']}
+    for x in a.id:
+        pid = int(x) if str(x).isdigit() else bykode.get(nk(x))
         p = by.get(pid)
-        if not p: print('! id tidak ada', pid); continue
+        if not p: print('! peraturan tidak ditemukan', x); continue
         s = slug(p, jk); folder = os.path.join(ROOT, 'lampiran', s)
         print('•', pid, p.get('nomor_lengkap'), '→', folder)
         info = {'id': pid, 'peraturan': p.get('nomor_lengkap')}

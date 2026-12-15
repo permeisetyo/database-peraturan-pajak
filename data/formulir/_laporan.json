@@ -1,17 +1,463 @@
 [
  {
-  "id": 4063,
-  "peraturan": "PMK 83 Tahun 2026",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/c061fce7-5c1b-4a53-9922-0eef43a56915/2026pmkeuangan084.pdf",
+  "id": 3045,
+  "peraturan": "PMK 15 Tahun 2025",
+  "pdf": "https://jdih.kemenkeu.go.id/download/20fcc3b3-4425-4664-816c-e5dae731d52a/2025pmkeuangan015.pdf",
+  "coba": [
+   "tautan manual: 0/1 berkas",
+   "tautan manual: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 45,
+  "halaman": 153,
+  "ukuran_kb": 4059,
+  "contoh": [
+   "Contoh format surat dan contoh dokumen dalam rangka pemeriksaan pajak",
+   "Contoh format pemberitahuan perpanjangan jangka waktu pengujian",
+   "Contoh format tanda pengenal pemeriksa pajak",
+   "Contoh format surat perintah pemeriksaan",
+   "Contoh format surat perintah pemeriksaan perubahan",
+   "Contoh format surat tugas dalam rangka membantu pelaksanaan pemeriksaan",
+   "Contoh format surat pemberitahuan pemeriksaan",
+   "Contoh format surat penolakan membantu kelancaran pemeriksaan surat pernyataan penolakan membantu kelancaran pemeriksaan",
+   "Contoh format berita acara penolakan membantu kelancaran pemeriksaan",
+   "Contoh format panggilan dalam rangka pertemuan",
+   "Contoh format berita acara hasil pertemuan",
+   "Contoh format surat permintaan peminjaman buku, catatan dan/atau dokumen",
+   "Contoh format berita acara pemenuhan kewajiban atas peminjaman atau permintaan buku, catatan, dan/atau dokumen",
+   "Contoh format surat peringatan",
+   "Contoh format bukti peminjaman dan/atau penyerahan",
+   "Contoh format tanda terima atas pengembalian buku, catatan, dan/atau dokumen",
+   "Contoh format tanda segel",
+   "Contoh format berita acara penyegelan",
+   "Contoh format berita acara pembukaan segel",
+   "Contoh format berita acara mengenai kerusakan atau kehilangan tanda segel",
+   "Contoh format surat pernyataan penolakan pemeriksaan surat pernyataan penolakan pemeriksaan",
+   "Contoh format berita acara penolakan pemeriksaan",
+   "Contoh format surat terkait panggilan untuk memberikan keterangan dan/atau untuk melakukan pembahasan temuan sementara",
+   "Contoh format berita acara mengenai pemberian data, informasi, keterangan, dan/atau penjelasan Wajib Pajak",
+   "Contoh format surat terkait permintaan keterangan dan/atau bukti kepada pihak ketiga",
+   "Contoh format berita acara mengenai pemberian keterangan pihak ketiga",
+   "Contoh format berita acara pembahasan temuan sementara",
+   "Contoh format surat pemberitahuan hasil pemeriksaan",
+   "Contoh format surat pemberitahuan hasil pemeriksaan secara jabatan",
+   "Contoh format tanggapan tertulis atas surat pemberitahuan hasil pemeriksaan tanggapan atas surat pemberitahuan hasil pem"
+  ]
+ },
+ {
+  "id": 3171,
+  "peraturan": "PMK 17 Tahun 2025",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/cd6c4168-41b5-4f3a-a8a3-3f997163086a/2025pmkeuangan017.pdf",
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas",
+   "JDIH Kemenkeu: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 7,
+  "halaman": 23,
+  "ukuran_kb": 703,
+  "contoh": [
+   "Contoh format surat dan contoh penerapan ketentuan dan penghitungan dalam rangka penyidikan tindak pidana di bidang perp",
+   "Contoh format surat perintah penyitaan",
+   "Contoh format surat permohonan penghentian penyidikan",
+   "Contoh penghitungan proporsi",
+   "Contoh format surat pemberitahuan penolakan permohonan penghentian penyidikan",
+   "Contoh format surat pemberitahuan persetujuan penghentian penyidikan dari jaksa agung",
+   "Contoh format surat pemberitahuan penolakan penghentian penyidikan dari jaksa agung"
+  ]
+ },
+ {
+  "id": 55,
+  "peraturan": "KEP-8/PJ/2023",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/94dd5950-7fb5-47c2-83ce-977440bfea82/PER8PJ2023.pdf",
   "coba": [
    "file_pdf: 1/1 berkas"
   ],
   "ok": true,
-  "formulir": 1,
-  "halaman": 488,
-  "ukuran_kb": 23596,
+  "formulir": 20,
+  "halaman": 47,
+  "ukuran_kb": 1012,
   "contoh": [
-   "Bentuk asal primary forms"
+   "Contoh format surat dan dokumen dalam rangka pengecualian pembayaran pajak penghasilan atas penghasilan dari pengalihan ",
+   "Contoh format surat pernyataan berpenghasilan di bawah penghasilan tidak kena pajak dengan jumlah bruto pengalihan hak a",
+   "Contoh format surat pernyataan hibah surat pernyataan hibah",
+   "Contoh format surat pernyataan pembagian waris surat pernyataan pembagian waris",
+   "Contoh format daftar pengalihan hak atas tanah dan/atau bangunan sebelum tanggal 1 januari 2009 yang penghasilan atas pe",
+   "Contoh format surat pernyataan tanah dan/atau bangunan yang dialihkan berlokasi di kawasan ekonomi khusus surat pernyata",
+   "Contoh format surat pernyataan rumah tinggal atau hunian yang tergolong sangat mewah berlokasi di kawasan ekonomi khusus",
+   "Contoh format permohonan surat keterangan bebas pajak penghasilan atas penghasilan dari pengalihan hak atas tanah dan/at",
+   "Contoh format permohonan surat keterangan bebas pajak penghasilan atas penghasilan yang diterima atau diperoleh badan us",
+   "Contoh format permohonan surat keterangan bebas pemungutan pajak penghasilan atas penjualan rumah tinggal atau hunian ya",
+   "Contoh format surat keterangan bebas pajak penghasilan atas penghasilan dari pengalihan hak atas tanah dan/atau bangunan",
+   "Contoh format lampiran surat keterangan bebas pajak penghasilan dari pengalihan hak atas tanah dan/atau bangunan atau pe",
+   "Contoh format surat keterangan bebas pajak penghasilan atas penghasilan yang diterima atau diperoleh badan usaha dari pe",
+   "Contoh format surat keterangan bebas pemungutan pajak penghasilan atas penjualan rumah tinggal atau hunian yang tergolon",
+   "Contoh format surat penolakan permohonan surat keterangan bebas pajak penghasilan atas penghasilan dari pengalihan hak a",
+   "Contoh format surat penolakan permohonan surat keterangan bebas pajak penghasilan atas penghasilan yang diterima atau di",
+   "Contoh format surat penolakan permohonan surat keterangan bebas pemungutan pajak penghasilan atas penjualan rumah tingga",
+   "Contoh format surat permohonan penggantian/pembatalan",
+   "Contoh format surat penolakan permohonan penggantian",
+   "Contoh format surat keterangan pembatalan surat keterangan bebas"
+  ]
+ },
+ {
+  "id": 1893,
+  "peraturan": "PER-11/PJ/2020",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/09lJ2V0lqL/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 11,
+  "halaman": 32,
+  "ukuran_kb": 5258,
+  "contoh": [
+   "Contoh format pemberitahuan pemusatan tempat pajak pertambahan nilai terutang",
+   "Contoh format surat pernyataan penyelenggaraan administrasi terpusat surat pernyataan",
+   "Contoh format surat keputusan Direktur Jenderal Pajak tentang pemusatan tempat pajak pertambahan nilai terutang",
+   "Contoh format surat pemberitahuan belum memenuhi persyaratan untuk diberikan keputusan pemusatan",
+   "Contoh format pemberitahuan penambahan dan/atau pengurangan tempat pajak pertambahan nilai terutang yang dipusatkan",
+   "Contoh format pemberitahuan perubahan tempat pemusatan pajak pertambahan nilai terutang",
+   "Contoh format surat keputusan Direktur Jenderal Pajak tentang pemusatan tempat pajak pertambahan nilai terutang secara j",
+   "Contoh format pemberitahuan pencabutan pemusatan tempat pajak pertambahan nilai terutang",
+   "Contoh format surat keputusan Direktur Jenderal Pajak tentang pencabutan pemusatan tempat pajak pertambahan nilai teruta",
+   "Contoh format surat keputusan Direktur Jenderal Pajak tentang pencabutan pemusatan tempat pajak pertambahan nilai teruta",
+   "Contoh format pemberitahuan kembali pemusatan tempat pajak pertambahan nilai terutang"
+  ]
+ },
+ {
+  "id": 2171,
+  "peraturan": "PER-25/PJ/2020",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/bJ386ePdWY/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 10,
+  "halaman": 54,
+  "ukuran_kb": 2736,
+  "contoh": [
+   "Bentuk dan isi Surat Pemberitahuan Pajak Terutang, nota — penghitungan, Surat Ketetapan Pajak Pajak Bumi dan Bangunan, s",
+   "Format sppt",
+   "Contoh format tanda terima penyampaian sppt",
+   "Format nota penghitungan skp pbb",
+   "Format skp pbb",
+   "Format nota penghitungan penyelesaian permohonan kelebihan pembayaran pbb",
+   "Format skkp pbb",
+   "Format nota penghitungan stp pbb",
+   "Format stp pbb",
+   "Contoh format tanda terima penyampaian skp pbb/skkp pbb/spb/stp pbb"
+  ]
+ },
+ {
+  "id": 2356,
+  "peraturan": "PER-4/PJ/2025",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 2985,
+  "peraturan": "PMK 26 Tahun 2026",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/98c28feb-6288-4e06-84e4-b618d82f6f60/2026pmkeuangan026.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 12,
+  "halaman": 33,
+  "ukuran_kb": 900,
+  "contoh": [
+   "Bentuk data elektronik a. Wajib Pajak rokok",
+   "Contoh format surat pemberitahuan pajak rokok surat pemberitahuan pajak rokok",
+   "Contoh format nota penolakan <kop kantor bea dan cukai> pr-2 nota penolakan",
+   "Contoh format surat pemberitahuan kekurangan pembayaran pajak rokok <kop kantor bea dan cukai> pr-3",
+   "Contoh format berita acara kesepakatan berita acara kesepakatan kontribusi daerah untuk mendukung program jaminan keseha",
+   "Contoh format berita acara rekonsiliasi berita acara rekonsiliasi kontribusi daerah untuk mendukung program jaminan kese",
+   "Contoh format kompilasi berita acara kesepakatan kompilasi berita acara kesepakatan kontribusi daerah untuk mendukung pr",
+   "Contoh format kompilasi berita acara rekonsiliasi kompilasi berita acara rekonsiliasi kontribusi daerah untuk mendukung ",
+   "Contoh format tanda bukti kelebihan pembayaran pajak rokok <kop kantor bea dan cukai> pr-4 tanda bukti kelebihan pembaya",
+   "Contoh format surat keterangan telah dibukukan <kop surat>",
+   "Contoh format laporan realisasi penyaluran bagi hasil pajak rokok",
+   "Contoh format dokumen kerja sama penggunaan pajak rokok untuk penegakan hukum"
+  ]
+ },
+ {
+  "id": 1976,
+  "peraturan": "PER-15/PJ/2025",
+  "pdf": null,
+  "coba": [
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 1916,
+  "peraturan": "PER-12/PJ/2025",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 2056,
+  "peraturan": "PER-2/BC/2025",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/c3078992-2f4a-489f-813a-1ec01850e809/PER-2_BC_2025.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 72,
+  "halaman": 210,
+  "ukuran_kb": 6570,
+  "contoh": [
+   "Contoh format daftar nominasi objek analisis daftar nominasi objek analisis",
+   "Contoh format berita acara quality assurance perencanaan",
+   "Contoh format laporan analisis objek audit (laoa)",
+   "Contoh format berita acara rapat pembahasan usulan penerbitan npa berita acara rapat pembahasan usulan penerbitan npa",
+   "Contoh format usulan penerbitan npa",
+   "Contoh format berita acara pembahasan penerbitan npa",
+   "Contoh format nomor penugasan audit",
+   "Contoh format penyampaian npa",
+   "Contoh format surat tugas",
+   "Contoh format surat perintah",
+   "Contoh format surat tugas/surat perintah penggantian",
+   "Contoh format berita acara serah terima pekerjaan",
+   "Contoh format permohonan perpanjangan periode audit",
+   "Contoh format persetujuan/penolakan perpanjangan periode audit",
+   "Contoh format daftar kuesioner audit",
+   "Contoh format undangan pengarahan auditee",
+   "Contoh format rencana kerja audit",
+   "Contoh format surat tugas pekerjaan lapangan",
+   "Contoh format permohonan perpanjangan jangka waktu penyelesaian audit (direktur, kepala kanwil, atau kepala kpu)",
+   "Contoh format permohonan perpanjangan jangka waktu penyelesaian audit lebih dari 12 bulan",
+   "Contoh format persetujuan atau penolakan perpanjangan jangka waktu penyelesaian audit",
+   "Contoh format surat tugas perpanjangan",
+   "Contoh format pakta integritas pakta integritas",
+   "Contoh format permintaan data audit, contoh sediaan barang dan informasi lainnya untuk kepentingan audit",
+   "Contoh format laporan perkembangan pelaksanaan audit",
+   "Contoh format pemberitahuan rencana pemeriksaan/pencacahan sediaan barang",
+   "Contoh format berita acara pemeriksaan/pencacahan fisik sediaan barang",
+   "Contoh format surat pernyataan menolak membantu kelancaran audit surat pernyataan menolak membantu kelancaran audit",
+   "Contoh format berita acara menolak membantu kelancaran audit",
+   "Contoh format bukti penyerahan dan pengembalian data audit bukti peminjaman dan pengembalian data audit"
+  ]
+ },
+ {
+  "id": 2708,
+  "peraturan": "PMK 114 Tahun 2024",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/da169923-a9af-4ed2-9c6d-da5dea0ad3c9/2024pmkeuangan114.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 18,
+  "halaman": 39,
+  "ukuran_kb": 1062,
+  "contoh": [
+   "Contoh format daftar kuesioner audit",
+   "Contoh format pakta integritas pakta integritas",
+   "Contoh format pemberitahuan rencana pelaksanaan pemeriksaan dan/atau pencacahan sediaan barang",
+   "Contoh format berita acara pemeriksaan dan/atau pencacahan sediaan barang",
+   "Contoh format permintaan data audit, contoh sediaan barang, dan informasi lainnya untuk kepentingan audit",
+   "Contoh format surat pernyataan kebenaran dan kelengkapan data surat pernyataan kebenaran dan kelengkapan data",
+   "Contoh format surat peringatan i",
+   "Contoh format surat peringatan ii",
+   "Contoh format surat pernyataan menolak membantu kelancaran audit kepabeanan dan/atau audit cukai surat pernyataan menola",
+   "Contoh format berita acara menolak membantu kelancaran audit kepabeanan dan/atau audit cukai",
+   "Contoh format formulir berita acara penghentian audit",
+   "Contoh format daftar temuan sementara",
+   "Contoh format lembar persetujuan daftar temuan sementara lembar pernyataan persetujuan daftar temuan sementara",
+   "Contoh format risalah pembahasan akhir",
+   "Contoh format hasil pembahasan akhir",
+   "Contoh format berita acara hasil audit dengan pembahasan akhir",
+   "Contoh format berita acara hasil audit tanpa pembahasan akhir",
+   "Contoh format surat kuasa khusus surat kuasa khusus"
+  ]
+ },
+ {
+  "id": 2804,
+  "peraturan": "PMK 154 Tahun 2023",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/63ff749e-ca98-447c-9918-4c90fec474fb/2023pmkeuangan154.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 11,
+  "halaman": 38,
+  "ukuran_kb": 8074,
+  "contoh": [
+   "Contoh format permohonan penundaan atau pengangsuran utang di bidang kepabeanan dan cukai",
+   "Contoh format keputusan direktur jenderal mengenai persetujuan pemberian penundmn utang kepabeanan",
+   "Contoh format keputusan direktur jenderal mengenai persetujuan pengangsuran utang kepabeanan",
+   "Contoh format keputusan direktur jenderal mengenai persetujuan pengangsuran utang cukai",
+   "Contoh format surat pemberitahuan penolakan permohonan penundaan atau pengangsuran di bidang kepabeanan dan cukai",
+   "Contoh format permohonan pembayaran awal utang yang mendapatkan penundaan atau pengangsuran utang di bidang kepabeanan d",
+   "Contoh format surat persetujuan pembayaran awal utang yang mendapat penundaan atau pengangsuran utang di bidang kepabean",
+   "Contoh format surat pemberitahuan penolakan permohonan pembayaran awal",
+   "Contoh format keputusan direktur jenderal mengenai perubahan skema penundaan utang kepabeanan",
+   "Contoh format keputusan direktur jenderal mengenai perubahan skema pengangsuran utang",
+   "Contoh format keputusan direktur jenderal mengenai pencabutan persetujuan penundaan atau pengangsuran utang"
+  ]
+ },
+ {
+  "id": 4025,
+  "peraturan": "PMK 78 Tahun 2023",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/1e7178fc-af74-4bfc-a99e-a560cf08506b/2023pmkeuangan078.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 9,
+  "halaman": 20,
+  "ukuran_kb": 5735,
+  "contoh": [
+   "Contoh format surat permintaan data, dokumen, dan/atau contoh barang",
+   "Contoh format surat permintaan keterangan lisan dan/atau tertulis",
+   "Contoh format surat pernyataan kebenaran data, dokumen, dan/atau contoh barang surat pernyataan kebenaran data, dokumen,",
+   "Contoh format berita acara konsultasi dan/atau permintaan keterangan/informasi",
+   "Contoh format surat pernyataan kebenaran keterangan tertulis surat pernyatmn kebenaran keterangan tertulis",
+   "Contoh format surat pernyataan tidak dapat menyerahkan barang contoh surat pernyatmn tidak dapat menyerahkan barang cont",
+   "Contoh format surat peringatan pertama (spl)",
+   "Contoh format surat peringatan kedua (sp2)",
+   "Contoh format berita acara tidak menyerahkan data, dokumen, keterangan lisan, keterangan tertulis, dan/atau contoh baran"
+  ]
+ },
+ {
+  "id": 1954,
+  "peraturan": "PER-25/BC/2022",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/d607c599-cd43-49b0-b59e-65769f26191c/PER-25_BC_2022.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 12,
+  "halaman": 40,
+  "ukuran_kb": 1957,
+  "contoh": [
+   "Contoh format tanda terima dan pengembalian permohonan keberatan",
+   "Contoh format penelitian kelengkapan berkas pengajuan keberatan pada saat gangguan operasional",
+   "Contoh format surat persetujuan atau surat penolakan permohonan pencabutan pengajuan keberatan",
+   "Contoh format surat permintaan peminjaman buku, catatan, data, dan/atau informasi",
+   "Contoh format surat permintaan bukti dan keterangan",
+   "Contoh format surat permintaan data dan keterangan",
+   "Contoh format surat panggilan",
+   "Contoh format berita acara penolakan berita acara penolakan peminjaman/permintaan\")",
+   "Contoh format berita acara peninjauan",
+   "Contoh format risalah pembahasan",
+   "Contoh format nota penelitian dan pendapat",
+   "Contoh format keputusan direktur jenderal mengenai keberatan dan salinannya"
+  ]
+ },
+ {
+  "id": 3149,
+  "peraturan": "168/PMK.04/2022",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/de54a0be-9fd8-461b-8ac7-f638fd0b4018/168~PMK.04~2022.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 16,
+  "halaman": 32,
+  "ukuran_kb": 3500,
+  "contoh": [
+   "Contoh format jaminan yang digunakan sekali",
+   "Contoh format jaminan yang digunakan secara terus menerus",
+   "Contoh format jaminan perusahaan (corporate guarantee)",
+   "Contoh format jaminan tertulis",
+   "Contoh format surat permohonan penggunaan jaminan tunai, jaminan bank, jaminan dari perusahaan asuransi, jaminan dari le",
+   "Contoh format surat permohonan izin penggunaan jaminan perusahaaan (corporate guarantee)",
+   "Contoh format surat permohonan izin penggunaan jaminan tertulis",
+   "Contoh format keputusan menter! keuangan mengenai izin penggunmn jaminan perusahmn",
+   "Contoh format keputusan menter! keuangan mengenai izin penggunaan jaminan tertulis",
+   "Contoh format surat pernyataan mengenai aset tidak sedang menjadi jaminan kepada pihak lain",
+   "Contoh format surat konfirmasi jaminan",
+   "Contoh format bukti penerimmn jaminan",
+   "Contoh format permohonan pengembalian jaminan",
+   "Contoh format pemberitahuan pencairan jaminan tunai",
+   "Contoh format surat klaim jaminan",
+   "Contoh format keputusan menter! keuangan mengenai pencabutan izin penggunaan jaminan perusahaan (corporate guarantee)"
+  ]
+ },
+ {
+  "id": 3004,
+  "peraturan": "145/PMK.04/2022",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/b93a79c2-ce33-4697-b215-3ebd9c4ee679/145~PMK.04~2022.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 12,
+  "halaman": 40,
+  "ukuran_kb": 3084,
+  "contoh": [
+   "Contoh format permohonan penetapan sebagai perusahaan kite pengembalian",
+   "Contoh format surat permohonan perubahan data keputusan menter! keuangan mengenai penetapan sebagai perusahaan kite peng",
+   "Contoh format surat permohonan pembongkaran dan/atau penyimpanan barang dan bahan, dan/atau hasil produksi ke lokasi lai",
+   "Contoh format surat permohonan subkontrak seluruh kegiatan pengolahan, perakitan, atau pemasangan",
+   "Contoh format surat permohonan subkontrak sebagian kegiatan olah, rakit, dan/atau pasang pada penerima subkontrak yang b",
+   "Contoh format dokumen yang digunakan dai.am kegiatan subkontrak kite form subk kite 2.1 dokumen pengeluaran atau pengiri",
+   "Contoh format ·surat permohonan subkontrak kegiatan olah, rakit, dan/atau pasang pada penerima subkontrak di luar daerah",
+   "Contoh format surat permohonan pembebasan bea masuk atas impor kembali barang fasilitas kite hasil subkontrak luar daera",
+   "Contoh format surat permohonan pengembalian",
+   "Contoh format surat permohonan pembayaran pengembalian bea masuk",
+   "Contoh format surat permohonan impor kembali hasil produksi",
+   "Contoh format laporan realisasi ekspor kembali atas hasil produksi yang diimpor kembali laporan realisasi ekspor kembali"
+  ]
+ },
+ {
+  "id": 2847,
+  "peraturan": "PMK 128 Tahun 2023",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/00ed5fe1-5f7f-412f-a13e-c36a90c25823/2023pmkeuangan128.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 10,
+  "halaman": 24,
+  "ukuran_kb": 9712,
+  "contoh": [
+   "Contoh format hasil penelitian awal usulan importir dan/atau eksportir untuk dapat ditetapkan sebagai mita kepabeanan da",
+   "Contoh format surat usulan importir dan/atau eksportir untuk dapat ditetapkan sebagai mita kepabeanan dari mita kepabean",
+   "Contoh format pernyataan kesediaan untuk ditetapkan sebagai mita kepabeanan",
+   "Contoh format keputusan direktur jenderal bea dan cukai mengenai penetapan sebagai mitra utama kepabeanan",
+   "Contoh format tabel laporan hasil monitoring dan rekapitulasi hasil monitoring mita kepabeanan tabel laporan hasil monit",
+   "Contoh format hasil peninjauan lapangan",
+   "Contoh format keputusan direktur jenderal bea dan cukai mengenai pembekuan penetapan sebagai mitra utama kepabeanan kepu",
+   "Contoh format keputusan direktur jenderal bea dan cukai mengenai pencabutan atas pembekuan penetapan sebagai mitra utama",
+   "Contoh format surat permohonan pencabutan penetapan sebagai mita kepabeanan",
+   "Contoh format keputusan direktur jenderal bea dan cukai mengenai pencabutan sebagai mita kepabeanan"
+  ]
+ },
+ {
+  "id": 3617,
+  "peraturan": "PMK 32 Tahun 2024",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/63770380-cf70-49ea-a687-c57731f8f341/2024pmkeuangan032.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 8,
+  "halaman": 29,
+  "ukuran_kb": 699,
+  "contoh": [
+   "Contoh format keputusan menteri mengenai pembebasan bea masuk atas impor peralatan dan/atau bahan yang digunakan untuk m",
+   "Contoh format surat pemberitahuan penolakan",
+   "Contoh format perubahan keputusan menteri mengenai pembebasan bea masuk atas impor peralatan dan/atau bahan yang digunak",
+   "Contoh format keputusan menteri mengenai pemberian izin pemindahtanganan peralatan yang telah mendapatkan pembebasan bea",
+   "Contoh format laporan hasil pemeriksaan fisik (lhp)",
+   "Contoh format berita acara pemindahtanganan/pemusnahan untuk penyelesaian kewajiban pabean peralatan dan/atau bahan yang",
+   "Contoh format keputusan menteri mengenai persetujuan ekspor kembali peralatan dan/atau bahan yang telah diberikan pembeb",
+   "Contoh format keputusan menteri mengenai persetujuan pemusnahan peralatan dan/atau bahan yang telah diberikan pembebasan"
   ]
  }
 ]

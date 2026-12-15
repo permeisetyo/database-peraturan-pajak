@@ -1,8 +1,8 @@
 {
  "info_db": {
-  "versi": "2026.12.14.2321",
-  "diperbarui": "2026-12-14",
-  "catatan": "Perbaikan data dan teks pasal"
+  "versi": "2026.12.15.0007",
+  "diperbarui": "2026-12-15",
+  "catatan": "Ditambahkan 1 peraturan: SE-1/PJ/2024"
  },
  "jenis_peraturan": [
   {
@@ -49715,9 +49715,9 @@
   {
    "id": 1804,
    "jenis_id": 7,
-   "nomor": "1",
+   "nomor": "1/PJ",
    "tahun": 2024,
-   "nomor_lengkap": "PER 1 Tahun 2024",
+   "nomor_lengkap": "PER-1/PJ/2024",
    "singkatan": "",
    "judul": "Pelaksanaan pemeriksaan bukti permulaan tindak pidana di bidang perpajakan",
    "tgl_ditetapkan": "2024-01-19",
@@ -49725,10 +49725,10 @@
    "tgl_berlaku": "2024-01-19",
    "ket_berlaku": "ditetapkan",
    "dimuat": null,
-   "instansi_id": 3,
+   "instansi_id": 4,
    "wilayah_id": null,
    "url_sumber": "https://www.pajak.go.id/id/peraturan/RelzQKMd6X-1-tahun-2024",
-   "file_pdf": "https://www.pajak.go.id/berkas/peraturan/RelzQKMd6X/naskah",
+   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/5903a779-ab98-4695-8f36-6aa7d5151fdf/PER1PJ2024.pdf",
    "sumber_id": 3,
    "diperbarui": "2026-12-11",
    "sumber_naskah": null,
@@ -50492,31 +50492,6 @@
    "n_pasal": 6,
    "status": "Berlaku",
    "berlaku_rinci": null
-  },
-  {
-   "id": 1834,
-   "jenis_id": 7,
-   "nomor": "1/PJ",
-   "tahun": 2024,
-   "nomor_lengkap": "PER-1/PJ/2024",
-   "singkatan": "",
-   "judul": "Pelaksanaan Pemeriksaan Bukti Permulaan Tindak Pidana Di Bidang Perpajakan",
-   "tgl_ditetapkan": "2024-01-19",
-   "tgl_diundangkan": "2024-01-19",
-   "tgl_berlaku": "2024-01-19",
-   "ket_berlaku": null,
-   "dimuat": null,
-   "instansi_id": 4,
-   "wilayah_id": null,
-   "url_sumber": "https://jdih.kemenkeu.go.id/dok/per-1pj2024",
-   "file_pdf": "https://jdih.kemenkeu.go.id/api/download/5903a779-ab98-4695-8f36-6aa7d5151fdf/PER1PJ2024.pdf",
-   "sumber_id": 1,
-   "diperbarui": "2026-12-11",
-   "sumber_naskah": "Direktorat Jenderal Pajak",
-   "halaman": null,
-   "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku"
   },
   {
    "id": 1835,
@@ -65285,31 +65260,6 @@
    "n_pasal": 2,
    "status": "Dicabut",
    "berlaku_rinci": null
-  },
-  {
-   "id": 2419,
-   "jenis_id": 7,
-   "nomor": "5/PJ",
-   "tahun": 2025,
-   "nomor_lengkap": "PER-5/PJ/2025",
-   "singkatan": "",
-   "judul": "Penyedia Jasa Aplikasi Perpajakan",
-   "tgl_ditetapkan": "2025-05-02",
-   "tgl_diundangkan": "2025-05-02",
-   "tgl_berlaku": "2025-05-02",
-   "ket_berlaku": null,
-   "dimuat": null,
-   "instansi_id": 4,
-   "wilayah_id": null,
-   "url_sumber": "https://jdih.kemenkeu.go.id/dok/per-5pj2025",
-   "file_pdf": null,
-   "sumber_id": 1,
-   "diperbarui": "2026-12-11",
-   "sumber_naskah": "Direktorat Jenderal Pajak",
-   "halaman": null,
-   "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku"
   },
   {
    "id": 2420,
@@ -124681,10 +124631,10 @@
   },
   {
    "id": 4673,
-   "jenis_id": 8,
+   "jenis_id": 7,
    "nomor": "5/PJ",
    "tahun": 2025,
-   "nomor_lengkap": "5/PJ/2025",
+   "nomor_lengkap": "PER-5/PJ/2025",
    "singkatan": "",
    "judul": "Penyedia jasa aplikasi perpajakan",
    "tgl_ditetapkan": "2025-05-02",
@@ -134741,6 +134691,33 @@
    "url_sumber": "https://jdih.kemenkeu.go.id",
    "sumber_id": 1,
    "status": "Dicabut"
+  },
+  {
+   "id": 5080,
+   "jenis_id": 9,
+   "nomor": "1/PJ",
+   "tahun": 2024,
+   "nomor_lengkap": "SE-1/PJ/2024",
+   "singkatan": "",
+   "judul": "Petunjuk Teknis Pemeriksaan Bukti Permulaan Tindak Pidana di Bidang Perpajakan",
+   "tgl_ditetapkan": "2024-01-19",
+   "tgl_diundangkan": null,
+   "tgl_berlaku": "2024-01-19",
+   "ket_berlaku": "ditetapkan",
+   "dimuat": null,
+   "instansi_id": 4,
+   "wilayah_id": null,
+   "url_sumber": "https://github.com/permeisetyo/database-peraturan-pajak/blob/main/naskah/se-1-pj-2024.pdf",
+   "file_pdf": "https://github.com/permeisetyo/database-peraturan-pajak/raw/main/naskah/se-1-pj-2024.pdf",
+   "sumber_id": 1,
+   "diperbarui": "2026-12-15",
+   "sumber_naskah": "Direktorat Jenderal Pajak",
+   "halaman": null,
+   "ditinjau": true,
+   "status_jdih": null,
+   "pembaca": null,
+   "berlaku_rinci": null,
+   "status": "Berlaku"
   }
  ],
  "pasal": [],
@@ -141438,14 +141415,6 @@
    "dari_id": 3441,
    "ke_id": 2704,
    "jenis_relasi": "MENCABUT",
-   "pasal_terkait": null,
-   "catatan": null
-  },
-  {
-   "id": 838,
-   "dari_id": 3444,
-   "ke_id": 3444,
-   "jenis_relasi": "MENGUBAH",
    "pasal_terkait": null,
    "catatan": null
   },
@@ -155608,10 +155577,6 @@
    "topik_id": 33
   },
   {
-   "peraturan_id": 1834,
-   "topik_id": 34
-  },
-  {
    "peraturan_id": 1835,
    "topik_id": 21
   },
@@ -168914,6 +168879,14 @@
   {
    "peraturan_id": 4532,
    "topik_id": 79
+  },
+  {
+   "peraturan_id": 5080,
+   "topik_id": 34
+  },
+  {
+   "peraturan_id": 5080,
+   "topik_id": 3
   }
  ],
  "ringkasan": [
@@ -170538,6 +170511,13 @@
    "peraturan_id": 1833,
    "isi": "Pedoman pemotongan, penyetoran, dan pelaporan PPh Pasal 23 atas royalti kepada wajib pajak orang pribadi dalam negeri yang memakai norma penghitungan penghasilan neto.",
    "poin_penting": "Royalti dipotong PPh 23 sebesar 15% dari jumlah bruto, tidak termasuk PPN.\nBagi orang pribadi yang memakai norma, jumlah bruto adalah 40% dari royalti, sehingga tarif efektifnya 6%.\nAgar dipotong dengan dasar 40%, penerima menyampaikan bukti penerimaan pemberitahuan penggunaan norma kepada pemotong.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "isi": "Surat Edaran Dirjen Pajak berisi petunjuk teknis pemeriksaan bukti permulaan (bukper) tindak pidana di bidang perpajakan, sebagai pedoman internal unit DJP. Diterbitkan setelah PMK 177/PMK.03/2022 dan menggantikan petunjuk teknis lama dalam SE-23/PJ/2015.",
+   "poin_penting": "Pedoman bagi unit pelaksana penegakan hukum dan kantor DJP dalam melaksanakan bukper, dari penelaahan usulan sampai tindak lanjut hasilnya.\nMengatur antara lain penelaahan usul bukper, surat perintah dan perubahannya, rencana kerja bukper terbuka dan tertutup, peminjaman berkas dan bahan bukti, permintaan keterangan, penyegelan, serta bantuan tenaga ahli.\nLampirannya memuat daftar formulir dan lebih dari seratus contoh format dokumen bukper, misalnya surat perintah, pemberitahuan, berita acara, nota dinas, dan surat peringatan.\nBersifat petunjuk teknis internal; ketentuan pokoknya ada di PMK 177/PMK.03/2022 dan PER-1/PJ/2024.",
+   "peraturan_id": 5080,
    "oleh": "tulis",
    "draf": false
   }

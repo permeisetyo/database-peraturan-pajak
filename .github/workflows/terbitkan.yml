@@ -37,7 +37,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data inbox arsip
-          git diff --cached --quiet || (git commit -m "Terbitkan database $(date -u +%F)" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Terbitkan database $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; echo "push ditolak, coba lagi ($i)"; sleep $((i*5)); done
+          exit 1
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

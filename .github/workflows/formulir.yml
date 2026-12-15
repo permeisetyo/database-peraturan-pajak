@@ -7,7 +7,7 @@ on:
     inputs:
       id:
         description: 'ID peraturan, pisahkan dengan spasi (20 = PMK 81/2024, 28 = PMK 118/2024, dst.)'
-        default: '20 28 2487 4026 2858 2720 4673 3866 1804 3575 2722 33'
+        default: '3045 3171 55 1893 2171 2356 2985 1976 1916 2056 2708 2804 4025 1954 3149 3004 2847 3617'
 
 permissions:
   contents: write
@@ -40,7 +40,7 @@ jobs:
           done
           grep -q terapkan_formulir scripts/terbitkan.py || { echo "::error::scripts/terbitkan.py masih versi lama. Unggah ulang dari perbarui-repo-12."; exit 1; }
       - name: Pecah formulir
-        run: python scripts/formulir.py --id ${{ inputs.id || '20 28 2487 4026 2858 2720 4673 3866 1804 3575 2722 33' }}
+        run: python scripts/formulir.py --id ${{ inputs.id || '55 1893 2171 2356 2985 1976 1916 2056 2708 2804 4025 1954 3149 3004 2847 3617' }}
       - name: Buat paket
         run: python scripts/terbitkan.py
       - name: Simpan ke repositori

@@ -213,11 +213,8 @@ def gambar_lampiran(pdf, pid, mulai, akhir):
     if os.path.isdir(keluar):
         for fn in os.listdir(keluar): os.remove(os.path.join(keluar, fn))
     os.makedirs(keluar, exist_ok=True)
-    rd = PdfReader(pdf); w = PdfWriter()
-    for h in range(mulai, akhir + 1): w.add_page(rd.pages[h - 1])
-    w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
     p = os.path.join(keluar, '01.pdf')
-    with open(p, 'wb') as fh: w.write(fh)
+    PL.potong(pdf, PdfReader(pdf), mulai, akhir, p)
     n = PL.gambar(p, os.path.join(keluar, '01'))
     return {'peraturan_id': pid, 'gambar': n, 'kelompok': '', 'nomor_form': None, 'judul': 'Lampiran naskah asli (tabel tarif)',
             'halaman': f'hlm. {mulai}–{akhir}', 'file': f'lampiran/tarif-{pid}/01.pdf', 'ukuran': os.path.getsize(p), 'url': None, 'jenis': 'naskah'}

@@ -21,7 +21,7 @@ concurrency:
 jobs:
   formulir:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Pasang alat PDF
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils qpdf tesseract-ocr tesseract-ocr-ind
       - run: pip install -q -r requirements.txt
       - name: Cek skrip
         run: |

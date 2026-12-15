@@ -41,9 +41,11 @@ jobs:
           git commit -q -m "Terbitkan database $(date -u +%F)"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; echo "push ditolak, coba lagi ($i)"; sleep $((i*5)); done
           exit 1
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v5      - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+          name: github-pages-${{ github.run_attempt }}
       - id: deploy
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

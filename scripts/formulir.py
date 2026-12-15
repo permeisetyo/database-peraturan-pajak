@@ -20,6 +20,8 @@ def slug(p, jk):
 
 # Tautan resmi yang ditemukan manual untuk peraturan yang tautan di database-nya sudah mati.
 SUMBER_MANUAL = {
+    3045: ['https://www.pajak.go.id/sites/default/files/LAMPIRAN%20PMK%2015%20TAHUN%202025.pdf',        # PMK 15/2025 Pemeriksaan Pajak: lampiran hlm. 52-204
+           'https://jdih.kemenkeu.go.id/download/20fcc3b3-4425-4664-816c-e5dae731d52a/2025pmkeuangan015.pdf'],  # cadangan: naskah lengkap
     1804: ['https://www.pajak.go.id/sites/default/files/Lampiran_PER1PJ2024.pdf',            # PER-1/PJ/2024: lampiran saja
            'https://jdih.kemenkeu.go.id/api/download/5903a779-ab98-4695-8f36-6aa7d5151fdf/PER1PJ2024.pdf'],  # cadangan: naskah lengkap
 }

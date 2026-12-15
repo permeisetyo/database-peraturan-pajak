@@ -1,8 +1,8 @@
 {
  "info_db": {
-  "versi": "2026.12.15.0017",
+  "versi": "2026.12.15.0152",
   "diperbarui": "2026-12-15",
-  "catatan": "Perbaikan data dan teks pasal"
+  "catatan": "Ditambahkan 2 peraturan: 5/PJ/2025, PER 1 Tahun 2024"
  },
  "jenis_peraturan": [
   {
@@ -134717,6 +134717,63 @@
    "status_jdih": null,
    "pembaca": null,
    "berlaku_rinci": null,
+   "status": "Berlaku",
+   "n_pasal": 7
+  },
+  {
+   "id": 5081,
+   "jenis_id": 8,
+   "nomor": "5/PJ",
+   "tahun": 2025,
+   "nomor_lengkap": "5/PJ/2025",
+   "singkatan": "",
+   "judul": "Penyedia jasa aplikasi perpajakan",
+   "tgl_ditetapkan": "2025-05-02",
+   "tgl_diundangkan": null,
+   "tgl_berlaku": "2025-05-02",
+   "ket_berlaku": "ditetapkan",
+   "dimuat": null,
+   "instansi_id": 4,
+   "wilayah_id": null,
+   "url_sumber": "https://www.pajak.go.id/id/peraturan/yNdKyaM3B8-5-pj-2025",
+   "file_pdf": "https://www.pajak.go.id/berkas/peraturan/yNdKyaM3B8/naskah",
+   "sumber_id": 3,
+   "diperbarui": "2026-12-15",
+   "sumber_naskah": null,
+   "halaman": null,
+   "ditinjau": false,
+   "status_jdih": null,
+   "pembaca": 3,
+   "berlaku_rinci": null,
+   "n_pasal": 20,
+   "status": "Berlaku"
+  },
+  {
+   "id": 5082,
+   "jenis_id": 7,
+   "nomor": "1",
+   "tahun": 2024,
+   "nomor_lengkap": "PER 1 Tahun 2024",
+   "singkatan": "",
+   "judul": "Pelaksanaan pemeriksaan bukti permulaan tindak pidana di bidang perpajakan",
+   "tgl_ditetapkan": "2024-01-19",
+   "tgl_diundangkan": null,
+   "tgl_berlaku": "2024-01-19",
+   "ket_berlaku": "ditetapkan",
+   "dimuat": null,
+   "instansi_id": 3,
+   "wilayah_id": null,
+   "url_sumber": "https://www.pajak.go.id/id/peraturan/RelzQKMd6X-1-tahun-2024",
+   "file_pdf": "https://www.pajak.go.id/berkas/peraturan/RelzQKMd6X/naskah",
+   "sumber_id": 3,
+   "diperbarui": "2026-12-15",
+   "sumber_naskah": null,
+   "halaman": null,
+   "ditinjau": false,
+   "status_jdih": null,
+   "pembaca": 3,
+   "berlaku_rinci": null,
+   "n_pasal": 17,
    "status": "Berlaku"
   }
  ],
@@ -147062,6 +147119,14 @@
    "id": 1544,
    "dari_id": 2487,
    "ke_id": 5079,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 1545,
+   "dari_id": 5081,
+   "ke_id": 1889,
    "jenis_relasi": "MENCABUT",
    "pasal_terkait": null,
    "catatan": null
@@ -168887,6 +168952,10 @@
   {
    "peraturan_id": 5080,
    "topik_id": 3
+  },
+  {
+   "peraturan_id": 5082,
+   "topik_id": 34
   }
  ],
  "ringkasan": [

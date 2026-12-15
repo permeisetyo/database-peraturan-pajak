@@ -90,6 +90,56 @@ def buat_indeks(db):
     print(f'Indeks pencarian: {len(dok)} peraturan, {len(p)} kata, {len(raw) // 1024} KB')
     return v, len(raw)
 
+# relasi yang pasti (sumber resmi) tetapi tidak terbaca dari situs: (dari, ke, jenis) dengan nomor_lengkap
+RELASI_TAMBAHAN = [
+    ('PMK 172 Tahun 2023', 'PMK 213 Tahun 2016', 'MENCABUT'),   # transfer pricing: dokumentasi TP
+    ('PMK 172 Tahun 2023', 'PMK 22 Tahun 2020', 'MENCABUT'),    # APA
+    ('PMK 172 Tahun 2023', 'PMK 49 Tahun 2019', 'MENCABUT'),    # MAP
+]
+
+def koreksi_relasi(db, jkode):
+    """1) Tambahkan RELASI_TAMBAHAN bila kedua peraturan ada.
+    2) "MENCABUT" yang ternyata hanya mencabut sebagian pasal/lampiran (mis. "Pasal 95 sampai dengan Pasal 112 PER-11/PJ/2025
+       ... dicabut") diubah menjadi MENCABUT_SEBAGIAN, dengan membaca kalimat pencabutan di pasal peraturan pencabut.
+    Mengembalikan id peraturan yang statusnya perlu dihitung ulang."""
+    norm = lambda x: re.sub(r'[^a-z0-9]', '', str(x).lower())
+    by = {norm(p.get('nomor_lengkap')): p for p in db['peraturan']}
+    ulang = set(); nid = max([r['id'] for r in db['relasi_peraturan']] + [0]) + 1
+    for a, b, j in RELASI_TAMBAHAN:
+        pa, pb = by.get(norm(a)), by.get(norm(b))
+        if not pa or not pb: continue
+        db['relasi_peraturan'] = [r for r in db['relasi_peraturan'] if not (r['dari_id'] == pa['id'] and r['ke_id'] == pb['id'])]
+        db['relasi_peraturan'].append({'id': nid, 'dari_id': pa['id'], 'ke_id': pb['id'], 'jenis_relasi': j, 'pasal_terkait': None, 'catatan': None}); nid += 1
+        ulang.add(pb['id'])
+    kunci = {}
+    for p in db['peraturan']:
+        kunci[(jkode.get(p['jenis_id']), str(p.get('nomor')), p.get('tahun'))] = p['id']
+    cache = {}
+    def kalimat(pid):
+        if pid not in cache:
+            try: t = ' '.join((x.get('isi') or '') for x in json.load(open(os.path.join(PASAL, f'{pid}.json'), encoding='utf8')))
+            except Exception: t = ''
+            cache[pid] = [k for k in re.split(r'(?<=[.;])\s+', t) if re.search(r'dicabut', k, re.I)]
+        return cache[pid]
+    SEBAGIAN = re.compile(r'\b(Pasal\s+\d|Lampiran\b|huruf\s+[a-zA-Z]\b|angka\s+\d|ayat\s+\()', re.I)
+    for r in db['relasi_peraturan']:
+        if r['jenis_relasi'] != 'MENCABUT': continue
+        for k in kalimat(r['dari_id']):
+            pos = []
+            for kd in KODE.semua(k):
+                i = k.find(kd[3])
+                if i >= 0: pos.append((i, i + len(kd[3]), kunci.get((kd[0], str(kd[1]), kd[2]))))
+            pos.sort()
+            for n, (i, e, pid) in enumerate(pos):
+                if pid != r['ke_id']: continue
+                awal = pos[n - 1][1] if n else 0
+                if SEBAGIAN.search(k[awal:i]):
+                    r['jenis_relasi'] = 'MENCABUT_SEBAGIAN'; ulang.add(r['ke_id'])
+            if r['jenis_relasi'] != 'MENCABUT': break
+    for p in db['peraturan']:
+        if p['id'] in ulang: p['ditinjau'] = False; p['status'] = None
+    return len(ulang)
+
 def tetapkan_status(db):
     """Status peraturan yang belum ditinjau diturunkan dari relasi: dicabut > diubah > berlaku.
     Peraturan yang sudah ditinjau manual tidak disentuh."""
@@ -327,6 +377,8 @@ def main():
     if nl: print(f'Lampiran tabel tarif: {nl} naskah')
     if nr: print(f'Ringkasan tertulis: {nr} peraturan')
     if nt: print(f'Topik tambahan diterapkan: {nt} pasangan peraturan-topik')
+    nk = koreksi_relasi(db, jkode)
+    if nk: print(f'Relasi/status dikoreksi: {nk} peraturan')
     tetapkan_status(db)
     n = rapikan_semua_pasal()
     grup = {}

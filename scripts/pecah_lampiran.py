@@ -42,8 +42,12 @@ def kapital(s):
 def ambil_judul(baris, i):
     """Gabungkan judul yang terpotong ke beberapa baris (selama baris berikutnya huruf kapital)."""
     t = baris[i]
+    nz = lambda x: re.sub(r'[^A-Z]', '', x.upper())
     for b in baris[i + 1:i + 14]:
         if not kapital(b) or JUDUL.match(b) or KELOMPOK.match(b) or re.match(r'^(\d+|[A-Z]{1,4})(\.\d+)*\.\s', b) or STOP.match(b): break
+        inti = nz(re.sub(r'^(?:[\w.]+\.\s+)?(?:CONTOH\s+)?(?:FORMAT|BENTUK|FORMULIR)\s+', '', t))
+        if len(nz(b)) > 6 and (inti.startswith(nz(b)) or nz(b).startswith(inti) or inti.endswith(nz(b))): break   # judul yang tertulis di formulirnya sendiri
+        if re.search(r'\.{3,}|…', b): break   # baris isian titik-titik
         t += ' ' + b
     return t
 
@@ -66,6 +70,7 @@ def cari(pdf, dari_awal=False):
             if m and kapital(b) and not (i and baris_sebelum(bs, i) == 'PETUNJUK PENGISIAN'):
                 judul = ambil_judul(bs, i)
                 judul = JUDUL.match(judul).group(2)
+                if len(re.findall(r'\bFORMAT\b', judul.upper())) > 1: break   # daftar isi lampiran, bukan formulir
                 if forms and forms[-1]['hal_awal'] == h: break
                 forms.append({'kelompok': kel, 'nomor': m.group(1), 'judul': judul, 'hal_awal': h}); break
     if not forms and not dari_awal and mulai_lampiran is None:
@@ -111,6 +116,42 @@ def cari_per_lampiran(pdf, peta=None):
         forms.append({'kelompok': '', 'nomor': s['huruf'], 'judul': nm, 'hal_awal': s['hal_awal'], 'hal_akhir': s['hal_akhir']})
     return forms
 
+def _n(x): return re.sub(r'[^A-Z0-9]', '', x.upper())
+
+def cari_per_nama(pdf, peta):
+    """Cadangan kedua: cari halaman yang memuat nama formulir dari pasal (atau kodenya, mis. "(PMB-1)")
+    di bagian atas halaman, apa pun gaya judulnya."""
+    if not peta: return []
+    n = len(PdfReader(pdf).pages); calon = []
+    for h, nm in [(k, v) for k, v in peta.items() if v]:
+        kd = re.findall(r'\(([A-Z0-9]+-\d+)\)', nm)
+        kunci = [_n(x) for x in kd] or [_n(' '.join(nm.split()[:6]))]
+        calon.append((h, nm, kunci))
+    temu = {}
+    for hal in range(1, n + 1):
+        atas = _n(' '.join(teks_halaman(pdf, hal)[:25]))
+        for h, nm, kunci in calon:
+            if h not in temu and any(k and k in atas for k in kunci): temu[h] = (hal, nm)
+    seg = sorted((v[0], h, v[1]) for h, v in temu.items())
+    forms = []
+    for i, (hal, h, nm) in enumerate(seg):
+        akhir = (seg[i + 1][0] - 1) if i + 1 < len(seg) else n
+        if forms and forms[-1]['hal_awal'] == hal: continue
+        forms.append({'kelompok': '', 'nomor': h, 'judul': nm, 'hal_awal': hal, 'hal_akhir': max(hal, akhir)})
+    return forms
+
+def diagnosa(pdf):
+    """Cetak cuplikan halaman berawalan LAMPIRAN (untuk menyesuaikan pola bila hasilnya 0)."""
+    n = len(PdfReader(pdf).pages); kosong = 0; tampil = 0
+    print(f'    diagnosa: {n} halaman')
+    for h in range(1, n + 1):
+        bs = teks_halaman(pdf, h)
+        if not bs: kosong += 1; continue
+        if tampil < 6 and any('LAMPIRAN' in b.upper() for b in bs[:10]):
+            print(f'    hlm {h}:', ' | '.join(bs[:6])[:300]); tampil += 1
+    if kosong: print(f'    {kosong} halaman tanpa teks (pindaian, OCR gagal)')
+    if not tampil: print('    tidak ada halaman berawalan LAMPIRAN; contoh hlm terakhir:', ' | '.join(teks_halaman(pdf, n)[:6])[:300])
+
 def rapikan(j):
     if not kapital(j): return re.sub(r'\s+', ' ', j).strip(' .')
     j = re.sub(r'\s*/\s*', '/', j).strip(' .')
@@ -152,8 +193,14 @@ def pecah(pdf, keluar, pid=None, awalan='', teks_pasal=None):
     rd = PdfReader(pdf); hasil = []
     fs = cari(pdf)
     if not fs:
-        fs = cari_per_lampiran(pdf, nama_dari_pasal(teks_pasal) if teks_pasal else None)
+        peta = nama_dari_pasal(teks_pasal) if teks_pasal else None
+        fs = cari_per_lampiran(pdf, peta)
         if fs: print(f'    tanpa judul "CONTOH FORMAT": dipotong per huruf lampiran ({len(fs)})')
+        if not fs:
+            fs = cari_per_nama(pdf, peta)
+            if fs: print(f'    dipotong menurut nama formulir di pasal ({len(fs)})')
+        if not fs:
+            print(f'    nama dari pasal: {len([v for v in (peta or {}).values() if v])}'); diagnosa(pdf)
     for i, f in enumerate(fs, 1):
         nama = f'{i:02d}.pdf'; p = os.path.join(keluar, nama)
         potong(pdf, rd, f['hal_awal'], f['hal_akhir'], p)

@@ -24,6 +24,14 @@ SUMBER_MANUAL = {
            'https://jdih.kemenkeu.go.id/download/20fcc3b3-4425-4664-816c-e5dae731d52a/2025pmkeuangan015.pdf'],  # cadangan: naskah lengkap
     1804: ['https://www.pajak.go.id/sites/default/files/Lampiran_PER1PJ2024.pdf',            # PER-1/PJ/2024: lampiran saja
            'https://jdih.kemenkeu.go.id/api/download/5903a779-ab98-4695-8f36-6aa7d5151fdf/PER1PJ2024.pdf'],  # cadangan: naskah lengkap
+    1864: ['https://pajak.go.id/sites/default/files/Lampiran_PER_10_PJ_2024.pdf'],                       # PER-10/PJ/2024: lampiran saja
+    2446: ['https://www.pajak.go.id/sites/default/files/lampiran/PER06PJ2024.pdf'],                      # PER-6/PJ/2024: naskah + lampiran
+    4044: ['https://jdih.kemenkeu.go.id/api/download/04d5ab92-ea05-4a1c-8fae-29cf98ef4477/2023pmkeuangan080.pdf'],  # PMK 80/2023
+    3667: ['https://jdih.kemenkeu.go.id/api/download/ca01c2bc-8e46-4509-a7a5-a5ca13f84599/2025pmkeuangan037.pdf'],  # PMK 37/2025
+    3270: ['https://jdih.kemenkeu.go.id/api/download/c3a1e914-b4c4-4cd2-84c0-bc3414336e2a/192~PMK.03~2018Per.pdf'],  # PMK 192/2018
+    2640: ['https://jdih.kemenkeu.go.id/api/download/fulltext/2017/107~PMK.03~2017Per.pdf'],             # PMK 107/2017
+    2846: ['https://jdih.kemenkeu.go.id/api/download/fulltext/2019/128~PMK.010~2019Per.pdf'],            # PMK 128/2019
+    3820: ['https://jdih.kemenkeu.go.id/api/download/4bb47206-0084-4f49-b241-a60f920e55ca/54~PMK.03~2021Per.pdf'],  # PMK 54/2021
 }
 
 
@@ -31,11 +39,15 @@ def _unduh(url):
     """Unduh satu PDF dengan sesi yang cocok untuk situsnya; None bila gagal atau bukan PDF."""
     import djp, jdih, bpk
     mod = djp if 'pajak.go.id' in url else bpk if 'bpk.go.id' in url else jdih
-    try:
-        r = mod.ambil(url)
-        if r.status_code == 200 and r.content[:5] == b'%PDF-': return r.content
-    except Exception as e:
-        print('    gagal', url, e)
+    import time
+    for k in range(3):   # pajak.go.id kadang memutus koneksi dari server GitHub: coba lagi sebentar kemudian
+        try:
+            r = mod.ambil(url)
+            if r.status_code == 200 and r.content[:5] == b'%PDF-': return r.content
+            if r.status_code in (403, 404): return None
+        except Exception as e:
+            print('    gagal', url, str(e)[:120])
+        time.sleep(4 * (k + 1))
     return None
 
 
@@ -53,11 +65,15 @@ def cari_pdf(p, td):
         for u in SUMBER_MANUAL.get(p['id'], []): yield 'tautan manual', [u]
         u = p.get('url_sumber') or ''
         if 'pajak.go.id' in u and '/peraturan/' in u:
-            try:
-                m = djp.baca(u) or {}
-                us = [x for x in [m.get('pdf')] + [l.get('url') for l in m.get('lampiran_url') or []] if x]
-                if us: yield 'pajak.go.id', us
-            except Exception as e: print('    halaman pajak.go.id gagal', e)
+            import time
+            for k in range(3):
+                try:
+                    m = djp.baca(u) or {}
+                    us = [x for x in [m.get('pdf')] + [l.get('url') for l in m.get('lampiran_url') or []] if x]
+                    if us: yield 'pajak.go.id', us
+                    break
+                except Exception as e:
+                    print('    halaman pajak.go.id gagal', str(e)[:120]); time.sleep(5 * (k + 1))
         if p.get('file_pdf'): yield 'file_pdf', [p['file_pdf']]
         try:
             m = jdih.baca(p['_kode'], p['nomor'], p['tahun']) if p.get('_kode') else None

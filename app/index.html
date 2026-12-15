@@ -103,6 +103,7 @@ html.spl,html.spl body{background:#fff}html.spl[data-spl=dark],html.spl[data-spl
 .bz{flex:none;display:flex;gap:8px;margin:6px var(--px) calc(10px + env(safe-area-inset-bottom,0px));padding:6px;border-radius:18px;background:var(--tile);box-shadow:inset 0 0 0 1px var(--line)}
 .bzm{flex:1;min-width:0;display:flex;align-items:center;gap:10px;padding:6px 8px 6px 6px;border-radius:13px;text-align:left;color:var(--ink)}
 .bzm:active{background:color-mix(in srgb,var(--acc) 10%,transparent)}
+.bza{flex:none;width:50px;border-radius:13px;display:grid;place-items:center;background:var(--card);color:var(--acc);box-shadow:inset 0 0 0 1px var(--line)}.bza:active{transform:scale(.94)}
 .bzi{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--acc);color:#fff;transition:background .3s}
 .bzm span{flex:1;min-width:0}.bzm small{display:block;font:700 calc(var(--u)*11) var(--body);letter-spacing:.03em;text-transform:uppercase;color:var(--acc-ink);transition:color .3s}
 .bzm b{display:block;font:700 calc(var(--u)*13.5)/1.3 var(--body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -388,7 +389,7 @@ em.nw{font:700 10.5px/1 var(--body);font-style:normal;color:#fff;background:#ea5
 </article>
 
 </div></div>
-<footer class="bz" id="bz" aria-label="Informasi"><button class="bzm" id="bzMain" aria-live="polite"><i class="bzi" id="bzI"></i><span class="bzx" id="bzX"><small id="bzK"></small><b id="bzT"></b></span></button></footer>
+<footer class="bz" id="bz" aria-label="Informasi"><button class="bzm" id="bzMain" aria-live="polite"><i class="bzi" id="bzI"></i><span class="bzx" id="bzX"><small id="bzK"></small><b id="bzT"></b></span></button><button type="button" class="bza" id="bzAdd" aria-label="Tambah agenda"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></footer>
 
 <style>
 .pn{position:absolute;inset:0;z-index:40;display:flex;flex-direction:column;background:var(--card);transform:translateX(104%);visibility:hidden;transition:transform .42s var(--ease),visibility 0s linear .42s}
@@ -488,7 +489,9 @@ html[data-theme=dark] .kp.cfx{background:radial-gradient(120% 70% at 50% 40%,rgb
 .fvl .fvp{min-height:60vw;background:var(--tile)}
 .trfa{display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;margin-bottom:10px;border-radius:12px;background:var(--acc-soft);color:var(--acc-ink);text-align:left;font:700 calc(var(--u)*13.5) var(--body)}.trfa span{flex:1;display:flex;flex-direction:column;gap:2px}.trfa small{font:500 calc(var(--u)*11.5) var(--body);opacity:.8}.trfa i{font-style:normal;font-size:18px;opacity:.7}
 .trfm{margin:8px 2px 0;font-size:calc(var(--u)*12);line-height:1.45;color:var(--mute)}
-#kal{z-index:45!important;align-items:center}.kalx .kalc{height:auto;max-height:100%;position:relative;max-width:min(372px,100%)}
+#kal{z-index:45!important;align-items:center}#ag .sheet,#kday .sheet,#kyw .sheet{max-width:min(84vw,360px)}
+#ag .sheet{padding:14px 14px 16px}
+.kalx .kalc{height:auto;max-height:100%;position:relative;max-width:min(372px,100%)}
 .kalh{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(var(--u)*14) calc(var(--u)*16) calc(var(--u)*4)}
 .kalh b{display:block;font:800 calc(var(--u)*18) var(--head)}.kalh small{display:block;font:600 calc(var(--u)*12) var(--body);color:var(--mute);margin-top:2px}
 .kalx .kals{width:100%;height:auto;flex:none;min-height:0;padding:calc(var(--u)*6) calc(var(--u)*10) calc(var(--u)*14)}
@@ -1780,7 +1783,7 @@ const psLab=n=>/^KE[A-Z]/.test(String(n))?'Diktum '+n:'Pasal '+n;
 const kb=n=>n?(n<1024*1024?Math.max(1,Math.round(n/1024))+' KB':(n/1048576).toFixed(1)+' MB'):'';
 const fname=l=>((per(l.pid||l.peraturan_id)||{}).nomor_lengkap||'Lampiran').replace(/\s+/g,'_')+'_'+(l.kelompok?l.kelompok+'-':'')+(l.nomor_form||l.file.split('/').pop().replace('.pdf',''))+'.pdf';
 const kodeF=l=>l.kelompok?l.kelompok+(l.nomor_form?' - '+l.nomor_form:''):'';
-const judulLp=t=>{t=String(t||'').replace(/^\s*contoh\s+(format\s+)?/i,'');return t.charAt(0).toUpperCase()+t.slice(1)};
+const judulLp=t=>{t=String(t||'').replace(/^\s*(contoh\s+)?(format|bentuk)\s+(?=\S)/i,'').replace(/^\s*contoh\s+(?=(perhitungan|penghitungan|surat)\b)/i,'');return t.charAt(0).toUpperCase()+t.slice(1)};
 function lpItem(l,sub){if(/^\s*hlm\b/i.test(sub||''))sub='';const sv=!!FILES[l.file];
  return `<div class="tli lpi" data-lp="${esc(l.file||'')}"><i class="${sv?'':'ref'}"></i><span>${sub||sv?`<small>${esc(sub||'')}${sv?(sub?' · ':'')+'✓ tersimpan':''}</small>`:''}<p class="lj">${esc(judulLp(l.judul))}</p>
  </span>${l.file?ic('chev',16):''}</div>`}
@@ -2482,14 +2485,14 @@ async function trfIsi(el,pid){const box=el.querySelector('[data-trf]');if(!box)r
  const p=per(pid)||{},asli=p.url_sumber&&/^https?:/.test(p.url_sumber)&&!/^https?:\/\/[^/]+\/?$/.test(p.url_sumber)?p.url_sumber:(j&&j.pdf)||p.file_pdf||'';
  const la=(j&&j.lampiran&&j.lampiran.file)?(findLamp(j.lampiran.file)||j.lampiran):null;
  const lnk=la?`<button class="trfa" data-lpbuka="${esc(la.file)}">${ic('doc',15)}<span>Lihat naskah asli lampiran<small>${esc(la.halaman||'')}${la.gambar?` · ${la.gambar} halaman`:''}</small></span><i>›</i></button>`
-  :asli?`<button class="trfa" data-naskah="${esc(asli)}">${ic('ext',15)}<span>Buka naskah asli lampiran<small>${esc(namaSitus(asli))}</small></span><i>›</i></button>`:'';
+  :'';
  box.onclick=e=>{const b=e.target.closest('[data-naskah]');if(b){e.preventDefault();bukaSumber0(b.dataset.naskah);return}
   const f=e.target.closest('[data-lpbuka]');if(f){e.preventDefault();if(!findLamp(f.dataset.lpbuka)&&la){DB.lampiran=(DB.lampiran||[]).concat([la])}openForm(f.dataset.lpbuka)}};
- if(!j||!j.baris||!j.baris.length){box.innerHTML=lnk+`<p class="trfm">Lampiran berupa tabel tarif yang panjang dan belum bisa disusun dari naskah. Lihat naskah asli lampiran di atas.</p>`;return}
+ if(!j||!j.baris||!j.baris.length){box.innerHTML=lnk+`<p class="trfm">Lampiran berupa tabel tarif yang panjang dan belum bisa disusun dari naskah.${la?' Lihat naskah asli lampiran di atas.':''}</p>`;return}
  const pos=j.baris.filter(x=>x.hs),kol=j.kolom,rentang=kol.length>1?`${kol[0]}–${kol[kol.length-1]}`:kol[0];
  box.innerHTML=lnk+`<div class="trfk"><small>${pos.length.toLocaleString('id-ID')} pos tarif · ${esc(rentang)}</small></div>
  <label class="trfq">${ic('search',15)}<input type="search" inputmode="search" placeholder="Cari kode HS atau uraian barang" autocomplete="off"></label>
- <div class="trfl"></div>${j.gagal&&j.gagal.length?`<p class="trfm">${j.gagal.length.toLocaleString('id-ID')} pos tarif tidak bisa disusun otomatis dari naskah (mis. ${j.gagal.slice(0,3).map(g=>esc(g.hs)+' hal. '+g.h).join(', ')}). Untuk pos tersebut, lihat naskah resmi.</p>`:''}
+ <div class="trfl"></div>${j.gagal&&j.gagal.length?`<p class="trfm">${j.gagal.length.toLocaleString('id-ID')} pos tarif tidak bisa disusun otomatis dari naskah (mis. ${j.gagal.slice(0,3).map(g=>esc(g.hs)+' hal. '+g.h).join(', ')}). Untuk pos tersebut, lihat ${la?'naskah asli lampiran di atas':'naskah resmi'}.</p>`:''}
  <p class="trfm">Disusun otomatis dari PDF naskah resmi${j.halaman?` (hal. ${j.halaman[0]}–${j.halaman[1]})`:''}. Cocokkan dengan naskah resmi sebelum digunakan.</p>`;
  const L=box.querySelector('.trfl'),q=box.querySelector('input');let n=40,hasil=j.baris;
  const tampil=()=>{L.innerHTML=hasil.length?hasil.slice(0,n).map(x=>trfBaris(x,kol)).join('')+(hasil.length>n?`<button class="lanj" data-trfm>Tampilkan lebih banyak · ${(hasil.length-n).toLocaleString('id-ID')} lagi</button>`:''):`<p class="trfm">Tidak ada pos tarif yang cocok.</p>`};
@@ -2562,7 +2565,7 @@ function cfSumCard(i){
   <div class="sgl">${info.map(x=>`<div class="ir"><span>${x[0]}</span><span>${esc(x[1])}</span></div>`).join('')}</div>
  ${p.teks_ocr?'<p class="ocrn">Teks pasal peraturan ini dibaca dari naskah hasil pindaian (OCR), jadi mungkin ada salah baca. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}
  ${rinciB(p).length?sec('Mulai berlaku bertahap',`<ul class="brt">${rinciB(p).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`):''}
- ${sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>${r.poin_penting?`<ul class="rkp">${String(r.poin_penting).split('\n').filter(x=>x.trim()).map(x=>`<li>${esc(x.trim())}</li>`).join('')}</ul>`:''}${r.oleh==='tulis'?'<p class="nn">Ringkasan ini bukan teks resmi. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}`:'<p class="nn">Belum ada ringkasan untuk peraturan ini.</p>')}
+ ${r?sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>${r.poin_penting?`<ul class="rkp">${String(r.poin_penting).split('\n').filter(x=>x.trim()).map(x=>`<li>${esc(x.trim())}</li>`).join('')}</ul>`:''}${r.oleh==='tulis'?'<p class="nn">Ringkasan ini bukan teks resmi. Cocokkan dengan naskah resmi sebelum mengutip.</p>':r.oleh==='ekstrak'?'<p class="nn">Ringkasan disusun otomatis dari kalimat-kalimat pasal naskah. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}`:''):''}
  ${adaTrf?`<div class="sec">Lampiran · tabel tarif</div><div class="trf" data-trf><p class="trfm">Memuat tabel tarif…</p></div>`:''}
  ${sec('Riwayat aturan ini',rw.a.length?`<div class="tl">${rw.a.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan ini terhadap aturan lain',rw.b.length?`<div class="tl">${rw.b.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
@@ -2845,10 +2848,10 @@ $('fmL').addEventListener('click',e=>{const m=e.target.closest('.fmmore');if(m){
 /* ===== Bezel: informasi bergilir ===== */
 const BZ={i:0,items:[],tm:0};
 function bzItems(){const it=[],r=remAll();
- r.slice(0,3).forEach(x=>it.push({ic:'cal',cls:x.hari<=3?'due':x.hari<=7?'warn':'',k:`Pengingat · ${sisa(x.hari)}`,t:`${x.t} · ${x.d.getDate()} ${BLN[x.d.getMonth()].slice(0,3)}`,go:()=>openKal()}));
+ r.slice(0,3).forEach((x,n)=>it.push({ic:'cal',cls:x.hari<=3?'due':x.hari<=7?'warn':'',k:`Pengingat · ${sisa(x.hari)}`,t:`${x.t} · ${x.d.getDate()} ${BLN[x.d.getMonth()].slice(0,3)}`,go:()=>openDeck('ingat',n+1)}));
  const now0=d0(new Date());AG.filter(a=>!a.done&&a.tgl).map(a=>Object.assign({h:Math.round((new Date(a.tgl+'T00:00')-now0)/864e5)},a)).filter(a=>a.h>=0&&a.h<=14).sort((a,b)=>a.h-b.h).slice(0,2)
-  .forEach((ag,n)=>it.splice(1+n*2,0,{ic:'cal',cls:ag.h<=1?'due':ag.h<=3?'warn':'',k:`Agenda · ${sisa(ag.h)}`,t:`${ag.judul}${ag.jam?' · '+ag.jam:''}`,go:()=>openKal()}));
- if(!it.length){const d=new Date();it.push({ic:'cal',cls:'',k:'Kalender pajak',t:`${HARI[d.getDay()]}, ${d.getDate()} ${BLN[d.getMonth()]} ${d.getFullYear()}`,go:()=>openKal()})}
+  .forEach((ag,n)=>it.splice(1+n*2,0,{ic:'cal',cls:ag.h<=1?'due':ag.h<=3?'warn':'',k:`Agenda · ${sisa(ag.h)}`,t:`${ag.judul}${ag.jam?' · '+ag.jam:''}`,go:()=>agOpen(ag.id)}));
+ if(!it.length){const d=new Date();it.push({ic:'cal',cls:'',k:'Kalender pajak',t:`${HARI[d.getDay()]}, ${d.getDate()} ${BLN[d.getMonth()]} ${d.getFullYear()}`,go:()=>openDeck('ingat',0)})}
  return it}
 function bzShow(k,anim){const n=BZ.items.length;if(!n)return;BZ.i=(k+n)%n;const x=BZ.items[BZ.i],X=$('bzX');
  const put=()=>{$('bzI').className='bzi'+(x.cls?' '+x.cls:'');$('bzI').innerHTML=x.ic==='cal'?`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><text x="12" y="18.6" text-anchor="middle" font-size="8.6" font-weight="800" fill="currentColor" stroke="none" font-family="system-ui,sans-serif">${new Date().getDate()}</text></svg>`:ic(x.ic,20);$('bzK').textContent=x.k;$('bzT').textContent=x.t;0};
@@ -2858,7 +2861,8 @@ function bzRender(){const prev=BZ.items[BZ.i];BZ.items=bzItems();const k=prev?BZ
 let bzSw=null;
 $('bzMain').addEventListener('pointerdown',e=>{bzSw={x:e.clientX,y:e.clientY,m:false}});
 $('bzMain').addEventListener('pointermove',e=>{if(bzSw&&Math.abs(e.clientX-bzSw.x)>28&&Math.abs(e.clientX-bzSw.x)>Math.abs(e.clientY-bzSw.y)&&!bzSw.m){bzSw.m=true;haptic('light');bzShow(BZ.i+(e.clientX<bzSw.x?1:-1),true);bzTick()}});
-$('bzMain').addEventListener('click',()=>{if(bzSw&&bzSw.m){bzSw=null;return}bzSw=null;haptic('light');const x=BZ.items[BZ.i];if(x)x.go()});
+$('bzMain').addEventListener('click',e=>{if(bzSw&&bzSw.m){bzSw=null;return}bzSw=null;haptic('light');if(e.target.closest('#bzI')){openKal();return}const x=BZ.items[BZ.i];if(x)x.go()});
+$('bzAdd').addEventListener('click',()=>{haptic('light');agOpen(null,ymd(new Date()))});
 function toggleTheme(){S.theme=S.theme==='dark'?'light':'dark';lsSet('dbpp.theme',S.theme);applyTheme(true);persist()}
 (function(){const C=window.Capacitor;if(!(C&&C.isNativePlatform&&C.isNativePlatform()))return;
  let P;try{P=(C.Plugins&&C.Plugins.AppTheme)||(C.registerPlugin&&C.registerPlugin('AppTheme'))}catch(_){return}

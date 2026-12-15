@@ -109,7 +109,10 @@ def main():
                     pdf, info['pdf'], info['coba'] = cari_pdf(p, td)
                     if not pdf: raise ValueError('PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK')
                 if os.path.isdir(folder): shutil.rmtree(folder)
-                hasil = PL.pecah(pdf, folder, pid, f'lampiran/{s}/')
+                tp = None
+                try: tp = ' '.join((x.get('isi') or '') for x in json.load(open(os.path.join(ROOT, 'data', 'pasal', f'{pid}.json'), encoding='utf8')))
+                except Exception: pass
+                hasil = PL.pecah(pdf, folder, pid, f'lampiran/{s}/', tp)
             for h in hasil: h['jenis'] = 'formulir'
             json.dump(hasil, open(os.path.join(KELUAR, f'{pid}.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=0)
             info.update(ok=True, formulir=len(hasil), halaman=sum(h['gambar'] for h in hasil),

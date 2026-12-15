@@ -74,7 +74,45 @@ def cari(pdf, dari_awal=False):
         f['hal_akhir'] = (forms[i + 1]['hal_awal'] - 1) if i + 1 < len(forms) else n
     return forms
 
+HURUF = re.compile(r'^LAMPIRAN\s+(?:HURUF\s+)?([A-Z]{1,2}|[IVXL]+)\b(?!\w)')
+
+def nama_dari_pasal(teks):
+    """Peta huruf/nomor lampiran -> nama formulir, dari kalimat pasal seperti
+    "(3) Pemberitahuan Pemblokiran ... (PMB-1) dibuat sesuai contoh format sebagaimana tercantum dalam Lampiran huruf A".
+    Lampiran yang disebut tanpa kata format/formulir (mis. "Tata cara ... ditetapkan dalam Lampiran huruf B") diberi nilai None."""
+    peta = {}
+    for k in re.split(r'(?<=[.;])\s+|\s(?=\(\d+[a-z]?\)\s)', teks or ''):
+        m = re.search(r'Lampiran\s+(?:huruf\s+)?([A-Z]{1,2}|[IVXL]+)\b', k)
+        if not m: continue
+        h = m.group(1)
+        if not re.search(r'format|formulir|bentuk', k, re.I):
+            peta.setdefault(h, None); continue
+        k2 = re.sub(r'^\(\d+[a-z]?\)\s*', '', k.strip())
+        nm = re.split(r'\s+(?:dibuat|diajukan|disampaikan|diterbitkan|menggunakan|sesuai|wajib|harus|dengan)\b', k2)[0].strip(' ,')
+        if 4 <= len(nm) <= 160: peta[h] = nm
+    return peta
+
+def cari_per_lampiran(pdf, peta=None):
+    """Cadangan bila tidak ada judul "CONTOH FORMAT": potong per "LAMPIRAN A/B/..." (gaya peraturan Bea Cukai).
+    Halaman berikutnya dengan huruf yang sama digabung. Nama diambil dari pasal (peta) bila ada."""
+    n = len(PdfReader(pdf).pages); seg = []
+    for h in range(1, n + 1):
+        bs = teks_halaman(pdf, h)
+        m = next((HURUF.match(b.upper()) for b in bs[:8] if HURUF.match(b.upper())), None)
+        if m:
+            hr = m.group(1)
+            if seg and seg[-1]['huruf'] == hr: continue
+            seg.append({'huruf': hr, 'hal_awal': h})
+    forms = []
+    for i, s in enumerate(seg):
+        s['hal_akhir'] = (seg[i + 1]['hal_awal'] - 1) if i + 1 < len(seg) else n
+        if peta is not None and s['huruf'] in peta and peta[s['huruf']] is None: continue   # tata cara/uraian, bukan formulir
+        nm = (peta or {}).get(s['huruf']) or f"Lampiran {s['huruf']}"
+        forms.append({'kelompok': '', 'nomor': s['huruf'], 'judul': nm, 'hal_awal': s['hal_awal'], 'hal_akhir': s['hal_akhir']})
+    return forms
+
 def rapikan(j):
+    if not kapital(j): return re.sub(r'\s+', ' ', j).strip(' .')
     j = re.sub(r'\s*/\s*', '/', j).strip(' .')
     return j[:1] + j[1:].lower().replace('surat ketetapan pajak', 'Surat Ketetapan Pajak').replace('surat tagihan pajak', 'Surat Tagihan Pajak') \
         .replace('pajak bumi dan bangunan', 'Pajak Bumi dan Bangunan').replace('surat pemberitahuan pajak terutang', 'Surat Pemberitahuan Pajak Terutang') \
@@ -109,10 +147,14 @@ def potong(pdf, rd, awal, akhir, keluar):
         subprocess.run(['pdfseparate', '-f', str(awal), '-l', str(akhir), pdf, os.path.join(td, 'h%d.pdf')], check=True)
         subprocess.run(['pdfunite'] + [os.path.join(td, f'h{h}.pdf') for h in range(awal, akhir + 1)] + [keluar], check=True)
 
-def pecah(pdf, keluar, pid=None, awalan=''):
+def pecah(pdf, keluar, pid=None, awalan='', teks_pasal=None):
     os.makedirs(keluar, exist_ok=True)
     rd = PdfReader(pdf); hasil = []
-    for i, f in enumerate(cari(pdf), 1):
+    fs = cari(pdf)
+    if not fs:
+        fs = cari_per_lampiran(pdf, nama_dari_pasal(teks_pasal) if teks_pasal else None)
+        if fs: print(f'    tanpa judul "CONTOH FORMAT": dipotong per huruf lampiran ({len(fs)})')
+    for i, f in enumerate(fs, 1):
         nama = f'{i:02d}.pdf'; p = os.path.join(keluar, nama)
         potong(pdf, rd, f['hal_awal'], f['hal_akhir'], p)
         n_img = gambar(p, os.path.join(keluar, nama[:-4]))

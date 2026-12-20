@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.20.0418",
+  "versi": "2026.12.20.1848",
   "diperbarui": "2026-12-20",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -172982,6 +172982,272 @@
    "draf": false
   },
   {
+   "peraturan_id": 3906,
+   "isi": "Perubahan kedua PMK 26/PMK.010/2022 tentang sistem klasifikasi barang dan tarif bea masuk (BTKI). Perubahan utamanya menyangkut tarif bea masuk 0% atas impor mobil listrik berbasis baterai (BEV) dalam program percepatan investasi.",
+   "poin_penting": "Impor BEV pada pos tarif 8703.80.17–19 dan 8703.80.97–99 diberi tarif bea masuk 0%.\nTarif 0% hanya untuk pelaku usaha yang memenuhi persyaratan Peraturan Menteri Investasi/Kepala BKPM tentang insentif impor dan/atau penyerahan BEV roda empat.\nInsentif terkait dengan masa berlaku program yang ditetapkan dalam peraturan ini.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1897,
+   "isi": "Peraturan pelaksana Coretax tentang bentuk, isi, dan tata cara pengisian serta penyampaian SPT Masa dan SPT Tahunan untuk PPh, PPN, PPnBM, dan Bea Meterai dalam sistem inti administrasi perpajakan.",
+   "poin_penting": "Mengatur SPT Masa PPh Pasal 21/26, SPT Masa PPh Unifikasi, dan laporan penerimaan negara kegiatan hulu migas.\nMengatur SPT Masa PPN bagi PKP, PKP yang memakai pedoman pengkreditan Pajak Masukan, serta Pemungut PPN dan Pihak Lain.\nMengatur SPT Masa Bea Meterai.\nMengatur SPT Tahunan PPh Wajib Pajak orang pribadi dan badan, termasuk badan yang berpembukuan dalam mata uang asing.\nBentuk dan petunjuk pengisian SPT tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3892,
+   "isi": "Insentif tambahan PPN ditanggung pemerintah (DTP) atas penyerahan rumah tapak dan satuan rumah susun untuk periode 1 September–31 Desember 2024.",
+   "poin_penting": "PPN DTP 100% atas bagian dasar pengenaan pajak sampai Rp2 miliar, untuk rumah dengan harga jual paling banyak Rp5 miliar.\nBerlaku untuk penyerahan dengan AJB atau PPJB lunas serta berita acara serah terima (BAST) tanggal 1 September–31 Desember 2024.\nBAST wajib didaftarkan PKP penjual di aplikasi kementerian PUPR dan/atau BP Tapera.\nPKP membuat Faktur Pajak dengan kode transaksi 07 untuk bagian harga jual sampai Rp2 miliar; kelebihannya difaktur dengan PPN terutang biasa.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3972,
+   "isi": "PPN ditanggung pemerintah (DTP) atas penyerahan rumah tapak dan satuan rumah susun untuk tahun anggaran 2024.",
+   "poin_penting": "Rumah dengan harga jual paling banyak Rp5 miliar; insentif dihitung atas bagian dasar pengenaan pajak sampai Rp2 miliar.\nPPN DTP 100% untuk BAST 1 Januari–30 Juni 2024 dan 50% untuk BAST 1 Juli–31 Desember 2024 (kemudian ditingkatkan oleh PMK 61 Tahun 2024 untuk September–Desember).\nPenyerahan dibuktikan dengan AJB atau PPJB lunas di hadapan notaris serta BAST yang didaftarkan di aplikasi PUPR dan/atau BP Tapera.\nFaktur Pajak dibuat dengan kode transaksi 07.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4038,
+   "isi": "PPN ditanggung pemerintah (DTP) atas penyerahan mobil listrik berbasis baterai roda empat dan bus listrik tertentu yang memenuhi syarat TKDN, untuk tahun anggaran 2024.",
+   "poin_penting": "Syarat TKDN: roda empat dan bus paling rendah 40%; bus dengan TKDN 20% sampai kurang dari 40% juga diberi insentif.\nUntuk kendaraan dengan TKDN minimal 40%, PPN DTP sebesar 10% dari harga jual; bus dengan TKDN 20%–<40% mendapat PPN DTP 5% dari harga jual.\nPenyerahan untuk registrasi sebagai kendaraan bermotor baru; berlaku Masa Pajak Januari–Desember 2024.\nFaktur Pajak diterbitkan terpisah dari penyerahan kendaraan lain, dan PKP wajib menyampaikan laporan realisasi PPN DTP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4101,
+   "isi": "PPnBM ditanggung pemerintah (DTP) atas impor mobil listrik berbasis baterai roda empat utuh (CBU) dan penyerahan mobil listrik hasil produksi CKD tertentu, untuk tahun anggaran 2024.",
+   "poin_penting": "PPnBM DTP sebesar 100% dari PPnBM yang terutang.\nPelaku usaha harus dikukuhkan sebagai PKP.\nKendaraan harus memenuhi persyaratan insentif impor/penyerahan BEV roda empat dari kementerian investasi, dibuktikan dengan surat persetujuan pemanfaatan insentif.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 5082,
+   "isi": "Peraturan Dirjen Pajak tentang pelaksanaan pemeriksaan bukti permulaan (bukper) tindak pidana di bidang perpajakan: cara, jangka waktu, kegiatan, dan tindak lanjutnya.",
+   "poin_penting": "Pemeriksaan bukti permulaan dapat dilakukan secara terbuka atau tertutup.\nJangka waktu dihitung sejak pemberitahuan (terbuka) atau sejak surat perintah diterima pemeriksa (tertutup) sampai laporan dibuat.\nKegiatan meliputi perolehan dan peminjaman bahan bukti, penanganan data elektronik, dan permintaan keterangan dan/atau bukti.\nWajib Pajak dapat mengungkapkan ketidakbenaran perbuatan (Pasal 8 ayat (3) UU KUP); bila pembayarannya cukup, pemeriksaan bukti permulaan dihentikan. Bila tidak, dapat ditindaklanjuti dengan penyidikan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2733,
+   "isi": "Perubahan PMK 38 Tahun 2023 tentang PPN DTP atas penyerahan mobil listrik roda empat dan bus listrik tertentu tahun anggaran 2023, terutama tentang pembuatan Faktur Pajak dan pengembalian pendahuluan.",
+   "poin_penting": "Untuk PPN DTP 10%, PKP menerbitkan 2 Faktur Pajak: kode 01 untuk bagian 1/11 harga jual yang tidak ditanggung, dan kode 07 untuk bagian yang ditanggung pemerintah.\nUntuk bus dengan PPN DTP 5%, pembuatan Faktur Pajak diatur secara terpisah dengan pola yang sama.\nSPT Masa PPN yang lebih bayar karena insentif ini dapat diberikan pengembalian pendahuluan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2785,
+   "isi": "PPN ditanggung pemerintah (DTP) atas penyerahan rumah tapak dan satuan rumah susun untuk periode November 2023 sampai Desember 2024.",
+   "poin_penting": "Rumah dengan harga jual paling banyak Rp5 miliar; insentif dihitung atas bagian dasar pengenaan pajak sampai Rp2 miliar.\nPPN DTP 100% untuk BAST 1 November 2023–30 Juni 2024 dan 50% untuk BAST 1 Juli–31 Desember 2024.\nBAST wajib didaftarkan di aplikasi PUPR dan/atau BP Tapera.\nFaktur Pajak dibuat dengan kode transaksi 07.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2837,
+   "isi": "Mencabut PMK 188/PMK.04/2020 tentang fasilitas kepabeanan, cukai, dan perpajakan atas impor pengadaan vaksin COVID-19, setelah berakhirnya status pandemi.",
+   "poin_penting": "PMK 188/PMK.04/2020 dicabut dan dinyatakan tidak berlaku.\nKeputusan fasilitas yang sudah terbit tetap berlaku untuk impor yang dokumen pabeannya sudah bernomor sebelum status bencana nasional COVID-19 berakhir.\nMonitoring, evaluasi, dan sanksi atas fasilitas yang telah diberikan tetap dilaksanakan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2978,
+   "isi": "Biaya operasional pemungutan (BOP) PBB sektor perkebunan, perhutanan, pertambangan, dan sektor lainnya yang diperhitungkan sebelum penerimaan PBB dibagihasilkan ke daerah.",
+   "poin_penting": "Penerimaan PBB dibagi ke daerah dalam bentuk Dana Bagi Hasil setelah dikurangi BOP.\nBOP sektor perkebunan 5,4% dan sektor perhutanan 5,85% dari penerimaan sektornya.\nBOP sektor migas dan panas bumi masing-masing 6,3% dari penerimaan sektornya.\nBesaran BOP untuk sektor pertambangan mineral/batubara dan sektor lainnya diatur dalam pasal yang sama.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3054,
+   "isi": "Perubahan PMK 51/PMK.06/2021 tentang pengelolaan Barang Milik Negara yang berasal dari aset eks kepabeanan dan cukai (barang tidak dikuasai, dikuasai negara, dan milik negara).",
+   "poin_penting": "Mengatur asal BMN Kepabeanan dan Cukai, antara lain barang larangan/pembatasan yang tidak dikuasai dan barang tegahan yang pemiliknya tidak dikenal.\nMengatur penetapan status penggunaan, lelang, hibah, pemusnahan, dan penghapusan BMN tersebut.\nNilai limit lelang ditetapkan oleh Direktorat Jenderal Bea dan Cukai.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3066,
+   "isi": "Perubahan PMK 45/PMK.010/2022 tentang tarif bea masuk dalam rangka ASEAN-Korea Free Trade Area (AKFTA).",
+   "poin_penting": "Lampiran II PMK 45/PMK.010/2022 (daftar tarif bea masuk AKFTA) diganti dengan lampiran baru.\nBerlaku 7 hari sejak diundangkan (diundangkan 28 Desember 2023).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3646,
+   "isi": "Tata cara penyerahan Surat Keterangan Asal (SKA) dan/atau Deklarasi Asal Barang (DAB) untuk mendapatkan tarif preferensi bea masuk berdasarkan berbagai perjanjian perdagangan bebas.",
+   "poin_penting": "Mengatur prosedur penyerahan SKA/DAB, tanda tangan dan stempel instansi penerbit, tanda tangan eksportir/produsen, dan overleaf notes.\nBerlaku untuk perjanjian seperti ASEAN-Hong Kong, IA-CEPA, ATIGA, dan perjanjian lain yang disebut.\nBatas waktu penyerahan SKA/DAB ke Kantor Pabean dibedakan untuk kantor yang melayani 24 jam/7 hari dan yang belum.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3671,
+   "isi": "PPN ditanggung pemerintah (DTP) atas penyerahan mobil listrik berbasis baterai roda empat dan bus listrik tertentu yang memenuhi syarat TKDN, untuk tahun anggaran 2023.",
+   "poin_penting": "Syarat TKDN: roda empat dan bus minimal 40%; bus dengan TKDN 20% sampai kurang dari 40% juga diberi insentif.\nPPN terutang 11% dari harga jual; sebagian ditanggung pemerintah (10% untuk TKDN ≥40%, 5% untuk bus TKDN 20%–<40%).\nPenyerahan untuk registrasi sebagai kendaraan bermotor baru.\nDiubah oleh PMK 116 Tahun 2023.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3759,
+   "isi": "Perubahan PMK 73/PMK.04/2021 tentang tata cara pengenaan tarif bea masuk berdasarkan Persetujuan Kemitraan Ekonomi Indonesia-Jepang (IJEPA).",
+   "poin_penting": "Mengubah sejumlah definisi dalam Pasal 1, antara lain terkait dokumen asal barang.\nMenyesuaikan ketentuan penerbitan dan penyerahan SKA, termasuk batas waktu penerbitan sampai 3 hari setelah tanggal pengapalan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4091,
+   "isi": "Tata cara pengenaan tarif bea masuk preferensi atas impor berdasarkan Persetujuan Kemitraan Ekonomi Komprehensif Indonesia–Persatuan Emirat Arab (IUAE-CEPA).",
+   "poin_penting": "Tarif preferensi dikenakan bila barang memenuhi Ketentuan Asal Barang; besarnya diatur PMK penetapan tarif IUAE-CEPA.\nKriteria asal: antara lain kandungan nilai bilateral (QVC) minimal 40% atau 35% untuk barang tertentu.\nSKA diterbitkan paling lambat 5 hari setelah tanggal pengapalan/eksportasi.\nMengatur verifikasi (retroactive check) dengan batas jawaban 45 hari.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4132,
+   "isi": "Perubahan PMK 34/PMK.03/2018 tentang pedoman pemeriksaan bersama atas kontrak kerja sama bagi hasil dengan pengembalian biaya operasi (cost recovery) di hulu migas.",
+   "poin_penting": "Memperbarui definisi dan tahapan pemeriksaan bersama, termasuk Final Financial Quarterly Report (FQR).\nFinal FQR Kuartal IV diterbitkan paling lama 1 bulan setelah berita acara pembahasan ditandatangani.\nMengatur kaitan Final FQR dengan batas waktu penyampaian SPT Tahunan PPh kontraktor, termasuk pada tahun pengakhiran kontrak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2175,
+   "isi": "Peraturan Dirjen Bea dan Cukai tentang pembagian tugas seksi pada beberapa subdirektorat di Direktorat Informasi Kepabeanan dan Cukai serta Direktorat Kepatuhan Internal.",
+   "poin_penting": "Mengatur rincian tugas seksi pada Subdirektorat Pengembangan Sistem Informasi, Pengawasan Kepatuhan dan Investigasi Internal, Penjaminan Kualitas, dan Pengelolaan Kinerja.\nMencabut PER-03/BC/2017 dan peraturan pembagian tugas terkait sebelumnya.\nBersifat organisasi internal DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2455,
+   "isi": "Peraturan Dirjen Bea dan Cukai tentang tata laksana kepabeanan di bidang ekspor dengan Pemberitahuan Ekspor Barang (PEB).",
+   "poin_penting": "Barang yang akan diekspor wajib diberitahukan eksportir ke Kantor Pabean pemuatan dengan PEB.\nPEB disampaikan paling lambat sebelum barang masuk Kawasan Pabean pemuatan, kecuali ekspor tertentu yang boleh sebelum keberangkatan sarana pengangkut.\nBill of lading/airway bill dilengkapi paling lama 3 hari sejak keberangkatan sarana pengangkut.\nTersedia penyampaian PEB secara berkala dengan periode paling lama 1 bulan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2577,
+   "isi": "Penetapan sistem klasifikasi barang (Buku Tarif Kepabeanan Indonesia/BTKI 2022) dan pembebanan tarif bea masuk atas barang impor.",
+   "poin_penting": "Menetapkan Ketentuan Umum Menginterpretasi Harmonized System, catatan bagian/bab/subpos, dan struktur klasifikasi barang dalam lampiran.\nMenetapkan tarif bea masuk umum (MFN) atas barang impor.\nMencabut PMK 06/PMK.010/2017 (BTKI 2017).\nTelah diubah antara lain oleh PMK 10 Tahun 2024 dan PMK 62 Tahun 2025.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2772,
+   "isi": "Pedoman umum pemeriksaan Penerimaan Negara Bukan Pajak (PNBP) terhadap Wajib Bayar, instansi pengelola PNBP, dan mitra instansi pengelola.",
+   "poin_penting": "Pemeriksaan dilakukan instansi pemeriksa atas permintaan Menteri dan/atau pimpinan instansi pengelola PNBP.\nJangka waktu pemeriksaan paling lama 60 hari kerja sejak surat tugas diterima, dan dapat diperpanjang paling lama 60 hari kerja.\nPihak yang diperiksa wajib memberikan dokumen, keterangan, dan bukti yang diminta.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2977,
+   "isi": "Jenis dan tarif PNBP kebutuhan mendesak pada Kementerian Perindustrian untuk jasa penyelenggaraan pendidikan vokasi dan jasa pemeriksaan produk halal.",
+   "poin_penting": "Tarif jasa pendidikan vokasi tercantum dalam lampiran; tarif pemeriksaan produk halal mengikuti ketentuan tarif halal.\nDengan pertimbangan tertentu, tarif dapat ditetapkan sampai Rp0 atau 0%.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3089,
+   "isi": "Mekanisme pembayaran PNBP visa keimigrasian Kementerian Hukum dan HAM yang dilakukan dari luar negeri.",
+   "poin_penting": "Jenis dan tarif visa mengikuti PP dan PMK tentang PNBP keimigrasian.\nPembayaran tarif visa dapat dilakukan dari luar negeri melalui mekanisme yang diatur dalam peraturan ini.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3238,
+   "isi": "Biaya operasional pemungutan (BOP) PBB sektor perkebunan, perhutanan, pertambangan, dan sektor lainnya untuk tahun anggaran 2023.",
+   "poin_penting": "BOP sektor perkebunan 5,4% dan sektor perhutanan 5,85% dari penerimaan sektornya.\nBOP sektor migas dan panas bumi masing-masing 6,3% dari penerimaan sektornya.\nPenerimaan PBB dibagihasilkan ke daerah setelah memperhitungkan BOP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3700,
+   "isi": "Perubahan kedua PMK 34/PMK.010/2017 tentang pemungutan PPh Pasal 22 atas impor dan kegiatan usaha tertentu, dengan mengganti lampiran daftar barang.",
+   "poin_penting": "Lampiran PMK 110/PMK.010/2018 (daftar barang yang dipungut PPh Pasal 22 impor) diganti.\nBerlaku mulai 1 April 2022.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3786,
+   "isi": "PPnBM ditanggung pemerintah (DTP) atas penyerahan kendaraan bermotor tertentu untuk tahun anggaran 2022, termasuk mobil hemat energi dan harga terjangkau (LCGC).",
+   "poin_penting": "Kendaraan LCGC dengan harga jual paling banyak Rp200 juta, dan mobil penumpang tertentu dengan harga Rp200–250 juta, dengan syarat konsumsi BBM/emisi dan pembelian lokal.\nPPnBM DTP 100% untuk Masa Pajak Januari–Maret 2022 dan 66 2/3% untuk April–Juni 2022 (kategori pertama), lalu menurun pada masa berikutnya.\nPKP wajib membuat Faktur Pajak dan laporan realisasi PPnBM DTP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3872,
+   "isi": "PPN ditanggung pemerintah (DTP) atas penyerahan rumah tapak dan satuan rumah susun untuk tahun anggaran 2022.",
+   "poin_penting": "Rumah baru dengan harga jual paling banyak Rp5 miliar.\nPPN DTP 50% untuk rumah dengan harga jual sampai Rp2 miliar, dan 25% untuk harga di atas Rp2 miliar sampai Rp5 miliar.\nUang muka atau cicilan pertama dibayar paling lambat 1 Januari 2021; BAST didaftarkan di aplikasi kementerian perumahan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2602,
+   "isi": "PPN ditanggung pemerintah (DTP) atas jasa sewa ruangan atau bangunan (toko/gerai) kepada pedagang eceran untuk tahun anggaran 2021.",
+   "poin_penting": "Penyewa adalah pedagang eceran yang menjual barang/jasa kepada konsumen akhir.\nRuangan berupa toko atau gerai yang berdiri sendiri atau berada di pusat perbelanjaan, apartemen, hotel, rumah sakit, fasilitas transportasi, perkantoran, atau pasar rakyat.\nPKP wajib membuat Faktur Pajak dan menyampaikan laporan realisasi PPN DTP secara daring paling lama akhir bulan berikutnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2825,
+   "isi": "Jenis dan tarif PNBP layanan penerbitan rekomendasi importir dan eksportir terdaftar prekursor narkotika nonfarmasi pada BNN, Polri, dan Kementerian Perindustrian.",
+   "poin_penting": "Mengatur layanan rekomendasi penunjukan dan perpanjangan importir/eksportir terdaftar.\nUntuk mendorong ekspor, rekomendasi eksportir terdaftar dikenai tarif Rp0; instansi wajib menatausahakan dan melaporkannya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3049,
+   "isi": "Pelaksanaan UU Cipta Kerja di bidang PPh, PPN, dan KUP: subjek pajak orang pribadi, pengecualian dividen dan penghasilan dari luar negeri, serta perubahan ketentuan PPN dan sanksi.",
+   "poin_penting": "Orang pribadi menjadi subjek pajak dalam negeri bila bertempat tinggal di Indonesia, berada di Indonesia lebih dari 183 hari dalam 12 bulan, atau berniat tinggal di Indonesia.\nWNI dapat menjadi subjek pajak luar negeri bila memenuhi syarat dan memperoleh surat keterangan dari KPP.\nWNA tertentu dapat dikenai PPh hanya atas penghasilan dari Indonesia selama 4 Tahun Pajak.\nMengatur dividen dan penghasilan setelah pajak dari luar negeri yang dikecualikan dari objek PPh bila diinvestasikan di Indonesia.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3055,
+   "isi": "Pengelolaan Barang Milik Negara yang berasal dari aset eks kepabeanan dan cukai: penetapan status penggunaan, lelang, hibah, pemusnahan, dan penghapusan.",
+   "poin_penting": "Kewenangan pengelolaan dilimpahkan berjenjang berdasarkan perkiraan nilai: di atas Rp10 miliar ke Dirjen Kekayaan Negara, Rp1–10 miliar ke Direktur DJKN, Rp500 juta–Rp1 miliar ke Kanwil DJKN, sampai Rp500 juta ke KPKNL.\nLelang dilakukan dengan nilai limit yang ditetapkan DJBC.\nDiubah oleh PMK 150 Tahun 2023.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3341,
+   "isi": "Petunjuk teknis pengajuan dan penyelesaian keberatan, keringanan, dan pengembalian PNBP.",
+   "poin_penting": "Pengajuan oleh badan usaha ditandatangani pimpinannya; dapat dikuasakan dengan surat kuasa, atau diajukan ahli waris bila Wajib Bayar meninggal.\nKeberatan diajukan paling lama 3 bulan sejak Surat Ketetapan PNBP terbit, dengan pengecualian sampai 6 bulan.\nSurat penolakan atas keberatan yang tidak memenuhi syarat diterbitkan paling lambat 7 hari kerja.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3871,
+   "isi": "Penghitungan dan pemungutan PPN serta PPh atas penyerahan pulsa, kartu perdana, token listrik, dan voucer.",
+   "poin_penting": "PPN dikenakan atas penyerahan pulsa dan kartu perdana oleh penyelenggara jasa telekomunikasi dan distributor, serta token listrik oleh penyedia tenaga listrik.\nPPN dihitung dengan tarif 10% (saat itu) dikalikan dasar pengenaan pajak, termasuk dengan nilai lain 10% dari jumlah yang ditagih bila tanpa komisi/selisih.\nPPh Pasal 22 dipungut sebesar 0,5%; tarif 100% lebih tinggi bagi yang tidak memiliki NPWP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4019,
+   "isi": "Perubahan PMK 31/PMK.010/2021 tentang PPnBM ditanggung pemerintah atas penyerahan kendaraan bermotor tertentu tahun anggaran 2021.",
+   "poin_penting": "Kendaraan kategori tertentu: PPnBM DTP 100% untuk Masa Pajak April–Agustus 2021 dan 25% untuk September–Desember 2021.\nKendaraan kategori lainnya: PPnBM DTP 50% untuk Masa Pajak April–Agustus 2021, kemudian disesuaikan pada masa berikutnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1863,
+   "isi": "Peraturan Dirjen Pajak tentang izin mengikuti pendidikan di luar kedinasan bagi pegawai DJP.",
+   "poin_penting": "Pegawai wajib memperoleh izin sebelum pembelajaran dimulai.\nIzin hanya untuk pendidikan jenjang pendidikan tinggi, dengan ketentuan sistem perkuliahan, program studi, dan lokasi.\nBersifat kepegawaian internal DJP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2824,
+   "isi": "PPN ditanggung pemerintah (DTP) atas impor dan/atau penyerahan kertas koran dan kertas majalah kepada perusahaan pers untuk tahun anggaran 2020.",
+   "poin_penting": "Berlaku untuk impor oleh perusahaan pers (sendiri atau sebagai indentor) dan penyerahan kepada perusahaan pers.\nPerusahaan pers adalah badan hukum Indonesia penerbit surat kabar, jurnal, buletin, dan majalah dengan kode KLU tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2111,
+   "isi": "Peraturan Dirjen Pajak tentang tata cara penanganan dugaan pelanggaran disiplin PNS berskala nasional di lingkungan DJP.",
+   "poin_penting": "Berskala nasional bila ada atensi khusus Presiden atau Menteri Keuangan, atau berdasarkan pertimbangan Dirjen Pajak.\nPenanganannya ditujukan untuk menjaga kepercayaan masyarakat, mempercepat penanganan lintas unit, dan merumuskan langkah mitigasi.\nBersifat kepegawaian internal DJP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
    "peraturan_id": 17,
    "isi": "Peraturan Pemerintah tentang pajak penghasilan atas penghasilan dari usaha yang diterima atau diperoleh wajib pajak yang memiliki peredaran bruto tertentu. Mencabut PP 46 Tahun 2013.",
    "poin_penting": "Atas penghasilan dari usaha yang diterima atau diperoleh Wajib Pajak dalam negeri yang memiliki peredaran bruto tertentu, dikenai Pajak Penghasilan yang bersifat final dalam jangka waktu tertentu.\nWajib Pajak badan berbentuk koperasi, persekutuan komanditer, firma, atau perseroan terbatas, yang menerima atau memperoleh penghasilan dengan peredaran bruto tidak melebihi Rp4.800.000.000,00 dalam 1 Tahun Pajak.\nAtas penghasilan dari usaha yang diterima atau diperoleh pada Tahun Pajak - Tahun Pajak berikutnya oleh Wajib Pajak dikenai Pajak Penghasilan berdasarkan tarif Pasal 17 ayat (1) huruf a, Pasal 17 ayat (2a), atau Pasal 31E Undang-Undang Pajak Penghasilan.\nWajib Pajak yang peredaran brutonya pada Tahun Pajak berjalan telah melebihi Rp4.800.000.000,00, atas penghasilan dari usaha tetap dikenai tarif Pajak Penghasilan sampai dengan akhir Tahun Pajak bersangkutan.\nPeraturan Pemerintah ini mulai berlaku pada tanggal 1 Juli 2018.",
@@ -179604,13 +179870,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 1863,
-   "isi": "Peraturan Direktur Jenderal Pajak tentang izin Mengikuti Pendidikan di Luar Kedinasan bagi Pegawai di Lingkungan Direktorat Jenderal Pajak.",
-   "poin_penting": "Pegawai harus merekam permohonan Izin mengikuti Pendidikan beserta lampiran pada sistem informasi kepegawaian paling lama 1 bulan setelah Izin diterbitkan.\nSekretaris Badan Pendidikan dan Pelatihan Keuangan, paling lama 1 bulan setelah diterbitkan.\nPeraturan Direktur Jenderal ini mulai berlaku pada tanggal ditetapkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 1866,
    "isi": "Peraturan Direktur Jenderal Pajak tentang pembayaran pajak secara elektronik. Mencabut PER-26/PJ/2014.",
    "poin_penting": "Peraturan Direktur Jenderal ini mulai berlaku pada tanggal ditetapkan.",
@@ -179747,13 +180006,6 @@
    "peraturan_id": 1896,
    "isi": "Peraturan Direktur Jenderal Pajak tentang perubahan atas peraturan direktur jenderal pajak nomor PER-03/PJ/2022 tentang faktur pajak.",
    "poin_penting": "Identitas Pembeli BKP atau Penerima JKP yang meliputi nama, alamat, NPWP, NIK, dan nomor paspor wajib diisi sesuai dengan nama, alamat, NPWP, NIK, dan nomor paspor yang sebenarnya atau sesungguhnya.\nPeraturan Direktur Jenderal ini mulai berlaku pada tanggal 1 September 2022.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 1897,
-   "isi": "Peraturan Direktur Jenderal Pajak tentang ketentuan pelaporan pajak penghasilan, pajak pertambahan nilai, pajak penjualan atas barang mewah, dan bea meterai dalam rangka pelaksanaan sistem inti administrasi perpajakan. Mencabut PER-24/PJ/2008, PER-7/PJ/2009, PER-21/PJ/2009 dan lainnya.",
-   "poin_penting": "Bagi Pengusaha Kena Pajak yang melakukan penyerahan Barang Kena Pajak berupa tanah dan/atau bangunan, jenis barang yang dicantumkan dalam Faktur Pajak wajib diisi dengan keterangan yang paling sedikit memuat informasi berupa alamat lengkap tanah dan/atau bangunan dimaksud.\nE-Faktur wajib diunggah (di-upload) ke Direktorat Jenderal Pajak menggunakan modul e-Faktur memperoleh persetujuan dari Direktorat Jenderal Pajak, paling lambat tanggal 20 bulan berikutnya setelah tanggal pembuatan e-Faktur.\nDokumen tertentu paling sedikit memuat identitas pemilik barang berupa nama, alamat, dan Nomor Pokok Wajib Pajak.\nWajib Pajak Pajak Penghasilan tertentu dikecualikan dari kewajiban menyampaikan Surat Pemberitahuan Masa Pajak Penghasilan Pasal 25 dan Surat Pemberitahuan Tahunan Pajak Penghasilan Wajib Pajak Orang Pribadi.\nPeraturan Direktur Jenderal ini mulai berlaku pada tanggal ditetapkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -180668,13 +180920,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 2111,
-   "isi": "Peraturan Direktur Jenderal Pajak tentang tata cara penanganan atas dugaan pelanggaran disiplin pegawai negeri sipil berskala nasional di lingkungan direktorat jenderal pajak.",
-   "poin_penting": "Peraturan Direktur Jenderal ini mulai berlaku sejak tanggal ditetapkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 2116,
    "isi": "Peraturan Direktur Jenderal Pajak tentang tata cara penyampaian pengaduan pelayanan perpajakan. Mencabut PER-2/PJ/2014.",
    "poin_penting": "Direktorat Jenderal Pajak harus menyampaikan tanggapan atas Pengaduan yang diterima kepada Pelapor paling lambat 14 hari kerja sejak Pengaduan disampaikan.\nPenindaklanjut Pengaduan wajib menindaklanjuti dan menyampaikan hasil tindak lanjut Pengaduan kepada Pelapor paling lambat 30 hari kerja sejak Pengaduan diterima oleh Penindaklanjut Pengaduan.\nPeraturan Direktur Jenderal ini mulai berlaku sejak tanggal ditetapkan.",
@@ -180881,13 +181126,6 @@
    "peraturan_id": 2172,
    "isi": "Peraturan Direktur Jenderal Pajak tentang kebijakan akuntansi modul revenue accounting. Mencabut PER-21/PJ/2017, PER-13/PJ/2018, PER-1/PJ/2020 dan lainnya.",
    "poin_penting": "Peraturan Direktur Jenderal ini mulai berlaku pada tanggal ditetapkan dan berlaku surut sejak tanggal 1 Januari 2025.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 2175,
-   "isi": "Peraturan Direktur Jenderal Bea dan Cukai tentang pembagian Tugas Seksi Pada Subdirektorat Pengembangan Sistem Informasi Direktorat Informasi Kepabeanan Dan Cukai, Subdirektorat Pengawasan Kepatuhan Dan Investigasi Internal, Subdirektorat Penjaminan Kualitas, Dan Subdirektorat Pengelolaan Kinerja Direktorat Kepatuhan Internal.",
-   "poin_penting": "Peraturan Direktur Jenderal Bea dan Cukai ini mulai berlaku pada tanggal ditetapkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -182075,13 +182313,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 2455,
-   "isi": "Peraturan Direktur Jenderal Bea dan Cukai tentang tata Laksana Kepabeanan Di Bidang Ekspor. Mencabut PER-7/BC/2019, PER-32/BC/2014, PER-29/BC/2016.",
-   "poin_penting": "Penyampaian PEB secara berkala disampaikan paling lambat pada akhir periode berjalan dengan periode maksimal 1 bulan.\nDalam hal dokumen pelengkap pabean yang tercantum dalam NPPD tidak dipenuhi oleh Eksportir dalam jangka waktu paling lambat 3 hari setelah tanggal diterbitkan NPPD, diterbitkan NPP. Pemeriksaan Fisik Barang Ekspor.\nKepala Kantor Pabean memberikan surat persetujuan atau penolakan atas permohonan paling lama 3 hari kerja setelah permohonan diterima secara lengkap dan benar.\nPengajuan pembatalan permohonan dilakukan paling lambat sebelum PEB mendapatkan nomor pendaftaran.\nPeraturan Direktur Jenderal ini mulai berlaku sejak tanggal ditetapkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 2458,
    "isi": "Peraturan Direktur Jenderal Pajak tentang tata cara pengembalian kelebihan pembayaran pajak.",
    "poin_penting": "Dalam hal setelah dilakukan perhitungan masih terdapat sisa kelebihan pembayaran pajak, atas permohonan Wajib Pajak, sisa kelebihan pembayaran pajak tersebut dapat diperhitungkan dengan pajak yang akan terutang atau dengan Utang Pajak atas nama Wajib Pajak lain.\nPermohonan Wajib Pajak untuk memperhitungkan kelebihan pembayaran pajak dengan pajak yang akan terutang atau dengan Utang Pajak atas nama Wajib Pajak lain diajukan sebelum dilakukan penerbitan SKPKPP.\nWajib Pajak harus memberikan nomor dan nama rekening bank atas nama Wajib Pajak yang bersangkutan ke KPP untuk keperluan pengembalian kelebihan pembayaran pajak atau ayat (6), paling lambat 7 hari kerja sebelum jangka waktu penerbitan SPMKP berakhir.\nDalam hal permohonan pengembalian kelebihan pembayaran PBB diajukan oleh Wajib Pajak tanggal 23 Februari 2011 atau setelahnya, penyelesaian permohonan pengembalian kelebihan pembayaran PBB mengikuti ketentuan dalam Peraturan Menteri Keuangan Nomor 17/PMK.03/2011 beserta peraturan pelaksanaannya.\nPeraturan Direktur Jenderal Pajak ini mulai berlaku pada tanggal ditetapkan.",
@@ -182502,13 +182733,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 2577,
-   "isi": "Peraturan Menteri Keuangan tentang penetapan Sistem Klasifikasi Barang dan Pembebanan Tarif Bea Masuk atas Barang Impor. Mencabut 13/PMK.010/2022.",
-   "poin_penting": "Kode numerik 8 digit selanjutnya disebut sebagai Pos Tarif sebagaimana tercantum dalam kolom angka 2 Lampiran III yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini.\nPeraturan Menteri 1n1 mulai berlaku pada tanggal 1 April 2022.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 2580,
    "isi": "Peraturan Menteri Keuangan tentang pencabutan atas peraturan menteri keuangan nomor 95/PMK.02/2005 tentang penetapan tarif pungutan ekspor atas batubara sebagaimana telah diubah dengan peraturan menteri keuangan nomor 131/PMK.010/2005. Mencabut PMK 95 Tahun 2005, PMK 131 Tahun 2005.",
    "poin_penting": "Peraturan Menteri Keuangan ini mulai berlaku sejak tanggal ditetapkan dan mempunyai daya laku surut sejak tanggal 13 September 2006.",
@@ -182610,13 +182834,6 @@
    "peraturan_id": 2601,
    "isi": "Peraturan Menteri Keuangan tentang penetapan bagian penghasilan sehubungan dengan pekerjaan dari pegawai harian dan mingguan serta pegawai tidak tetap lainnya yang tidak dikenakan pemotongan pajak penghasilan. Mencabut PMK 206 Tahun 2012.",
    "poin_penting": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 2602,
-   "isi": "Peraturan Menteri Keuangan tentang pajak pertambahan nilai atas penyerahan jasa sewa ruangan atau bangunan kepada pedagang eceran yang ditanggung pemerintah tahun anggaran 2021.",
-   "poin_penting": "Dalam hal pilihan cap \"PPN DITANGGUNG PEMERINTAH EKSEKUSI PMK NOMOR... /PMK.010/2021\" belum tersedia dalam aplikasi e-Faktur, Pengusaha Kena Pajak dapat melakukan pemutakhiran cap atas penyerahan yang mendapatkan fasilitas dimaksud dengan mengakses menu \"sinkronisasi cap\" pada aplikasi eFaktur.\nLaporan realisasi PPN ditanggung Pemerintah dibuat setiap Masa Pajak sesuai dengan saat pembuatan Faktur Pajak.\nLaporan realisasi PPN ditanggung Pemerintah disampaikan secara daring melalui saluran yang ditentukan oleh Direktorat Jenderal Pajak, paling lama akhir bulan berikutnya setelah Masa Pajak.\nPencantuman keterangan dilakukan dengan memilih cap \"PPN DITANGGUNG PEMERINTAH EKSEKUSI PMK NOMOR... /PMK.010/2021\" pada aplikasi e-Faktur.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -183188,13 +183405,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 2733,
-   "isi": "Peraturan Menteri Keuangan tentang perubahan atas peraturan menteri keuangan nomor 38 tahun 2023 tentang pajak pertambahan nilai atas penyerahan kendaraan bermotor listrik berbasis baterai roda empat tertentu dan kendaraan bermotor listrik berbasis baterai bus tertentu yang ditanggung pemerintah tahun anggaran 2023.",
-   "poin_penting": "Faktur Pajak dengan kode transaksi 07 untuk bagian 10/11 dari Harga Jual yang mendapatkan Pajak Pertambahan Nilai ditanggung Pemerintah.\nSurat pemberitahuan masa Pajak Pertambahan Nilai yang diberikan pengembalian pendahuluan kelebihan pembayaran pajak berupa surat pemberitahuan masa Pajak Pertambahan Nilai termasuk pembetulan surat pemberitahuan masa Pajak Pertambahan Nilai yang disampaikan paling lama tanggal 31 Januari 2024.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 2734,
    "isi": "Peraturan Menteri Keuangan tentang tata cara pengajuan permohonan pembetulan atas surat tagihan atau surat keputusan keberatan dan pengurangan atau penghapusan atas sanksi administrasi berupa denda.",
    "poin_penting": "Sifat kesalahan atau kekeliruan kekhilafan atau bukan karena kesalahannya tidak mengandung persengketaan antara pejabat bea dan cukai dengan orang yang mengajukan permohonan.\nTermasuk dalam lingkup kekeliruan dalam penerapan ketentuan undang-undang meliputi kekeliruan dalam penerapan tarif, harga jual eceran, dan/atau penerapan sanksi administrasi berupa denda yang disebabkan karena kekeliruan pejabat bea dan cukai yang nyata-nyata bersifat manusiawi.\nPermohonan untuk memperoleh pengurangan atau penghapusan sanksi administrasi berupa denda diajukan secara tertulis kepada Direktur Jenderal dalam jangka waktu paling lama 14 hari sejak tanggal diterbitkan surat tagihan.\nPeraturan Menteri Keuangan ini mulai berlaku setelah 30 hari sejak tanggal ditetapkan.",
@@ -183370,13 +183580,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 2772,
-   "isi": "Peraturan Menteri Keuangan tentang pedoman Umum Pemeriksaan Penerimaan Negara Bukan Pajak. Mencabut 231/PMK.02/2009, 87/PMK.02/2014.",
-   "poin_penting": "Jangka waktu pelaksanaan Pemeriksaan PNBP terhadap Wajib Bayar, lnstansi Pengelola PNBP atau MIP PNBP paling lama 60 hari kerja sejak diterimanya surat tugas oleh Wajib Bayar, Instansi Pengelola PNBP, atau MIP PNBP yang diperiksa.\nWajib Bayar, Instansi Pengelola PNBP, atau MIP PNBP yang diperiksa, wajib menyampaikan dokumen, keterangan dan/ atau bukti lainnya sesuai dengan permintaan Instansi Pemeriksa paling lambat 7 hari kerja sejak diterimanya surat peringatan pertama.\nBerdasarkan LHP yang disampaikan oleh Instansi Pemeriksa PNBP Instansi Pengelola PNBP wajib menerbitkan dan menyampaikan Surat Ketetapan PNBP Kurang Bayar dan Surat Tagihan PNBP kepada Wajib Bayar paling lambat 10 hari kerja sejak LHP diterima.\nLHP, Surat Ketetapan PNBP Kurang Bayar, dan Surat Tagihan PNBP yang disampaikan kepada Wajib Bayar telah memperhitungkan sanksi administratif berupa denda sebesar 2% per bulan dari jumlah PNBP Terutang dan bagian dari bulan dihitung satu bulan penuh.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 2776,
    "isi": "Peraturan Menteri Keuangan tentang pembebasan bea masuk atas impor barang untuk kegiatan usaha panas bumi.",
    "poin_penting": "Peraturan Menteri Keuangan ini mulai berlaku sejak tanggal ditetapkan sampai dengan tanggal 15 Juli 2007 dan mempunyai daya laku surut sejak tanggal 27 April 2006.",
@@ -183422,13 +183625,6 @@
    "peraturan_id": 2784,
    "isi": "Peraturan Menteri Keuangan tentang perubahan kedua atas peraturan menteri keuangan nomor 31/PMK.010/2021 tentang pajak penjualan atas barang mewah atas penyerahan barang kena pajak yang tergolong mewah berupa kendaraan bermotor tertentu yang ditanggung pemerintah tahun anggaran 2021.",
    "poin_penting": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 2785,
-   "isi": "Peraturan Menteri Keuangan tentang pajak pertambahan nilai atas penyerahan rumah tapak dan satuan rumah susun yang ditanggung pemerintah tahun anggaran 2023.",
-   "poin_penting": "Berita acara serah terima harus didaftarkan dalam aplikasi di kementerian yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum dan perumahan rakyat dan/atau Badan Pengelola Tabungan Perumahan Rakyat paling lama pada akhir bulan berikutnya setelah bulan dilakukannya serah terima.\nHarga Jual paling banyak Rp5.000.000.000,00; dan b. merupakan rumah tapak baru atau satuan rumah susun baru yang diserahkan dalam kondisi siap huni.\nPPN ditanggung Pemerintah diberikan untuk PPN terutang Masa Pajak November 2023 sampai dengan Masa Pajak Desember 2023.\nHarga Jual sampai dengan Rp2.000.000.000,00, membuat 2 Faktur Pajak dengan kode transaksi 07 dengan dasar pengenaan pajak masing-masing 50%; atau 2.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -183608,20 +183804,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 2824,
-   "isi": "Peraturan Menteri Keuangan tentang pajak pertambahan nilai atas impor dan/atau penyerahan kertas koran dan/atau kertas majalah yang ditanggung pemerintah tahun anggaran 2020.",
-   "poin_penting": "Surat Pemberitahuan Tahunan Pajak Penghasilan Tahun Pajak 2019 yang telah dilaporkan Wajib Pajak.\nFaktur pajak harus diberikan keterangan \"PPN DITANGGUNG PEMERINTAH EKS PMK NOMOR... /PMK.010/2020\".\nFaktur pajak yang dilaporkan dalam Surat Pemberitahuan Masa PPN sesuai ketentuan oleh Pengusaha Kena Pajak yang melakukan penyerahan kertas koran dan/atau kertas majalah, merupakan laporan realisasi PPN ditanggung pemerintah.\nPelaksanaan dan pertanggungjawaban belanja subsidi pajak ditanggung pemerintah dilaksanakan sesuai dengan ketentuan Peraturan Menteri Keuangan yang mengatur mengenai mekanisme pelaksanaan dan pertanggungjawaban atas pajak ditanggung pemerintah.\nPeraturan Menteri ini mulai berlaku setelah 7 hari terhitung sejak tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 2825,
-   "isi": "Peraturan Menteri Keuangan tentang jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak Layanan Penerbitan Rekomendasi Importir dan Eksportir Terdaftar Prekursor Narkotika Non Farmasi yang Berlaku pada Badan Narkotika Nasional, Kepolisian Negara Republik Indonesia, dan Kementerian Perindustrian.",
-   "poin_penting": "Dalam rangka memberikan stimulus terhadap kegiatan ekspor nasional, peningkatan daya saing, dan pertumbuhan ekonomi tanah air, penerbitan rekomendasi penunjukan eksportir terdaftar prekursor narkotika nonfarmasi dikenakan tarif sebesar Rp0,00.\nKementerian Perindustrian sebagai pihak yang melaksanakan pengenaan tarif sebesar Rp0,00 harus melak:ukan penatausahaan secara tertib dan pelaporan secara berkala.\nPeraturan Menteri ini mulai berlaku setelah 30 hari terhitung sejak tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 2827,
    "isi": "Peraturan Menteri Keuangan tentang perubahan atas peraturan menteri keuangan nomor 249/PMK.03/2008 tentang penyusutan atas pengeluaran untuk memperoleh harta berwujud yang dimiliki dan digunakan dalam bidang usaha tertentu.",
    "poin_penting": "Dikecualikan dari ketentuan pada ayat (1), Wajib Pajak dapat memperoleh penetapan masa manfaat atas harta berwujud sesuai dengan masa manfaat yang sesungguhnya.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
@@ -183660,13 +183842,6 @@
    "peraturan_id": 2835,
    "isi": "Peraturan Menteri Keuangan tentang perubahan atas peraturan bersama menteri keuangan dan menteri dalam negeri nomor 186/PMK.07/2010 dan nomor 53 tahun 2010 tentang tahapan persiapan pengalihan bea perolehan hak atas tanah dan bangunan sebagai pajak daerah.",
    "poin_penting": "Direktorat Jenderal Pajak membuat kontra memori Peninjauan Kembali atas putusan Pengadilan Pajak terkait BPHTB yang putusannya dikirim oleh Pengadilan Pajak kepada Wajib Pajak setelah tanggal 31 Desember 2010 dan diajukan Peninjauan Kembali oleh Wajib Pajak.\nPenyelesaian tindak lanjut dilaksanakan berdasarkan ketentuan peraturan perundang-undangan yang berlaku pada saat pengajuan keberatan BPHTB dan permohonan pelayanan BPHTB lainnya.\nPeraturan Bersama ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 2837,
-   "isi": "Peraturan Menteri Keuangan tentang pencabutan peraturan menteri keuangan nomor 188/PMK.04/2020 tentang pemberian fasilitas kepabeanan dan/atau cukai serta perpajakan atas impor pengadaan vaksin dalam rangka penanganan pandemi corona virus disease 2019 (COVID-19).",
-   "poin_penting": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -184280,20 +184455,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 2977,
-   "isi": "Peraturan Menteri Keuangan tentang jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak Kebutuhan Mendesak atas Jasa Pelayanan Penyelenggaraan Pendidikan Vokasi dan Jasa Pemeriksaan Produk Halal yang Berlaku pada Kementerian Perindustrian.",
-   "poin_penting": "Seluruh Penerimaan Negara Bukan Pajak kebutuhan mendesak atas jasa pelayanan penyelenggaraan pendidikan vokasi dan jasa pemeriksaan produk halal yang berlaku pada Kementerian Perindustrian wajib disetor ke Kas Negara.\nPeraturan Menteri ini mulai berlaku setelah 30 hari terhitung sejak tanggal diundarigkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 2978,
-   "isi": "Peraturan Menteri Keuangan tentang biaya operasional pemungutan pajak bumi dan bangunan.",
-   "poin_penting": "BOP PBB sektor perkebunan sebesar 5,4% dari penerimaan PBB sektor perkehunan.\nBOP PBB sektor pertambangan minyak dan gas bumi sebesar 6,3% dari penerimaan PBB sektor pertambangan minyak dan gas bumi.\nBOP PBB sektor pertambangan untuk pengusahaan panas bumi sebesar 6,3% dari penerimaan PBB sektor pertambangan untuk pengusabaan panas bumi.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 2979,
    "isi": "Peraturan Menteri Keuangan tentang tata cara pengajuan permohonan pembetulan surat penetapan tagihan atas kekurangan pembayaran bea masuk dan/atau sanksi administrasi berupa denda, yang disebabkan oleh kesalahan tulis, kesalahan hitung, kekeliruan, kekhilafan, dan/atau bukan karena kesalahan orang.",
    "poin_penting": "Peraturan Menteri Keuangan ini mulai berlaku pada tanggal 15 Desember 2007.",
@@ -184616,13 +184777,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 3049,
-   "isi": "Peraturan Menteri Keuangan tentang pelaksanaan undang-undang nomor 11 tahun 2020 tentang cipta kerja di bidang pajak penghasilan, pajak pertambahan nilai dan pajak penjualan atas barang mewah, serta ketentuan umum dan tata cara perpajakan. Mencabut PMK 151 Tahun 2013, PMK 226 Tahun 2013, PMK 65 Tahun 2018 dan lainnya.",
-   "poin_penting": "Kepala KPP atas nama Direktur Jenderal Pajak menerbitkan Surat Keterangan WNI Memenuhi Persyaratan Menjadi Subjek Pajak Luar Negeri dalamjangka waktu paling lama 5 hari setelah batas waktu terlewati.\nDividen yang berasal dari dalam negeri yang diterima atau diperoleh Wajib Pajak orang pribadi dalam negeri dikecualikan dari objek PPh dengan syarat harus diinvestasikan di wilayah Negara Kesatuan Republik Indonesia dalam jangka waktu tertentu.\nSelain memenuhi persyaratan Dividen yang dibagikan berasal dari badan usaha di luar negen yang sahamnya tidak diperdagangkan di bursa efek harus diinvestasikan di wilayah Negara Kesatuan Republik Indonesia dalam jangka waktu tertentu, paling sedikit sebesar 30% dari Laba Setelah Pajak.\nKepala KPP atas nama Direktur Jenderal Pajak menerbitkan surat keterangan tidak dilakukan pemotongan dan/atau pemungutan PPh dalamjangka waktu paling lama 5 hari kerja sejak permohonan diterima lengkap.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 3050,
    "isi": "Peraturan Menteri Keuangan tentang perubahan atas peraturan menteri keuangan nomor 40/PMK.07/2006 tentang petunjuk pelaksanaan lelang.",
    "poin_penting": "Peraturan Menteri Keuangan ini mulai berlaku sejak tanggal ditetapkan.",
@@ -184647,20 +184801,6 @@
    "peraturan_id": 3053,
    "isi": "Peraturan Menteri Keuangan tentang pemberian fasilitas pengurangan pajak penghasilan badan. Mencabut PMK 159 Tahun 2015, PMK 103 Tahun 2016.",
    "poin_penting": "Setelah jangka waktu pemberian pengurangan Pajak Penghasilan badan berakhir, Wajib Pajak diberikan pengurangan Pajak Penghasilan badan sebesar 50% dari Pajak Penghasilan badan terutang selama 2 tahun pajak berikutnya.\nPembahasan antarkementerian dikoordinasikan oleh Badan Koordinasi Penanaman Modal untuk menentukan kesesuaian bidang usaha Wajib Pajak dengan kriteria Industri Pionir, yang paling sedikit melibatkan Kementerian Keuangan dan Kementerian pembina sektor.\nKeputusan atas usulan pengurangan Pajak Penghasilan badan dari Kepala Badan Koordinasi Penanaman Modal diterbitkan oleh Menteri Keuangan paling lama 5 hari kerja sejak diterimanya usulan pemberian pengurangan Pajak Penghasilan badan secara lengkap dan benar.\nLaporan disampaikan paling lambat 30 hari setelah berakhirnya tahun pajak yang bersangkutan.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3054,
-   "isi": "Peraturan Menteri Keuangan tentang perubahan atas Peraturan Menteri Keuangan Nomor 51/PMK.06/2021 tentang Pengelolaan Barang Milik Negara yang Berasal dari Aset Eks Kepabeanan dan CUkai. Mengubah 51/PMK.06/2021.",
-   "poin_penting": "BMN Kepabeanan dan Cukai dengan perkiraan nilai lebih dari Rp10.000.000.000,00 dilimpahkan kepada Direktur J enderal Kekayaan Negara.\nKetentuan mulai berlaku untuk periode pelaporan Tahun Anggaran 2024. 2.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3055,
-   "isi": "Peraturan Menteri Keuangan tentang pengelolaan Barang Milik Negara yang Berasal dari Aset Eks Kepabeanan dan Cukai. Mencabut 240/PMK.06/2012.",
-   "poin_penting": "BMN Kepabeanan dan Cukai dengan perkiraan nilai lebih dari Rp10.000.000.000,00 dilim pahkan kepada Direktur Jenderal Kekayaan Negara.\nBMN Kepabeanan dan Cukai dengan perkiraan nilai sampai dengan Rp500.000.000,00 dilimpahkan kepada Kepala Kantor Pelayanan DJKN.\nSelain rnernbayar harga Lelang sebagairnana dirnaksud pada ayat (7), pernenang Lelang juga dikenakan sewa Gudang di Ternpat Penirnbunan Sernentara untuk paling lama 30 hari.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -184710,13 +184850,6 @@
    "peraturan_id": 3065,
    "isi": "Peraturan Menteri Keuangan tentang penetapan bagian penghasilan sehubungan dengan pekerjaan dari pegawai harian dan mingguan serta pegawai tidak tetap lainnya yang tidak dikenakan pemotongan pajak penghasilan. Mencabut PMK 254 Tahun 2008.",
    "poin_penting": "Peraturan Menteri ini mulai berlaku pada tanggal 1 Januari 2013.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3066,
-   "isi": "Peraturan Menteri Keuangan tentang perubahan atas Peraturan Menteri Keuangan Nomor 45/PMK.010/2022 tentang Penetapan Tarif Bea Masuk dalam Kerangka Kerja mengenai Kerja Sama Ekonomi Menyeluruh antar Pemerintah Negara-Negara Anggota Perhimpunan Bangsa-Bangsa Asia Tenggara dan Republik Korea (ASEAN-Korea Free Trade Area).",
-   "poin_penting": "Peraturan Menteri ini mulai berlaku setelah 7 hari terhitung sejak tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -184808,13 +184941,6 @@
    "peraturan_id": 3087,
    "isi": "Peraturan Menteri Keuangan tentang pelaksanaan perlakuan pajak penghasilan yang didasarkan pada ketentuan dalam perjanjian internasional.",
    "poin_penting": "Dikecualikan dari ketentuan apabila dalam perjanjian internasional telah diatur secara tegas ketentuan pengecualian pengenaan Pajak Penghasilan atas gaji atau pembayaran lainnya yang diterima pejabat atau pegawai yang berstatus warga negara Indonesia.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3089,
-   "isi": "Peraturan Menteri Keuangan tentang mekanisme Pembayaran Penerimaan Negara Bukan Pajak dari Luar Negeri atas Pelayanan Keimigrasian berupa Visa yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia.",
-   "poin_penting": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -185533,13 +185659,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 3238,
-   "isi": "Peraturan Menteri Keuangan tentang biaya operasional pemungutan pajak bumi dan bangunan tahun anggaran 2023.",
-   "poin_penting": "BOP PBB sektor perkebunan sebesar 5,4% dari penerimaan PBB sektor perkebunan.\nBOP PBB sektor pertambangan minyak dan gas bumi sebesar 6,3% dari penerimaan PBB sektor pertambangan minyak dan gas bumi.\nBOP PBB sektor pertambangan untuk pengusahaan panas bumi sebesar 6,3% dari penerimaan PBB sektor pertambangan untuk pengusahaan panas bumi.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 3239,
    "isi": "Peraturan Menteri Keuangan tentang tata cara penerimaan dan pengolahan surat pemberitahuan.",
    "poin_penting": "Peraturan Menteri Keuangan ini mulai berlaku pada tanggal 1 Januari 2008.",
@@ -185977,13 +186096,6 @@
    "peraturan_id": 3340,
    "isi": "Peraturan Menteri Keuangan tentang perubahan atas peraturan menteri keuangan nomor 106/PMK.010/2015 tentang jenis barang kena pajak yang tergolong mewah selain kendaraan bermotor yang dikenai pajak penjualan atas barang mewah.",
    "poin_penting": "Peraturan Menteri ini mulai berlaku setelah 14 hari terhitung sejak tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3341,
-   "isi": "Peraturan Menteri Keuangan tentang petunjuk Teknis Pengajuan dan Penyelesaian Keberatan, Keringanan, dan Pengembalian Penerimaan Negara Bukan Pajak.",
-   "poin_penting": "Dalam hal permohonan pencabutan keberatan PNBP diterima sebelum batas waktu pengajuan keberatan PNBP Wajib Bayar harus melunasi PNBP Terutang paling lama 3 bulan sejak Surat Ketetapan PNBP Kurang Bayar diterbitkan.\nSanksi administratif berupa denda dikenakan sebesar 2% per bulan dihitung dari pokok PNBP Terutang dan bagian dari bulan dihitung 1 bulan penuh.\nDalam hal Wajib Bayar mengajukan keringanan PNBP Terutang untuk kondisi Pejabat Kuasa Pengelola PNBP menerbitkan surat penolakan paling lama 7 hari kerja setelah surat permohonan keringanan PNBP Terutang diterima.\nDalam hal berdasarkan uji kelengkapan dokumen pendukung belum lengkap, Pejabat Kuasa Pengelola PNBP menyampaikan surat permintaan kelengkapan dokumen pendukung kepada Wajib Bayar dalamjangka waktu paling lambat 7 hari kerja sejak surat permohonan keringanan PNBP Terutang diterima.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -187283,13 +187395,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 3646,
-   "isi": "Peraturan Menteri Keuangan tentang tata Cara Penyerahan Surat Keterangan Asal dan/atau Deklarasi Asal Barang dalam rangka Pengenaan Tarif Bea Masuk atas Barang Impor Berdasarkan Perjanjian atau Kesepakatan Internasional. Mencabut 80/PMK.04/2020, 82/PMK.04/2020, 131/PMK.04/2020 dan lainnya.",
-   "poin_penting": "Pelaksanaan ketentuan prosedural dikecualikan untuk SKA berupa SKA Elektronik (e- Form).\nPeraturan Menteri ini mulai berlaku setelah 30 · hari terhitung sejak tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 3650,
    "isi": "Peraturan Menteri Keuangan tentang tata Cara Pengenaan Tarif Bea Masuk atas Barang Impor Berdasarkan Persetujuan antara Republik Indonesia dan Jepang Mengeriai Suatu Kemitraan Ekonomi. Mencabut 229/PMK.04/2017.",
    "poin_penting": "Barang impor dapat dikenakan Tarif Preferensi yang besarnya dapat berbeda dari tarif bea n1asuk yang berlaku un1u1n (Most Favoured Nation/MFN).\nBesaran tarif bea n1asuk sebagain1ana din1aksud pada ayat (1), ditetapkan dalan1 Peraturan Menteri 111engenai penetapan tarif bea 1nasuk dalain rangka Persetujuan antara Republik Indonesia dan Jepang 1nengenai Suatu Kernitraan Ekonomi.\nDalam hal SKA Form JIEPA disampaikan secara elektronik pemenuhan kewajiban penyerahan lembar asli SKA Form JIEPA sebagairnana dimaksud dalam Pasal 9, dikecualikan untuk Importir, Penyelenggara/Pengusaha TPB, Penyelenggara/Pengusaha PLB, pengusaha di Kawasan Bebas atau Badan Usaha/Pelaku UsahaKEK.\nDalam rangka pelaksanaan Verification Visit, Direktur Jenderal atau Pejabat Bea dan Cukai yang ditunjuk menyampaikan permintaan tertulis kepada Kedutaan Besar J epang di Indonesia paling lambat 40 hari sebelum tanggal pelaksanaan Verification Visit.",
@@ -187370,13 +187475,6 @@
    "peraturan_id": 3670,
    "isi": "Peraturan Menteri Keuangan tentang tata cara pembuatan dan tata cara pembetulan atau penggantian faktur pajak.",
    "poin_penting": "Dikecualikan dari ketentuan Pengusaha Kena Pajak dapat membuat 1 Faktur Pajak meliputi seluruh penyerahan yang dilakukan kepada pembeli Barang Kena Pajak dan/atau penerima Jasa Kena Pajak yang sama selama 1 bulan kalender.\nFaktur Pajak gabungan harus dibuat paling lama pada akhir bulan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak.\nPeraturan Menteri Keuangan ini mulai berlaku pada tanggal 1 April 2010.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3671,
-   "isi": "Peraturan Menteri Keuangan tentang pajak pertambahan nilai atas penyerahan kendaraan bermotor listrik berbasis baterai roda empat tertentu dan kendaraan bermotor listrik berbasis baterai bus tertentu yang ditanggung pemerintah tahun anggaran 2023.",
-   "poin_penting": "KBL Berbasis Baterai Bus Tertentu dengan nilai TKDN minimum sebesar 20% sampai dengan kurang dari 40%.\nPajak Pertambahan Nilai yang ditanggung Pemerintah atas penyerahan KBL Berbasis Baterai Roda Empat Tertentu dan KBL Berbasis Baterai Bus Tertentu yang memenuhi kriteria nilai TKDN sebesar 10% dari Harga Jual.\nPajak Pertambahan Nilai yang ditanggung Pemerintah diberikan untuk Masa Pajak April 2023 sampai dengan Masa Pajak Desember 2023.\nLaporan realisasi Pajak Pertambahan Nilai ditanggung Pemerintah berupa Faktur Pajak yang dilaporkan dalam surat pemberitahuan masa Pajak Pertambahan Nilai.\nPeraturan Menteri ini mulai berlaku pada tanggal 1 April 2023.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -187503,13 +187601,6 @@
    "peraturan_id": 3698,
    "isi": "Peraturan Menteri Keuangan tentang penetapan tarif bea masuk dalam rangka ASEAN-korea free trade area (ak-fta).",
    "poin_penting": "Surat Keterangan Asal (Form AK) lembar asli dan lembar ketiga wajib disampaikan oleh importir kepada Kepala Kantor Pelayanan Bea dan Cukai di pelabuhan pemasukan pada saat pengajuan Pemberitahuan Impor Barang (PIB).\nSurat Keterangan Asal (Form AK) tidak diperlukan dalam hal tarif bea masuk dalam rangka ASEAN-Korea Free Trade Area (AK-FTA) lebih besar atau sama dengan tarif bea masuk yang berlaku umum.\nPeraturan Menteri Keuangan ini mulai berlaku pada tanggal 1 Juli 2007.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3700,
-   "isi": "Peraturan Menteri Keuangan tentang perubahan kedua atas peraturan menteri keuangan nomor 34/PMK.010/2017 tentang pemungutan pajak penghasilan pasal 22 sehubungan dengan pembayaran atas penyerahan barang dan kegiatan di bidang impor atau kegiatan usaha di bidang lain.",
-   "poin_penting": "Peraturan Menteri ini mulai berlaku pada tanggal 1 April 2022.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -187794,13 +187885,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 3759,
-   "isi": "Peraturan Menteri Keuangan tentang perubahan atas Peraturan Menteri Keuangan Nomor 73/PMK.04/2021 tentang Tata Cara Pengenaan Tarif Bea Masuk atas Barang Impor berdasarkan Persetujuan antara Republik Indonesia dan Jepang mengenai Suatu Kemitraan Ekonomi. Mengubah 73/PMK.04/2021.",
-   "poin_penting": "Dalam hal kewajiban telah dipenuhi, Importir, Penyelenggara/ Pengusaha TPB, Penyelenggara/Pengusaha PLB, pengusaha di Kawasan Bebas sebagaimana. dimaksud dalam Pasal 2 ayat (3) huruf d angka 3, atau Badan Usaha/Pelaku Usaha KEK dikecualikan dari kewajiban penyerahan lembar asli SKA Form JIEPA.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 3761,
    "isi": "Peraturan Menteri Keuangan tentang perubahan kedelapan atas keputusan menteri keuangan nomor 101/KMK.05/1997 tentang pemberitahuan pabean.",
    "poin_penting": "Peraturan Menteri Keuangan ini mulai berlaku pada tanggal ditetapkan.",
@@ -187860,13 +187944,6 @@
    "peraturan_id": 3782,
    "isi": "Peraturan Menteri Keuangan tentang penetapan tarif bea masuk atas impor tepung gandum.",
    "poin_penting": "Atas impor tepung gandum (Pos Tarif 1101.00.10.00), dikenakan tarif bea masuk sebesar 0%.\nPelaksanaan Peraturan Menteri Keuangan ini akan dievaluasi paling lambat dalam waktu 3 bulan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3786,
-   "isi": "Peraturan Menteri Keuangan tentang pajak penjualan atas barang mewah atas penyerahan barang kena pajak yang tergolong mewah berupa kendaraan bermotor tertentu yang ditanggung pemerintah tahun anggaran 2022. Mencabut PMK 31 Tahun 2021, PMK 120 Tahun 2021.",
-   "poin_penting": "PPnBM yang terutang atas penyerahan kendaraan bermotor tertentu yang ditanggung Pemerintah atas kendaraan bermotor yang memenuhi persyaratan diberikan sebesar 50% dari PPnBM yang terutang untuk Masa Pajak Januari 2022 sampai dengan Masa Pajak Maret 2022.\nFaktur Pajak sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan; dan b. laporan realisasi PPnBM ditanggung Pemerintah.\nPenyampaian daftar rincian kendaraan bermotor tertentu dilakukan paling lama 3 hari kerja setelah Masa Pajak berakhir.\nPenyampaian laporan realisasi PPnBM ditanggung Pemerintah disampaikan melalui saluran tertentu pada laman www.pajak.go.id.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -188158,20 +188235,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 3871,
-   "isi": "Peraturan Menteri Keuangan tentang penghitungan dan pemungutan pajak pertambahan nilai serta pajak penghasilan atas penyerahan/penghasilan sehubungan dengan penjualan pulsa, kartu perdana, token, dan voucer.",
-   "poin_penting": "PPN yang terutang atas penyerahan Barang Kena Pajak atau Jasa Kena Pajak dihitung dengan cara mengalikan tarif PPN sebesar 10% dengan Dasar Pengenaan Pajak.\nPenggantian; atau b. nilai lain, yaitu sebesar 10% dari jumlah yang ditagih atau yang seharusnya ditagih, dalam hal penyerahannya tidak didasari pada pemberian komisi dan tidak terdapat selisih.\nDalam hal Wajib Pajak yang dipungut PPh Pasal 22 tidak memiliki Nomor Pokok Wajib Pajak, besarnya tarif pemungutan lebih tinggi 100% dari tarif.\nAtas imbalan sehubungan dengan jasa yang diterima atau diperoleh Penyelenggara Distribusi dan/atau Penyelenggara Voucer dipotong PPh Pasal 23 sebesar 2% dari jumlah bruto, tidak termasuk PPN.\nPeraturan Menteri ini mulai berlaku pada tanggal 1 Februari 2021.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3872,
-   "isi": "Peraturan Menteri Keuangan tentang pajak pertambahan nilai atas penyerahan rumah tapak dan satuan rumah susun yang ditanggung pemerintah tahun anggaran 2022. Mencabut PMK 103 Tahun 2021.",
-   "poin_penting": "Harga Jual paling banyak Rp5.000.000.000,00; dan b. merupakan rumah tapak baru atau satuan rumah susun baru yang diserahkan dalam kondisi siap huni.\nPPN ditanggung Pemerintah diberikan hanya atas PPN yang terutang atas pembayaran sisa cicilan dan pelunasan yang dibayarkan mulai masa Pajak Maret 2021 sampai akhir periode pemberian PPN ditanggung Pemerintah berdasarkan Peraturan Menteri ini.\nPPN ditanggung Pemerintah diberikan untuk penyerahan yang dilakukan pada Masa Pajak Januari 2022 sampai dengan Masa Pajak September 2022.\nFaktur Pajak dengan kode transaksi 07 untuk bagian 50% Harga Jual yang mendapatkan insentif PPN ditanggung Pemerintah.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 3874,
    "isi": "Peraturan Menteri Keuangan tentang pembebasan bea masuk atas impor komponen/suku cadang untuk industri perkapalan dan jasa pelayaran.",
    "poin_penting": "Peraturan Menteri Keuangan ini mulai berlaku sejak tanggal ditetapkan clan berlaku selama 12 bulan terhitung sejak tanggal 21 Juni 2006.",
@@ -188224,13 +188287,6 @@
    "peraturan_id": 3889,
    "isi": "Peraturan Menteri Keuangan tentang petunjuk Teknis Akuntansi Penerimaan Negara Bukan Pajak dari Kegiatan Usaha Hulu Minyak dan Gas Bumi. Mencabut 61/PMK.02/2020.",
    "poin_penting": "Pasal6 Peraturan Menteri m1 mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3892,
-   "isi": "Peraturan Menteri Keuangan tentang insentif tambahan pajak pertambahan nilai atas penyerahan rumah tapak dan satuan rumah susun yang ditanggung pemerintah tahun anggaran 2024.",
-   "poin_penting": "Harga Jual paling banyak Rp5.000.000.000,00; dan b. merupakan rumah tapak baru atau satuan rumah susun baru yang diserahkan dalam kondisi siap huni.\nPPN ditanggung Pemerintah yang memenuhi ketentuan diberikan sebesar 100% dari PPN yang terutang dari bagian dasar pengenaan pajak sampai dengan Rp2.000.000.000,00 dengan Harga Jual paling banyak Rp5.000.000.000,00.\nFaktur Pajak dengan kode transaksi 01 untuk bagian Harga Jual lebih dari Rp2.000.000.000,00 yang PPN terutangnya tidak ditanggung Pemerintah.\nPelaporan dan pembetulan surat pemberitahuan PPN Masa Pajak September 2024 sampai dengan Masa Pajak Desember 2024 dapat diperlakukan sebagai laporan realisasi sepanjang disampaikan paling lambat tanggal 31 Januari 2025.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -188294,13 +188350,6 @@
    "peraturan_id": 3904,
    "isi": "Peraturan Menteri Keuangan tentang nilai lain sebagai dasar pengenaan pajak dan saat lain pembuatan faktur pajak atas penyerahan pupuk tertentu untuk sektor pertanian. Mencabut 579/KMK.04/1996.",
    "poin_penting": "Peraturan Menteri ini mulai berlaku setelah 30 hari terhitung sejak tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 3906,
-   "isi": "Peraturan Menteri Keuangan tentang perubahan Kedua atas Peraturan Menteri Keuangan Nomor 26/PMK.010/2022 tentang Penetapan Sistem Klasifikasi Barang dan Pembebanan Tarif Bea Masuk atas Barang Impor. Mengubah 26/PMK.010/2022.",
-   "poin_penting": "Peraturan Menteri ini mulai berlaku setelah 7 hari terhitung sejak tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -188543,13 +188592,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 3972,
-   "isi": "Peraturan Menteri Keuangan tentang pajak pertambahan nilai atas penyerahan rumah tapak dan satuan rumah susun yang ditanggung pemerintah tahun anggaran 2024.",
-   "poin_penting": "Berita acara serah terima harus didaftarkan dalam aplikasi di kementerian yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum dan perumahan rakyat dan/atau Badan Pengelola Tabungan Perumahan Rakyat paling lama pada akhir bulan berikutnya setelah bulan dilakukannya serah terima.\nPPN ditanggung Pemerintah diberikan untuk Masa Pajak Januari 2024 sampai dengan Masa Pajak Desember 2024.\nHarga Jual sampai dengan Rp2.000.000.000,00, membuat 2 Faktur Pajak dengan kode transaksi 07 dengan dasar pengenaan pajak masing-masing 50%; atau 2.\nPelaporan dan pembetulan surat pemberitahuan PPN Masa Pajak Januari 2024 sampai dengan Masa Pajak Desember 2024 dapat diperlakukan sebagai laporan realisasi sepanjang disampaikan paling lambat tanggal 31 Januari 2025.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 3973,
    "isi": "Peraturan Menteri Keuangan tentang penetapan tarif bea masuk atas impor barang dalam rangka ASEAN integration system of preferences (aisp) untuk negara-negara anggota baru ASEAN (cambodia, laos, myanmar, dan vietnam).",
    "poin_penting": "Dalam hal tarif yang berlaku umum dan atau CEPT lebih rendah dari tarif Bea Masuk berdasarkan Peraturan Menteri Keuangan ini, maka tarif yang berlaku adalah tarif Bea Masuk yang paling rendah.",
@@ -188718,13 +188760,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 4019,
-   "isi": "Peraturan Menteri Keuangan tentang perubahan atas peraturan menteri keuangan nomor 31/PMK.010/2021 tentang pajak penjualan atas barang mewah atas penyerahan barang kena pajak yang tergolong mewah berupa kendaraan bermotor tertentu yang ditanggung pemerintah tahun anggaran 2021.",
-   "poin_penting": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 4021,
    "isi": "Peraturan Menteri Keuangan tentang pembebasan bea masuk atas impor barang untuk kegiatan pengusahaan panas bumi berdasarkan kontrak sebelum berlakunya undang-undang nomor 27 tahun 2003 tentang panas bumi.",
    "poin_penting": "Permohonan dilengkapi dengan Rencana Impor Barang (RIB) yang akan dimintakan pembebasan Bea Masuk untuk jangka waktu paling lama 12 bulan.\nPerusahaan wajib melaporkan realisasi impor barang yang mendapatkan pembebasan Bea Masuk kepada Direktorat Jenderal Bea dan Cukai dengan tembusan kepada Direktorat Jenderal Mineral, Batubara dan Panas Bumi, Departemen Energi dan Sumber Daya Mineral paling lama 30 hari setelah periode berakhir.\nPeraturan Menteri Keuangan ini mulai berlaku pada tanggal ditetapkan.",
@@ -188798,13 +188833,6 @@
    "peraturan_id": 4037,
    "isi": "Peraturan Menteri Keuangan tentang penunjukan badan usaha milik negara untuk memungut, menyetor, dan melaporkan pajak pertambahan nilai atau pajak pertambahan nilai dan pajak penjualan atas barang mewah, serta tata cara pemungutan, penyetoran, dan pelaporannya.",
    "poin_penting": "Peraturan Menteri ini mulai berlaku pada tanggal 1 Juli 2012.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 4038,
-   "isi": "Peraturan Menteri Keuangan tentang pajak pertambahan nilai atas penyerahan kendaraan bermotor listrik berbasis baterai roda empat tertentu dan kendaraan bermotor listrik berbasis baterai bus tertentu yang ditanggung pemerintah tahun anggaran 2024.",
-   "poin_penting": "KBL Berbasis Baterai Roda Empat Tertentu dengan nilai TKDN paling rendah 40%.\nPajak Pertambahan Nilai yang ditanggung Pemerintah atas penyerahan KBL Berbasis Baterai Roda Empat Tertentu dan/ atau KBL Berbasis Baterai Bus Tertentu yang memenuhi kriteria nilai TKDN / atau huruf b sebesar 10% dari Harga Jual.\nPajak Pertambahan Nilai yang ditanggung Pemerintah diberikan untuk Masa Pajak Januari 2024 sampai dengan Masa Pajak Desember 2024.\nLaporan realisasi Pajak Pertambahan Nilai ditanggung Pemerintah berupa Faktur Pajak /atau Pasal 6 ayat (4) huruf b yang dilaporkan dalam surat pemberitahuan masa Pajak Pertambahan Nilai.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -189033,13 +189061,6 @@
    "draf": false
   },
   {
-   "peraturan_id": 4091,
-   "isi": "Peraturan Menteri Keuangan tentang tata Cara Pengenaan Tarif Bea Masuk Atas Barang Impor Berdasarkan Persetujuan Kemitraan Ekonomi Komprehensif antara Pemerintah Republik Indonesia dan Pemerintah Persatuan Emirat Arab (Comprehensive Economic Partnership Agreement Between the Government of the Republic of Indonesia and the Government of the United Arab Emirates).",
-   "poin_penting": "Barang impor dapat dikenakan Tarif Preferensi yang besarnya dapat berbeda dari tarif bea masuk yan g berlaku umum (Most Favoured Nation/MFN), sepanjang memenuhi Ketentuan Asal Barang.\nBesaran tarif bea masuk ditetapkan dalam Peraturan Menteri mengenai penetapan tarif bea masuk dalam rangka Persetujuan Kemitraan Ekonomi Komprehensif antara Pemerintah Republik Indonesia dan Pemerintah Persatuan Emirat Arab.\nKeseluruhan proses pelaksanaan Verification Visit, termasuk pelaksanaan kunjungan, dan penetapan diterima atau ditolaknya SKA Form IUAE, harus dilakukan dalam jangka waktu paling lama 6 bulan sejak tanggal awal Verification Visit dilaksanakan.\nVerification Visit harus dilaksanakan dalam ja n gka waktu paling lambat 60 hari sejak tanggal diterimanya permintaan tertulis sebagaimana d imaksud pada ayat (2 ), atau dalam periode yan g melebihi jangka waktu tersebut sepanJang disepakati oleh Negara An ggota.\nPeraturan Menteri ini mulai berlaku pada tanggal 1 September 2023.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
    "peraturan_id": 4092,
    "isi": "Peraturan Menteri Keuangan tentang subsidi biaya perawatan beras dan subsidi pangan program beras untuk keluarga miskin (raskin) tahun 2008.",
    "poin_penting": "Harga Pembelian Beras oleh Pemerintah kepada Perusahaan Umum (Perum) BULOG ditetapkan sebesar Rp4.700 per Kg.\nGuna kelancaran pelaksanaan penugasan Pemerintah Pemerintah mengalokasikan dana Subsidi Biaya Perawatan Beras kepada Perusahaan Umum (Perum) BULOG dalam Anggaran Pendapatan dan Belanja Negara Tahun 2008 sebesar Rp300.000.000.000,00 (Tiga ratus miliar rupiah).\nDalam rangka penyelenggaraan Program RASKIN Pemerintah menetapkan tarif Subsidi Pangan Program RASKIN sebesar Rp3.100,00 per Kg, yang diperoleh dari selisih antara Harga Pembelian Beras oleh Pemerintah sebesar Rp4.700,00 per Kg dengan harga jual beras RASKIN sebesar Rp1.600,00 per Kg.\nDeputi Bidang Koordinasi Perlindungan Sosial dan Perumahan Rakyat, paling lambat pada bulan Maret tahun anggaran berikutnya.\nPeraturan Menteri Keuangan ini mulai berlaku pada tanggal ditetapkan dan mempunyai daya laku surut terhitung sejak tanggal 1 Januari 2008.",
@@ -189078,13 +189099,6 @@
    "peraturan_id": 4099,
    "isi": "Peraturan Menteri Keuangan tentang perubahan atas peraturan menteri keuangan nomor 212/PMK.07/2009 tentang alokasi definitif dana bagi hasil pajak penghasilan pasal 25 dan pasal 29 wajib pajak orang pribadi dalam negeri dan pajak penghasilan pasal 21 tahun anggaran 2009.",
    "poin_penting": "Peraturan Menteri Keuangan ini mulai berlaku pada tanggal diundangkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 4101,
-   "isi": "Peraturan Menteri Keuangan tentang pajak penjualan atas barang mewah atas impor dan/atau penyerahan barang kena pajak yang tergolong mewah berupa kendaraan bermotor listrik berbasis baterai roda empat tertentu yang ditanggung pemerintah tahun anggaran 2024.",
-   "poin_penting": "Contoh penghitungan PPnBM yang ditanggung Pemerintah atas impor atau penyerahan KBL Berbasis Baterai Tertentu tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini.\nPPnBM yang ditanggung Pemerintah diberikan untuk Masa Pajak Januari 2024 sampa1 dengan Masa Pajak Desember 2024.\nPPnBM yang terutang atas impor KBL Berbasis Baterai CBU Roda Empat tertentu yang ditanggung Pemerintah sebesar 100% dari jumlah PPnBM yang terutang.\nLaporan realisasi PPnBM ditanggung Pemerintah hurufb berupa Faktur Pajak yang dilaporkan dalam surat pemberitahuan masa pajak pertambahan nilai oleh Pengusaha Kena Pajak yang melakukan penyerahan KBL Berbasis Baterai roda empat tertentu yang berasal dari produksi KBL Berbasis Baterai CKD Roda Empat.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -189169,13 +189183,6 @@
    "peraturan_id": 4130,
    "isi": "Peraturan Menteri Keuangan tentang modalitas penurunan tarif bea masuk dalam rangka persetujuan antara Republik Indonesia dan jepang mengenai suatu kemitraan ekonomi.",
    "poin_penting": "Peraturan Menteri Keuangan ini mulai berlaku pada tanggal 1 Juli 2008.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 4132,
-   "isi": "Peraturan Menteri Keuangan tentang perubahan atas peraturan menteri keuangan nomor 34/PMK.03/2018 tentang pedoman pelaksanaan pemeriksaan bersama atas pelaksanaan kontrak kerja sama berbentuk kontrak bagi hasil dengan pengembalian biaya operasi di bidang usaha hulu minyak dan gas bumi.",
-   "poin_penting": "Dalam hal Final FQR Kuartal IV diterbitkan sebelum batas waktu penyampaian SPT Tahunan PPh, Kontraktor wajib menyampaikan SPT Tahunan PPh paling lama 4 bulan setelah akhir Tahun Pajak.\nFQR Final Settlement Right and Obligation yang antara lain berisi seluruh Pending Items diterbitkan paling lama 1 bulan setelah berakhirnya tahun setelah tahun buku pengakhiran Kontrak Kerja Sama.\nFinal FQR Kuartal IV harus diterbitkan paling lama 1 bulan setelah berita acara Pembahasan ditandatangani.\nSelain menerbitkan FQR Final Settlement Right and Obligation Kontraktor wajib menyampaikan SPT Tahunan PPh tahun pajak setelah tahun pajak pengakhiran Kontrak Kerja Sama.\nPeraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
    "oleh": "ekstrak",
    "draf": false
   },
@@ -192417,13 +192424,6 @@
    "peraturan_id": 5081,
    "isi": "Keputusan Direktur Jenderal Pajak tentang penyedia jasa aplikasi perpajakan. Mencabut PER-11/PJ/2019.",
    "poin_penting": "Pemberitahuan disampaikan kepada pemohon dalam jangka waktu paling lama 5 hari kerja sejak jangka waktu pengajuan permohonan berakhir.\nPemberitahuan secara tertulis atas status penilaian perencanaan bisnis disampaikan kepada pemohon dalam jangka waktu paling lama 20 hari kerja sejak pemberitahuan hasil pengujian kelengkapan dokumen permohonan.\nPenyedia Jasa Aplikasi Perpajakan dapat mengajukan permohonan penunjukan kembali paling lama 2 tahun sebelum jangka waktu berakhir.\nAtas permohonan Direktur Jenderal Pajak menetapkan keputusan pencabutan penunjukan sebagai Penyedia Jasa Aplikasi Perpajakan dalam jangka waktu paling lama 20 hari kerja sejak tanggal surat permohonan diterima.\nPeraturan Direktur Jenderal ini mulai berlaku pada tanggal ditetapkan.",
-   "oleh": "ekstrak",
-   "draf": false
-  },
-  {
-   "peraturan_id": 5082,
-   "isi": "Peraturan Direktur Jenderal tentang pelaksanaan pemeriksaan bukti permulaan tindak pidana di bidang perpajakan.",
-   "poin_penting": "Pemberitahuan Hasil Pemeriksaan Bukti Permulaan diterbitkan dalam jangka waktu paling lama 1 bulan setelah penerbitan surat panggilan Klarifikasi.\nPembayaran untuk pengungkapan ketidakbenaran perbuatan yang telah memenuhi ketentuan tidak dapat dipindahbukukan atau diajukan permohonan pengembalian kelebihan pembayaran pajak oleh Wajib Pajak.\nPeraturan Direktur Jenderal ini mulai berlaku pada tanggal ditetapkan.",
    "oleh": "ekstrak",
    "draf": false
   }

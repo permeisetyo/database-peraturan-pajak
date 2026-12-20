@@ -16,9 +16,10 @@ import djp, jdih, teks, bpk
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PASAL = os.path.join(ROOT, 'data', 'pasal')
 TAMBAHAN = os.path.join(ROOT, 'data', 'teks_tambahan.json')
+LAPORAN = os.path.join(ROOT, 'data', 'laporan_lengkapi.json')
 MAKS_HAL = 80          # halaman OCR per naskah (lampiran tabel panjang tidak perlu)
 MAKS_COBA = 2          # percobaan per peraturan sebelum dilewati
-VERSI = 2              # naikkan bila cara melengkapi berubah: hitungan percobaan lama diulang dari nol
+VERSI = 3              # naikkan bila cara melengkapi berubah: hitungan percobaan lama diulang dari nol
 URUT_JENIS = {'UU': 0, 'PERPPU': 0, 'PP': 1, 'PERPRES': 2, 'KEPPRES': 2, 'PMK': 3, 'PER': 4, 'KMK': 5, 'KEP': 6, 'SE': 7}
 
 def muat(f, d):
@@ -62,6 +63,8 @@ def pecah_teks(txt):
         ps = []
     if len(ps) < 1:
         ps = teks.pecah_diktum(txt)
+    if len(ps) < 1:
+        ps = teks.naskah_utuh(txt)   # SE / naskah tanpa pasal & diktum: tampil utuh
     return ps
 
 def url_pdf(p):
@@ -87,6 +90,8 @@ def satu(p):
             m = djp.baca(u)
             if m and not m.get('gagal'):
                 ps = m.get('_pasal') or []
+                if not ps and m.get('_teks'):
+                    ps = teks.pecah_diktum(m['_teks']) or teks.naskah_utuh(m['_teks'])
                 if not ps and m.get('pdf'): p['file_pdf'] = m['pdf']
                 if ps: return ps, {'sumber': 'html', 'berlaku_rinci': djp.berlaku_rinci(ps)}
         except Exception as e:
@@ -106,8 +111,9 @@ def satu(p):
             print('  ! JDIH BPK gagal', p.get('nomor_lengkap'), e); isi = None
     if not isi: return [], {'alasan': 'PDF tidak tersedia di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK'}
     txt, ocr = teks_pdf(isi)
-    if len(txt.strip()) < 200: return [], {'alasan': 'PDF tanpa teks'}
+    if len(txt.strip()) < 200: return [], {'alasan': 'PDF tanpa teks (OCR juga gagal)'}
     ps = pecah_teks(txt)
+    if not ps: return [], {'alasan': 'teks ada tetapi tidak bisa dipecah', 'pdf': pdf}
     return ps, {'sumber': 'ocr' if ocr else 'pdf', 'ocr': ocr, 'berlaku_rinci': teks.berlaku_rinci(ps) if ps else [], 'pdf': pdf}
 
 def lengkapi(db, st, habis):
@@ -117,6 +123,7 @@ def lengkapi(db, st, habis):
         st['lengkapi'] = {}; st['lengkapi_versi'] = VERSI   # cara baru: semua yang gagal dicoba lagi
     coba = st.setdefault('lengkapi', {})
     tamb = muat(TAMBAHAN, {})
+    lap = muat(LAPORAN, {})   # alasan gagal per peraturan, untuk ditinjau
     calon = [p for p in db['peraturan'] if not os.path.exists(os.path.join(PASAL, f"{p['id']}.json"))
              and coba.get(str(p['id']), 0) < MAKS_COBA and p.get('judul')]
     # yang penting dulu: berlaku > diubah > dicabut, lalu hierarki, lalu terbaru
@@ -136,8 +143,11 @@ def lengkapi(db, st, habis):
             simpan(os.path.join(PASAL, f"{p['id']}.json"), [dict(x, peraturan_id=p['id']) for x in ps])
             tamb[str(p['id'])] = {k: v for k, v in info.items() if v not in (None, [], '')}
             simpan(TAMBAHAN, tamb); n += 1
+            if lap.pop(str(p['id']), None) is not None: simpan(LAPORAN, lap)
             print(f"  + {p['nomor_lengkap']}: {len(ps)} pasal ({info.get('sumber')}, {time.time() - t0:.0f} dtk)", flush=True)
         else:
             print(f"  - {p['nomor_lengkap']}: {info.get('alasan')}", flush=True)
+            lap[str(p['id'])] = {'kode': p['nomor_lengkap'], 'alasan': info.get('alasan'), 'coba': coba[str(p['id'])]}
+            simpan(LAPORAN, lap)
     print(f'Teks pasal dilengkapi: {n} peraturan', flush=True)
     return n

@@ -102,7 +102,8 @@ def bersih_ocr(teks):
 DIKTUM = ['KESATU', 'KEDUA', 'KETIGA', 'KEEMPAT', 'KELIMA', 'KEENAM', 'KETUJUH', 'KEDELAPAN', 'KESEMBILAN', 'KESEPULUH',
           'KESEBELAS', 'KEDUA BELAS', 'KETIGA BELAS', 'KEEMPAT BELAS', 'KELIMA BELAS', 'KEENAM BELAS', 'KETUJUH BELAS',
           'KEDELAPAN BELAS', 'KESEMBILAN BELAS', 'KEDUA PULUH']
-_DIK_RE = re.compile(r'^\s*(' + '|'.join(sorted(DIKTUM, key=len, reverse=True)) + r')\s*[:.]?\s*(.*)$')
+_DIK_RE = re.compile(r'^\s*(' + '|'.join(sorted(DIKTUM + ['PERTAMA'], key=len, reverse=True)) + r')\s*[:.]?\s*(.*)$')
+_DIK_IDX = lambda d: 0 if d == 'PERTAMA' else DIKTUM.index(d)   # keputusan lama memakai PERTAMA, KEDUA, ...
 
 def pecah_diktum(teks):
     """Naskah keputusan (KMK/KEP) tanpa 'Pasal': pecah per diktum KESATU, KEDUA, ... setelah 'MEMUTUSKAN'."""
@@ -111,7 +112,7 @@ def pecah_diktum(teks):
     out, cur = [], None
     for b in baris[mulai:]:
         m = _DIK_RE.match(b)
-        if m and (not out or DIKTUM.index(m.group(1)) == DIKTUM.index(out[-1]['nomor_pasal']) + 1):
+        if m and ((not out and _DIK_IDX(m.group(1)) == 0) or (out and _DIK_IDX(m.group(1)) == _DIK_IDX(out[-1]['nomor_pasal']) + 1)):
             cur = {'bab': None, 'nomor_pasal': m.group(1), 'urutan': len(out) + 1, 'isi': m.group(2).strip()}
             out.append(cur); continue
         if cur is None: continue
@@ -157,3 +158,29 @@ def potong_lampiran(teks, batas=150000):
                 break
     if k < 0: return teks
     return teks[:k].rstrip() + LAMPIRAN_DIPOTONG
+
+
+# --- naskah utuh ------------------------------------------------------------------------------------
+_KOP = re.compile(r'(?i)^\s*(SALINAN|KEMENTERIAN KEUANGAN|REPUBLIK INDONESIA|DIREKTORAT JENDERAL PAJAK|MENTERI KEUANGAN|'
+                  r'PRESIDEN|www\.\S+|jdih\.\S+|-\s*\d+\s*-|\d+)\s*$')
+
+def naskah_utuh(teks, batas=40000):
+    """Naskah yang tidak berpasal/berdiktum (mis. Surat Edaran): seluruh isi jadi satu unit 'NASKAH' agar tetap bisa
+    dibaca dan dicari. Dimulai dari 'MEMUTUSKAN'/'Menetapkan' bila ada, berhenti di blok tanda tangan."""
+    baris = [b for b in teks.replace('\f', '\n').split('\n')]
+    mulai = next((i for i, b in enumerate(baris) if re.search(r'M\s*E\s*M\s*U\s*T\s*U\s*S\s*K\s*A\s*N|^\s*Menetapkan\s*:', b)), 0)
+    out, para = [], ''
+    for b in baris[mulai:]:
+        s = re.sub(r'[ \t]+', ' ', b).strip()
+        if re.match(r'^(Ditetapkan di|Salinan sesuai dengan aslinya|Tembusan\s*:)', s): break
+        if not s:
+            if para: out.append(para); para = ''
+            continue
+        if _KOP.match(s): continue
+        if re.match(r'^(\(\d+[a-z]?\)|[a-z]\.|\d+\.)\s', s) and para: out.append(para); para = s; continue
+        para = (para + ' ' + s).strip()
+    if para: out.append(para)
+    isi = '\n'.join(out).strip()
+    if len(isi) < 200: return []
+    if len(isi) > batas: isi = isi[:batas].rsplit('\n', 1)[0] + '\n\n[Naskah dipotong. Lihat naskah resmi untuk selengkapnya.]'
+    return [{'bab': None, 'nomor_pasal': 'NASKAH', 'urutan': 1, 'isi': isi}]

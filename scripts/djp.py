@@ -158,7 +158,7 @@ def baris(naskah):
 
 PASAL = re.compile(r'^Pasal\s+(\d+[A-Z]?|[IVXLC]+)$')
 # diktum keputusan (KMK, KEP, Keppres): KESATU, KEDUA, ... KEDUA PULUH SATU
-DIKTUM = re.compile(r'^(KE(?:SATU|DUA|TIGA|EMPAT|LIMA|ENAM|TUJUH|DELAPAN|SEMBILAN|SEPULUH|SEBELAS)(?:\s+(?:BELAS|PULUH(?:\s+(?:SATU|DUA|TIGA|EMPAT|LIMA|ENAM|TUJUH|DELAPAN|SEMBILAN))?))?)\s*:?\s*(.*)$')
+DIKTUM = re.compile(r'^(PERTAMA|KE(?:SATU|DUA|TIGA|EMPAT|LIMA|ENAM|TUJUH|DELAPAN|SEMBILAN|SEPULUH|SEBELAS)(?:\s+(?:BELAS|PULUH(?:\s+(?:SATU|DUA|TIGA|EMPAT|LIMA|ENAM|TUJUH|DELAPAN|SEMBILAN))?))?)\s*:?\s*(.*)$')
 PEMBACA = 3  # naikkan bila cara membaca naskah berubah, supaya hasil lama dibaca ulang
 BAB = re.compile(r'^(BAB\s+[IVXLC]+[A-Z]?)\b\s*(.*)$')
 
@@ -180,7 +180,7 @@ def pasal_dari_baris(rows):
             continue  # baris judul setelah BAB/Bagian/Paragraf
         judul = False
         md = DIKTUM.match(s) if not label else None
-        if md and (cur is None or re.match(r'^KE[A-Z]', cur['nomor_pasal'])):
+        if md and (cur is None or re.match(r'^(KE[A-Z]|PERTAMA$)', cur['nomor_pasal'])):
             cur = {'bab': None, 'nomor_pasal': md.group(1), 'urutan': len(hasil) + 1, '_l': [], '_g': None}
             hasil.append(cur); dasar = None
             if md.group(2).strip(): cur['_l'].append(md.group(2).strip())
@@ -285,4 +285,5 @@ def baca(href):
     return {'kode': lengkap, 'jenis_kode': jenis, 'nomor': nomor, 'tahun': tahun, 'nomor_lengkap': lengkap,
             'judul': kalimat(tentang), 'tgl_ditetapkan': tgl, 'tgl_berlaku': tb, 'ket_berlaku': ket,
             'url_sumber': url, 'pdf': naskah_pdf, 'lampiran_url': lampiran, 'relasi': relasi, 'terkait': terkait,
-            'sumber': 'pajak.go.id', 'pembaca': PEMBACA, '_pasal': pasal, 'berlaku_rinci': berlaku_rinci(pasal), 'baris_naskah': len(rows)}
+            'sumber': 'pajak.go.id', 'pembaca': PEMBACA, '_pasal': pasal, 'berlaku_rinci': berlaku_rinci(pasal), 'baris_naskah': len(rows),
+            '_teks': '\n'.join(t for _, _, t in rows) if rows and not pasal else ''}

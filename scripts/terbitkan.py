@@ -409,7 +409,11 @@ def main():
     if os.path.isdir(PASAL):
         if os.path.exists(os.path.join(DIST, 'pasal')): shutil.rmtree(os.path.join(DIST, 'pasal'))
         shutil.copytree(PASAL, os.path.join(DIST, 'pasal'))
-    if os.path.isdir(os.path.join(ROOT, 'lampiran')):
+    # gambar & PDF formulir (folder lampiran/) TIDAK lagi ikut ke situs Pages (batas ukuran situs 1 GB):
+    # aplikasi mengambilnya langsung dari repo lewat raw.githubusercontent.com. Set LAMPIRAN_DI_PAGES=1 untuk cara lama.
+    if os.path.exists(os.path.join(DIST, 'lampiran')) and os.environ.get('LAMPIRAN_DI_PAGES') != '1':
+        shutil.rmtree(os.path.join(DIST, 'lampiran'))
+    if os.path.isdir(os.path.join(ROOT, 'lampiran')) and os.environ.get('LAMPIRAN_DI_PAGES') == '1':
         if os.path.exists(os.path.join(DIST, 'lampiran')): shutil.rmtree(os.path.join(DIST, 'lampiran'))
         shutil.copytree(os.path.join(ROOT, 'lampiran'), os.path.join(DIST, 'lampiran'), ignore=shutil.ignore_patterns('lampiran.json'))
     # lampiran tabel tarif yang disusun ulang dari PDF (scripts/tarif.py): diunduh aplikasi saat pasalnya dibuka

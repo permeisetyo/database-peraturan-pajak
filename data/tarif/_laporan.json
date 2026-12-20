@@ -1,5 +1,27 @@
 [
  {
+  "id": 265,
+  "peraturan": "141/KMK.03/2002",
+  "pdf": null,
+  "ok": false,
+  "galat": "URL PDF tidak ditemukan"
+ },
+ {
+  "id": 403,
+  "peraturan": "189/KMK.00/1989",
+  "pdf": null,
+  "ok": false,
+  "galat": "URL PDF tidak ditemukan"
+ },
+ {
+  "id": 3375,
+  "peraturan": "65/PMK.011/2011",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/e1d59e03-6abf-448c-881a-6bf307428edc/65~PMK.011~2011Per.pdf",
+  "lampiran": "hlm. 1–1, 1 gambar",
+  "ok": false,
+  "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
+ },
+ {
   "id": 3593,
   "peraturan": "PMK 30 Tahun 2006",
   "pdf": null,
@@ -26,5 +48,12 @@
   "pdf": "https://www.pajak.go.id/berkas/peraturan/vN1OXQXdJn/naskah",
   "ok": false,
   "galat": "404 Client Error: Not Found for url: https://www.pajak.go.id/berkas/peraturan/vN1OXQXdJn/naskah"
+ },
+ {
+  "id": 4489,
+  "peraturan": "PP 76 Tahun 1991",
+  "pdf": null,
+  "ok": false,
+  "galat": "URL PDF tidak ditemukan"
  }
 ]

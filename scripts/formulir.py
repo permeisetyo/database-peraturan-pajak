@@ -45,15 +45,44 @@ SUMBER_MANUAL = {
 }
 
 
+def _pdf_dari(isi):
+    """Ambil PDF dari isi unduhan: PDF biasa (boleh ada data sebelum %PDF-), atau ZIP berisi satu/lebih PDF
+    (digabung sesuai urutan nama). None bila tidak ada PDF."""
+    import io, zipfile
+    from pypdf import PdfReader, PdfWriter
+    if not isi: return None
+    k = isi[:1024].find(b'%PDF-')
+    if k >= 0: return isi[k:]
+    if isi[:2] == b'PK':
+        try:
+            z = zipfile.ZipFile(io.BytesIO(isi))
+            nama = sorted(n for n in z.namelist() if n.lower().endswith('.pdf'))
+            if not nama: return None
+            if len(nama) == 1: return z.read(nama[0])
+            w = PdfWriter()
+            for n in nama:
+                for hal in PdfReader(io.BytesIO(z.read(n))).pages: w.add_page(hal)
+            out = io.BytesIO(); w.write(out); return out.getvalue()
+        except Exception as e:
+            print('    ZIP tidak terbaca', str(e)[:100]); return None
+    return None
+
 def _unduh(url):
     """Unduh satu PDF dengan sesi yang cocok untuk situsnya; None bila gagal atau bukan PDF."""
     import djp, jdih, bpk
+    from urllib.parse import quote
+    url = quote(url, safe=':/?&=%~#+,;@!$\'()*')   # alamat dengan spasi (mis. "PER 4 2025 BT.pdf")
     mod = djp if 'pajak.go.id' in url else bpk if 'bpk.go.id' in url else jdih
     import time
     for k in range(3):   # pajak.go.id kadang memutus koneksi dari server GitHub: coba lagi sebentar kemudian
         try:
             r = mod.ambil(url)
-            if r.status_code == 200 and r.content[:5] == b'%PDF-': return r.content
+            if r.status_code == 200:
+                pdf = _pdf_dari(r.content)
+                if pdf: return pdf
+                print('    bukan PDF:', url, r.headers.get('content-type'), len(r.content), 'bita, awal', r.content[:40])
+                return None
+            print('    status', r.status_code, url)
             if r.status_code in (403, 404): return None
         except Exception as e:
             print('    gagal', url, str(e)[:120])

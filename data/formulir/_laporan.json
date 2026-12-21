@@ -1,64 +1,5 @@
 [
  {
-  "id": 1917,
-  "peraturan": "PER-12/PJ/2026",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/61695767-0906-4678-9c7d-119cb35aadbe/PER-11_PJ_2026.pdf",
-  "coba": [
-   "JDIH Kemenkeu (per-12pj2026): 1/1 berkas"
-  ],
-  "ok": true,
-  "formulir": 27,
-  "halaman": 60,
-  "ukuran_kb": 1672,
-  "contoh": [
-   "Contoh format dokumen",
-   "Contoh format surat pernyataan badan usaha tidak pernah dan/atau tidak sedang dipidana karena melakukan tindak pidana di",
-   "Contoh format surat pernyataan pengurus dan pemilik/pemegang saham tidak pernah dan/atau tidak sedang dipidana karena me",
-   "Contoh format surat pernyataan bersedia memberitahukan perubahan susunan pengurus dan/atau kepemilikan saham",
-   "Contoh format surat pernyataan seluruh infrastruktur teknologi informasi, jaringan, anak perusahaan, kantor perwakilan, ",
-   "Contoh format surat pernyataan kewajiban menjaga rahasia",
-   "Contoh format surat penolakan permohonan penunjukan sebagai penyedia printer mtd",
-   "Contoh format surat permintaan perbaikan dan/atau perubahan rencana pengembangan aplikasi mtd",
-   "Contoh format surat persetujuan rencana pengembangan aplikasi mtd",
-   "Contoh format surat pernyataan kesanggupan menjalankan rencana pengembangan aplikasi mtd",
-   "Contoh format surat pemberitahuan penyelesaian pengembangan/perbaikan aplikasi mtd",
-   "Contoh format surat permintaan perbaikan pengembangan aplikasi mtd",
-   "Contoh format keputusan penunjukan sebagai penyedia printer mtd",
-   "Contoh format surat permohonan verifikasi printer mtd dan/atau cartridge mtd",
-   "Contoh format surat pernyataan spesifikasi printer mtd dan/atau cartridge mtd",
-   "Contoh format surat pernyataan tersedianya layanan purna jual printer mtd",
-   "Contoh format surat penolakan permohonan verifikasi printer mtd dan/atau cartridge mtd",
-   "Contoh format surat persetujuan verifikasi printer mtd dan/atau cartridge mtd",
-   "Contoh format service level agreement",
-   "Contoh format surat pemberitahuan penjatuhan sanksi teguran",
-   "Contoh format surat permohonan pengakhiran sanksi",
-   "Contoh format surat pemberitahuan penjatuhan sanksi penghentian sementara layanan penyedia printer mtd",
-   "Contoh format keputusan pencabutan penunjukan sebagai penyedia printer mtd",
-   "Contoh format surat permohonan pencabutan penunjukan sebagai penyedia printer mtd",
-   "Contoh format surat penolakan permohonan pencabutan penunjukan sebagai penyedia printer mtd",
-   "Contoh format berita acara pengalihan pengguna",
-   "Contoh format surat pernyataan tanggung jawab pengurus"
-  ]
- },
- {
-  "id": 1897,
-  "peraturan": "PER-11/PJ/2025",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/a94edee5-e585-4eeb-b9e7-a76f616c92fb/PER-11_PJ_2025.pdf",
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas",
-   "JDIH Kemenkeu (per-11pj2025): 1/1 berkas"
-  ],
-  "ok": true,
-  "formulir": 2,
-  "halaman": 52,
-  "ukuran_kb": 579,
-  "contoh": [
-   "Bentuk, isi, dan tata cara pengisian surat pemberitahuan tahunan pajak penghasilan",
-   "Bentuk, isi, tata cara pengisian, dan penyampaian laporan penghitungan angsuran pajak penghasilan pasal 25 bagi bank, ba"
-  ]
- },
- {
   "id": 1916,
   "peraturan": "PER-12/PJ/2025",
   "pdf": null,
@@ -68,21 +9,6 @@
   ],
   "ok": false,
   "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 2113,
-  "peraturan": "PER-21/PJ/2025",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/24202f43-6418-4c17-a8b2-f97092774bc6/PER-21_PJ_2025.pdf",
-  "coba": [
-   "tautan manual: 1/1 berkas"
-  ],
-  "ok": true,
-  "formulir": 1,
-  "halaman": 4,
-  "ukuran_kb": 119,
-  "contoh": [
-   "Contoh formulir pengaduan"
-  ]
  },
  {
   "id": 2356,
@@ -164,5 +90,634 @@
   ],
   "ok": false,
   "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3448,
+  "peraturan": "228/PMK.010/2022",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/a7232f12-dd5f-4b6b-a648-20cc6d1751c5/228~PMK.010~2022.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 4,
+  "halaman": 8,
+  "ukuran_kb": 3949,
+  "contoh": [
+   "Contoh format surat permohonan pengajuan penetapan tarif bea masuk dalam usdfs ikcepa",
+   "Contoh format keputusan menteri keuangan mengenai keputusan menter! keuangan mengenai penggunaan tarif bea masuk dalam r",
+   "Contoh format surat permohonan pengajuan perubahan keputusan menter! keuangan mengenai penetapan tarif bea masuk dalam s",
+   "Contoh format keputusan menter! keuangan mengenai perubahan atas keputusan menter! keuangan mengenai penggunaan tarif be"
+  ]
+ },
+ {
+  "id": 3471,
+  "peraturan": "PMK 234 Tahun 2022",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3589,
+  "peraturan": "PMK 3 Tahun 2022",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3786,
+  "peraturan": "PMK 5 Tahun 2022",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/DndM2owlO5/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 3,
+  "ukuran_kb": 803,
+  "contoh": [
+   "Format daftar rincian kendaraan bermotor tertentu yang ditanggung pemerintah tahun anggaran 2022"
+  ]
+ },
+ {
+  "id": 3801,
+  "peraturan": "51/PMK.010/2022",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/3c7f4fe1-e10f-40c3-8491-9bec6ffdf5f7/51~PMK.010~2022Per.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 4,
+  "halaman": 8,
+  "ukuran_kb": 2606,
+  "contoh": [
+   "Contoh format surat permohonan pengajuan penetapan tarif bea masuk dalam skema usdfs",
+   "Contoh format keputusan menter! keuangan mengenai penggunaan tarif bea masuk dalam rangka usdfs keputusan menter! keuang",
+   "Contoh format surat permohonan pengajuan perubahan keputusan menter! keuangan mengenai penetapan tarif bea masuk dalam s",
+   "Contoh format keputusan menter! keuangan mengenai perubahan atas keputusan menter! keuangan mengenai penggunaan tarif be"
+  ]
+ },
+ {
+  "id": 3872,
+  "peraturan": "PMK 6 Tahun 2022",
+  "pdf": null,
+  "coba": [],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 4050,
+  "peraturan": "81/PMK.04/2022",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/d17b2d7d-8804-4a5e-8358-c8eeb088cf65/81~PMK.04~2022Per.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 27,
+  "ukuran_kb": 4137,
+  "contoh": [
+   "Bentuk dan format lembar asli ska form d i i i"
+  ]
+ },
+ {
+  "id": 4094,
+  "peraturan": "89/PMK.04/2022",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/b3b944a7-15de-4c73-ac8b-e4b5ebeae823/89~PMK.04~2022Per.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 23,
+  "ukuran_kb": 1939,
+  "contoh": [
+   "Bentuk dan format ska form im"
+  ]
+ },
+ {
+  "id": 1805,
+  "peraturan": "PER-1/BC/2021",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/925d3352-4cb8-442f-97de-88e37a1071d7/PER-01_BC_2021.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 3,
+  "halaman": 27,
+  "ukuran_kb": 8778,
+  "contoh": [
+   "Contoh format surat permohonan penerbitan kilb",
+   "Contoh format surat permohonan perpanjangan masa berlaku kilb",
+   "Contoh format surat pemberitahuan pencabutan kilb"
+  ]
+ },
+ {
+  "id": 1863,
+  "peraturan": "PER-10/PJ/2021",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/0226952b-d119-46d2-9243-79fbfd8f025a/PER-10_PJ_2021tentangIzinMengikutiPendidikandiLuarKedinasan_1620617140_4270.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 19,
+  "halaman": 25,
+  "ukuran_kb": 1080,
+  "contoh": [
+   "Format permohonan izin melanjutkan pendidikan di luar kedinasan",
+   "Format surat pernyataan tidak menuntut diusulkan mengikuti ujian penyesuaian kenaikan pangkat/diklat fungsional ahli",
+   "Format surat keterangan informasi lokasi perkuliahan dan jarak tempuh dari unit kerja ke perguruan tinggi",
+   "Format surat keterangan tidak sedang dalam menjalani hukuman disiplin tingkat sedang atau berat dan/atau tidak sedang da",
+   "Format surat keterangan tidak sedang menjalani pemberhentian sementara dari jabatan negeri",
+   "Format surat pernyataan program studi yang diikuti sesuai dengan kebutuhan organisasi",
+   "Format surat keterangan pendidikan dilaksanakan di luar jam kerja",
+   "Format surat izin mengikuti pendidikan di luar kedinasan",
+   "Format surat pemberitahuan penolakan permohonan izin mengikuti pendidikan di luar kedinasan",
+   "Format hasil penelitian tim seleksi administrasi mengikuti pendidikan di luar kedinasan",
+   "Format surat penolakan permohonan izin mengikuti pendidikan di luar kedinasan",
+   "Format hasil penelitian pencabutan/pembatalan izin mengikuti pendidikan di luar kedinasan",
+   "Format keputusan pencabutan/pembatalan izin mengikuti pendidikan di luar kedinasan",
+   "Format laporan perkembangan mengikuti pendidikan di luar kedinasan",
+   "Format laporan telah selesai mengikuti pendidikan di luar kedinasan",
+   "Format keterangan kronologis perkuliahan",
+   "Format surat pencabutan/pembatalan izin mengikuti pendidikan di luar kedinasan",
+   "Format permohonan perubahan program studi/jurusan",
+   "Format surat persetujuan/penolakan perubahan program studi/jurusan dalam rangka pendidikan di luar kedinasan"
+  ]
+ },
+ {
+  "id": 1895,
+  "peraturan": "PER-11/PJ/2021",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/4N3QJxx1gK/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 5,
+  "halaman": 9,
+  "ukuran_kb": 316,
+  "contoh": [
+   "Contoh format permohonan izin",
+   "Contoh format lampiran 1 permohonan izin daftar cek dan/atau bilyet giro yang akan dilakukan pembubuhan sendiri cap bukt",
+   "Contoh format lampiran 2 permohonan izin daftar identitas pejabat yang ditunjuk untuk melaksanakan pembubuhan sendiri ca",
+   "Contoh format surat izin pembubuhan cap bukti pelunasan selisih kurang bea meterai",
+   "Contoh format bentuk cap bukti pelunasan selisih kurang bea meterai bea meterai lunas"
+  ]
+ },
+ {
+  "id": 2053,
+  "peraturan": "PER-19/PJ/2021",
+  "pdf": null,
+  "coba": [],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 2112,
+  "peraturan": "PER-21/PJ/2021",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/yNdKJeG1B8/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 21,
+  "halaman": 47,
+  "ukuran_kb": 2758,
+  "contoh": [
+   "Contoh format surat permohonan penggunaan nilai buku atas pengalihan dan perolehan harta dalam rangka penggabungan, pele",
+   "Contoh format surat pernyataan alasan dan tujuan melakukan penggabungan, peleburan, pemekaran, atau pengambilalihan usah",
+   "Contoh format surat pernyataan dalam rangka persyaratan tujuan bisnis (business purpose test)",
+   "Contoh format surat permintaan kelengkapan persyaratan permohonan",
+   "Contoh format surat pemberitahuan permohonan tidak dipertimbangkan",
+   "Contoh format surat keputusan persetujuan penggunaan nilai buku",
+   "Contoh format surat keputusan penolakan penggunaan nilai buku",
+   "Contoh format surat permohonan perpanjangan jangka waktu memperoleh pernyataan efektif atas pendaftaran dalam rangka pen",
+   "Contoh format surat penjelasan penundaan penawaran umum perdana saham",
+   "Contoh format surat penjelasan kepemilikan harta",
+   "Contoh format surat keputusan persetujuan perpanjangan jangka waktu memperoleh pernyataan efektif atas pendaftaran dalam",
+   "Contoh format surat keputusan penolakan perpanjangan jangka waktu untuk memperoleh pernyataan efektif atas pendaftaran d",
+   "Contoh format surat permohonan perpanjangan jangka waktu untuk membubarkan kegiatan usaha",
+   "Contoh format surat penjelasan belum dilakukannya pembubaran kegiatan usaha",
+   "Contoh format surat keputusan persetujuan perpanjangan jangka waktu pembubaran kegiatan usaha",
+   "Contoh format surat keputusan penolakan perpanjangan jangka waktu pembubaran kegiatan usaha",
+   "Contoh format surat permohonan pemindahtanganan harta untuk tujuan peningkatan efisiensi perusahaan",
+   "Contoh format surat pernyataan bahwa harta layak dipindahtangankan dengan tujuan untuk meningkatkan efisiensi perusahaan",
+   "Contoh format surat keputusan persetujuan pemindahtanganan harta untuk tujuan peningkatan efisiensi perusahaan",
+   "Contoh format surat keputusan penolakan pemindahtanganan harta untuk tujuan peningkatan efisiensi perusahaan",
+   "Contoh format surat keputusan pencabutan atas surat keputusan persetujuan"
+  ]
+ },
+ {
+  "id": 2143,
+  "peraturan": "PER-23/PJ/2021",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 2184,
+  "peraturan": "PER-26/PJ/2021",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 2675,
+  "peraturan": "110/PMK.05/2021",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/75f9b11c-137b-4f84-85dc-d159500b8a91/110~PMK.05~2021Per.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 3,
+  "halaman": 6,
+  "ukuran_kb": 2142,
+  "contoh": [
+   "Format proyeksi setoran pnbp",
+   "Format rencana pelaksanaan program/kegiatan",
+   "Format surat pernyataan"
+  ]
+ },
+ {
+  "id": 2966,
+  "peraturan": "PMK 141 Tahun 2021",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/BG15p5W3Vk/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 11,
+  "halaman": 36,
+  "ukuran_kb": 7846,
+  "contoh": [
+   "Contoh penghitungan pajak pertambahan nilai dan pajak penjualan atas barang mewah terutang",
+   "Contoh format permohonan surat keterangan bebas pajak penjualan atas barang mewah atas impor atau penyerahan barang kena",
+   "Contoh format surat keterangan bebas pajak penjualan atas barang mewah atas impor atau penyerahan barang kena pajak yang",
+   "Contoh format surat penolakan permohonan surat keterangan bebas pajak penjualan atas barang mewah atas impor atau penyer",
+   "Contoh penghitungan pajak pertambahan nilai dan/atau pajak penjualan atas barang mewah atas impor atau penyerahan kendar",
+   "Contoh format permohonan penggantian surat keterangan bebas pajak penjualan atas barang mewah atas impor atau penyerahan",
+   "Contoh format surat keterangan bebas pajak penjualan atas barang mewah pengganti atas impor atau penyerahan barang kena ",
+   "Contoh format surat penolakan permohonan penggantian",
+   "Contoh format surat keterangan pembatalan surat keterangan bebas pajak penljualan atas barang mewah atas impor atau peny",
+   "Contoh format surat perm oh onan pengembalian pajak penjualan atas baran(} mewal·l",
+   "Contoh format surat penolakan permohonan pengembalian pajak penjualan atas baranc mewah"
+  ]
+ },
+ {
+  "id": 3049,
+  "peraturan": "PMK 18 Tahun 2021",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/QZdnYrP1Y4/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 27,
+  "halaman": 130,
+  "ukuran_kb": 18207,
+  "contoh": [
+   "Contoh formulir permohonan bagi warga negara indonesia untuk ditetapkan sebagai subjek pajak luar negeri",
+   "Contoh format surat keterangan warga negara indonesia memenuhi persyaratan menjadi subjek pajak luar negeri",
+   "Contoh format surat penolakan atas permohonan dalam hal warga negara indonesia tidak memenuhi persyaratan menjadi subjek",
+   "Contoh format surat permohonan pengenaan pajak penghasilan hanya atas penghasilan yang diterima atau diperoleh dari indo",
+   "Contoh format surat persetujuan atas permohonan pengenaan pajak penghasilan hanya atas penghasilan yang diterima atau di",
+   "Contoh format surat penolakan atas permohonan pengenaan pajak penghasilan hanya atas penghasilan yang diterima atau dipe",
+   "Contoh penghitungan pengenmn pajak penghasilan hanya atas penghasilan yang diterima atau diperoleh dari indonesia",
+   "Contoh penghitungan dividen atau penghasilan lain yang dikecualikan dari objek pajak penghasilan",
+   "Contoh formulir laporan realisasi investasi",
+   "Contoh format permohonan surat keterangan tidak dilakukan pemotongan dan/atau pemungutan pajak penghasilan",
+   "Format surat keterangan tidak dilakukan pemotongan dan/atau pemungutan pajak penghasilan",
+   "Contoh format surat keterangan tidak dilakukan pemotongan dan/atau pemungutan pajak penghasilan",
+   "Contoh penghitungan jumlah sisa lebih dalam hal terdapat sisa lebih yang tidak digunakan sesuai dengan ketentuan",
+   "Contoh penghitungan pembayaran kembali pajak masukan ke kas negara",
+   "Contoh format surat keputusan pemberian imbalan bunga (skpib)",
+   "Contoh format surat pemberitahuan skpib tidak diterbitkan",
+   "Contoh format nota penghitungan pemberian imbalan bunga",
+   "Contoh format nota penghitungan perhitungan pemberian imbalan bunga",
+   "Contoh format surat keputusan perhitungan pemberian imbalan bunga (skppib)",
+   "Contoh format surat perintah membayar imbalan bunga (spmib)",
+   "Contoh format surat permohonan pengangsuran pembayaran pajak",
+   "Contoh format surat permohonan penundaan pembayaran pajak",
+   "Contoh format keputusan persetujuan pengangsuran pembayaran pajak",
+   "Contoh format keputusan persetujuan penundaan pembayaran pajak",
+   "Contoh format keputusan penolakan pengangsuran/penundaan*) pembayaran pajak",
+   "Contoh format surat permohonan penghentian penyidikan",
+   "Contoh format surat penolakan permohonan penghentian penyidikan dari menter! keuangan"
+  ]
+ },
+ {
+  "id": 3188,
+  "peraturan": "PMK 173 Tahun 2021",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3287,
+  "peraturan": "PMK 196 Tahun 2021",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3341,
+  "peraturan": "206/PMK.02/2021",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/273b9132-a752-4775-9ea5-6a9f9275bfe5/206~PMK.02~2021Per.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 134,
+  "ukuran_kb": 5167,
+  "contoh": [
+   "disusun"
+  ]
+ },
+ {
+  "id": 3436,
+  "peraturan": "PMK 226 Tahun 2021",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3626,
+  "peraturan": "PMK 33 Tahun 2021",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3745,
+  "peraturan": "PMK 46 Tahun 2021",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/Zg10yz2d57/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 19,
+  "ukuran_kb": 1794,
+  "contoh": [
+   "dituangkan dalam berita acara penyusunan Standar Pelayanan yang ditandatangani oleh pihak-pihak yang terlibat dalam pemb"
+  ]
+ },
+ {
+  "id": 3859,
+  "peraturan": "PMK 58 Tahun 2021",
+  "pdf": null,
+  "coba": [],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3864,
+  "peraturan": "PMK 59 Tahun 2021",
+  "pdf": null,
+  "coba": [],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3917,
+  "peraturan": "PMK 63 Tahun 2021",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 3956,
+  "peraturan": "68/PMK.010/2021",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/b8d29069-8c99-4f72-bee4-60a236f6c91e/68~PMK.010~2021Per.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 2,
+  "ukuran_kb": 1351,
+  "contoh": [
+   "Contoh format surat pernyataan tanggung jawab mutlak bea masuk ditanggung pemerintah (sptjm bm dtp)"
+  ]
+ },
+ {
+  "id": 4036,
+  "peraturan": "PMK 8 Tahun 2021",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/RelzVRZl6X/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 2,
+  "ukuran_kb": 1953,
+  "contoh": [
+   "Format daftar nominatif faktur pajak dan surat setoran pajak atau sarana administrasi lain yang disamakan dengan surat s"
+  ]
+ },
+ {
+  "id": 4057,
+  "peraturan": "PMK 82 Tahun 2021",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/oyl6Wqv3m6/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 14,
+  "halaman": 48,
+  "ukuran_kb": 11179,
+  "contoh": [
+   "Contoh penghitungan pph pasal 21 ditanggung pemerintah",
+   "Contoh surat pemberitahuan pemanfmtan insentif pph pasal 21 ditanggung pemerintah dan/atau pengurangan besarnya angsuran",
+   "Contoh surat pemberitahuan berhak memanfaatkan insentif pph pasal 21 ditanggung pemerintah dan/atau pengurangan besarnya",
+   "Contoh surat pemberitahuan tidak berhak memanfaatkan insentif pph pasal 21 ditanggung pemerintah dan/atau pengurangan be",
+   "Formulir laporan realisasi pph pasal 21 ditanggung pemerintah",
+   "Contoh penghitungan pph final ditanggung pemerintah",
+   "Formulir laporan realisasi pph final ditanggung pemerintah",
+   "Formulir laporan realisasi pph final jasa konstruksi ditanggung pemerintah",
+   "Formulir permohonan surat keterangan bebas pemungutan pph pasal 22 impor",
+   "Formulir surat keterangan bebas pemungutan pph pasal 22 impor",
+   "Formulir penolakan permohonan surat keterangan bebas pemungutan pph pasal 22 impor",
+   "Formulir laporan realisasi pembebasan pph pasal 22 impor laporan realisasi pembebasan pajak penghasilan pasal 22 impor",
+   "Contoh penghitungan pengurangan besarnya angsuran pph pasal 25",
+   "Formulir realisasi pengurangan besarnya angsuran pph pasal 25 laporan realisasi pengurangan besarnya angsuran pajak peng"
+  ]
+ },
+ {
+  "id": 4116,
+  "peraturan": "91/PMK.04/2021",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/b7a5bb08-cb99-4ae8-8720-4e71127184ce/91~PMK.04~2021Per.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 2,
+  "halaman": 8,
+  "ukuran_kb": 1957,
+  "contoh": [
+   "Contoh format laporan pemutusan kontrak",
+   "Contoh format berita acara pemusnahan"
+  ]
+ },
+ {
+  "id": 4398,
+  "peraturan": "PP 49 Tahun 2021",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/549b628d-c9c5-4dd5-b59b-82fa54fd21f5/49TAHUN2021PP.pdf",
+  "coba": [
+   "JDIH Kemenkeu: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 3,
+  "ukuran_kb": 242,
+  "contoh": [
+   "Contoh format bukti pemotongan pajak penghasilan final pasal 4 ayat (2) atas penghasilan yang diterima atau diperoleh pi"
+  ]
+ },
+ {
+  "id": 4515,
+  "peraturan": "PP 93 Tahun 2021",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/A03RBKE3O9/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 3,
+  "ukuran_kb": 131,
+  "contoh": [
+   "Contoh format pemberitahuan penyampaian data dan/atau informasi terkait restrukturisasi sebagai persyaratan untuk tidak "
+  ]
+ },
+ {
+  "id": 2052,
+  "peraturan": "PER-19/PJ/2020",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/85026456-b94a-47b4-b0ca-eeaa8555539d/PER19PJ2020.pdf",
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas",
+   "JDIH Kemenkeu (per-19-pj-2020): 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 3,
+  "ukuran_kb": 154,
+  "contoh": [
+   "Contoh format keputusan Direktur Jenderal Pajak tentang penerbitan nomor pokok Wajib Pajak secara jabatan sehubungan den"
+  ]
+ },
+ {
+  "id": 2183,
+  "peraturan": "PER-26/PJ/2020",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 2444,
+  "peraturan": "PER-6/PJ/2020",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/ff586e75-14b2-4692-a8d8-67e564c05dcc/PER-06PJ2020.pdf",
+  "coba": [
+   "JDIH Kemenkeu (per-06-pj-2020): 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 0,
+  "halaman": 0,
+  "ukuran_kb": 0,
+  "contoh": []
+ },
+ {
+  "id": 2642,
+  "peraturan": "PMK 107 Tahun 2020",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/Yo3bx9AdDB/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 0,
+  "halaman": 0,
+  "ukuran_kb": 0,
+  "contoh": []
+ },
+ {
+  "id": 2903,
+  "peraturan": "PMK 134 Tahun 2020",
+  "pdf": null,
+  "coba": [
+   "pajak.go.id: 0/1 berkas",
+   "file_pdf: 0/1 berkas"
+  ],
+  "ok": false,
+  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+ },
+ {
+  "id": 2910,
+  "peraturan": "PMK 135 Tahun 2020",
+  "pdf": "https://www.pajak.go.id/berkas/peraturan/yNdKJVo1B8/naskah",
+  "coba": [
+   "pajak.go.id: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 2,
+  "halaman": 5,
+  "ukuran_kb": 3638,
+  "contoh": [
+   "Format surat permohonan Wajib Pajak",
+   "Format lemear perhitungan besaran pajak penghasilan ditanggung pemerintah lembar penghitungan besaran pajak penghasilan "
+  ]
+ },
+ {
+  "id": 3159,
+  "peraturan": "169/PMK.04/2020",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/e271bb1b-e9a9-4313-a5fe-30b8d27f8cb1/169~PMK.04~2020Per.pdf",
+  "coba": [
+   "file_pdf: 1/1 berkas"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 27,
+  "ukuran_kb": 2674,
+  "contoh": [
+   "Bentuk dan format ska form ak aseaf¼,korea free trade mea"
+  ]
  }
 ]

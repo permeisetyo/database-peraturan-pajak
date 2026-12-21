@@ -31,6 +31,21 @@ def slug_jdih(p):
     out = [f'per-{n}{u}{y}', f'per-{n}-{u}-{y}', f'per-{n:02d}-{u}-{y}', f'per-{n:02d}{u}{y}']
     return list(dict.fromkeys(out))
 
+def fulltext_jdih(p):
+    """PMK lama (s.d. 2020) di JDIH Kemenkeu sering hanya tersedia di alamat 'fulltext',
+    mis. api/download/fulltext/2017/107~PMK.03~2017Per.pdf. Unit dicoba bila tidak tercatat."""
+    nl = (p.get('nomor_lengkap') or '').strip()
+    m = re.match(r'^0*(\d+)/PMK\.(\d+)/(\d{4})$', nl, re.I) or re.match(r'^PMK\s+0*(\d+)\s+Tahun\s+(\d{4})$', nl, re.I)
+    if not m: return []
+    n = int(m.group(1)); y = m.group(m.lastindex)
+    if int(y) > 2020: return []
+    units = [m.group(2)] if m.lastindex == 3 else UNIT_PMK
+    out = []
+    for u in units:
+        for akhir in ('Per.pdf', '.pdf'):
+            out.append(f'https://jdih.kemenkeu.go.id/api/download/fulltext/{y}/{n}~PMK.{u}~{y}{akhir}')
+    return out
+
 def lampiran_djp(p):
     """Berkas lampiran PMK yang disimpan terpisah di pajak.go.id, mis. 'Lampiran 226PMK032021.pdf' atau
     'Lampiran PMK03PMK032022.pdf'. Hanya ditebak untuk PMK berunit 03/010 (bidang pajak)."""
@@ -148,6 +163,8 @@ def cari_pdf(p, td):
                     if m and m.get('pdf'):
                         yield f'JDIH Kemenkeu ({sl})', [m['pdf']]; break
         except Exception as e: print('    JDIH Kemenkeu gagal', e)
+        for u in fulltext_jdih(p):
+            yield 'JDIH Kemenkeu (fulltext)', [u]
         for u in lampiran_djp(p):
             yield 'lampiran pajak.go.id', [u]
         try:

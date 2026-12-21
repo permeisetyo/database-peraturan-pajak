@@ -14,6 +14,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'data', 'db_dasar.json'); KELUAR = os.path.join(ROOT, 'data', 'formulir')
 
 
+def slug_jdih(p):
+    """Kemungkinan alamat /dok/<slug> JDIH Kemenkeu untuk Peraturan Dirjen (PER-12/PJ/2026, PER-01/PJ/2022, ...)."""
+    m = re.match(r'^PER[- ]?0*(\d+)/([A-Z.]+)/(\d{4})$', (p.get('nomor_lengkap') or '').strip(), re.I)
+    if not m: return []
+    n, u, y = int(m.group(1)), m.group(2).lower().replace('.', ''), m.group(3)
+    out = [f'per-{n}{u}{y}', f'per-{n}-{u}-{y}', f'per-{n:02d}-{u}-{y}', f'per-{n:02d}{u}{y}']
+    return list(dict.fromkeys(out))
+
 def slug(p, jk):
     return re.sub(r'[^a-z0-9]+', '-', f"{jk.get(p['jenis_id'], 'per')}-{p['nomor']}-{p['tahun']}".lower()).strip('-')
 
@@ -30,6 +38,8 @@ SUMBER_MANUAL = {
     3667: ['https://jdih.kemenkeu.go.id/api/download/ca01c2bc-8e46-4509-a7a5-a5ca13f84599/2025pmkeuangan037.pdf'],  # PMK 37/2025
     3270: ['https://jdih.kemenkeu.go.id/api/download/c3a1e914-b4c4-4cd2-84c0-bc3414336e2a/192~PMK.03~2018Per.pdf'],  # PMK 192/2018
     2640: ['https://jdih.kemenkeu.go.id/api/download/fulltext/2017/107~PMK.03~2017Per.pdf'],             # PMK 107/2017
+    2113: ['https://jdih.kemenkeu.go.id/api/download/24202f43-6418-4c17-a8b2-f97092774bc6/PER-21_PJ_2025.pdf'],  # PER-21/PJ/2025
+    2356: ['https://jdih.kemenkeu.go.id/download/d1ac538e-2d45-4a56-b8e0-3f98aba5056b/PER 4 2025 BT.pdf'],  # PER-4/PJ/2025
     2846: ['https://jdih.kemenkeu.go.id/api/download/fulltext/2019/128~PMK.010~2019Per.pdf'],            # PMK 128/2019
     3820: ['https://jdih.kemenkeu.go.id/api/download/4bb47206-0084-4f49-b241-a60f920e55ca/54~PMK.03~2021Per.pdf'],  # PMK 54/2021
 }
@@ -78,6 +88,13 @@ def cari_pdf(p, td):
         try:
             m = jdih.baca(p['_kode'], p['nomor'], p['tahun']) if p.get('_kode') else None
             if m and m.get('pdf'): yield 'JDIH Kemenkeu', [m['pdf']]
+            else:
+                # Peraturan Dirjen di JDIH Kemenkeu memakai alamat seperti /dok/per-12pj2026 atau /dok/per-25-pj-2020
+                for sl in slug_jdih(p):
+                    try: m = jdih.baca_slug(sl)
+                    except Exception: m = None
+                    if m and m.get('pdf'):
+                        yield f'JDIH Kemenkeu ({sl})', [m['pdf']]; break
         except Exception as e: print('    JDIH Kemenkeu gagal', e)
         try:
             u = bpk.cari_pdf(p.get('_kode'), p.get('nomor'), p.get('tahun'))

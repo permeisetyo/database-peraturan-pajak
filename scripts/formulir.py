@@ -14,12 +14,35 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'data', 'db_dasar.json'); KELUAR = os.path.join(ROOT, 'data', 'formulir')
 
 
+UNIT_PMK = ['03', '010', '04', '02', '05', '06', '01', '07', '08', '09', '011']
+
 def slug_jdih(p):
-    """Kemungkinan alamat /dok/<slug> JDIH Kemenkeu untuk Peraturan Dirjen (PER-12/PJ/2026, PER-01/PJ/2022, ...)."""
-    m = re.match(r'^PER[- ]?0*(\d+)/([A-Z.]+)/(\d{4})$', (p.get('nomor_lengkap') or '').strip(), re.I)
+    """Kemungkinan alamat /dok/<slug> JDIH Kemenkeu: Peraturan Dirjen (per-12pj2026, per-01-pj-2022) dan PMK lama
+    berunit (114-pmk-03-2022). Untuk PMK yang unitnya tidak tercatat, beberapa unit yang lazim dicoba."""
+    nl = (p.get('nomor_lengkap') or '').strip()
+    m = re.match(r'^0*(\d+)/PMK\.(\d+)/(\d{4})$', nl, re.I)
+    if m: return [f'{int(m.group(1))}-pmk-{m.group(2)}-{m.group(3)}']
+    m = re.match(r'^PMK\s+0*(\d+)\s+Tahun\s+(\d{4})$', nl, re.I)
+    if m and int(m.group(2)) <= 2022:   # sejak 2023 PMK tidak lagi memakai kode unit
+        return [f'{int(m.group(1))}-pmk-{u}-{m.group(2)}' for u in UNIT_PMK]
+    m = re.match(r'^PER[- ]?0*(\d+)/([A-Z.]+)/(\d{4})$', nl, re.I)
     if not m: return []
     n, u, y = int(m.group(1)), m.group(2).lower().replace('.', ''), m.group(3)
     out = [f'per-{n}{u}{y}', f'per-{n}-{u}-{y}', f'per-{n:02d}-{u}-{y}', f'per-{n:02d}{u}{y}']
+    return list(dict.fromkeys(out))
+
+def lampiran_djp(p):
+    """Berkas lampiran PMK yang disimpan terpisah di pajak.go.id, mis. 'Lampiran 226PMK032021.pdf' atau
+    'Lampiran PMK03PMK032022.pdf'. Hanya ditebak untuk PMK berunit 03/010 (bidang pajak)."""
+    nl = (p.get('nomor_lengkap') or '').strip()
+    m = re.match(r'^0*(\d+)/PMK\.(\d+)/(\d{4})$', nl, re.I) or re.match(r'^PMK\s+0*(\d+)\s+Tahun\s+(\d{4})$', nl, re.I)
+    if not m: return []
+    n = int(m.group(1)); y = m.group(m.lastindex)
+    units = [m.group(2)] if m.lastindex == 3 else ['03', '010']
+    out = []
+    for u in units:
+        for nama in (f'Lampiran {n}PMK{u}{y}.pdf', f'Lampiran PMK{n}PMK{u}{y}.pdf', f'Lampiran PMK{n:02d}PMK{u}{y}.pdf'):
+            out.append('https://www.pajak.go.id/sites/default/files/' + nama)
     return list(dict.fromkeys(out))
 
 def slug(p, jk):
@@ -125,6 +148,8 @@ def cari_pdf(p, td):
                     if m and m.get('pdf'):
                         yield f'JDIH Kemenkeu ({sl})', [m['pdf']]; break
         except Exception as e: print('    JDIH Kemenkeu gagal', e)
+        for u in lampiran_djp(p):
+            yield 'lampiran pajak.go.id', [u]
         try:
             u = bpk.cari_pdf(p.get('_kode'), p.get('nomor'), p.get('tahun'))
             if u: yield 'JDIH BPK', [u]

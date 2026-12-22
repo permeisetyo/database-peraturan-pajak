@@ -216,6 +216,12 @@ html[data-theme=dark] .srch{background:#0f1218;color:var(--mute)}html[data-theme
 .lh button,.lh small{font:500 calc(var(--u)*12.5) var(--body);color:var(--mute)}
 .lh button b{font-size:inherit;color:var(--acc-ink)}
 .list{display:flex;flex-direction:column;gap:var(--g)}
+/* daftar peraturan di halaman Cari bergulir per kartu */
+#scr0{scroll-snap-type:y mandatory;scroll-padding-top:2px}#res>.itm{scroll-snap-align:start;scroll-snap-stop:always}#scr0>.demo{scroll-snap-align:end}
+/* Simpan dan Berita juga bergulir per kartu (Formulir tetap bebas) */
+.scr:has(>#svL),.scr:has(>#brL){scroll-snap-type:y mandatory;scroll-padding-top:2px}
+#svL>:not(.tl):not(.empty),#svL .tl>*,#brL>:not(.empty),#brL .bri{scroll-snap-align:start;scroll-snap-stop:always}
+#svL::after,#brL::after{content:'';display:block;height:1px;scroll-snap-align:end}
 .itm{display:block;width:100%;text-align:left;background:var(--tile);border-radius:18px;padding:calc(var(--u)*12) calc(var(--u)*14);color:var(--ink)}
 .itm .bd{display:flex;flex-wrap:wrap;align-items:center;align-content:flex-start;column-gap:calc(var(--u)*8);row-gap:calc(var(--u)*8);height:calc(var(--u)*22);overflow:hidden;margin-bottom:calc(var(--u)*2)}
 .itm .bd h3{flex:0 1 auto;max-width:100%;min-width:0;line-height:calc(var(--u)*22);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -238,9 +244,9 @@ html[data-theme=dark] .bs.chg{background:#3a2f0e;color:#f4cf5b}html[data-theme=d
 <main class="stage"><section class="card" id="card" data-p="0" aria-label="Database Peraturan Pajak">
 <header class="top"><img class="appicon" data-ikon alt="" draggable="false"><script>(function(){var i=document.getElementById('splImg');if(i)document.currentScript.previousElementSibling.src=i.src})()</script>
 <h1><span>Database Peraturan Pajak</span><small>PPh · PPN · KUP · Penagihan · PBB · Bea Masuk</small></h1>
-<button class="ib" id="gearBtn" aria-label="Pengaturan" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></header>
+<button type="button" class="kxc" id="krBtn" aria-label="Kurs pajak" aria-haspopup="dialog" hidden><span class="kxcf" aria-hidden="true">🇺🇸</span><span class="kxct"><small>KURS US$</small><b><span id="krV"></span><i id="krD"></i></b></span></button><button class="ib" id="gearBtn" aria-label="Pengaturan" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></header>
 <nav class="tabs" role="tablist" id="tabs"><i class="thumb" id="thumb"></i>
-<button class="tab" role="tab" id="tab0" data-go="0">Cari</button><button class="tab" role="tab" id="tab1" data-go="1">Topik</button><button class="tab" role="tab" id="tab2" data-go="2">Formulir</button><button class="tab" role="tab" id="tab3" data-go="3">Simpan</button><button class="tab" role="tab" id="tab4" data-go="4">Berita</button></nav>
+<button class="tab" role="tab" id="tab0" data-go="0">Cari</button><button class="tab" role="tab" id="tab1" data-go="1">Topik</button><button class="tab" role="tab" id="tab2" data-go="2">Formulir</button><button class="tab" role="tab" id="tab3" data-go="3">Simpan</button><button class="tab" role="tab" id="tab4" data-go="4">Sanksi</button></nav>
 <div class="view" id="view"><div class="track" id="track">
 
 <article class="slide" data-p="0" aria-label="Cari">
@@ -389,11 +395,10 @@ em.nw{font:700 10.5px/1 var(--body);font-style:normal;color:#fff;background:#ea5
  <div class="seg" id="segSv" style="grid-template-columns:1fr 1fr 1fr" role="tablist"><i class="sth"></i><button data-v="bm" aria-pressed="true">Bookmark</button><button data-v="nt" aria-pressed="false">Catatan</button><button data-v="fm" aria-pressed="false">Formulir</button></div>
  <div class="scr"><div class="list" id="svL"></div></div>
 </article>
-<article class="slide" data-p="4" aria-label="Berita">
- <div class="hero"><div class="hh"><b>Berita pajak</b><small id="brUpd"></small></div><button type="button" class="big kbig" id="brBig"></button>
-  <div class="mini"><div><small>Kebijakan baru</small><b id="brM1"></b></div><div><small>Sumber</small><b>DJP · resmi</b></div></div></div>
- <div class="seg" id="segBr" style="grid-template-columns:repeat(4,minmax(0,1fr))" role="tablist"><i class="sth"></i><button data-v="" aria-pressed="true">Semua</button><button data-v="kebijakan" aria-pressed="false">Kebijakan</button><button data-v="layanan" aria-pressed="false">Layanan</button><button data-v="kegiatan" aria-pressed="false">Kegiatan</button></div>
- <div class="scr"><div class="list" id="brL"></div></div>
+<article class="slide" data-p="4" aria-label="Sanksi">
+ <div class="hero"><div class="hh"><b id="skH">Tarif sanksi bunga</b><small id="skK"></small></div><button type="button" class="big kbig" id="skBig"></button>
+  <div class="mini"><button type="button" data-sk="p19"><small>Pasal 19</small><b id="skM1"></b></button><button type="button" data-sk="p13_2"><small>Pasal 13 ayat (2)</small><b id="skM2"></b></button></div></div>
+ <div class="scr" id="skS"><div id="skB"></div></div>
 </article>
 
 </div></div>
@@ -442,6 +447,89 @@ em.nw{font:700 10.5px/1 var(--body);font-style:normal;color:#fff;background:#ea5
 .nav>*{height:calc(var(--u)*50);border-radius:16px;display:flex;align-items:center;justify-content:center;gap:8px;font:700 calc(var(--u)*14.5) var(--body);text-decoration:none;padding:0 14px;white-space:nowrap}
 .nav .sc{flex:none;background:var(--tile);color:var(--ink)}
 .nav .pri{flex:1;background:var(--acc);color:#fff;min-width:0;overflow:hidden;text-overflow:ellipsis}
+</style>
+<div class="pn" id="brP" role="dialog" aria-modal="true" aria-labelledby="brPT" aria-hidden="true" data-p="4"><header class="ph"><button class="ib" id="brPBk" aria-label="Kembali"></button><h2 id="brPT">Berita pajak</h2></header><div class="brpb">
+ <div class="hero"><div class="hh"><b>Berita pajak</b><small id="brUpd"></small></div><button type="button" class="big kbig" id="brBig"></button>
+  <div class="mini"><div><small>Kebijakan baru</small><b id="brM1"></b></div><div><small>Sumber</small><b>DJP · resmi</b></div></div></div>
+ <div class="seg" id="segBr" style="grid-template-columns:repeat(4,minmax(0,1fr))" role="tablist"><i class="sth"></i><button data-v="" aria-pressed="true">Semua</button><button data-v="kebijakan" aria-pressed="false">Kebijakan</button><button data-v="layanan" aria-pressed="false">Layanan</button><button data-v="kegiatan" aria-pressed="false">Kegiatan</button></div>
+ <div class="scr"><div class="list" id="brL"></div></div>
+</div></div>
+<style>
+.brpb{flex:1;min-height:0;display:flex;flex-direction:column;gap:var(--g);padding:0 var(--px)}
+#skBig{font:800 calc(var(--u)*34)/1 var(--head)}
+#skBig small.nwj{font-weight:600}
+.mini>button{font:inherit;cursor:pointer}
+#skB{display:flex;flex-direction:column;gap:calc(var(--u)*12);padding-top:calc(var(--u)*2)}
+.skc{background:var(--card);border-radius:20px;padding:calc(var(--u)*14);box-shadow:0 1px 3px rgb(20 30 60/.07),inset 0 0 0 1px var(--line)}
+.skt{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:calc(var(--u)*10)}
+.skt b{font:800 calc(var(--u)*15.5)/1.2 var(--head);letter-spacing:-.02em}.skt small{font:700 calc(var(--u)*11)/1.2 var(--body);color:var(--mute)}
+.skf{display:flex;flex-direction:column;gap:calc(var(--u)*8)}
+.skf label{display:flex;flex-direction:column;gap:5px;font:700 calc(var(--u)*11)/1 var(--body);color:var(--mute);letter-spacing:.02em}
+.skf select,.skf input{width:100%;box-sizing:border-box;border:0;border-radius:14px;background:var(--tile);color:var(--ink);padding:calc(var(--u)*11) calc(var(--u)*12);font:700 calc(var(--u)*15)/1.2 var(--body);outline:none;box-shadow:inset 0 0 0 1px var(--line);-webkit-appearance:none;appearance:none}
+.skf select{background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 17px) 52%,calc(100% - 12px) 52%;background-size:5px 5px;background-repeat:no-repeat;padding-right:30px}
+.skf input:focus,.skf select:focus{box-shadow:inset 0 0 0 1.5px var(--acc)}
+.skf .dpb{min-height:46px;padding:10px;font:700 calc(var(--u)*13)/1.25 var(--body);box-shadow:inset 0 0 0 1px var(--line);border-radius:14px}.skf .dpb svg{flex:none;color:var(--acc)}.skf select{font-size:calc(var(--u)*13.5)}.skf .sk2{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*8)}
+.skf .skck{flex-direction:row;align-items:center;gap:8px;font:600 calc(var(--u)*12)/1.3 var(--body);color:var(--ink);letter-spacing:0}
+.skf .skck input{width:18px;height:18px;padding:0;accent-color:var(--acc);-webkit-appearance:auto;appearance:auto;box-shadow:none}
+.skr{margin-top:calc(var(--u)*12);border-radius:16px;padding:calc(var(--u)*13) calc(var(--u)*14);background:var(--hero);color:#fff}
+.skr small{display:block;font:700 calc(var(--u)*11.5)/1.3 var(--body);opacity:.85}
+.skr b{display:block;margin:4px 0 2px;font:800 calc(var(--u)*28)/1.05 var(--head);letter-spacing:-.03em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.skr .skrr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.skr .skrr>div{background:rgb(255 255 255/.16);border-radius:12px;padding:7px 9px}.skr .skrr span{display:block;font:600 calc(var(--u)*10.5)/1.2 var(--body);opacity:.85}.skr .skrr em{font:800 calc(var(--u)*13.5)/1.3 var(--head);font-style:normal;white-space:nowrap}
+.skw{margin-top:8px;font:600 calc(var(--u)*11.5)/1.4 var(--body);color:var(--mute)}.skw.warn{color:#b45309}
+.skl{display:flex;flex-direction:column}
+.skl>div{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;padding:calc(var(--u)*10) 0;border-top:1px solid var(--line)}
+.skl>div:first-child{border-top:0;padding-top:0}
+.skl b{font:800 calc(var(--u)*13.5)/1.25 var(--head)}.skl small{grid-column:1;font:600 calc(var(--u)*11.5)/1.3 var(--body);color:var(--mute)}
+.skl em{grid-row:1/3;grid-column:2;text-align:right;font:800 calc(var(--u)*19)/1 var(--head);font-style:normal;color:var(--acc-ink,var(--acc));font-variant-numeric:tabular-nums}
+.skl em i{display:block;margin-top:4px;font:800 calc(var(--u)*10)/1 var(--body);font-style:normal;color:var(--mute)}.skl em i.kxn{color:#d9480f}.skl em i.kxt{color:var(--ok)}
+.skrw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;gap:10px;align-items:center;padding:calc(var(--u)*8) 0;border-top:1px solid var(--line)}.skrw:first-of-type{border-top:0}.skrw b{display:block;font:800 calc(var(--u)*13)/1.2 var(--head)}.skrw small{display:block;margin-top:2px;font:600 calc(var(--u)*10.5)/1.2 var(--body);color:var(--mute)}.skrw svg{display:block;width:100%;height:34px}.skrw em{font:800 calc(var(--u)*15)/1 var(--head);font-style:normal;color:var(--acc-ink,var(--acc));font-variant-numeric:tabular-nums}
+.skch .rg{display:flex;justify-content:space-between;margin-top:6px;font:700 calc(var(--u)*10.5)/1 var(--body);color:var(--mute)}
+.skch .lg{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font:700 calc(var(--u)*11)/1 var(--body);color:var(--mute)}.skch .lg i{display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
+.skbr{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border-radius:20px;padding:calc(var(--u)*13) calc(var(--u)*14);box-shadow:0 1px 3px rgb(20 30 60/.07),inset 0 0 0 1px var(--line)}
+.skbr .ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 12%,var(--card));color:var(--acc);flex:none}
+.skbr span{flex:1;min-width:0}.skbr b{display:block;font:800 calc(var(--u)*14.5)/1.2 var(--head)}.skbr small{display:block;margin-top:3px;font:600 calc(var(--u)*11.5)/1.3 var(--body);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.skft{font:600 calc(var(--u)*11)/1.45 var(--body);color:var(--mute);padding:0 4px}
+</style>
+<style>
+/* halaman Sanksi muat satu layar tanpa gulir */
+.slide[data-p="4"] .hero{min-height:0!important}
+#skS{display:flex;flex-direction:column}
+#skB{flex:1;min-height:0;display:flex;flex-direction:column}
+#skCalc{flex:1;min-height:0;display:flex;flex-direction:column}
+#skCalc .skf{gap:calc(var(--u)*10)}
+#skCalc .skr{justify-content:safe center!important;flex:1;min-height:calc(var(--u)*80);display:flex;flex-direction:column;justify-content:center;margin-top:calc(var(--u)*9);position:relative;overflow:hidden}
+#skCalc .skr::after{content:'';position:absolute;right:-50px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgb(255 255 255/.16),transparent 65%);pointer-events:none}
+#skCalc .skr b{font-size:clamp(calc(var(--u)*25),9vw,calc(var(--u)*38))}
+#skCalc .skw{margin-top:8px}
+.ski{position:relative;box-sizing:border-box;justify-content:center;display:flex;flex-direction:column;gap:8px;border-radius:14px;padding:calc(var(--u)*10) calc(var(--u)*12);background:color-mix(in srgb,var(--acc) 8%,var(--card));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--acc) 22%,transparent)}
+.ski[hidden]{display:none}
+.ski>div{display:grid;grid-template-columns:62px 1fr;gap:8px;align-items:start}.ski{gap:6px!important}
+.ski i{text-align:center;font:800 calc(var(--u)*9)/1.25 var(--body);white-space:normal!important;font-style:normal;letter-spacing:.05em;text-transform:uppercase;color:var(--acc);background:var(--card);border-radius:6px;padding:3px 6px;white-space:nowrap}
+.ski p{margin:0;font:600 calc(var(--u)*11.5)/1.35 var(--body);color:var(--ink)}
+.skf .sk2 label>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.skf select{padding-right:34px!important;text-overflow:ellipsis}.skrr[hidden]{display:none!important}.skw[hidden]{display:none}.ski small{font:600 calc(var(--u)*10.5)/1.3 var(--body);color:var(--mute)}
+#skS{overflow-y:auto!important}
+@media (max-height:820px){#skCalc .skf{gap:calc(var(--u)*7)}#skCalc .skr>b{font-size:calc(var(--u)*24)!important}#skCalc .skr{margin-top:calc(var(--u)*7)}.sktot{margin-top:6px;padding-top:6px}.ski{padding:calc(var(--u)*8) calc(var(--u)*11)}}
+#skCalc .skrr{margin-top:12px}#skCalc .skrr em{font-size:calc(var(--u)*13)}
+.sktot{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid rgb(255 255 255/.22)}.sktot span{font:700 calc(var(--u)*11.5)/1.2 var(--body);opacity:.85}.sktot b{margin:0!important;font:800 calc(var(--u)*17)/1.2 var(--head)!important;letter-spacing:-.02em;white-space:nowrap}
+.slide[data-p="4"]{gap:calc(var(--u)*8)}
+.slide[data-p="4"] .hero{padding:calc(var(--u)*13) calc(var(--u)*14);gap:calc(var(--u)*7);border-radius:22px}
+#skBig{font-size:calc(var(--u)*30)}#skBig small.nwj{margin-top:2px;font-size:calc(var(--u)*11.5)}
+.slide[data-p="4"] .mini>*{padding:calc(var(--u)*6) calc(var(--u)*11)}
+#skS{overflow:hidden;padding-bottom:calc(var(--u)*6)}
+#skB{gap:0;padding-top:0}
+.skc{padding:calc(var(--u)*12) calc(var(--u)*13);border-radius:20px}
+.skt{margin-bottom:calc(var(--u)*8)}
+.skf{gap:calc(var(--u)*7)}
+.skf label{gap:4px}
+.skf select,.skf input{padding:calc(var(--u)*9) calc(var(--u)*11)}
+.skf .dpb{min-height:40px;padding:8px 10px}
+.skt #skCap{font:700 calc(var(--u)*11)/1 var(--body);color:var(--mute);white-space:nowrap}.skt .skck{display:flex;align-items:center;gap:6px;font:700 calc(var(--u)*11.5)/1 var(--body);color:var(--mute);white-space:nowrap}
+.skt .skck input{width:16px;height:16px;margin:0;accent-color:var(--acc)}
+.skr{margin-top:calc(var(--u)*9);padding:calc(var(--u)*10) calc(var(--u)*13)}
+.skr b{font-size:calc(var(--u)*25);margin:3px 0 2px}
+.skr small{font-size:calc(var(--u)*11)}
+.skw{margin-top:6px;font-size:calc(var(--u)*10.5);line-height:1.35}
 </style>
 <div class="pn" id="lst" role="dialog" aria-modal="true" aria-labelledby="lstT" aria-hidden="true" data-p="1"><header class="ph"><button class="ib" id="lstBk" aria-label="Kembali"></button><h2 id="lstT"></h2></header><div class="pb" id="lstB"></div></div>
 <style>
@@ -726,6 +814,74 @@ html.needdisc .dsc{opacity:1;visibility:visible;transition:none;background:var(-
 .rot #rotLock{display:flex}
 </style>
 <div class="set" id="set" role="dialog" aria-modal="true" aria-labelledby="setT" aria-hidden="true" data-p="0"><header class="ph"><button class="ib" id="setBk" aria-label="Tutup pengaturan"></button><h2 id="setT" class="sh2">Pengaturan</h2></header><div class="pb" id="setB"></div></div>
+<div class="kxo" id="kr" role="dialog" aria-modal="true" aria-labelledby="krT" aria-hidden="true"><div class="kxk" id="krK"><div class="kxh"><i class="kxg1"></i><i class="kxg2"></i><div class="kxtop"><span class="kxic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg></span><div><h2 id="krT">Kurs Pajak</h2><p id="krS"></p></div><button type="button" class="kxx" id="krX" aria-label="Tutup"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div id="krH"></div></div><div class="kxb" id="krB"></div><div class="kxf" id="krF"></div></div></div>
+<style>
+/* tombol kurs di header */
+.kxc{flex:none;position:relative;display:flex;align-items:center;gap:calc(var(--u)*7);height:calc(var(--u)*40);padding:0 calc(var(--u)*10) 0 calc(var(--u)*5);border-radius:calc(var(--u)*20);background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 16%,var(--card)),color-mix(in srgb,var(--acc) 6%,var(--card)));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--acc) 28%,transparent);color:var(--ink);text-align:left;overflow:hidden;transition:transform .2s var(--ease)}
+.kxc:active{transform:scale(.95)}
+.kxc[hidden]{display:none}
+.kxc .kxcf{width:calc(var(--u)*30);height:calc(var(--u)*30);border-radius:50%;display:grid;place-items:center;background:var(--card);font-size:calc(var(--u)*17);line-height:1;box-shadow:0 1px 3px rgb(0 0 0/.12)}
+.kxc .kxct{display:flex;flex-direction:column;gap:calc(var(--u)*2)}
+.kxc small{font:800 calc(var(--u)*8.5)/1 var(--body);color:color-mix(in srgb,var(--acc) 75%,var(--ink));letter-spacing:.08em}
+.kxc b{font:800 calc(var(--u)*14.5)/1 var(--head);letter-spacing:-.02em;font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:calc(var(--u)*3)}
+.kxc i{font-style:normal;font:900 calc(var(--u)*8)/1 var(--body);color:var(--mute)}.kxc i.kxn{color:#e8590c}.kxc i.kxt{color:var(--ok)}
+.kxc.old{background:var(--tile);box-shadow:inset 0 0 0 1px var(--line)}.kxc.old b{color:var(--mute)}.kxc.old small{color:var(--mute)}
+.kxc.old::after{content:'';position:absolute;top:calc(var(--u)*6);right:calc(var(--u)*7);width:calc(var(--u)*6);height:calc(var(--u)*6);border-radius:50%;background:#f59f00}
+@media (max-width:379px){.kxc .kxcf{display:none}.kxc{padding:0 calc(var(--u)*10)}}
+/* kartu kurs */
+.kxo{position:absolute;inset:0;z-index:66;display:flex;align-items:flex-end;justify-content:center;padding:10px;padding-bottom:max(10px,env(safe-area-inset-bottom,0px));background:rgb(15 18 26/.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);opacity:0;visibility:hidden;transition:opacity .3s var(--ease),visibility 0s linear .3s}
+.kxo.on{opacity:1;visibility:visible;transition:opacity .3s var(--ease),visibility 0s}
+.kxk{width:min(100%,560px);max-height:min(90dvh,800px);display:flex;flex-direction:column;background:var(--card);color:var(--ink);border-radius:28px;box-shadow:0 24px 60px rgb(0 0 0/.3);transform:translateY(60px) scale(.96);transition:transform .5s var(--ease);overflow:hidden}
+.kxo.on .kxk{transform:none}
+@media (min-height:640px) and (min-width:600px){.kxo{align-items:center}}
+.kxh{flex:none;position:relative;overflow:hidden;color:#fff;padding:16px 18px 14px;background:linear-gradient(150deg,var(--acc) 0%,color-mix(in srgb,var(--acc) 62%,#0b1020) 100%)}
+.kxg1,.kxg2{position:absolute;border-radius:50%;pointer-events:none}
+.kxg1{width:220px;height:220px;right:-70px;top:-90px;background:radial-gradient(circle,rgb(255 255 255/.22),transparent 65%)}
+.kxg2{width:180px;height:180px;left:-60px;bottom:-110px;background:radial-gradient(circle,rgb(255 255 255/.12),transparent 65%)}
+.kxtop{position:relative;display:flex;align-items:center;gap:10px}.kxtop>div{flex:1;min-width:0}
+.kxic{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:rgb(255 255 255/.18);flex:none}
+.kxtop h2{margin:0;font:800 18px/1.1 var(--head);letter-spacing:-.02em}
+.kxtop p{margin:3px 0 0;font:600 11.5px/1.3 var(--body);opacity:.82;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kxx{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgb(255 255 255/.18);color:#fff;flex:none}
+#krH{position:relative;margin-top:12px}
+.kxbig{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+.kxbig small{display:flex;align-items:center;gap:6px;font:700 12px/1 var(--body);opacity:.88}.kxbig small span{font-size:16px}
+.kxbig b{display:block;margin-top:6px;font:800 34px/1 var(--head);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.kxbig b u{text-decoration:none;font-size:18px;opacity:.75;margin-right:4px;font-weight:700}
+.kxpill{flex:none;display:inline-flex;align-items:center;gap:4px;padding:6px 10px;border-radius:999px;font:800 12px/1 var(--body);background:rgb(255 255 255/.2);white-space:nowrap}
+.kxpill.kxn{background:rgb(255 120 70/.32)}.kxpill.kxt{background:rgb(80 220 140/.28)}
+.kxsp{margin-top:10px}.kxsp svg{display:block;width:100%;height:48px}
+.kxsp .rg{display:flex;justify-content:space-between;margin-top:4px;font:700 10px/1 var(--body);opacity:.7}
+.kxpd{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.kxpd>div{display:flex;justify-content:space-between;font:700 11px/1 var(--body);opacity:.9}
+.kxbar{height:6px;border-radius:3px;background:rgb(255 255 255/.22);overflow:hidden}.kxbar i{display:block;height:100%;border-radius:3px;background:#fff}
+.kxwarn{display:flex;gap:8px;align-items:center;padding:8px 10px;border-radius:12px;background:rgb(255 190 60/.25);font:700 11.5px/1.3 var(--body)}
+.kxb{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:14px 16px 16px;display:flex;flex-direction:column;gap:14px}
+.kxb>*{flex:none}
+.kxv{display:block;border-radius:18px;padding:12px 14px;background:var(--tile);box-shadow:inset 0 0 0 1px var(--line)}
+.kxv .kxvh{display:flex;justify-content:space-between;font:800 10px/1 var(--body);letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+.kxv .kxvr{display:flex;align-items:center;gap:8px;margin-top:8px}
+.kxv input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font:800 22px/1.2 var(--head);letter-spacing:-.02em;outline:none;font-variant-numeric:tabular-nums}
+.kxv input::placeholder{color:var(--mute);opacity:.6}
+.kxv select{-webkit-appearance:none;appearance:none;border:0;background:var(--card);color:var(--ink);border-radius:999px;padding:8px 28px 8px 12px;font:800 13px/1 var(--body);box-shadow:0 1px 3px rgb(0 0 0/.1);background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;background-size:5px 5px;background-repeat:no-repeat}
+.kxv output{display:block;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font:800 20px/1.2 var(--head);letter-spacing:-.02em;color:var(--acc);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.kxv output small{font:700 11px/1 var(--body);color:var(--mute);margin-right:6px;letter-spacing:0}
+.kxlh{display:flex;justify-content:space-between;align-items:baseline;padding:0 4px;font:800 12px/1 var(--body);color:var(--mute);letter-spacing:.04em;text-transform:uppercase}.kxlh span{text-transform:none;letter-spacing:0;font-weight:600}
+.kxl{display:flex;flex-direction:column;gap:6px}
+.kxl button{display:grid;grid-template-columns:38px 1fr auto;gap:2px 10px;align-items:center;padding:9px 12px 9px 9px;text-align:left;background:var(--card);color:inherit;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line);transition:background .2s,box-shadow .2s,transform .15s}
+.kxl button:active{transform:scale(.985)}
+.kxl button.sel{background:color-mix(in srgb,var(--acc) 9%,var(--card));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--acc) 55%,transparent)}
+.kxl .fl{grid-row:1/3;grid-column:1;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--tile);font-size:21px;line-height:1}
+.kxl b{grid-row:1;grid-column:2;font:800 14.5px/1.2 var(--head)}.kxl b small{font:700 10.5px/1 var(--body);color:var(--mute)}
+.kxl .nm{grid-row:2;grid-column:2;font:600 11.5px/1.2 var(--body);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-transform:capitalize}
+.kxl .nv{grid-row:1;grid-column:3;font:800 14.5px/1.2 var(--head);text-align:right;font-variant-numeric:tabular-nums;font-style:normal}
+.kxl .ch{grid-row:2;grid-column:3;justify-self:end;font:800 10.5px/1 var(--body);font-style:normal;padding:3px 6px;border-radius:999px;background:var(--tile);color:var(--mute)}
+.kxl .ch.kxn{color:#d9480f;background:color-mix(in srgb,#d9480f 12%,var(--card))}.kxl .ch.kxt{color:var(--ok);background:var(--ok-soft)}
+.kxf{flex:none;display:flex;gap:8px 10px;align-items:center;padding:11px 18px 14px;border-top:1px solid var(--line);background:var(--card);font:600 11px/1.35 var(--body);color:var(--mute)}
+.kxf p{margin:0;flex:1;min-width:0}
+.kxf button{flex:none;white-space:nowrap;background:color-mix(in srgb,var(--acc) 12%,var(--card));color:var(--acc);border-radius:12px;padding:9px 12px;font:800 12px/1 var(--body)}
+</style>
+
 <div class="dsc" id="dsc" role="dialog" aria-modal="true" aria-labelledby="dscT" data-p="0"><div class="dsh"><div class="dst"><div class="dsi"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v4M12 16h.01"/></svg></div><div><h2 id="dscT">Disclaimer</h2><p>Mohon baca sebelum menggunakan aplikasi.</p></div></div><div class="dsb" id="dscB"></div><button class="dok" id="dscOk" disabled>Saya Mengerti</button><div class="dsf" id="dscH">Gulir sampai akhir untuk melanjutkan</div></div></div>
 <div class="kp fvx" id="fv" role="dialog" aria-modal="true" aria-labelledby="fvT"><div class="fvs" data-p="0">
  <div class="fvh"><div><small id="fvC"></small><b id="fvT"></b><em id="fvOk" hidden>✓ Tersimpan di perangkat</em></div><button class="x fvbm" id="fvBm" aria-label="Bookmark formulir" aria-pressed="false"></button><button class="x" data-close="fv" aria-label="Tutup formulir"></button></div>
@@ -2092,13 +2248,175 @@ const BR_CONTOH={contoh:true,berita:[
  {id:'c3',instansi:'DJP',jenis:'Siaran pers',kategori:'kegiatan',tanggal:new Date(Date.now()-3*864e5).toISOString().slice(0,10),judul:'Contoh: Kanwil DJP menggelar edukasi pajak untuk UMKM',topik:[18],url:'https://www.pajak.go.id/id/siaran-pers'}]};
 function brTgl(t){if(!t)return'';const d=new Date(t.slice(0,10)+'T00:00'),n=new Date();n.setHours(0,0,0,0);const h=Math.round((n-d)/864e5);return h<=0?'Hari ini':h===1?'Kemarin':h<7?`${h} hari lalu`:tglS(t.slice(0,10))}
 /* aplikasi Android: daftar berita dimuat sejak awal (tanpa menunggu tab Berita dibuka) agar halamannya sempat diunduh */
-setTimeout(()=>{try{const C=window.Capacitor;if(C&&C.isNativePlatform&&C.isNativePlatform())brMuat()}catch(_){}},6000);
+
 function brMuat(paksa){
  if(!BR.d){try{const c=lsGet('dbpp.berita');if(c){BR.d=JSON.parse(c);renderBerita()}}catch(_){}}
  if(!paksa&&Date.now()-BR.t<10*6e4)return;BR.t=Date.now();
  if(!UPD_BASE){if(!BR.d){BR.d=BR_CONTOH;renderBerita()}return}
  fetch(UPD_BASE+'berita.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(j&&Array.isArray(j.berita)){BR.d=j;lsSet('dbpp.berita',JSON.stringify(j));renderBerita()}})
   .catch(()=>{if(!BR.d){BR.d=UPD_URL?{berita:[],gagal:true}:BR_CONTOH;renderBerita()}})}
+/* ===== Kurs pajak (KMK mingguan) — data/kurs.json dari fiskal.kemenkeu.go.id, diperbarui tiap 3 jam ===== */
+const KURS_AWAL={"kmk":"56/MK/EF.2/2026","mulai":"2026-11-25","akhir":"2026-12-01","sumber":"https://www.pajak.go.id/id/peraturan/nolNNpol5y-56-mk-ef-2-2026","peraturan_id":1360,"kurs":[{"kode":"USD","nama":"dolar Amerika Serikat","nilai":18263.0,"ubah":108.0,"per":1},{"kode":"AUD","nama":"dolar Australia","nilai":12227.18,"ubah":-198.1,"per":1},{"kode":"CAD","nama":"dolar Canada","nilai":12751.97,"ubah":-17.77,"per":1},{"kode":"DKK","nama":"kroner Denmark","nilai":2683.1,"ubah":-15.28,"per":1},{"kode":"HKD","nama":"dolar Hongkong","nilai":2328.24,"ubah":13.86,"per":1},{"kode":"MYR","nama":"ringgit Malaysia","nilai":4448.24,"ubah":-5.75,"per":1},{"kode":"NZD","nama":"dolar Selandia Baru","nilai":10021.78,"ubah":-97.82,"per":1},{"kode":"NOK","nama":"kroner Norwegia","nilai":1881.99,"ubah":-25.37,"per":1},{"kode":"GBP","nama":"poundsterling Inggris","nilai":24002.9,"ubah":-146.88,"per":1},{"kode":"SGD","nama":"dolar Singapura","nilai":14160.79,"ubah":16.76,"per":1},{"kode":"SEK","nama":"kroner Swedia","nilai":1796.93,"ubah":-28.04,"per":1},{"kode":"CHF","nama":"franc Swiss","nilai":21701.4,"ubah":-161.03,"per":1},{"kode":"JPY","nama":"yen Jepang","nilai":11464.86,"ubah":60.97,"per":100},{"kode":"MMK","nama":"kyat Myanmar","nilai":8.69,"ubah":0.05,"per":1},{"kode":"INR","nama":"rupee India","nilai":195.61,"ubah":2.43,"per":1},{"kode":"KWD","nama":"dinar Kuwait","nilai":58564.75,"ubah":258.58,"per":1},{"kode":"PKR","nama":"rupee Pakistan","nilai":65.98,"ubah":0.48,"per":1},{"kode":"PHP","nama":"peso Philipina","nilai":286.41,"ubah":-0.03,"per":1},{"kode":"SAR","nama":"riyal Saudi Arabia","nilai":4867.51,"ubah":30.25,"per":1},{"kode":"LKR","nama":"rupee Sri Lanka","nilai":54.9,"ubah":0.29,"per":1},{"kode":"THB","nama":"baht Thailand","nilai":538.83,"ubah":-0.8,"per":1},{"kode":"BND","nama":"dollar Brunei Darussalam","nilai":14155.71,"ubah":20.3,"per":1},{"kode":"EUR","nama":"Euro","nilai":20054.16,"ubah":-117.86,"per":1},{"kode":"CNY","nama":"Renminbi Tiongkok","nilai":2736.45,"ubah":16.04,"per":1},{"kode":"KRW","nama":"Won Korea","nilai":13.66,"ubah":0.1,"per":1}],"riwayat":[{"mulai":"2026-04-29","akhir":"2026-05-05","kmk":"18/MK/EF.2/2026","usd":17217.0},{"mulai":"2026-05-13","akhir":"2026-05-19","kmk":"21/MK/EF.2/2026","usd":17387.0},{"mulai":"2026-05-20","akhir":"2026-05-26","kmk":"22/MK/EF.2/2026","usd":17475.0},{"mulai":"2026-05-27","akhir":"2026-06-02","kmk":"23/MK/EF.2/2026","usd":17692.0},{"mulai":"2026-06-03","akhir":"2026-06-09","kmk":"25/MK/EF.2/2026","usd":17805.0},{"mulai":"2026-06-10","akhir":"2026-06-16","kmk":"26/MK/EF.2/2026","usd":17968.0},{"mulai":"2026-06-17","akhir":"2026-06-23","kmk":"27/MK/EF.2/2026","usd":18037.0},{"mulai":"2026-06-24","akhir":"2026-06-30","kmk":"28/MK/EF.2/2026","usd":17781.0},{"mulai":"2026-07-08","akhir":"2026-07-14","kmk":"31/MK/EF.2/2026","usd":17934.0},{"mulai":"2026-07-29","akhir":"2026-08-04","kmk":"34/MK/EF.2/2026","usd":17937.0},{"mulai":"2026-08-05","akhir":"2026-08-11","kmk":"36/MK/EF.2/2026","usd":18062.0},{"mulai":"2026-08-12","akhir":"2026-08-18","kmk":"37/MK/EF.2/2026","usd":17960.0},{"mulai":"2026-08-19","akhir":"2026-08-25","kmk":"38/MK/EF.2/2026","usd":17843.0},{"mulai":"2026-08-26","akhir":"2026-09-01","kmk":"39/MK/EF.2/2026","usd":17796.0},{"mulai":"2026-09-02","akhir":"2026-09-08","kmk":"41/MK/EF.2/2026","usd":17722.0},{"mulai":"2026-09-09","akhir":"2026-09-15","kmk":"42/MK/EF.2/2026","usd":17714.0},{"mulai":"2026-09-16","akhir":"2026-09-22","kmk":"44/MK/EF.2/2026","usd":17594.0},{"mulai":"2026-09-23","akhir":"2026-09-29","kmk":"45/MK/EF.2/2026","usd":17707.0},{"mulai":"2026-09-30","akhir":"2026-10-06","kmk":"46/MK/EF.2/2026","usd":17863.0},{"mulai":"2026-10-07","akhir":"2026-10-13","kmk":"48/MK/EF.2/2026","usd":17935.0},{"mulai":"2026-10-14","akhir":"2026-10-20","kmk":"49/MK/EF.2/2026","usd":17897.0},{"mulai":"2026-10-21","akhir":"2026-10-27","kmk":"50/MK/EF.2/2026","usd":17946.0},{"mulai":"2026-10-28","akhir":"2026-11-03","kmk":"51/MK/EF.2/2026","usd":18032.0},{"mulai":"2026-11-04","akhir":"2026-11-10","kmk":"53/MK/EF.2/2026","usd":18141.0},{"mulai":"2026-11-18","akhir":"2026-11-24","kmk":"55/MK/EF.2/2026","usd":18155.0},{"mulai":"2026-11-25","akhir":"2026-12-01","kmk":"56/MK/EF.2/2026","usd":18263.0}],"diambil":"2026-12-22T15:03:39+00:00"};
+const KR={d:null,t:0,kode:'USD'};
+const KR_FLAG={USD:'us',AUD:'au',CAD:'ca',DKK:'dk',HKD:'hk',MYR:'my',NZD:'nz',NOK:'no',GBP:'gb',SGD:'sg',SEK:'se',CHF:'ch',JPY:'jp',MMK:'mm',INR:'in',KWD:'kw',PKR:'pk',PHP:'ph',SAR:'sa',LKR:'lk',THB:'th',BND:'bn',EUR:'eu',CNY:'cn',KRW:'kr',VND:'vn',LAK:'la',BDT:'bd',AED:'ae',TRY:'tr',ZAR:'za',BRL:'br',MXN:'mx',RUB:'ru'};
+const krFlag=k=>{const c=KR_FLAG[k];return c?String.fromCodePoint(...[...c.toUpperCase()].map(x=>0x1F1A5+x.charCodeAt(0))):'💱'};
+const krRp=(v,d)=>v==null?'–':v.toLocaleString('id-ID',{minimumFractionDigits:d==null?(Math.abs(v)<1000||v%1?2:0):d,maximumFractionDigits:2});
+const krTg=i=>{if(!i)return'';const[y,m,d]=i.split('-').map(Number);return d+' '+BLN[m-1].slice(0,3)+' '+y};
+const krLewat=d=>{if(!d||!d.akhir)return false;const t=new Date();const iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');return iso>d.akhir};
+function krChip(){const d=KR.d,u=d&&d.kurs&&d.kurs.find(x=>x.kode==='USD'),b=$('krBtn');if(!u){b.hidden=true;return}
+ b.hidden=false;$('krV').textContent=krRp(u.nilai,0);const i=$('krD');i.className=u.ubah>0?'kxn':u.ubah<0?'kxt':'';i.textContent=u.ubah>0?'▲':u.ubah<0?'▼':'';
+ b.classList.toggle('old',krLewat(d));b.setAttribute('aria-label','Kurs pajak US$ Rp'+krRp(u.nilai,0)+(krLewat(d)?' (periode sudah lewat)':''))}
+function krMuat(paksa){
+ if(!KR.d){try{const c=lsGet('dbpp.kurs');KR.d=c?JSON.parse(c):null}catch(_){}
+  if(!KR.d||(KURS_AWAL&&KURS_AWAL.mulai>(KR.d.mulai||'')))KR.d=KURS_AWAL;krChip()}
+ if(!paksa&&Date.now()-KR.t<30*6e4)return;KR.t=Date.now();
+ if(typeof UPD_BASE!=='string'||!UPD_BASE)return;
+ fetch(UPD_BASE+'kurs.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(j&&Array.isArray(j.kurs)&&j.kurs.length&&(!KR.d||(j.mulai||'')>=(KR.d.mulai||''))){KR.d=j;lsSet('dbpp.kurs',JSON.stringify(j));krChip();if($('kr').classList.contains('on'))krRender()}}).catch(()=>{})}
+function krSpark(r){r=(r||[]).filter(x=>x.usd);if(r.length<2)return'';const W=300,H=58,v=r.map(x=>x.usd),mn=Math.min(...v),mx=Math.max(...v),sp=mx-mn||1;
+ const pt=v.map((y,i)=>[(i/(v.length-1)*W).toFixed(1),(H-5-(y-mn)/sp*(H-14)).toFixed(1)]);const ln=pt.map(p=>p.join(',')).join(' ');const l=pt[pt.length-1];
+ return`<div class="kxsp"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="kxgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><polygon points="0,${H} ${ln} ${W},${H}" fill="url(#kxgr)"/><polyline points="${ln}" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><circle cx="${l[0]}" cy="${l[1]}" r="6" fill="#fff" fill-opacity=".3"/><circle cx="${l[0]}" cy="${l[1]}" r="3.2" fill="#fff"/></svg><div class="rg"><span>${krTg(r[0].mulai)}</span><span>${r.length} pekan · ${krRp(mn,0)} – ${krRp(mx,0)}</span><span>${krTg(r[r.length-1].mulai)}</span></div></div>`}
+function krPer(){const d=KR.d;if(!d)return null;const n=(d.kmk||'').replace(/^KMK\s*/i,'').toLowerCase();if(d.peraturan_id&&per(d.peraturan_id))return d.peraturan_id;
+ try{const p=DB.peraturan.find(x=>(x.nomor_lengkap||'').toLowerCase()===n);return p?p.id:null}catch(_){return null}}
+function krHitung(){const v=parseFloat(($('krIn').value||'').replace(/\./g,'').replace(',','.')),k=$('krSel').value,r=KR.d.kurs.find(x=>x.kode===k);
+ $('krOut').innerHTML='<small>=</small>'+(isNaN(v)||!r?'Rp 0':'Rp '+krRp(Math.round(v*r.nilai/(r.per||1)),0))}
+function krPeriode(d){const t=new Date();t.setHours(0,0,0,0);const a=new Date(d.mulai+'T00:00:00'),b=new Date(d.akhir+'T00:00:00');const n=Math.round((b-a)/864e5)+1,k=Math.round((t-a)/864e5)+1;
+ if(krLewat(d))return`<div class="kxwarn">⚠︎ Periode berakhir ${krTg(d.akhir)} · KMK kurs baru belum terbaca</div>`;
+ return`<div class="kxpd"><div><span>${krTg(d.mulai)}</span><span>Hari ke-${Math.max(1,Math.min(n,k))} dari ${n}</span><span>${krTg(d.akhir)}</span></div><div class="kxbar"><i style="width:${Math.max(6,Math.min(100,k/n*100)).toFixed(0)}%"></i></div></div>`}
+function krRender(){const d=KR.d;if(!d)return;const u=d.kurs.find(x=>x.kode==='USD')||d.kurs[0],pid=krPer();
+ const arah=x=>x.ubah>0?'kxn':x.ubah<0?'kxt':'',tanda=x=>x.ubah>0?'▲ ':x.ubah<0?'▼ ':'';
+ $('krS').textContent=(d.kmk?'KMK '+d.kmk:'Keputusan Menteri Keuangan');
+ $('krH').innerHTML=`<div class="kxbig"><div><small><span>${krFlag(u.kode)}</span>Dolar Amerika Serikat · US$ 1</small><b><u>Rp</u>${krRp(u.nilai)}</b></div>${u.ubah==null?'':`<span class="kxpill ${arah(u)}">${tanda(u)}${krRp(Math.abs(u.ubah))}</span>`}</div>${krSpark(d.riwayat)}${krPeriode(d)}`;
+ $('krB').innerHTML=`<label class="kxv"><div class="kxvh"><span>Konversi cepat</span><span id="krPer"></span></div><div class="kxvr"><input id="krIn" inputmode="decimal" enterkeyhint="done" placeholder="0" autocomplete="off" aria-label="Jumlah valas"><select id="krSel" aria-label="Mata uang">${d.kurs.map(x=>`<option value="${x.kode}"${x.kode===KR.kode?' selected':''}>${krFlag(x.kode)} ${x.kode}${x.per>1?' /'+x.per:''}</option>`).join('')}</select></div><output id="krOut"></output></label>
+ <div class="kxlh">Semua mata uang<span>perubahan sepekan</span></div>
+ <div class="kxl">${d.kurs.map(x=>`<button type="button" data-k="${x.kode}"${x.kode===KR.kode?' class="sel"':''}><span class="fl">${krFlag(x.kode)}</span><b>${x.kode}${x.per>1?' <small>per '+x.per+'</small>':''}</b><span class="nm">${esc(x.nama||'')}</span><i class="nv">${krRp(x.nilai)}</i>${x.ubah==null?'':`<i class="ch ${arah(x)}">${tanda(x)}${krRp(Math.abs(x.ubah))}</i>`}</button>`).join('')}</div>`;
+ $('krF').innerHTML=`<p>Dasar pelunasan PPN, PPnBM, PPh, Bea Masuk, dan Bea Keluar. Sumber: Badan Kebijakan Fiskal Kemenkeu${d.diambil?' · dicek '+new Date(d.diambil).toLocaleString('id-ID',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''}.</p>${pid?`<button type="button" id="krKmk">Buka KMK</button>`:''}`;
+ const per=()=>{const r=d.kurs.find(x=>x.kode===KR.kode);$('krPer').textContent=r?'1 '+r.kode+(r.per>1?' ×'+r.per:'')+' = Rp '+krRp(r.nilai):''};per();
+ $('krIn').addEventListener('input',krHitung);$('krIn').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
+ const pilih=k=>{KR.kode=k;$('krSel').value=k;$('krB').querySelectorAll('.kxl button').forEach(b=>b.classList.toggle('sel',b.dataset.k===k));per();krHitung()};
+ $('krSel').addEventListener('change',e=>pilih(e.target.value));
+ $('krB').querySelector('.kxl').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;pilih(b.dataset.k);haptic('tick');$('krB').scrollTo({top:0,behavior:'smooth'});setTimeout(()=>$('krIn').focus({preventScroll:true}),250)});
+ if(pid)$('krKmk').addEventListener('click',()=>{krTutup();setTimeout(()=>openDetail(pid),220)});krHitung()}
+function krBuka(){if(!KR.d)return;krRender();$('kr').classList.add('on');$('kr').setAttribute('aria-hidden','false');lockBase();haptic('tick');krMuat(true)}
+function krTutup(){$('kr').classList.remove('on');$('kr').setAttribute('aria-hidden','true');lockBase()}
+$('krBtn').addEventListener('click',krBuka);$('krX').addEventListener('click',krTutup);
+$('kr').addEventListener('click',e=>{if(e.target===$('kr'))krTutup()});
+setTimeout(()=>{try{krMuat()}catch(_){}},0);document.addEventListener('visibilitychange',()=>{if(!document.hidden)try{krMuat()}catch(_){}});
+/* ===== Tarif bunga sanksi bulanan (KMK tarif bunga) + kalkulator — data/sanksi.json disusun dari database ===== */
+const SANKSI_AWAL={"sumber":"KMK tarif bunga sanksi administratif (Kemenkeu)","bulan":[{"bulan":"2020-11","mulai":"2020-11-02","akhir":"2020-11-30","kmk":"540/KMK.010/2020","peraturan_id":1302,"ditetapkan":"2020-11-26","tarif":{"p19":0.57,"p8_2":0.99,"p8_5":1.4,"p13_2":1.82,"imbalan":0.57}},{"bulan":"2021-12","mulai":"2021-12-01","akhir":"2021-12-31","kmk":"488/KMK.010/2021","peraturan_id":1157,"ditetapkan":"2021-11-29","tarif":{"p19":0.5,"p8_2":0.92,"p8_5":1.34,"p13_2":1.75,"p13_3b":2.17,"imbalan":0.5}},{"bulan":"2023-03","mulai":"2023-03-01","akhir":"2023-03-31","kmk":"11/KM.10/2023","peraturan_id":4714,"ditetapkan":"2023-02-27","tarif":{"p19":0.56,"p8_2":0.97,"p8_5":1.39,"p13_2":1.81,"p13_3b":2.22,"imbalan":0.56}},{"bulan":"2023-07","mulai":"2023-07-01","akhir":"2023-07-31","kmk":"32/KM.10/2023","peraturan_id":4812,"ditetapkan":"2023-06-26","tarif":{"p19":0.53,"p8_2":0.94,"p8_5":1.36,"p13_2":1.78,"p13_3b":2.19,"imbalan":0.53}},{"bulan":"2023-08","mulai":"2023-08-01","akhir":"2023-08-31","kmk":"38/KM.10/2023","peraturan_id":4829,"ditetapkan":"2023-07-31","tarif":{"p19":0.52,"p8_2":0.93,"p8_5":1.35,"p13_2":1.77,"p13_3b":2.18,"imbalan":0.52}},{"bulan":"2023-09","mulai":"2023-09-01","akhir":"2023-09-30","kmk":"44/KM.10/2023","peraturan_id":4852,"ditetapkan":"2023-08-30","tarif":{"p19":0.53,"p8_2":0.95,"p8_5":1.37,"p13_2":1.78,"p13_3b":2.2,"imbalan":0.53}},{"bulan":"2023-10","mulai":"2023-10-01","akhir":"2023-10-31","kmk":"49/KM.10/2023","peraturan_id":4866,"ditetapkan":"2023-09-27","tarif":{"p19":0.55,"p8_2":0.97,"p8_5":1.38,"p13_2":1.8,"p13_3b":2.22,"imbalan":0.55}},{"bulan":"2023-11","mulai":"2023-11-01","akhir":"2023-11-30","kmk":"51/KM.10/2023","peraturan_id":4874,"ditetapkan":"2023-10-30","tarif":{"p19":0.58,"p8_2":1.0,"p8_5":1.41,"p13_2":1.83,"p13_3b":2.25,"imbalan":0.58}},{"bulan":"2023-12","mulai":"2023-12-01","akhir":"2023-12-31","kmk":"52/KM.10/2023","peraturan_id":4878,"ditetapkan":"2023-11-29","tarif":{"p19":0.57,"p8_2":0.99,"p8_5":1.4,"p13_2":1.82,"p13_3b":2.24,"imbalan":0.57}},{"bulan":"2024-01","mulai":"2024-01-01","akhir":"2024-01-31","kmk":"54/KM.10/2023","peraturan_id":4893,"ditetapkan":"2023-12-27","tarif":{"p19":0.55,"p8_2":0.97,"p8_5":1.38,"p13_2":1.8,"p13_3b":2.22,"imbalan":0.55}},{"bulan":"2024-02","mulai":"2024-02-01","akhir":"2024-02-29","kmk":"2/KM.10/2024","peraturan_id":4762,"ditetapkan":"2024-01-29","tarif":{"p19":0.55,"p8_2":0.97,"p8_5":1.39,"p13_2":1.8,"p13_3b":2.22,"imbalan":0.55}},{"bulan":"2024-03","mulai":"2024-03-01","akhir":"2024-03-31","kmk":"4/KM.10/2024","peraturan_id":4841,"ditetapkan":"2024-02-28","tarif":{"p19":0.55,"p8_2":0.97,"p8_5":1.38,"p13_2":1.8,"p13_3b":2.22,"imbalan":0.55}},{"bulan":"2024-04","mulai":"2024-04-01","akhir":"2024-04-30","kmk":"5/KM.10/2024","peraturan_id":4870,"ditetapkan":"2024-03-26","tarif":{"p19":0.55,"p8_2":0.97,"p8_5":1.39,"p13_2":1.8,"p13_3b":2.22,"imbalan":0.55}},{"bulan":"2024-05","mulai":"2024-05-01","akhir":"2024-05-31","kmk":"8/KM.10/2024","peraturan_id":4941,"ditetapkan":"2024-04-26","tarif":{"p19":0.57,"p8_2":0.99,"p8_5":1.4,"p13_2":1.82,"p13_3b":2.24,"imbalan":0.57}},{"bulan":"2024-06","mulai":"2024-06-01","akhir":"2024-06-30","kmk":"9/KM.10/2024","peraturan_id":4991,"ditetapkan":"2024-05-29","tarif":{"p19":0.59,"p8_2":1.0,"p8_5":1.42,"p13_2":1.84,"p13_3b":2.25,"imbalan":0.59}},{"bulan":"2024-07","mulai":"2024-07-01","akhir":"2024-07-30","kmk":"10/KM.10/2024","peraturan_id":4710,"ditetapkan":"2024-06-28","tarif":{"p19":0.58,"p8_2":1.0,"p8_5":1.42,"p13_2":1.83,"p13_3b":2.25,"imbalan":0.58}},{"bulan":"2024-08","mulai":"2024-08-01","akhir":"2024-08-31","kmk":"12/KM.10/2024","peraturan_id":4716,"ditetapkan":"2024-07-30","tarif":{"p19":0.58,"p8_2":1.0,"p8_5":1.42,"p13_2":1.83,"p13_3b":2.25,"imbalan":0.58}},{"bulan":"2024-09","mulai":"2024-09-01","akhir":"2024-09-30","kmk":"14/KM.10/2024","peraturan_id":4725,"ditetapkan":"2024-08-29","tarif":{"p19":0.56,"p8_2":0.98,"p8_5":1.4,"p13_2":1.81,"p13_3b":2.23,"imbalan":0.56}},{"bulan":"2024-10","mulai":"2024-10-01","akhir":"2024-10-31","kmk":"15/KM.10/2024","peraturan_id":4734,"ditetapkan":"2024-09-27","tarif":{"p19":0.55,"p8_2":0.96,"p8_5":1.38,"p13_2":1.8,"p13_3b":2.21,"imbalan":0.55}},{"bulan":"2024-11","mulai":"2024-11-01","akhir":"2024-11-30","kmk":"16/KM.10/2024","peraturan_id":4737,"ditetapkan":"2024-10-30","tarif":{"p19":0.55,"p8_2":0.97,"p8_5":1.39,"p13_2":1.8,"p13_3b":2.22,"imbalan":0.55}},{"bulan":"2024-12","mulai":"2024-12-01","akhir":"2024-12-31","kmk":"18/KM.10/2024","peraturan_id":4750,"ditetapkan":"2024-11-29","tarif":{"p19":0.57,"p8_2":0.99,"p8_5":1.4,"p13_2":1.82,"p13_3b":2.24,"imbalan":0.57}},{"bulan":"2025-01","mulai":"2025-01-01","akhir":"2025-01-31","kmk":"19/KM.10/2024","peraturan_id":4759,"ditetapkan":"2024-12-30","tarif":{"p19":0.58,"p8_2":1.0,"p8_5":1.41,"p13_2":1.83,"p13_3b":2.25,"imbalan":0.58}},{"bulan":"2025-02","mulai":"2025-02-01","akhir":"2025-02-28","kmk":"2/KM.10/2025","peraturan_id":4763,"ditetapkan":"2025-01-28","tarif":{"p19":0.59,"p8_2":1.01,"p8_5":1.43,"p13_2":1.84,"p13_3b":2.26,"imbalan":0.59}},{"bulan":"2025-03","mulai":"2025-03-01","akhir":"2025-03-31","kmk":"3/KM.10/2025","peraturan_id":4800,"ditetapkan":"2025-02-26","tarif":{"p19":0.57,"p8_2":0.99,"p8_5":1.41,"p13_2":1.82,"p13_3b":2.24,"imbalan":0.57}},{"bulan":"2025-04","mulai":"2025-04-01","akhir":"2025-04-30","kmk":"5/KM.10/2025","peraturan_id":4871,"ditetapkan":"2025-03-27","tarif":{"p19":0.58,"p8_2":1.0,"p8_5":1.41,"p13_2":1.83,"p13_3b":2.25,"imbalan":0.58}},{"bulan":"2025-05","mulai":"2025-05-01","akhir":"2025-05-31","kmk":"6/MK/KF/2025","peraturan_id":1460,"ditetapkan":"2025-04-30","tarif":{"p19":0.58,"p8_2":1.0,"p8_5":1.42,"p13_2":1.83,"p13_3b":2.25,"imbalan":0.58}},{"bulan":"2025-06","mulai":"2025-06-01","akhir":"2025-06-30","kmk":"1/MK/EF/2025","peraturan_id":64,"ditetapkan":"2025-05-28","tarif":{"p19":0.57,"p8_2":0.99,"p8_5":1.41,"p13_2":1.82,"p13_3b":2.24}},{"bulan":"2025-07","mulai":"2025-07-01","akhir":"2025-07-31","kmk":"2/MK/EF/2025","peraturan_id":441,"ditetapkan":"2025-06-27","tarif":{"p19":0.58,"p8_2":1.0,"p8_5":1.41,"p13_2":1.83,"p13_3b":2.25}},{"bulan":"2025-08","mulai":"2025-08-01","akhir":"2025-08-31","kmk":"4/MK/EF/2025","peraturan_id":912,"ditetapkan":"2025-07-31","tarif":{"p19":0.55,"p8_2":0.96,"p8_5":1.38,"p13_2":1.8,"p13_3b":2.21}},{"bulan":"2025-09","mulai":"2025-09-01","akhir":"2025-09-30","kmk":"5/MK/EF/2025","peraturan_id":1194,"ditetapkan":"2025-08-31","tarif":{"p19":0.54,"p8_2":0.95,"p8_5":1.37,"p13_2":1.79,"p13_3b":2.2,"imbalan":0.54}},{"bulan":"2025-10","mulai":"2025-10-01","akhir":"2025-10-31","kmk":"7/MK/EF/2025","peraturan_id":1610,"ditetapkan":"2025-09-30","tarif":{"p19":0.53,"p8_2":0.95,"p8_5":1.36,"p13_2":1.78,"p13_3b":2.2,"imbalan":0.54}},{"bulan":"2025-11","mulai":"2025-11-01","akhir":"2025-11-30","kmk":"8/MK/EF/2025","peraturan_id":1650,"ditetapkan":"2025-10-30","tarif":{"p19":0.51,"p8_2":0.92,"p8_5":1.34,"p13_2":1.76,"p13_3b":2.17,"imbalan":0.51}},{"bulan":"2025-12","mulai":"2025-12-01","akhir":"2025-12-31","kmk":"9/MK/EF/2025","peraturan_id":1739,"ditetapkan":"2025-11-28","tarif":{"p19":0.51,"p8_2":0.93,"p8_5":1.35,"p13_2":1.76,"p13_3b":2.18,"imbalan":0.51}},{"bulan":"2026-01","mulai":"2026-01-01","akhir":"2026-01-31","kmk":"10/MK/EF/2025","peraturan_id":71,"ditetapkan":"2025-12-30","tarif":{"p19":0.52,"p8_2":0.93,"p8_5":1.35,"p13_2":1.77,"p13_3b":2.18,"imbalan":0.52}},{"bulan":"2026-02","mulai":"2026-02-01","akhir":"2026-02-28","kmk":"2/MK/EF/2026","peraturan_id":442,"ditetapkan":"2026-01-30","tarif":{"p19":0.51,"p8_2":0.92,"p8_5":1.34,"p13_2":1.76,"p13_3b":2.17,"imbalan":0.51}},{"bulan":"2026-03","mulai":"2026-03-01","akhir":"2026-03-31","kmk":"9/MK/EF.2/2026","peraturan_id":1738,"ditetapkan":"2026-02-28","tarif":{"p19":0.53,"p8_2":0.95,"p8_5":1.37,"p13_2":1.78,"p13_3b":2.2,"imbalan":0.53}},{"bulan":"2026-04","mulai":"2026-04-01","akhir":"2026-04-30","kmk":"14/MK/EF.2/2026","peraturan_id":257,"ditetapkan":"2026-03-31","tarif":{"p19":0.56,"p8_2":0.98,"p8_5":1.39,"p13_2":1.81,"p13_3b":2.23,"imbalan":0.56}},{"bulan":"2026-05","mulai":"2026-05-01","akhir":"2026-05-31","kmk":"19/MK/EF.2/2026","peraturan_id":414,"ditetapkan":"2026-03-30","tarif":{"p19":0.55,"p8_2":0.97,"p8_5":1.39,"p13_2":1.8,"p13_3b":2.22,"imbalan":0.55}},{"bulan":"2026-06","mulai":"2026-06-01","akhir":"2026-06-30","kmk":"24/MK/EF.2/2026","peraturan_id":532,"ditetapkan":"2026-04-29","tarif":{"p19":0.56,"p8_2":0.98,"p8_5":1.39,"p13_2":1.81,"p13_3b":2.23,"imbalan":0.56}},{"bulan":"2026-07","mulai":"2026-07-01","akhir":"2026-07-31","kmk":"29/MK/EF.2/2026","peraturan_id":626,"ditetapkan":"2026-06-29","tarif":{"p19":0.58,"p8_2":1.0,"p8_5":1.42,"p13_2":1.83,"p13_3b":2.25,"imbalan":0.58}},{"bulan":"2026-08","mulai":"2026-08-01","akhir":"2026-08-31","kmk":"35/MK/EF.2/2026","peraturan_id":767,"ditetapkan":"2026-07-30","tarif":{"p19":0.6,"p8_2":1.02,"p8_5":1.44,"p13_2":1.85,"p13_3b":2.27,"imbalan":0.6}},{"bulan":"2026-09","mulai":"2026-09-01","akhir":"2026-09-30","kmk":"40/MK/EF.2/2026","peraturan_id":917,"ditetapkan":"2026-08-31","tarif":{"p19":0.6,"p8_2":1.02,"p8_5":1.43,"p13_2":1.85,"p13_3b":2.27,"imbalan":0.6}},{"bulan":"2026-10","mulai":"2026-10-01","akhir":"2026-10-31","kmk":"47/MK/EF.2/2026","peraturan_id":1110,"ditetapkan":"2026-09-30","tarif":{"p19":0.59,"p8_2":1.01,"p8_5":1.42,"p13_2":1.84,"p13_3b":2.26,"imbalan":0.59}},{"bulan":"2026-11","mulai":"2026-11-01","akhir":"2026-11-30","kmk":"52/MK/EF.2/2026","peraturan_id":1249,"ditetapkan":"2026-11-01","tarif":{"p19":0.61,"p8_2":1.02,"p8_5":1.44,"p13_2":1.86,"p13_3b":2.27,"imbalan":0.61}},{"bulan":"2026-12","mulai":"2026-12-01","akhir":"2026-12-31","kmk":"57/MK/EF.2/2026","peraturan_id":1396,"ditetapkan":"2026-11-27","tarif":{"p19":0.64,"p8_2":1.05,"p8_5":1.47,"p13_2":1.89,"p13_3b":2.31,"imbalan":0.64}}],"disusun":"2026-12-22T15:33:17+00:00"};
+const SK={d:null,t:0};
+const SK_GRP={p19:'Pasal 19 ayat (1), (2), (3)',p8_2:'Pasal 8 ayat (2), (2a); Pasal 9 ayat (2a), (2b); Pasal 14 ayat (3)',p8_5:'Pasal 8 ayat (5)',p13_2:'Pasal 13 ayat (2), (2a)',p13_3b:'Pasal 13 ayat (3b)',imbalan:'Imbalan bunga · Pasal 11 (3), 17B (3), (4), 27B (4)'};
+const SK_JNS=[
+ ['9_2a','p8_2','Pasal 9 (2a) · terlambat bayar pajak Masa','Jatuh tempo pembayaran','Tanggal pembayaran',
+  'Tanggal jatuh tempo pembayaran atau penyetoran',
+  'Tanggal pembayaran','UU KUP Pasal 9 ayat (2a)'],
+ ['9_2b','p8_2','Pasal 9 (2b) · terlambat bayar kekurangan SPT Tahunan','Batas penyampaian SPT','Tanggal pembayaran',
+  'Berakhirnya batas waktu penyampaian SPT Tahunan',
+  'Tanggal pembayaran','UU KUP Pasal 9 ayat (2b)'],
+ ['8_2a','p8_2','Pasal 8 (2a) · pembetulan SPT Masa kurang bayar','Jatuh tempo pembayaran','Tanggal pembayaran',
+  'Tanggal jatuh tempo pembayaran',
+  'Tanggal pembayaran','UU KUP Pasal 8 ayat (2a)'],
+ ['8_2','p8_2','Pasal 8 (2) · pembetulan SPT Tahunan kurang bayar','Batas penyampaian SPT','Tanggal pembayaran',
+  'Berakhirnya batas waktu penyampaian SPT Tahunan',
+  'Tanggal pembayaran','UU KUP Pasal 8 ayat (2)'],
+ ['14_3','p8_2','Pasal 14 (3) · STP atas pajak kurang/tidak dibayar','Saat terutang / akhir masa','Tanggal STP terbit',
+  'Saat terutang atau berakhirnya Masa, Bagian Tahun, atau Tahun Pajak',
+  'STP diterbitkan','UU KUP Pasal 14 ayat (3)'],
+ ['19_1','p19','Pasal 19 (1) · ketetapan tidak dilunasi tepat waktu','Jatuh tempo pelunasan','Tgl bayar / STP terbit',
+  'Tanggal jatuh tempo pelunasan',
+  'Tanggal pembayaran atau STP diterbitkan','UU KUP Pasal 19 ayat (1)'],
+ ['19_2','p19','Pasal 19 (2) · angsuran atau penundaan pembayaran','Jatuh tempo semula','Tanggal pembayaran',
+  'Tanggal jatuh tempo pembayaran semula',
+  'Tanggal pembayaran angsuran atau pembayaran yang ditunda','UU KUP Pasal 19 ayat (2)'],
+ ['19_3','p19','Pasal 19 (3) · kekurangan bayar SPT Tahunan yang diperpanjang','Batas penyampaian SPT','Tanggal pembayaran',
+  'Berakhirnya batas waktu penyampaian SPT Tahunan',
+  'Tanggal kekurangan pembayaran dibayar','UU KUP Pasal 19 ayat (3)'],
+ ['8_5','p8_5','Pasal 8 (5) · pengungkapan ketidakbenaran saat pemeriksaan','Batas SPT / jatuh tempo','Tanggal pembayaran',
+  'SPT Tahunan: batas penyampaian berakhir · SPT Masa: jatuh tempo pembayaran',
+  'Tanggal pembayaran','UU KUP Pasal 8 ayat (5)'],
+ ['13_2','p13_2','Pasal 13 (2)/(2a) · SKPKB hasil pemeriksaan','Saat terutang / akhir masa','Tanggal SKPKB terbit',
+  'Saat terutang / berakhirnya Masa, Bagian Tahun, atau Tahun Pajak (ayat 2a: jatuh tempo bayar kembali)',
+  'SKPKB diterbitkan','UU KUP Pasal 13 ayat (2) dan (2a)'],
+ ['13_3b','p13_3b','Pasal 13 (3b) · SKPKB','Saat terutang / akhir masa','Tanggal SKPKB terbit',
+  'Saat terutang atau berakhirnya Masa, Bagian Tahun, atau Tahun Pajak',
+  'SKPKB diterbitkan','UU KUP Pasal 13 ayat (3b)'],
+ ['imb11','imbalan','Imbalan bunga Pasal 11 (3) · restitusi terlambat dikembalikan','Batas terbit SKPKPP','Tgl pengembalian',
+  'Batas penerbitan SKPKPP berakhir (1 bulan sejak permohonan diterima atau SKPLB/SK/putusan terbit)',
+  'Kelebihan pajak dikembalikan','UU KUP Pasal 11 ayat (2) dan (3)'],
+ ['imb17b3','imbalan','Imbalan bunga Pasal 17B (3) · SKPLB terlambat terbit','Batas SKPLB berakhir','Tgl SKPLB terbit',
+  '1 bulan setelah permohonan dianggap dikabulkan (lewat 12 bulan tanpa keputusan)',
+  'SKPLB diterbitkan','UU KUP Pasal 17B ayat (2) dan (3)'],
+ ['imb17b4','imbalan','Imbalan bunga Pasal 17B (4) · bukper tidak dilanjutkan/diputus bebas','Akhir 12 bulan','Tgl SKPLB terbit',
+  'Berakhirnya 12 bulan sejak permohonan restitusi diterima',
+  'SKPLB diterbitkan','UU KUP Pasal 17B ayat (4)'],
+ ['imb27b1','imbalan','Imbalan bunga Pasal 27B (1) · keberatan, banding, PK dikabulkan','Tgl terbit SKP','Tgl keputusan/putusan',
+  'Tanggal penerbitan SKPKB, SKPKBT, SKPLB, atau SKPN',
+  'SK Keberatan, Putusan Banding, atau PK terbit (maks sebesar lebih bayar yang disetujui saat pembahasan akhir)','UU KUP Pasal 27B ayat (1), (2), (4)–(6)'],
+ ['imb27b3','imbalan','Imbalan bunga Pasal 27B (3) · pembetulan, pengurangan, pembatalan','Tgl bayar / terbit SKP','Tgl SK terbit',
+  'SKPKB/SKPKBT/STP: tanggal pembayaran · SKPLB/SKPN: tanggal terbit',
+  'SK Pembetulan, Pengurangan, atau Pembatalan diterbitkan','UU KUP Pasal 27B ayat (3), (4), (7)']];
+/* batas 24 bulan otomatis sesuai pasal (UU KUP s.t.d.t.d. UU Cipta Kerja & UU HPP); tanpa batas: Pasal 17B (3) dan (4) */
+const SK_TANPA_BATAS=new Set(['imb17b3','imb17b4']);
+const skPct=v=>v==null?'–':v.toLocaleString('id-ID',{minimumFractionDigits:2,maximumFractionDigits:2})+'%';
+const skBln=k=>{const[y,m]=k.split('-').map(Number);return BLN[m-1]+' '+y};
+const skIso=dt=>dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');
+function skKini(){const d=SK.d;if(!d||!d.bulan||!d.bulan.length)return null;const t=skIso(new Date());return d.bulan.find(x=>x.mulai<=t&&t<=x.akhir)||d.bulan[d.bulan.length-1]}
+function skPada(iso){const b=SK.d.bulan;return b.find(x=>x.mulai<=iso&&iso<=x.akhir)||null}
+function skJmlBulan(a,b){const A=new Date(a+'T00:00'),B=new Date(b+'T00:00');if(!(B>A))return 0;let n=(B.getFullYear()-A.getFullYear())*12+(B.getMonth()-A.getMonth());if(B.getDate()>A.getDate())n++;return Math.max(1,n)}
+let SKC=lsJ('dbpp.skcalc',{j:'9_2a',p:'',a:'',b:'',c:true});if(SKC.j==='imb'||SKC.j==='imb27b')SKC.j='imb27b1';
+function skMuat(paksa){
+ if(!SK.d){try{const c=lsGet('dbpp.sanksi');SK.d=c?JSON.parse(c):null}catch(_){}
+  const last=x=>x&&x.bulan&&x.bulan.length?x.bulan[x.bulan.length-1].bulan:'';if(!SK.d||last(SANKSI_AWAL)>last(SK.d))SK.d=SANKSI_AWAL;skRender()}
+ if(!paksa&&Date.now()-SK.t<30*6e4)return;SK.t=Date.now();
+ if(typeof UPD_BASE!=='string'||!UPD_BASE)return;
+ fetch(UPD_BASE+'sanksi.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(j&&Array.isArray(j.bulan)&&j.bulan.length){const a=j.bulan[j.bulan.length-1].bulan,b=SK.d&&SK.d.bulan.length?SK.d.bulan[SK.d.bulan.length-1].bulan:'';if(a>=b){SK.d=j;lsSet('dbpp.sanksi',JSON.stringify(j));skRender()}}}).catch(()=>{})}
+function skChart(){const b=SK.d.bulan.filter(x=>x.bulan>='2022-01').slice(-24);if(b.length<2)return'';const W=200,H=34;
+ const row=(k,lab)=>{const v=b.map(x=>x.tarif[k]).filter(x=>x!=null);if(v.length<2)return'';const mn=Math.min(...v),mx=Math.max(...v),sp=mx-mn||.01;
+  const pts=b.map((x,i)=>x.tarif[k]==null?null:[(i/(b.length-1)*W).toFixed(1),(H-3-(x.tarif[k]-mn)/sp*(H-6)).toFixed(1)]).filter(Boolean);const l=pts[pts.length-1];
+  return`<div class="skrw"><span><b>${lab}</b><small>${skPct(mn)} – ${skPct(mx)}</small></span><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="var(--acc)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><circle cx="${l[0]}" cy="${l[1]}" r="3" fill="var(--acc)"/></svg><em>${skPct(v[v.length-1])}</em></div>`};
+ return`<div class="skc skch"><div class="skt"><b>Riwayat tarif</b><small>${skBln(b[0].bulan)} – ${skBln(b[b.length-1].bulan)}</small></div>${row('p8_2','Pasal 8/9/14')}${row('p13_2','Pasal 13 (2)')}${row('p19','Pasal 19')}</div>`}
+function skHitung(){const o=$('skOut');if(!o)return;const J=SK_JNS.find(x=>x[0]===SKC.j)||SK_JNS[0];
+ const pokok=parseFloat(String(SKC.p).replace(/\./g,'').replace(',','.'))||0;let w='';
+ if(!SKC.a||!SKC.b){o.innerHTML=`<small>Sanksi bunga</small><b>Rp 0</b><small>Isi pokok pajak dan kedua tanggal</small>`;$('skW').className='skw';$('skW').textContent='Bagian bulan dihitung 1 bulan. Alat bantu, cocokkan dengan KMK resmi.';return}
+ let n=skJmlBulan(SKC.a,SKC.b);const cap=!SK_TANPA_BATAS.has(J[0])&&n>24;if(cap)n=24;
+ let e=skPada(SKC.a);if(!e){e=skKini();w=`Tarif untuk ${dpFmt(SKC.a)} belum ada di data; dipakai tarif ${skBln(e.bulan)}. Periksa KMK yang berlaku.`}
+ if(SKC.a<'2021-11-01')w='Tanggal mulai sebelum UU HPP berlaku: ketentuan sanksi saat itu berbeda (2% per bulan). Hasil ini hanya perkiraan.';
+ const t=e.tarif[J[1]];if(t==null){o.innerHTML=`<small>Sanksi bunga</small><b>–</b><div class="skw">Tarif ${esc(SK_GRP[J[1]])} tidak tercantum di ${esc(e.kmk)}.</div>`;return}
+ const hasil=Math.round(pokok*t/100*n);
+ o.innerHTML=`<small>${J[1]==='imbalan'?esc(J[2].split(' · ')[0]):'Sanksi bunga · '+esc(J[2].split(' · ')[0])}</small><b>Rp ${hasil.toLocaleString('id-ID')}</b><small>Rp ${pokok.toLocaleString('id-ID')} × ${skPct(t)} × ${n} bulan${cap?' (maks)':''}</small><div class="skrr"${J[5]?' hidden':''}><div><span>Jumlah bulan</span><em>${n}${cap?' (maks)':''}</em></div><div><span>Tarif/bulan</span><em>${skPct(t)}</em></div><div><span>Tarif bulan</span><em>${esc(BLN[+e.bulan.slice(5)-1].slice(0,3)+' '+e.bulan.slice(0,4))}</em></div></div><div class="sktot"><span>${J[1]==='imbalan'?'Pokok + imbalan':'Pokok + sanksi'}</span><b>Rp ${(pokok+hasil).toLocaleString('id-ID')}</b></div>`;
+ $('skW').hidden=!!(J[5]&&!w);$('skW').className='skw'+(w?' warn':'');$('skW').textContent=w||`Tarif ${e.kmk} (berlaku pada tanggal mulai). Bagian bulan dihitung 1 bulan. Alat bantu, cocokkan dengan KMK resmi.`}
+function skRender(){const d=SK.d,k=skKini();if(!d||!k||!$('skB'))return;const i=d.bulan.indexOf(k),pv=i>0?d.bulan[i-1]:null;
+ const t=skIso(new Date()),lama=t>k.akhir;
+ $('skH').textContent='Tarif sanksi · '+skBln(k.bulan);$('skK').textContent=k.kmk;
+ $('skBig').innerHTML=`${skPct(k.tarif.p8_2)}<small class="nwj">per bulan · Pasal 8 (2), 9 (2a)(2b), 14 (3)${lama?' · KMK bulan ini belum terbaca':''}</small>`;
+ $('skM1').textContent=skPct(k.tarif.p19);$('skM2').textContent=skPct(k.tarif.p13_2);
+ const ch=key=>{if(!pv||pv.tarif[key]==null||k.tarif[key]==null)return'';const x=Math.round((k.tarif[key]-pv.tarif[key])*100)/100;return`<i class="${x>0?'kxn':x<0?'kxt':''}">${x>0?'▲ ':x<0?'▼ ':''}${x?Math.abs(x).toLocaleString('id-ID',{minimumFractionDigits:2}):'tetap'}</i>`};
+  $('skB').innerHTML=`<div class="skc" id="skCalc"><div class="skt"><b>Kalkulator sanksi bunga</b><small id="skCap"></small></div><div class="skf">
+ <label>Jenis sanksi<select id="skJ">${SK_JNS.map(x=>`<option value="${x[0]}"${x[0]===SKC.j?' selected':''}>${esc(x[2])}</option>`).join('')}</select></label>
+ <label>Pokok pajak (Rp)<input id="skP" inputmode="numeric" enterkeyhint="done" placeholder="0" autocomplete="off" value="${SKC.p?(+String(SKC.p).replace(/\D/g,'')).toLocaleString('id-ID'):''}"></label>
+ <div class="sk2"><label><span id="skAL"></span><button type="button" class="dpb" data-dp="skA" data-s="1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span></span></button><input id="skA" type="hidden" value="${SKC.a}"></label>
+ <label><span id="skBL"></span><button type="button" class="dpb" data-dp="skBt" data-s="1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span></span></button><input id="skBt" type="hidden" value="${SKC.b}"></label></div><div class="ski" id="skI" hidden></div></div>
+ <div class="skr" id="skOut"></div><div class="skw" id="skW"></div></div>
+`;
+ const J=()=>SK_JNS.find(x=>x[0]===SKC.j)||SK_JNS[0];const lbl=()=>{const j=J();$('skAL').textContent=j[3];$('skBL').textContent=j[4];$('skCap').textContent=SK_TANPA_BATAS.has(j[0])?'Tanpa batas bulan':'Maks 24 bulan';const I=$('skI');skIH();if(j[5]){I.hidden=false;I.innerHTML=skInfo(j)}else{I.hidden=true;I.innerHTML=''}};lbl();dpSync();
+ const simpan=()=>{lsSet('dbpp.skcalc',JSON.stringify(SKC));skHitung()};
+ $('skJ').addEventListener('change',e=>{SKC.j=e.target.value;lbl();simpan()});
+ $('skP').addEventListener('input',e=>{const raw=e.target.value.replace(/\D/g,'');SKC.p=raw;const f=raw?(+raw).toLocaleString('id-ID'):'';if(e.target.value!==f){e.target.value=f}simpan()});
+ $('skP').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
+ $('skA').addEventListener('change',e=>{SKC.a=e.target.value;simpan()});$('skBt').addEventListener('change',e=>{SKC.b=e.target.value;simpan()});
+ $('skB').querySelectorAll('.dpb').forEach(b=>b.addEventListener('click',()=>{dpOpen(b.dataset.dp);$('dp').firstElementChild.dataset.p='4';$('dpX').hidden=true}));
+ skHitung()}
+function skInfo(j){return`<div><i>Mulai</i><p>${esc(j[5])}</p></div><div><i>Sampai</i><p>${esc(j[6])}</p></div><small>${esc(j[7])} · ${SK_TANPA_BATAS.has(j[0])?'tanpa batas 24 bulan':'maks 24 bulan'} · bagian bulan = 1 bulan</small>`}
+function skIH(){const I=$('skI');if(!I||!I.offsetWidth&&!I.parentNode.offsetWidth)return;const w=I.parentNode.clientWidth;if(skIH.w===w&&I.style.minHeight)return;skIH.w=w;
+ const c=I.cloneNode(false);c.hidden=false;c.removeAttribute('id');c.style.cssText='position:absolute;visibility:hidden;left:0;top:0;min-height:0;width:'+w+'px';I.parentNode.appendChild(c);
+ let mx=0;SK_JNS.forEach(j=>{if(!j[5])return;c.innerHTML=skInfo(j);mx=Math.max(mx,c.offsetHeight)});c.remove();if(mx)I.style.minHeight=mx+'px'}
+addEventListener('resize',()=>{skIH.w=0;try{skIH()}catch(_){}});
+function skKe(j){SKC.j=j;lsSet('dbpp.skcalc',JSON.stringify(SKC));skRender();const c=$('skCalc');if(c)$('skS').scrollTo({top:c.offsetTop-8,behavior:'smooth'});haptic('tick')}
+$('skBig').addEventListener('click',()=>skKe('9_2a'));
+document.querySelectorAll('[data-sk]').forEach(b=>b.addEventListener('click',()=>skKe(b.dataset.sk==='p19'?'19_1':'13_2')));
+function brpBuka(){$('brP').classList.add('on');$('brP').setAttribute('aria-hidden','false');lockBase();haptic('tick');brMuat();requestAnimationFrame(()=>placeSth($('segBr')));setTimeout(()=>placeSth($('segBr')),450)}
+function brpTutup(){$('brP').classList.remove('on');$('brP').setAttribute('aria-hidden','true');lockBase()}
+$('brPBk').innerHTML=ic('back',20);$('brPBk').addEventListener('click',brpTutup);
+setTimeout(()=>{try{skMuat()}catch(_){}},0);
 function brTop(all){return all.find(b=>b.kategori==='kebijakan')||all[0]}
 /* berita yang halamannya galat di pajak.go.id (mis. 500) dilewati: disembunyikan 3 hari, lalu dicoba lagi */
 let BRRUSAK=lsJ('dbpp.brrusak',{});(()=>{const t=Date.now();let u=0;for(const k in BRRUSAK)if(t-BRRUSAK[k]>3*864e5){delete BRRUSAK[k];u=1}if(u)lsSet('dbpp.brrusak',JSON.stringify(BRRUSAK))})();
@@ -2326,7 +2644,7 @@ function agDwVal(){const dd=$('agDd'),m=$('agDm')._k||0,y=AGDW.y0+($('agDy')._k|
 /* kalender pilih tanggal bertema aplikasi */
 const DP={el:null,y:0,m:0};const HS=['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
 function dpFmt(v){if(!v)return'';const d=new Date(v+'T00:00');return HS[d.getDay()]+', '+d.getDate()+' '+BLN[d.getMonth()].slice(0,3)+' '+d.getFullYear()}
-function dpSync(){document.querySelectorAll('.dpb').forEach(b=>{b.lastChild.textContent=dpFmt($(b.dataset.dp).value)})}
+function dpSync(){document.querySelectorAll('.dpb').forEach(b=>{const v=$(b.dataset.dp).value;b.lastChild.textContent=b.dataset.s&&v?dpFmt(v).replace(/^[^,]+, /,''):dpFmt(v)})}
 function dpDraw(dir){const g=$('dpG'),y=DP.y,m=DP.m,v=$(DP.el).value,td=ymd(new Date());$('dpY').textContent=y;$('dpM').textContent=BLN[m];
  const f=(new Date(y,m,1).getDay()+6)%7;let h='';for(let i=0;i<42;i++){const d=new Date(y,m,1-f+i),k=ymd(d);
   h+=`<button type="button" class="dpd${d.getMonth()!==m?' o':''}${d.getDay()===0||libur(d)?' su':''}${k===td?' t':''}${k===v?' s':''}" data-v="${k}">${d.getDate()}</button>`}
@@ -2411,7 +2729,7 @@ function go(i,silent){
  if(S.fx==='fade'&&prev!==i&&!silent){const s=track.querySelectorAll(":scope>.slide")[i];s&&s.animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'})}
  for(let j=0;j<N;j++){$('tab'+j).setAttribute('aria-selected',j===i);const sl=track.querySelectorAll(":scope>.slide")[j];if(sl)sl.inert=j!==i}
  $('thumb').style.transform=`translateX(${i*100}%)`;
- clearTimeout(go.t);go.t=setTimeout(()=>{if(S.slide===2)renderFormulir();if(S.slide===3)renderSimpan();if(S.slide===4)brMuat();persist()},silent?0:440);
+ clearTimeout(go.t);go.t=setTimeout(()=>{if(S.slide===2)renderFormulir();if(S.slide===3)renderSimpan();if(S.slide===4)skMuat();persist()},silent?0:440);
 }
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)});
 /* seret jari di atas tab: pilihan mengikuti jari */
@@ -2843,7 +3161,7 @@ function openKp(id){const k=$(id);if(id==='sc')scMax();k.classList.add('on');loc
 function closeKp(id,now){if(id==='sc')scUndo();if(id==='ps'&&!now&&$('ps').classList.contains('on')){cfOutro(()=>closeKp('ps',true));return}if(id==='fv'){$('fv').classList.remove('on');closeForm();return}if(id==='ps'&&CF.noting!=null)closeNote();$(id).classList.remove('on');lockBase();if(id==='ps'){CFS=[];setTimeout(()=>{if(S.slide===3)renderSimpan();bzRender();tpHero()},480)}}
 document.querySelectorAll('.kp:not(.cfx)').forEach(k=>k.addEventListener('click',e=>{if(e.target!==k)return;if(k.id==='ag'){const x=document.activeElement;if(x&&/^(INPUT|TEXTAREA|SELECT)$/.test(x.tagName))x.blur();return}closeKp(k.id)}));
 document.querySelectorAll('[data-close]').forEach(b=>{if(b.classList.contains('x'))b.innerHTML=ic('x',16);b.addEventListener('click',()=>closeKp(b.dataset.close))});
-function lockBase(){const on=document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on');['.top','.tabs','#view'].forEach(s=>{const e=document.querySelector(s);if(on)e.setAttribute('inert','');else e.removeAttribute('inert')})}
+function lockBase(){const on=document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on,.kxo.on');['.top','.tabs','#view'].forEach(s=>{const e=document.querySelector(s);if(on)e.setAttribute('inert','');else e.removeAttribute('inert')})}
 
 /* klik global: buka peraturan, aksi */
 document.addEventListener('click',e=>{
@@ -2960,7 +3278,8 @@ const FMK=[['keberatan','Keberatan dan sanksi',/keberatan|pengurangan|penghapusa
 const FMKO=['pbb','meterai','bc','keberatan','bayar','daftar','periksa'];
 function fmKat(x){const t=norm(x.judul+' '+(x.kelompok||''));for(const k of FMKO){const r=FMK.find(z=>z[0]===k);if(r[2].test(t))return k}return 'lain'}
 /* halaman daftar isi lampiran (judul berisi beberapa "contoh format") bukan formulir */
-function fmSemua(){return (DB.lampiran||[]).filter(l=>l.file&&l.jenis!=='naskah'&&!((String(l.judul||'').match(/(contoh\s+)?format\b/gi)||[]).length>1||/,\s*contoh\s+format\b/i.test(l.judul||'')))}
+/* formulir hanya dari peraturan yang masih berlaku: bila peraturannya dicabut, formulirnya tidak ditampilkan */
+function fmSemua(){return (DB.lampiran||[]).filter(l=>l.file&&l.jenis!=='naskah'&&(per(l.peraturan_id)||{}).status!=='Dicabut'&&!((String(l.judul||'').match(/(contoh\s+)?format\b/gi)||[]).length>1||/,\s*contoh\s+format\b/i.test(l.judul||'')))}
 const FM={k:'semua'};
 function fmNo(p){const n=String(p.nomor_lengkap||'');const m=n.match(/^(\w+)\s+(\d+)\s+Tahun\s+(\d{4})$/i);return m?`${m[1]} ${m[2]}/${m[3]}`:n}
 function fmHal(x){const m=String(x.halaman||'').match(/(\d+)\s*[–-]\s*(\d+)/);if(m)return(+m[2]-+m[1]+1)+' halaman';const n=String(x.halaman||'').match(/(\d+)/);return n?'1 halaman':''}
@@ -3140,6 +3459,8 @@ $('dscOk').addEventListener('click',()=>{lsSet(DISC_KEY,new Date().toISOString()
 /* tombol kembali (Esc / tombol back Android) — tutup lapisan paling atas dulu */
 function backAct(){
  if(!$('dsc').classList.contains('on')&&!document.documentElement.classList.contains('needdisc')){
+  if($('kr').classList.contains('on'))return krTutup(),true;
+  if($('brP').classList.contains('on')&&!$('brD').classList.contains('on'))return brpTutup(),true;
   if($('dp').classList.contains('on'))return dpClose(),true;
   if($('fv').classList.contains('on'))return closeForm(),true;
   if($('ps').classList.contains('on')&&CF.noting!=null)return closeNote(),true;

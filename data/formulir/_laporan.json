@@ -1,430 +1,93 @@
 [
  {
-  "id": 3491,
-  "peraturan": "PMK 239 Tahun 2010",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/3e1a605a-9419-4656-9d28-c4078a1f4648/239~PMK.011~2010Per.pdf",
+  "id": 1828,
+  "peraturan": "PER-1/PJ/2022",
+  "pdf": "naskah/1828.pdf",
   "coba": [
-   "JDIH Kemenkeu (239-pmk-011-2010): 1/1 berkas"
+   "unggahan manual"
   ],
   "ok": true,
-  "formulir": 0,
-  "halaman": 0,
-  "ukuran_kb": 0,
-  "contoh": []
+  "formulir": 68,
+  "halaman": 218,
+  "ukuran_kb": 24581,
+  "contoh": [
+   "Contoh format surat perintah penagihan seketika dan sekaligus",
+   "Contoh format surat teguran",
+   "Contoh format surat paksa",
+   "Contoh format pengumuman surat paksa di media massa",
+   "Contoh format berita acara pemberitahuan surat paksa",
+   "Contoh format surat perintah melaksanakan penyitaan",
+   "Contoh format berita acara pelaksanaan sita",
+   "Contoh format lampiran berita acara pelaksanaan sita",
+   "Contoh format segel sita",
+   "Contoh format berita acara tidak ditemukan objek sita",
+   "Contoh format surat pemberitahuan penyitaan dan permohonan pencatatan sita barang bergerak yang terdaftar",
+   "Contoh format surat pemberitahuan penyitaan dan permohonan pencatatan sita barang tidak bergerak",
+   "Contoh format surat peringatan penyitaan piutang untuk pelunasan utang pajak",
+   "Contoh format surat pemberitahuan penyitaan piutang",
+   "Contoh format surat pemberitahuan kepada aparat penegak hukum tentang barang milik penanggung pajak yang telah disita se",
+   "Contoh format surat permintaan menetapkan atau menjadikan barang yang telah disita sebagai jaminan pelunasan utang pajak",
+   "Contoh format berita acara persetujuan pengalihan hak menagih piutang kepada pejabat",
+   "Contoh format akta persetujuan pengalihan hak penyertaan modal (akta bawah tangan)",
+   "Contoh format surat permintaan pemblokiran harta kekayaan penanggung pajak yang tersimpan pada ljk sektor perbankan, ljk",
+   "Contoh format surat permintaan pemblokiran harta kekayaan bukan penanggung pajak yang tersimpan pada ljk sektor perbanka",
+   "Contoh format berita acara pemblokiran/dokumen yang dipersamakan",
+   "Contoh format surat permintaan informasi dan/atau bukti atau keterangan dalam rangka pelaksanaan ketentuan peraturan per",
+   "Contoh format penyampaian informasi nomor rekening dan saldo harta kekayaan sehubungan pemblokiran harta kekayaan yang t",
+   "Contoh format penyampaian informasi nomor rekening dan saldo harta kekayaan sehubungan pemblokiran harta kekayaan yang t",
+   "Contoh format penyampaian informasi rincian transaksi atas rekening keuangan pada ljk sektor perbankan, ljk sektor peras",
+   "Contoh format tanda terima informasi dan/atau bukti atau keterangan dari ljk sektor perbankan, ljk sektor perasuransian,",
+   "Contoh format surat permohonan penggunaan harta kekayaan yang diblokir untuk membayar utang pajak dan biaya penagihan pa",
+   "Contoh format surat permintaan pemindahbukuan dari pihak pemilik harta kekayaan yang diblokir kepada pihak ljk sektor pe",
+   "Contoh format surat permintaan pencabutan blokir dan pemindahbukuan harta kekayaan yang tersimpan pada ljk sektor perban",
+   "Contoh format surat permintaan pencabutan blokir pada ljk sektor perbankan, ljk sektor perasuransian, ljk lainnya, dan/a"
+  ]
  },
  {
-  "id": 3522,
-  "peraturan": "PMK 249 Tahun 2010",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/af41a770-1a5d-41f1-819c-be72c54a2767/249~PMK.05~2010Per.pdf",
+  "id": 1804,
+  "peraturan": "PER-1/PJ/2024",
+  "pdf": "naskah/1804.pdf",
   "coba": [
-   "JDIH Kemenkeu (249-pmk-05-2010): 1/1 berkas"
+   "unggahan manual"
   ],
   "ok": true,
-  "formulir": 0,
-  "halaman": 0,
-  "ukuran_kb": 0,
-  "contoh": []
+  "formulir": 11,
+  "halaman": 35,
+  "ukuran_kb": 603,
+  "contoh": [
+   "Contoh format dokumen dalam pemeriksaan bukti permulaan di bidang perpajakan",
+   "Contoh format berita acara peminjaman berkas/bahan bukti dari Wajib Pajak melalui pemeriksa pajak",
+   "Contoh format surat peminjaman bahan bukti (pemeriksaan bukti permulaan secara terbuka)",
+   "Contoh format surat peringatan i",
+   "Contoh format surat peringatan ii",
+   "Contoh format tanda terima pengembalian bahan bukti",
+   "Contoh format surat permintaan keterangan dan/atau bukti",
+   "Contoh format surat pengungkapan ketidakbenaran perbuatan - sebelum surat pemberitahuan hasil pemeriksaan bukti permulaa",
+   "Contoh format surat pengungkapan ketidakbenaran perbuatan – setelah surat pemberitahuan hasil pemeriksaan bukti permulaa",
+   "Contoh format bukti penerimaan elektronik surat pengungkapan ketidakbenaran perbuatan",
+   "Contoh format pemberitahuan kepada Wajib Pajak bahwa surat/pembayaran Wajib Pajak tidak diakui sebagai pengungkapan keti"
+  ]
  },
  {
-  "id": 4595,
-  "peraturan": "14/PJ/2010",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4644,
-  "peraturan": "3/PJ/2010",
-  "pdf": null,
+  "id": 2465,
+  "peraturan": "PER-7/PJ/2024",
+  "pdf": "naskah/2465.pdf",
   "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
+   "unggahan manual"
   ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 2037,
-  "peraturan": "PER-19/PJ/2009",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 2215,
-  "peraturan": "PER-3/PJ/2009",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 2449,
-  "peraturan": "PER-60/PJ/2009",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4622,
-  "peraturan": "22/PJ/2009",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4635,
-  "peraturan": "26/PJ/2009",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4650,
-  "peraturan": "34/PJ/2009",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 3130,
-  "peraturan": "PMK 164 Tahun 2008",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 3338,
-  "peraturan": "PMK 206 Tahun 2008",
-  "pdf": null,
-  "coba": [
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4619,
-  "peraturan": "2/PJ/2008",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4641,
-  "peraturan": "29/PJ/2008",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4643,
-  "peraturan": "3/PJ/2008",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4655,
-  "peraturan": "39/PJ/2008",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 1993,
-  "peraturan": "PER-161/PJ/2007",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 2035,
-  "peraturan": "PER-180/PJ/2007",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 3750,
-  "peraturan": "PMK 47 Tahun 2007",
-  "pdf": null,
-  "coba": [
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4587,
-  "peraturan": "116/PJ/2007",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4706,
-  "peraturan": "81/PJ/2007",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 1991,
-  "peraturan": "PER-160/PJ/2006",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4583,
-  "peraturan": "104/PJ/2006",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4600,
-  "peraturan": "147/PJ/2006",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4605,
-  "peraturan": "159/PJ/2006",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4614,
-  "peraturan": "173/PJ/2006",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4615,
-  "peraturan": "175/PJ/2006",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4616,
-  "peraturan": "176/PJ/2006",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4144,
-  "peraturan": "PMK 97 Tahun 2005",
-  "pdf": null,
-  "coba": [
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "JDIH Kemenkeu (fulltext): 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas",
-   "lampiran pajak.go.id: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 4598,
-  "peraturan": "145/PJ/2005",
-  "pdf": null,
-  "coba": [
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
-  ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 748,
-  "peraturan": "343/KMK.01/2003",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 1205,
-  "peraturan": "504/KMK.01/2000",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 1707,
-  "peraturan": "856/KMK.01/1993",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
- },
- {
-  "id": 1632,
-  "peraturan": "755/KMK.015/1992",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+  "ok": true,
+  "formulir": 8,
+  "halaman": 41,
+  "ukuran_kb": 654,
+  "contoh": [
+   "Contoh format formulir pendaftaran lembaga keuangan pelapor dan lembaga keuangan nonpelapor",
+   "Contoh format surat keterangan terdaftar sebagai lembaga keuangan",
+   "Contoh format surat pemberitahuan perubahan data lembaga keuangan",
+   "Contoh format surat permohonan pencabutan status terdaftar sebagai lembaga keuangan pelapor atau lembaga keuangan nonpel",
+   "Contoh format surat keputusan dan surat penolakan pencabutan status terdaftar sebagai lembaga keuangan pelapor atau lemb",
+   "Contoh format surat pernyataan penyampaian laporan yang berisi informasi keuangan",
+   "Contoh format tanda terima",
+   "Contoh format surat permintaan penjelasan atas laporan yang berisi informasi keuangan secara otomatis"
+  ]
  }
 ]

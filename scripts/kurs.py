@@ -115,6 +115,8 @@ def main():
         if d and (not lama.get('mulai') or d['mulai'] > lama['mulai']): baru = d; print('kurs: dari KMK di database', d['kmk'])
     if not baru:
         print('kurs: tidak ada data baru'); return
+    if lama.get('mulai') and baru['mulai'] < lama['mulai']:
+        print('kurs: data sumber lebih lama dari yang tersimpan, dilewati'); return
     # bila sumber resmi tidak mencantumkan perubahan, hitung dari periode sebelumnya
     if lama.get('kurs') and lama.get('mulai') and lama['mulai'] < baru['mulai']:
         pv = {r['kode']: r['nilai'] for r in lama['kurs']}

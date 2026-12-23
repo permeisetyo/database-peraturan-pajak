@@ -50,6 +50,12 @@ def bangun():
         if lama and (lama.get('ditetapkan') or '') > (p.get('tgl_ditetapkan') or ''): continue
         hasil[kunci] = {'bulan': kunci, 'mulai': a.isoformat(), 'akhir': b.isoformat(), 'kmk': p['nomor_lengkap'],
                         'peraturan_id': p['id'], 'ditetapkan': p.get('tgl_ditetapkan'), 'tarif': tarif}
+    # bulan yang tabel tarifnya tidak ada di teks pasal: isi dari data/sanksi_tambahan.json (disalin dari pajak.go.id)
+    f = os.path.join(ROOT, 'data', 'sanksi_tambahan.json')
+    if os.path.exists(f):
+        for x in json.load(open(f, encoding='utf8')).get('bulan', []):
+            if x.get('bulan') and x['bulan'] not in hasil:
+                hasil[x['bulan']] = {k: x[k] for k in ('bulan', 'mulai', 'akhir', 'kmk', 'peraturan_id', 'ditetapkan', 'tarif') if k in x}
     return [hasil[k] for k in sorted(hasil)]
 
 

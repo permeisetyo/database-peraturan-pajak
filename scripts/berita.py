@@ -174,7 +174,11 @@ def main():
 
 
 if __name__ == '__main__':
-    try: main()
+    # Tab Berita sudah diganti Sanksi: penarikan berita (dan ringkasan AI yang memakai kredit API) dimatikan.
+    # Nyalakan lagi dengan variabel lingkungan BERITA_AKTIF=1 bila nanti dipakai aplikasi berita terpisah.
+    try:
+        if os.environ.get('BERITA_AKTIF') == '1': main()
+        else: print('berita: dilewati (BERITA_AKTIF bukan 1), hanya kurs yang diperbarui')
     finally:
         # kurs pajak mingguan ikut diperbarui setiap kali berita ditarik (tiap 3 jam)
         try:

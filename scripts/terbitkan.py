@@ -95,6 +95,17 @@ RELASI_TAMBAHAN = [
     ('PMK 172 Tahun 2023', 'PMK 213 Tahun 2016', 'MENCABUT'),   # transfer pricing: dokumentasi TP
     ('PMK 172 Tahun 2023', 'PMK 22 Tahun 2020', 'MENCABUT'),    # APA
     ('PMK 172 Tahun 2023', 'PMK 49 Tahun 2019', 'MENCABUT'),    # MAP
+    ('45/PMK.010/2022', '24/PMK.010/2017', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('70/PMK.04/2021', '124/PMK.04/2019', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('48/PMK.010/2022', '18/PMK.010/2018', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('PP 10 Tahun 2023', 'PP 64 Tahun 2013', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('KEP-8/PJ/2023', '30/PJ/2009', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('PER-2/PJ/2015', '34/PJ/2008', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('PER-32/PJ/2016', '4/PJ/2008', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('PER-20/PJ/2013', '44/PJ/2008', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('PER-49/PJ/2010', '48/PJ/2008', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('PER-32/PJ/2016', '5/PJ/2008', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
+    ('PER-64/PJ/2010', '50/PJ/2008', 'MENCABUT'),   # tinjauan status 23-12-2026: kalimat pencabutan di pasal penutup
 ]
 
 def koreksi_relasi(db, jkode):

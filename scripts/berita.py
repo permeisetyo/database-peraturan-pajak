@@ -174,4 +174,10 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try: main()
+    finally:
+        # kurs pajak mingguan ikut diperbarui setiap kali berita ditarik (tiap 3 jam)
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import kurs; kurs.main()
+        except Exception as e: print('kurs gagal:', e)

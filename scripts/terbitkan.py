@@ -424,6 +424,15 @@ def main():
     brt = os.path.join(ROOT, 'data', 'berita.json')
     if os.path.exists(brt):
         shutil.copyfile(brt, os.path.join(DIST, 'berita.json'))
+    try:   # tarif bunga sanksi bulanan disusun dari KMK di database (scripts/sanksi.py)
+        import sanksi; sanksi.main()
+    except Exception as e: print('sanksi gagal:', e)
+    snk = os.path.join(ROOT, 'data', 'sanksi.json')
+    if os.path.exists(snk):
+        shutil.copyfile(snk, os.path.join(DIST, 'sanksi.json'))
+    krs = os.path.join(ROOT, 'data', 'kurs.json')   # kurs pajak mingguan (scripts/kurs.py)
+    if os.path.exists(krs):
+        shutil.copyfile(krs, os.path.join(DIST, 'kurs.json'))
     app = os.path.join(ROOT, 'app', 'index.html')
     if os.path.exists(app):
         html = open(app, encoding='utf8').read()

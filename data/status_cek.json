@@ -1,7 +1,7 @@
 {
  "terakhir": {
   "PMK": {
-   "2026": 89
+   "2026": 93
   },
   "PP": {
    "2026": 30
@@ -20,12 +20,6 @@
   {
    "kode": "PMK",
    "nomor": 46,
-   "tahun": 2026,
-   "sejak": "2026-12-15"
-  },
-  {
-   "kode": "PMK",
-   "nomor": 86,
    "tahun": 2026,
    "sejak": "2026-12-15"
   },
@@ -148,9 +142,20 @@
    "nomor": 3,
    "tahun": 2026,
    "sejak": "2026-12-15"
+  },
+  {
+   "kode": "PMK",
+   "nomor": 92,
+   "tahun": 2026,
+   "sejak": "2026-12-23"
   }
  ],
  "riwayat": [
+  {
+   "tanggal": "2026-12-23",
+   "baru": 2,
+   "tidak_relevan": 2
+  },
   {
    "tanggal": "2026-12-22",
    "baru": 0,

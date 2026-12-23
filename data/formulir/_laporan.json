@@ -69,11 +69,25 @@
   ]
  },
  {
-  "id": 246,
-  "peraturan": "138/KMK.014/2000",
-  "pdf": null,
-  "coba": [],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+  "id": 2465,
+  "peraturan": "PER-7/PJ/2024",
+  "pdf": "naskah/2465.pdf",
+  "coba": [
+   "unggahan manual"
+  ],
+  "ok": true,
+  "formulir": 8,
+  "halaman": 41,
+  "ukuran_kb": 654,
+  "contoh": [
+   "Contoh format formulir pendaftaran lembaga keuangan pelapor dan lembaga keuangan nonpelapor",
+   "Contoh format surat keterangan terdaftar sebagai lembaga keuangan",
+   "Contoh format surat pemberitahuan perubahan data lembaga keuangan",
+   "Contoh format surat permohonan pencabutan status terdaftar sebagai lembaga keuangan pelapor atau lembaga keuangan nonpel",
+   "Contoh format surat keputusan dan surat penolakan pencabutan status terdaftar sebagai lembaga keuangan pelapor atau lemb",
+   "Contoh format surat pernyataan penyampaian laporan yang berisi informasi keuangan",
+   "Contoh format tanda terima",
+   "Contoh format surat permintaan penjelasan atas laporan yang berisi informasi keuangan secara otomatis"
+  ]
  }
 ]

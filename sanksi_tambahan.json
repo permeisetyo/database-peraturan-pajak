@@ -1,0 +1,486 @@
+{
+ "catatan": "Tarif dari halaman resmi pajak.go.id untuk KMK yang teks pasalnya di database belum memuat tabel tarif. Dipakai sanksi.py hanya untuk bulan yang tidak terbaca dari database.",
+ "bulan": [
+  {
+   "bulan": "2020-12",
+   "mulai": "2020-12-01",
+   "akhir": "2020-12-31",
+   "kmk": "52/KM.10/2020",
+   "peraturan_id": 4877,
+   "ditetapkan": "2020-11-30",
+   "tarif": {
+    "p19": 0.53,
+    "p8_2": 0.94,
+    "p8_5": 1.36,
+    "p13_2": 1.78,
+    "imbalan": 0.57
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/ob1jLDwlVB-52-km-10-2020"
+  },
+  {
+   "bulan": "2021-01",
+   "mulai": "2021-01-01",
+   "akhir": "2021-01-31",
+   "kmk": "57/KMK.10/2020",
+   "peraturan_id": 1395,
+   "ditetapkan": "2020-12-29",
+   "tarif": {
+    "p19": 0.51,
+    "p8_2": 0.93,
+    "p8_5": 1.34,
+    "p13_2": 1.76,
+    "imbalan": 0.51
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/We1ok671rQ-57-kmk-10-2020"
+  },
+  {
+   "bulan": "2021-02",
+   "mulai": "2021-02-01",
+   "akhir": "2021-02-28",
+   "kmk": "7/KMK.10/2021",
+   "peraturan_id": 1607,
+   "ditetapkan": "2021-01-26",
+   "tarif": {
+    "p19": 0.51,
+    "p8_2": 0.92,
+    "p8_5": 1.34,
+    "p13_2": 1.76,
+    "imbalan": 0.51
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/vN1OXVedJn-7-kmk-10-2021"
+  },
+  {
+   "bulan": "2021-03",
+   "mulai": "2021-03-01",
+   "akhir": "2021-03-31",
+   "kmk": "13/KM.10/2021",
+   "peraturan_id": 4723,
+   "ditetapkan": "2021-02-23",
+   "tarif": {
+    "p19": 0.52,
+    "p8_2": 0.94,
+    "p8_5": 1.35,
+    "p13_2": 1.77,
+    "imbalan": 0.52
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/5k3gXPG1BL-13-km-10-2021"
+  },
+  {
+   "bulan": "2021-04",
+   "mulai": "2021-04-01",
+   "akhir": "2021-04-30",
+   "kmk": "20/KM.10/2021",
+   "peraturan_id": 4764,
+   "ditetapkan": "2021-03-30",
+   "tarif": {
+    "p19": 0.56,
+    "p8_2": 0.97,
+    "p8_5": 1.39,
+    "p13_2": 1.81,
+    "imbalan": 0.56
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/ob1jLwJlVB-20-km-10-2021"
+  },
+  {
+   "bulan": "2021-05",
+   "mulai": "2021-05-01",
+   "akhir": "2021-05-31",
+   "kmk": "25/KM.10/2021",
+   "peraturan_id": 4781,
+   "ditetapkan": "2021-04-26",
+   "tarif": {
+    "p19": 0.55,
+    "p8_2": 0.96,
+    "p8_5": 1.38,
+    "p13_2": 1.8,
+    "imbalan": 0.55
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/ob1jLwOlVB-25-km-10-2021"
+  },
+  {
+   "bulan": "2021-06",
+   "mulai": "2021-06-01",
+   "akhir": "2021-06-30",
+   "kmk": "30/KM.10/2021",
+   "peraturan_id": 4802,
+   "ditetapkan": "2021-05-28",
+   "tarif": {
+    "p19": 0.54,
+    "p8_2": 0.95,
+    "p8_5": 1.37,
+    "p13_2": 1.79,
+    "imbalan": 0.54
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/AMdwZea18z-30-km-10-2021"
+  },
+  {
+   "bulan": "2021-07",
+   "mulai": "2021-07-01",
+   "akhir": "2021-07-31",
+   "kmk": "38/KM.10/2021",
+   "peraturan_id": 4828,
+   "ditetapkan": "2021-06-29",
+   "tarif": {
+    "p19": 0.54,
+    "p8_2": 0.95,
+    "p8_5": 1.37,
+    "p13_2": 1.79,
+    "imbalan": 0.54
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/ob1jkg4dVB-38-km-10-2021"
+  },
+  {
+   "bulan": "2021-08",
+   "mulai": "2021-08-01",
+   "akhir": "2021-08-31",
+   "kmk": "43/KM.10/2021",
+   "peraturan_id": 4848,
+   "ditetapkan": "2021-07-27",
+   "tarif": {
+    "p19": 0.54,
+    "p8_2": 0.95,
+    "p8_5": 1.37,
+    "p13_2": 1.79,
+    "imbalan": 0.54
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/vb1kxybdgO-43-km-10-2021"
+  },
+  {
+   "bulan": "2021-09",
+   "mulai": "2021-09-01",
+   "akhir": "2021-09-30",
+   "kmk": "49/KM.10/2021",
+   "peraturan_id": 4865,
+   "ditetapkan": "2021-08-31",
+   "tarif": {
+    "p19": 0.52,
+    "p8_2": 0.94,
+    "p8_5": 1.36,
+    "p13_2": 1.77,
+    "imbalan": 0.52
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/4O1agyplPG-49-km-10-2021"
+  },
+  {
+   "bulan": "2021-10",
+   "mulai": "2021-10-01",
+   "akhir": "2021-10-31",
+   "kmk": "54/KM.10/2021",
+   "peraturan_id": 4892,
+   "ditetapkan": "2021-09-28",
+   "tarif": {
+    "p19": 0.51,
+    "p8_2": 0.93,
+    "p8_5": 1.34,
+    "p13_2": 1.76,
+    "imbalan": 0.51
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/ERlXGLMdMz-54-km-10-2021"
+  },
+  {
+   "bulan": "2021-11",
+   "mulai": "2021-11-01",
+   "akhir": "2021-11-30",
+   "kmk": "60/KM.10/2021",
+   "peraturan_id": 4918,
+   "ditetapkan": "2021-10-28",
+   "tarif": {
+    "p19": 0.51,
+    "p8_2": 0.93,
+    "p8_5": 1.35,
+    "p13_2": 1.76,
+    "imbalan": 0.51
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/o0lEj5Q3DZ-60-km-10-2021"
+  },
+  {
+   "bulan": "2022-01",
+   "mulai": "2022-01-01",
+   "akhir": "2022-01-31",
+   "kmk": "70/KM.10/2021",
+   "peraturan_id": 4933,
+   "ditetapkan": "2021-12-28",
+   "tarif": {
+    "p19": 0.52,
+    "p8_2": 0.94,
+    "p8_5": 1.36,
+    "p13_2": 1.77,
+    "p13_3b": 2.19,
+    "imbalan": 0.52
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/bJ38oLPlWY-70-km-10-2021"
+  },
+  {
+   "bulan": "2022-02",
+   "mulai": "2022-02-01",
+   "akhir": "2022-02-28",
+   "kmk": "6/KM.10/2022",
+   "peraturan_id": 4915,
+   "ditetapkan": "2022-01-28",
+   "tarif": {
+    "p19": 0.53,
+    "p8_2": 0.95,
+    "p8_5": 1.37,
+    "p13_2": 1.78,
+    "p13_3b": 2.2,
+    "imbalan": 0.53
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/pE3Zo471ZJ-6-km-10-2022"
+  },
+  {
+   "bulan": "2022-03",
+   "mulai": "2022-03-01",
+   "akhir": "2022-03-31",
+   "kmk": "11/KM.10/2022",
+   "peraturan_id": 4713,
+   "ditetapkan": "2022-02-25",
+   "tarif": {
+    "p19": 0.54,
+    "p8_2": 0.96,
+    "p8_5": 1.37,
+    "p13_2": 1.79,
+    "p13_3b": 2.21,
+    "imbalan": 0.54
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/Nm3pOE9lj8-11-km-10-2022"
+  },
+  {
+   "bulan": "2022-04",
+   "mulai": "2022-04-01",
+   "akhir": "2022-04-30",
+   "kmk": "17/KM.10/2022",
+   "peraturan_id": 4743,
+   "ditetapkan": "2022-03-31",
+   "tarif": {
+    "p19": 0.56,
+    "p8_2": 0.98,
+    "p8_5": 1.39,
+    "p13_2": 1.81,
+    "p13_3b": 2.23,
+    "imbalan": 0.56
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/vb1kYMRlgO-17-km-10-2022"
+  },
+  {
+   "bulan": "2022-05",
+   "mulai": "2022-05-01",
+   "akhir": "2022-05-31",
+   "kmk": "23/KM.10/2022",
+   "peraturan_id": 4775,
+   "ditetapkan": "2022-04-26",
+   "tarif": {
+    "p19": 0.57,
+    "p8_2": 0.99,
+    "p8_5": 1.4,
+    "p13_2": 1.82,
+    "p13_3b": 2.24,
+    "imbalan": 0.57
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/wj1rXVqlL2-23-km-10-2022"
+  },
+  {
+   "bulan": "2022-06",
+   "mulai": "2022-06-01",
+   "akhir": "2022-06-30",
+   "kmk": "27/KM.10/2022",
+   "peraturan_id": 4788,
+   "ditetapkan": "2022-05-30",
+   "tarif": {
+    "p19": 0.6,
+    "p8_2": 1.02,
+    "p8_5": 1.43,
+    "p13_2": 1.85,
+    "p13_3b": 2.27,
+    "imbalan": 0.6
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/0y1BWr6dk5-27-km-10-2022"
+  },
+  {
+   "bulan": "2022-07",
+   "mulai": "2022-07-01",
+   "akhir": "2022-07-31",
+   "kmk": "32/KM.10/2022",
+   "peraturan_id": 4811,
+   "ditetapkan": "2022-06-28",
+   "tarif": {
+    "p19": 0.6,
+    "p8_2": 1.02,
+    "p8_5": 1.44,
+    "p13_2": 1.85,
+    "p13_3b": 2.27,
+    "imbalan": 0.6
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/RelzX6M16X-32-km-10-2022"
+  },
+  {
+   "bulan": "2022-08",
+   "mulai": "2022-08-01",
+   "akhir": "2022-08-31",
+   "kmk": "39/KM.10/2022",
+   "peraturan_id": 4834,
+   "ditetapkan": "2022-07-28",
+   "tarif": {
+    "p19": 0.61,
+    "p8_2": 1.03,
+    "p8_5": 1.44,
+    "p13_2": 1.86,
+    "p13_3b": 2.28,
+    "imbalan": 0.61
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/BG15v4zdVk-39-km-10-2022"
+  },
+  {
+   "bulan": "2022-09",
+   "mulai": "2022-09-01",
+   "akhir": "2022-09-30",
+   "kmk": "45/KM.10/2022",
+   "peraturan_id": 4855,
+   "ditetapkan": "2022-08-29",
+   "tarif": {
+    "p19": 0.59,
+    "p8_2": 1.01,
+    "p8_5": 1.43,
+    "p13_2": 1.84,
+    "p13_3b": 2.26,
+    "imbalan": 0.59
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/0y1BGBLdk5-45-km-10-2022"
+  },
+  {
+   "bulan": "2022-10",
+   "mulai": "2022-10-01",
+   "akhir": "2022-10-31",
+   "kmk": "50/KM.10/2022",
+   "peraturan_id": 4872,
+   "ditetapkan": "2022-09-26",
+   "tarif": {
+    "p19": 0.6,
+    "p8_2": 1.01,
+    "p8_5": 1.43,
+    "p13_2": 1.85,
+    "p13_3b": 2.26,
+    "imbalan": 0.6
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/Yo3bkee1DB-50-km-10-2022"
+  },
+  {
+   "bulan": "2022-11",
+   "mulai": "2022-11-01",
+   "akhir": "2022-11-30",
+   "kmk": "56/KM.10/2022",
+   "peraturan_id": 4901,
+   "ditetapkan": "2022-10-27",
+   "tarif": {
+    "p19": 0.62,
+    "p8_2": 1.03,
+    "p8_5": 1.45,
+    "p13_2": 1.87,
+    "p13_3b": 2.28,
+    "imbalan": 0.62
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/RelzQged6X-56-km-10-2022"
+  },
+  {
+   "bulan": "2022-12",
+   "mulai": "2022-12-01",
+   "akhir": "2022-12-31",
+   "kmk": "63/KM.10/2022",
+   "peraturan_id": 4926,
+   "ditetapkan": "2022-11-29",
+   "tarif": {
+    "p19": 0.6,
+    "p8_2": 1.02,
+    "p8_5": 1.44,
+    "p13_2": 1.85,
+    "p13_3b": 2.27,
+    "imbalan": 0.6
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/vN1OyOylJn-63-km-10-2022"
+  },
+  {
+   "bulan": "2023-01",
+   "mulai": "2023-01-01",
+   "akhir": "2023-01-31",
+   "kmk": "68/KM.10/2022",
+   "peraturan_id": 4931,
+   "ditetapkan": "2022-12-27",
+   "tarif": {
+    "p19": 0.58,
+    "p8_2": 0.99,
+    "p8_5": 1.41,
+    "p13_2": 1.83,
+    "p13_3b": 2.24,
+    "imbalan": 0.58
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/vN1OOjg1Jn-68-km-10-2022"
+  },
+  {
+   "bulan": "2023-02",
+   "mulai": "2023-02-01",
+   "akhir": "2023-02-28",
+   "kmk": "6/KM.10/2023",
+   "peraturan_id": 4916,
+   "ditetapkan": "2023-01-27",
+   "tarif": {
+    "p19": 0.57,
+    "p8_2": 0.98,
+    "p8_5": 1.4,
+    "p13_2": 1.82,
+    "p13_3b": 2.23,
+    "imbalan": 0.57
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/AV3veKklP8-6-km-10-2023"
+  },
+  {
+   "bulan": "2023-04",
+   "mulai": "2023-04-01",
+   "akhir": "2023-04-30",
+   "kmk": "17/KM.10/2023",
+   "peraturan_id": 4744,
+   "ditetapkan": "2023-03-27",
+   "tarif": {
+    "p19": 0.57,
+    "p8_2": 0.99,
+    "p8_5": 1.41,
+    "p13_2": 1.82,
+    "p13_3b": 2.24,
+    "imbalan": 0.57
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/DVd7QD63OM-17-km-10-2023"
+  },
+  {
+   "bulan": "2023-05",
+   "mulai": "2023-05-01",
+   "akhir": "2023-05-31",
+   "kmk": "22/KM.10/2023",
+   "peraturan_id": 4773,
+   "ditetapkan": "2023-04-27",
+   "tarif": {
+    "p19": 0.56,
+    "p8_2": 0.97,
+    "p8_5": 1.39,
+    "p13_2": 1.81,
+    "p13_3b": 2.22,
+    "imbalan": 0.56
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/4N3QEaB3gK-22-km-10-2023"
+  },
+  {
+   "bulan": "2023-06",
+   "mulai": "2023-06-01",
+   "akhir": "2023-06-30",
+   "kmk": "28/KM.10/2023",
+   "peraturan_id": 4793,
+   "ditetapkan": "2023-05-30",
+   "tarif": {
+    "p19": 0.54,
+    "p8_2": 0.95,
+    "p8_5": 1.37,
+    "p13_2": 1.79,
+    "p13_3b": 2.2,
+    "imbalan": 0.54
+   },
+   "sumber": "https://www.pajak.go.id/id/peraturan/XD3LYRv1km-28-km-10-2023"
+  }
+ ]
+}

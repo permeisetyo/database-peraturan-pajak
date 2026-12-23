@@ -1,7 +1,7 @@
 {
  "info_db": {
-  "versi": "2026.12.22.1527",
-  "diperbarui": "2026-12-22",
+  "versi": "2026.12.23.0045",
+  "diperbarui": "2026-12-23",
   "catatan": "Perbaikan data dan teks pasal"
  },
  "jenis_peraturan": [
@@ -173699,6 +173699,496 @@
    "peraturan_id": 2111,
    "isi": "Peraturan Dirjen Pajak tentang tata cara penanganan dugaan pelanggaran disiplin PNS berskala nasional di lingkungan DJP.",
    "poin_penting": "Berskala nasional bila ada atensi khusus Presiden atau Menteri Keuangan, atau berdasarkan pertimbangan Dirjen Pajak.\nPenanganannya ditujukan untuk menjaga kepercayaan masyarakat, mempercepat penanganan lintas unit, dan merumuskan langkah mitigasi.\nBersifat kepegawaian internal DJP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4569,
+   "isi": "UU yang menetapkan Perppu 2/2022 tentang Cipta Kerja menjadi undang-undang.",
+   "poin_penting": "Seluruh isi Perppu 2/2022 dilampirkan dan menjadi bagian tidak terpisahkan dari UU ini, termasuk perubahan di bidang perpajakan (UU PPh, PPN, KUP).\nBerlaku sejak diundangkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3757,
+   "isi": "PMK tentang tarif bea masuk preferensi atas impor dari negara ASEAN-India Free Trade Area (AIFTA).",
+   "poin_penting": "Tarif per pos tarif tercantum dalam lampiran, memakai klasifikasi HS 2022 / AHTN 2022.\nMencabut PMK 27/PMK.010/2017 jo. 96/PMK.010/2019.\nBerlaku mulai 1 April 2022.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2135,
+   "isi": "Peraturan Dirjen Pajak tentang standar pemeriksaan, yang menjadi ukuran mutu pemeriksaan untuk menguji kepatuhan maupun untuk tujuan lain.",
+   "poin_penting": "Meliputi standar umum (syarat pemeriksa: kompetensi, cermat dan seksama, jujur, independen), standar pelaksanaan, dan standar pelaporan hasil pemeriksaan.\nIndependensi pemeriksa terganggu antara lain bila ada hubungan keluarga sampai derajat kedua, kepentingan keuangan, atau pernah memberi jasa kepada Wajib Pajak dalam 2 tahun terakhir.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2164,
+   "isi": "Perubahan PER-23/PJ/2012 tentang penetapan secara jabatan biaya membangun bangunan dalam kegiatan membangun sendiri (KMS).",
+   "poin_penting": "Bila PPN KMS tidak atau kurang disetor, DJP dapat menerbitkan SKPKB berdasarkan pemeriksaan atau verifikasi.\nTanpa bukti biaya, biaya ditetapkan secara jabatan memakai nilai terendah Harga Satuan Bangunan Gedung Negara (HSBGN) daerah setempat. Bila bukti ada tetapi lebih rendah dari HSBGN, dipakai HSBGN; bila lebih tinggi, dipakai bukti tersebut.\nMencabut PER-27/PJ/2010.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4084,
+   "isi": "PMK tentang pengenaan Bea Masuk Tindakan Pengamanan (BMTP) atas impor benang kapas selain benang jahit.",
+   "poin_penting": "BMTP dikenakan atas impor dari semua negara, kecuali negara yang tercantum dalam Lampiran II, selama 3 tahun sejak diundangkan (6 Juni 2011).\nBMTP merupakan tambahan atas bea masuk MFN atau preferensi.\nImpor dari negara yang dikecualikan wajib dilengkapi Surat Keterangan Asal.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3857,
+   "isi": "PMK tentang BMTP atas impor kain tenunan dari kapas, yang dikelantang maupun tidak (pos tarif 5208–5210 tertentu).",
+   "poin_penting": "Dikenakan karena lonjakan impor yang merugikan industri dalam negeri berdasarkan penyelidikan KPPI.\nBerlaku terhadap impor dari semua negara kecuali yang dikecualikan dalam lampiran; impor dari negara yang dikecualikan wajib dilengkapi Surat Keterangan Asal.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3831,
+   "isi": "PMK tentang BMTP atas impor tali kawat baja (steel wire ropes) jenis locked coil, flattened strands, dan non-rotating, pos tarif ex 7312.10.10.00.",
+   "poin_penting": "Dikenakan terhadap impor dari semua negara kecuali yang tercantum dalam lampiran, sebagai tambahan bea masuk MFN atau preferensi.\nBerlaku 3 tahun sejak berlakunya (23 Maret 2011).\nImpor dari negara yang dikecualikan wajib dilengkapi Surat Keterangan Asal.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3818,
+   "isi": "PMK tentang BMTP atas impor tali kawat baja (steel wire ropes) pos tarif 7312.10.90.00, selain jenis locked coil, flattened strands, dan non-rotating.",
+   "poin_penting": "Dikenakan terhadap impor dari semua negara kecuali yang tercantum dalam lampiran, sebagai tambahan bea masuk MFN atau preferensi.\nBerlaku 3 tahun sejak 23 Maret 2011.\nImpor dari negara yang dikecualikan wajib dilengkapi Surat Keterangan Asal.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3367,
+   "isi": "Perubahan PMK 107/PMK.04/2009 tentang pembebasan bea masuk atas impor persenjataan, amunisi, perlengkapan militer dan kepolisian untuk pertahanan dan keamanan.",
+   "poin_penting": "Menambahkan Badan Narkotika Nasional sebagai pengguna barang yang berhak atas pembebasan, di samping lembaga kepresidenan, Kemhan, Mabes TNI, Mabes Polri, BIN, dan Lemsaneg.\nImpor dapat dilakukan pihak ketiga berdasarkan kerja sama; kontrak harus menegaskan harga tidak meliputi bea masuk.\nPermohonan diajukan ke Kepala Kantor Pabean tempat pemasukan memakai format Lampiran II.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3201,
+   "isi": "PMK tentang BMTP atas impor terpal dari serat sintetik selain awning dan kerai matahari (pos tarif ex 6306.12.00.00).",
+   "poin_penting": "Dikenakan terhadap impor dari semua negara kecuali yang tercantum dalam lampiran, sebagai tambahan bea masuk MFN atau preferensi.\nBerlaku 3 tahun sejak 17 November 2011.\nImpor dari negara yang dikecualikan wajib dilengkapi Surat Keterangan Asal.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1845,
+   "isi": "Peraturan Dirjen Pajak yang mencabut PER-173/PJ/2007 jo. PER-40/PJ/2008 tentang sistem, bentuk, jenis, dan kode laporan rutin di lingkungan DJP.",
+   "poin_penting": "Sejak itu laporan rutin internal DJP diatur dengan Surat Edaran Dirjen Pajak.\nBerlaku mulai 1 Mei 2011; bersifat administrasi internal DJP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2475,
+   "isi": "Peraturan Dirjen Pajak tentang saat terutang PPnBM atas penyerahan barang mewah dari pusat ke cabang atau sebaliknya, dan antarcabang.",
+   "poin_penting": "Penyerahan barang mewah antartempat usaha terutang PPN, kecuali bila ada pemusatan tempat pajak terutang.\nBila yang menyerahkan adalah PKP penghasil barang mewah, PPnBM belum terutang pada penyerahan antartempat tersebut; PPnBM baru terutang saat barang diserahkan kepada pihak lain.\nMencabut KEP-428/PJ./2002; berlaku 1 April 2010.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2083,
+   "isi": "Peraturan Dirjen Pajak tentang pendaftaran dan kewajiban toko retail serta KPP dalam pengembalian PPN kepada turis pemegang paspor luar negeri (VAT Refund for Tourists).",
+   "poin_penting": "Syarat restitusi: PPN paling sedikit Rp500.000 dalam satu Faktur Pajak Khusus dari satu toko pada tanggal yang sama, dan pembelian dalam 1 bulan sebelum keberangkatan melalui bandar udara yang ditetapkan.\nToko retail yang ditunjuk wajib memasang logo VAT Refund for Tourists, menyediakan informasi, dan menerbitkan Faktur Pajak Khusus rangkap 3.\nRestitusi diproses Unit Pelaksana Restitusi PPN di bandar udara.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4536,
+   "isi": "UU yang menetapkan Perppu 5/2008 (perubahan keempat UU KUP) menjadi undang-undang.",
+   "poin_penting": "Seluruh isi Perppu 5/2008 dilampirkan dan menjadi bagian dari UU ini.\nBerlaku sejak diundangkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3642,
+   "isi": "Ralat atas PMK 35/PMK.011/2009 tentang bea masuk ditanggung pemerintah (BM DTP) atas impor barang dan bahan oleh industri telematika tahun anggaran 2009.",
+   "poin_penting": "Membetulkan Pasal 4 ayat (2): KMK yang diterbitkan Dirjen Bea dan Cukai adalah BM DTP untuk pembuatan kabel serat optik dan/atau peralatan telekomunikasi, bukan untuk pembuatan sorbitol.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4646,
+   "isi": "Perubahan Peraturan Dirjen Pajak 27/PJ/2008 tentang penyampaian SPT Tahunan PPh OP tahun pajak 2007 dan sebelumnya serta pembetulan SPT Tahunan sebelum 2007 dalam rangka penghapusan sanksi (sunset policy).",
+   "poin_penting": "Mengatur nasib pemeriksaan bila Wajib Pajak membetulkan SPT Tahunan PPh: pemeriksaan pada prinsipnya dihentikan, kecuali pajak terutang menurut pembetulan lebih rendah dari temuan sementara yang didukung bukti cukup, atau ada indikasi tindak pidana.\nPemeriksaan atas SPT jenis pajak lain yang menyatakan lebih bayar tetap dilanjutkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3691,
+   "isi": "PMK tentang nilai final penambahan penyertaan modal negara pada PT Bank Tabungan Negara (Persero) dalam program rekapitalisasi bank umum.",
+   "poin_penting": "Nilai final Rp13.843.540.000.000, dikonversi menjadi 13.843.540 lembar saham baru bernilai nominal Rp1.000.000 per lembar.\nBerlaku surut sejak 31 Mei 2007.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2583,
+   "isi": "PMK tentang organisasi dan tata kerja Departemen Keuangan.",
+   "poin_penting": "Mengatur tugas, fungsi, dan susunan organisasi Departemen Keuangan, yaitu Sekretariat Jenderal, Ditjen Anggaran, Ditjen Pajak, Ditjen Bea dan Cukai, Ditjen Perbendaharaan, Ditjen Kekayaan Negara, Ditjen Perimbangan Keuangan, Ditjen Pengelolaan Utang, dan unit lainnya, beserta biro-biro di Sekretariat Jenderal.\nBersifat kelembagaan; tidak mengatur kewajiban Wajib Pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2519,
+   "isi": "Perpres tentang pengesahan persetujuan peningkatan dan perlindungan penanaman modal antara Indonesia dan Finlandia (ditandatangani di Helsinki, 12 September 2006).",
+   "poin_penting": "Bila terjadi perbedaan penafsiran, yang berlaku adalah naskah asli berbahasa Inggris.\nMencabut Keppres 82/1996 tentang persetujuan serupa.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2457,
+   "isi": "Perubahan kesembilan KEP-297/PJ/2002 tentang pelimpahan wewenang Dirjen Pajak kepada para pejabat DJP, khusus penerbitan keputusan keberatan dan permohonan Pasal 36 ayat (1) UU KUP.",
+   "poin_penting": "Bila beberapa keberatan atau permohonan Pasal 36 berasal dari SP3 atau keterangan lain yang sama dan salah satunya menjadi wewenang Kantor Pusat, seluruhnya diselesaikan Kantor Pusat; bila salah satunya wewenang Kanwil, seluruhnya diselesaikan Kanwil.\nPermohonan yang jatuh tempo setelah 31 Juli 2008 diteruskan ke unit berwenang paling lama 10 hari kerja.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1921,
+   "isi": "Peraturan Dirjen Pajak tentang template berbahasa Inggris untuk pengisian SPT Tahunan PPh Badan dan OP tahun 2007.",
+   "poin_penting": "Template berupa terjemahan formulir yang dilubangi untuk diletakkan di atas SPT berbahasa Indonesia, atau aplikasi Excel yang mencetak SPT dwibahasa.\nHanya alat bantu bagi Wajib Pajak yang tidak memahami bahasa Indonesia.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4706,
+   "isi": "Peraturan Dirjen Pajak tentang bentuk formulir SPT Tahunan PPh Badan (1771 dan 1771/$), OP (1770 dan 1770 S), dan PPh Pasal 21 (1721) tahun 2007 beserta petunjuk pengisiannya.",
+   "poin_penting": "Berlaku untuk pengisian SPT Tahunan tahun 2007.\nPER-104/PJ./2006 tetap dipakai untuk SPT Tahunan 2006.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4566,
+   "isi": "UU yang menetapkan Perppu 1/2007 tentang perubahan UU 36/2000 mengenai Kawasan Perdagangan Bebas dan Pelabuhan Bebas menjadi undang-undang.",
+   "poin_penting": "Seluruh isi Perppu 1/2007 dilampirkan dan menjadi bagian dari UU ini.\nBerlaku sejak diundangkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4226,
+   "isi": "Perubahan PP 75/2005 tentang jenis dan tarif PNBP yang berlaku pada Departemen Hukum dan HAM.",
+   "poin_penting": "Tarif Rp0 untuk PNBP tertentu: izin keimigrasian bagi orang asing dalam force majeure, tenaga ahli proyek bantuan, penerima beasiswa pemerintah, deportasi; SPRI 24 halaman bagi TKI; SPLP bagi WNI yang dideportasi; pewarganegaraan bagi pemohon tidak mampu.\nMengubah dan menambah jenis serta tarif PNBP dalam lampiran, misalnya pengesahan akta pendirian PT Rp200.000 per akta.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3934,
+   "isi": "PMK tentang pemberlakuan kode etik pegawai DJP pada Kanwil, KPP Pratama, dan KP2KP hasil reorganisasi instansi vertikal DJP tahun 2007.",
+   "poin_penting": "Kode etik mengacu pada KMK 222/KMK.03/2002 sebagaimana terakhir diubah PMK 32/PMK.03/2007.\nBerlaku bagi unit di Kanwil Jakarta, Banten, Jawa, DIY, dan Bali sejak organisasi baru diterapkan; pelanggaran diselesaikan Komite Kode Etik.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3393,
+   "isi": "Perubahan PMK 65/PMK.04/2007 tentang Pengusaha Pengurusan Jasa Kepabeanan (PPJK).",
+   "poin_penting": "NPPPJK lama masih dapat dipakai sampai paling lama 31 Desember 2007 bagi PPJK yang sudah mengajukan registrasi ulang dalam 90 hari, selama registrasinya belum diputus atau ditolak bukan karena alasan existence atau responsibility.\nBerlaku surut sejak 18 Oktober 2007.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2548,
+   "isi": "Perpres tentang daftar bidang usaha yang tertutup dan yang terbuka dengan persyaratan di bidang penanaman modal (Daftar Negatif Investasi).",
+   "poin_penting": "Bidang usaha tertutup tercantum dalam Lampiran I; bidang usaha terbuka dengan persyaratan (dicadangkan untuk UMKMK, kemitraan, batas kepemilikan modal asing, lokasi tertentu, izin khusus) dalam Lampiran II.\nTidak berlaku surut bagi penanaman modal yang sudah disetujui sebelumnya.\nMencabut Keppres 96/2000 jo. 118/2000 dan Keppres 127/2001.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2035,
+   "isi": "Peraturan Dirjen Pajak tentang SPT Masa PPN bentuk kertas (Formulir 1108) bagi PKP kecil di KPP Pratama Jakarta Gambir Dua, Gambir Tiga, dan Tanah Abang Satu dalam rangka uji coba Kantor Pengolahan Data dan Dokumen.",
+   "poin_penting": "Formulir kertas hanya untuk PKP yang menerbitkan atau mengkreditkan paling banyak 30 Faktur Pajak dalam satu masa; PKP lain wajib menyampaikan SPT elektronik Formulir 1107.\nPKP yang sudah beralih ke bentuk elektronik tidak boleh kembali ke kertas.\nSPT nihil cukup dengan Induk SPT.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4599,
+   "isi": "Ralat PER-146/PJ./2006 tentang bentuk, isi, dan tata cara penyampaian SPT Masa PPN.",
+   "poin_penting": "Membetulkan penyebutan KEP-756/PJ./2001 pada Pasal 9 ayat (1) huruf b dan menghapus Pasal 12.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4583,
+   "isi": "Peraturan Dirjen Pajak tentang bentuk formulir SPT Tahunan PPh Badan (1771 dan 1771/$), OP (1770 dan 1770 S), dan PPh Pasal 21 (1721) tahun 2006 beserta petunjuk pengisiannya.",
+   "poin_penting": "Berlaku untuk pengisian SPT Tahunan tahun 2006.\nKEP-139/PJ./2005 tetap dipakai untuk SPT Tahunan 2005.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4087,
+   "isi": "Perubahan keempat PMK 92/PMK.02/2005 tentang jenis barang ekspor tertentu dan tarif pungutan ekspor.",
+   "poin_penting": "Barang ekspor yang menggunakan barang dan bahan impor dikecualikan dari pungutan ekspor.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4052,
+   "isi": "Perubahan kesebelas KMK 89/KMK.04/2002 tentang pembebasan bea masuk dan cukai atas impor barang untuk badan internasional beserta pejabatnya.",
+   "poin_penting": "Menambahkan Islamic Relief ke daftar organisasi swasta internasional yang berhak atas pembebasan (Lampiran I butir VI).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4028,
+   "isi": "PMK tentang pembebasan bea masuk atas impor bagian dan perlengkapan kendaraan bermotor untuk pembuatan kendaraan tujuan ekspor.",
+   "poin_penting": "Tarif akhir bea masuk 0% bagi perusahaan pengimpor yang hasilnya (CBU atau CKD) benar-benar diekspor sendiri; konversi komponen ditetapkan surveyor independen.\nPermohonan ke Dirjen Bea dan Cukai dengan rencana impor, tabel konversi, rencana ekspor 12 bulan, dan kontrak ekspor.\nBila ekspor tidak terealisasi dalam jangka waktu, bea masuk dan bunga ditagih; fasilitas tidak berlaku untuk kendaraan yang dimasukkan ke kawasan berikat.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3920,
+   "isi": "Perubahan kesepuluh KMK 89/KMK.04/2002 tentang pembebasan bea masuk dan cukai atas impor barang untuk badan internasional beserta pejabatnya.",
+   "poin_penting": "Mengubah daftar organisasi kerja sama internasional (Lampiran I butir V) dengan menghapus satu nomor, dan menambah satu organisasi pada daftar organisasi swasta internasional (butir VI).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3886,
+   "isi": "PMK tentang keringanan bea masuk atas impor chassis bus bermesin untuk bus angkutan umum dan kendaraan CKD untuk angkutan komersial.",
+   "poin_penting": "Tarif akhir bea masuk 5% untuk chassis bus (kuota 3.000 unit) serta kendaraan penumpang 16 orang atau lebih dan kendaraan barang dalam keadaan CKD.\nAlokasi ditetapkan Menteri Perhubungan; keputusan diterbitkan Dirjen Bea dan Cukai.\nBerlaku 12 bulan sejak 10 Maret 2006.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3640,
+   "isi": "PMK tentang keringanan bea masuk atas impor bahan baku pelat untuk industri akumulator listrik (pos tarif 8507.90.19.00).",
+   "poin_penting": "Tarif akhir bea masuk 5%; permohonan ke Dirjen Bea dan Cukai dengan tembusan ke Ditjen Agro dan Kimia, Departemen Perindustrian.\nBerlaku 12 bulan sejak ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3630,
+   "isi": "PMK tentang pembebasan bea masuk atas impor bahan baku dan peralatan produksi film untuk industri perfilman nasional.",
+   "poin_penting": "Tarif akhir bea masuk 0% untuk barang yang tercantum dalam lampiran; permohonan ke Dirjen Bea dan Cukai dengan tembusan ke Ditjen Nilai Budaya, Seni dan Film.\nBerlaku 12 bulan sejak ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2550,
+   "isi": "Perubahan kelima Keppres 80/2003 tentang pedoman pelaksanaan pengadaan barang/jasa pemerintah.",
+   "poin_penting": "Mengubah penjelasan Pasal 17 ayat (5) tentang keadaan tertentu yang membolehkan penunjukan langsung, antara lain penanganan darurat dan bencana, pekerjaan rahasia hankam, pekerjaan skala kecil sampai Rp50 juta, pemegang paten, logistik pilkada, serta rehabilitasi dan rekonstruksi NAD dan Nias.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4095,
+   "isi": "Perubahan KMK 356/KMK.01/2004 tentang tarif bea masuk dalam rangka Early Harvest Package (EHP) Indonesia–China FTA.",
+   "poin_penting": "Menambahkan asam stearat (pos tarif 3823.11.00.00) ke daftar barang EHP dengan tarif 5% (2004), 0% (2005), dan 0% (2006).\nBerlaku sejak 1 Januari 2005.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4082,
+   "isi": "PMK tentang pembebasan bea masuk atas impor bahan baku dan bagian tertentu untuk pembuatan dan perakitan alat-alat besar oleh industri alat besar.",
+   "poin_penting": "Tarif akhir bea masuk 0% untuk barang yang tercantum dalam lampiran; keputusan diterbitkan Dirjen Bea dan Cukai.\nMencabut KMK 99/KMK.05/2000; berlaku 12 bulan terhitung 30 hari sejak ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4075,
+   "isi": "PMK tentang keringanan tarif bea masuk atas impor gula.",
+   "poin_penting": "Bea masuk spesifik: gula kasar tebu dengan warna larutan ICUMSA minimal 1200 IU Rp250/kg; gula tebu lainnya, gula bit, gula dengan perasa/pewarna, dan gula putih/murni Rp530/kg.\nBerlaku 12 bulan sejak ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3896,
+   "isi": "PMK tentang pembebasan bea masuk atas impor bagian dan perlengkapan kendaraan bermotor untuk pembuatan kendaraan tujuan ekspor (versi 2005).",
+   "poin_penting": "Tarif akhir bea masuk 0% bagi perusahaan pengimpor yang hasilnya (CBU atau CKD) benar-benar diekspor sendiri; konversi komponen ditetapkan surveyor independen.\nPermohonan ke Dirjen Bea dan Cukai dengan rencana impor, konversi, rencana ekspor 12 bulan, kontrak ekspor, dan jaminan.\nFasilitas hanya sampai masa berlaku PMK berakhir; kendaraan harus sudah diekspor sebelum itu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3586,
+   "isi": "PMK yang mencabut KMK 154/KMK.01/2004 tentang pembebasan bea masuk atas impor hot rolled coil (HRC), pelat baja, dan cold rolled coil (CRC).",
+   "poin_penting": "Sejak berlaku, fasilitas pembebasan bea masuk atas impor HRC, pelat baja, dan CRC tidak berlaku lagi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3492,
+   "isi": "PMK tentang keringanan bea masuk atas impor bus baru dalam keadaan CBU untuk angkutan umum.",
+   "poin_penting": "Tarif akhir bea masuk 5% untuk 1.150 unit bus (pos tarif 8702.10 tertentu).\nImportir dan alokasi ditetapkan Menteri Perdagangan atas rekomendasi Menteri Perhubungan; penyalahgunaan dikenai bea masuk terutang dan sanksi.\nBerlaku 12 bulan sejak ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2702,
+   "isi": "Perubahan ketujuh KMK 89/KMK.04/2002 tentang pembebasan bea masuk dan cukai atas impor barang untuk badan internasional beserta pejabatnya.",
+   "poin_penting": "Menambahkan Mercy Corps ke daftar organisasi swasta internasional yang berhak atas pembebasan (Lampiran I butir VI).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2603,
+   "isi": "Ralat PMK 103/PMK.010/2005 tentang Bea Masuk Anti Dumping (BMAD) atas impor parasetamol.",
+   "poin_penting": "Membetulkan nama produsen pada Pasal 1 ayat (2) menjadi Anqiu Lu'an Pharmaceutical Co, Ltd.\nBMAD menurut tabel: RRT antara 0% dan 3,76% untuk produsen tertentu, 18,62% untuk produsen lain; Amerika Serikat 18,23% untuk semua perusahaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1994,
+   "isi": "Ralat PER-165/PJ/2005 (perubahan ketujuh KEP-297/PJ./2002) tentang pelimpahan wewenang Dirjen Pajak kepada para pejabat DJP.",
+   "poin_penting": "Membetulkan Lampiran II dan beberapa nomor urut pada Lampiran III; isi pembetulan tercantum dalam lampiran ralat.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 56,
+   "isi": "Ralat KEP-90/PJ/2005 (perubahan keenam KEP-297/PJ./2002) tentang pelimpahan wewenang Dirjen Pajak kepada para pejabat DJP.",
+   "poin_penting": "Membetulkan nomor urut 1–7 pada Lampiran III dan Lampiran IV; isi pembetulan tercantum dalam lampiran ralat.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3882,
+   "isi": "Ralat PMK 600/PMK.010/2004 tentang perubahan klasifikasi dan penetapan kembali tarif bea masuk produk pertanian, perikanan, pertambangan, farmasi, keramik, dan besi baja.",
+   "poin_penting": "Membetulkan kesalahan ketik pada Lampiran I dan Lampiran II; pembetulan tercantum dalam lampiran ralat.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4539,
+   "isi": "UU tentang Keuangan Negara: pengertian, ruang lingkup, kekuasaan atas pengelolaan keuangan negara, serta penyusunan dan pertanggungjawaban APBN/APBD.",
+   "poin_penting": "Keuangan negara meliputi antara lain hak negara memungut pajak, mengeluarkan dan mengedarkan uang, dan melakukan pinjaman, serta penerimaan dan pengeluaran negara/daerah.\nPresiden memegang kekuasaan pengelolaan keuangan negara; Menteri Keuangan sebagai pengelola fiskal dan wakil pemerintah dalam kepemilikan kekayaan negara yang dipisahkan.\nMengatur siklus APBN/APBD dan laporan pertanggungjawaban.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4463,
+   "isi": "Perubahan kedua PP 145/2000 tentang kelompok barang kena pajak tergolong mewah yang dikenai PPnBM.",
+   "poin_penting": "Menetapkan ulang kelompok barang mewah selain kendaraan bermotor per tarif: 10% (antara lain produk susu olahan kemasan, minuman tidak beralkohol kemasan, produk kecantikan, alat rumah tangga tertentu, peralatan olahraga, mainan anak) dan 20% (antara lain hunian mewah, alat rumah tangga lainnya, barang saniter, alat fotografi/optik/perekam), serta kelompok bertarif lebih tinggi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4373,
+   "isi": "Perubahan PP 12/1998 tentang Perusahaan Perseroan (Persero).",
+   "poin_penting": "Direksi Persero diangkat dan diberhentikan RUPS (oleh Menteri Keuangan bila bertindak sebagai RUPS), berdasarkan keahlian, integritas, kepemimpinan, dan pengalaman; calon dapat berasal dari profesional di luar BUMN; masa jabatan 5 tahun dan dapat diangkat kembali.\nDireksi atau Komisaris dapat diberhentikan sewaktu-waktu dengan alasan, setelah diberi kesempatan membela diri di RUPS.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4260,
+   "isi": "Perubahan ketiga PP 42/1995 tentang bea masuk, PPN/PPnBM, dan PPh dalam pelaksanaan proyek pemerintah yang dibiayai hibah atau pinjaman luar negeri.",
+   "poin_penting": "PPh terutang atas penghasilan kontraktor, konsultan, dan pemasok utama dari pekerjaan proyek pemerintah yang dibiayai hibah dan/atau pinjaman luar negeri ditanggung Pemerintah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4559,
+   "isi": "UU yang menetapkan Perppu 1/2000 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas menjadi undang-undang.",
+   "poin_penting": "Seluruh isi Perppu 1/2000 dilampirkan dan menjadi bagian dari UU ini.\nKemudian diubah dengan UU 44/2007.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4391,
+   "isi": "Perubahan kedua PP 98/1999 tentang pengalihan kedudukan Menteri Keuangan selaku RUPS/pemegang saham Persero kepada Menteri Negara Penanaman Modal dan Pembinaan BUMN.",
+   "poin_penting": "Pengalihan tidak berlaku bagi Persero di bidang perbankan, perasuransian, jasa keuangan lainnya, dan perkeretaapian.\nUntuk Persero perkeretaapian, Menteri Keuangan memberi kuasa substitusi kepada Menteri Perhubungan dalam RUPS.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4513,
+   "isi": "Perubahan kedua PP 59/1998 tentang tarif PNBP pada Departemen Kehutanan dan Perkebunan.",
+   "poin_penting": "Menambah jenis PNBP berupa Dana Reboisasi dengan tarif dalam lampiran.\nKetentuan tarif dan jenis Dana Reboisasi dalam PP 22/1997 dan Keppres 29/1990 beserta perubahannya dinyatakan tidak berlaku.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4495,
+   "isi": "Perubahan ketiga PP 46/1994 tentang pembayaran PPh (fiskal luar negeri) bagi orang pribadi yang akan bertolak ke luar negeri.",
+   "poin_penting": "Memperbarui daftar yang dikecualikan dari kewajiban fiskal, antara lain korps diplomatik dan staf organisasi internasional bukan WNI, pejabat/TNI/Polri/PNS yang bertugas dinas dengan paspor dinas, misi kesenian/olahraga/keagamaan resmi, jemaah haji yang diselenggarakan Departemen Agama, serta mahasiswa/pelajar yang belajar di luar negeri.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4504,
+   "isi": "Perubahan PP 47/1994 tentang penghitungan penghasilan kena pajak dan pelunasan PPh dalam tahun berjalan.",
+   "poin_penting": "Dirjen Pajak berwenang menentukan saat pengakuan penghasilan dan biaya bagi bidang usaha tertentu dan Wajib Pajak tertentu, yaitu Wajib Pajak yang mengikuti program restrukturisasi perusahaan berdasarkan kebijakan pemerintah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4445,
+   "isi": "Perubahan PP 42/1995 tentang bea masuk, PPN/PPnBM, dan PPh dalam pelaksanaan proyek pemerintah yang dibiayai hibah atau pinjaman luar negeri.",
+   "poin_penting": "Menambah Pasal 3A: PPh Pasal 21 karyawan asing pada kontraktor, konsultan, dan pemasok utama proyek yang dibiayai hibah ditanggung Pemerintah.\nPPh kontraktor, konsultan, dan pemasok lapis kedua proyek yang dibiayai hibah juga ditanggung Pemerintah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4371,
+   "isi": "Perubahan PP 28/1996 tentang pengelolaan dan investasi dana program Jamsostek.",
+   "poin_penting": "Penempatan kekayaan badan penyelenggara yang melebihi batas nilai investasi hanya dapat dilakukan dengan persetujuan Presiden setelah mendengar pertimbangan menteri terkait.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4362,
+   "isi": "Perubahan PP 33/1996 tentang Tempat Penimbunan Berikat.",
+   "poin_penting": "Penetapan kawasan berikat dan izin penyelenggara kawasan berikat dilakukan dengan Keputusan Menteri Keuangan.\nDi dalam kawasan berikat dapat dilakukan kegiatan usaha pergudangan atau penimbunan barang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4354,
+   "isi": "Perubahan PP 2/1996 tentang kegiatan perusahaan PMA di bidang ekspor dan impor.",
+   "poin_penting": "Perusahaan PMA perdagangan dapat menjual barang hasil produksi PMA produksi sebagai distributor/pedagang besar di seluruh Indonesia, dan sejak 1 Januari 2003 dapat menjual langsung ke konsumen akhir.\nPelanggaran dapat berakibat pencabutan izin usaha.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4344,
+   "isi": "Perubahan PP 36/1977 tentang pengakhiran kegiatan usaha asing di bidang perdagangan (terakhir diubah PP 35/1996).",
+   "poin_penting": "PMA produksi dapat menjual hasil produksinya sendiri sebagai distributor/pedagang besar, atau menunjuk PMA khusus atau perusahaan nasional sebagai distributor/pengecer.\nSejak 1 Januari 2003 dapat menjual ke konsumen akhir melalui perusahaan yang ditunjuk; pelanggaran dapat berakibat pencabutan izin usaha.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4320,
+   "isi": "PP tentang pembebastugasan dan pemberhentian Ketua, Wakil Ketua, atau Anggota Badan Penyelesaian Sengketa Pajak (BPSP) beserta hak-haknya.",
+   "poin_penting": "Dibebastugaskan bila ditangkap dan ditahan; dapat dibebastugaskan bila dituntut pidana atau diusulkan diberhentikan.\nDiberhentikan dengan hormat karena permintaan sendiri, sakit terus-menerus, berumur 65 tahun, atau lalai/tidak cakap; tidak dengan hormat antara lain karena dipidana, perbuatan tercela, atau melanggar sumpah dan larangan rangkap jabatan.\nBPSP kemudian digantikan Pengadilan Pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4200,
+   "isi": "Perubahan PP 41/1994 tentang PPh atas transaksi penjualan saham di bursa efek.",
+   "poin_penting": "PPh final 0,1% dari jumlah bruto nilai transaksi penjualan saham.\nPemilik saham pendiri dikenai tambahan PPh 0,5% dari nilai saham pada penutupan bursa akhir 1996 (atau harga IPO bila tercatat setelah 1 Januari 1997), disetor paling lambat 6 bulan setelah PP berlaku atau 1 bulan setelah saham diperdagangkan.\nPendiri yang tidak memilih cara itu dikenai tarif umum Pasal 17 atas penjualan saham pendiri.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4343,
+   "isi": "PP tentang pemilikan rumah tempat tinggal atau hunian oleh orang asing yang berkedudukan di Indonesia.",
+   "poin_penting": "Orang asing yang kehadirannya bermanfaat bagi pembangunan dapat memiliki satu rumah di atas tanah Hak Pakai atas tanah Negara atau tanah yang dikuasai berdasarkan perjanjian dengan pemegang hak (akta PPAT, paling lama 25 tahun dan dapat diperbarui), atau satuan rumah susun di atas Hak Pakai.\nBila tidak lagi berkedudukan di Indonesia, wajib melepaskan atau mengalihkan dalam 1 tahun.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4444,
+   "isi": "PP tentang pengertian daerah terpencil dan jenis imbalan natura dan/atau kenikmatan dalam pelaksanaan UU PPh 1983 jo. UU 7/1991.",
+   "poin_penting": "Daerah terpencil: daerah berpotensi ekonomi tetapi prasarananya terbatas sehingga investor harus membangun sendiri; termasuk perairan laut dengan cadangan mineral di kedalaman lebih dari 50 meter.\nNatura di daerah terpencil yang dapat dibiayakan antara lain pengangkutan, perumahan, natura kebutuhan pokok, layanan kesehatan, fasilitas pendidikan dan olahraga, serta perjalanan cuti sekali setahun maksimal 14 hari.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4489,
+   "isi": "Perubahan PP 22/1985 tentang pelaksanaan UU PPN 1984 (terakhir diubah PP 65/1991), khususnya kelompok barang mewah.",
+   "poin_penting": "Menetapkan kelompok barang mewah bertarif PPnBM 10% (antara lain minuman tanpa gula kemasan, alat listrik rumah tangga tertentu, wangi-wangian dan produk kecantikan) dan 20% (antara lain minuman bergula kemasan, sepeda motor tertentu, kendaraan jenis kombi/minibus/van/pick up/bus/jeep dengan batas harga, alat fotografi dan audio, barang saniter, permadani), serta kelompok bertarif lebih tinggi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4419,
+   "isi": "Perubahan PP 21/1989 tentang PPh atas bunga deposito berjangka, sertifikat deposito, dan tabungan.",
+   "poin_penting": "Dikecualikan dari pemotongan: bunga atas simpanan yang jumlahnya tidak melebihi batas yang ditetapkan Menteri Keuangan, bunga yang diterima Gerakan Pramuka dan PMI, serta bunga tabungan pada bank yang ditunjuk dalam rangka pemilikan rumah sederhana, kapling siap bangun, atau rumah susun untuk dihuni sendiri.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4224,
+   "isi": "Perubahan PP 36/1977 tentang pengakhiran kegiatan usaha asing di bidang perdagangan.",
+   "poin_penting": "Perusahaan PMA di bidang produksi dapat menjual hasil produksinya untuk pasar dalam negeri sampai tingkat penyalur dengan mendirikan perusahaan patungan bersama perusahaan nasional sebagai penyalur/agen.",
    "oleh": "tulis",
    "draf": false
   },

@@ -1,193 +1,186 @@
 {
- "kmk": "56/MK/EF.2/2026",
- "mulai": "2026-11-25",
- "akhir": "2026-12-01",
- "sumber": "https://www.pajak.go.id/id/peraturan/nolNNpol5y-56-mk-ef-2-2026",
- "peraturan_id": 1360,
+ "kmk": "61/MK/EF.2/2026",
+ "mulai": "2026-12-23",
+ "akhir": "2026-12-29",
+ "sumber": "https://fiskal.kemenkeu.go.id/informasi-publik/kurs-pajak",
  "kurs": [
   {
    "kode": "USD",
-   "nama": "dolar Amerika Serikat",
-   "nilai": 18263.0,
-   "ubah": 108.0,
+   "nama": "Dolar Amerika Serikat",
+   "nilai": 18430.0,
+   "ubah": 33.0,
    "per": 1
   },
   {
    "kode": "AUD",
-   "nama": "dolar Australia",
-   "nilai": 12227.18,
-   "ubah": -198.1,
+   "nama": "Dolar Australia",
+   "nilai": 11862.64,
+   "ubah": -202.48,
    "per": 1
   },
   {
    "kode": "CAD",
-   "nama": "dolar Canada",
-   "nilai": 12751.97,
-   "ubah": -17.77,
+   "nama": "Dolar Kanada",
+   "nilai": 12761.86,
+   "ubah": -89.51,
    "per": 1
   },
   {
    "kode": "DKK",
-   "nama": "kroner Denmark",
-   "nilai": 2683.1,
-   "ubah": -15.28,
+   "nama": "Kroner Denmark",
+   "nilai": 2640.87,
+   "ubah": -26.12,
    "per": 1
   },
   {
    "kode": "HKD",
-   "nama": "dolar Hongkong",
-   "nilai": 2328.24,
-   "ubah": 13.86,
+   "nama": "Dolar Hongkong",
+   "nilai": 2352.27,
+   "ubah": 3.19,
    "per": 1
   },
   {
    "kode": "MYR",
-   "nama": "ringgit Malaysia",
-   "nilai": 4448.24,
-   "ubah": -5.75,
+   "nama": "Ringgit Malaysia",
+   "nilai": 4408.36,
+   "ubah": -22.84,
    "per": 1
   },
   {
    "kode": "NZD",
-   "nama": "dolar Selandia Baru",
-   "nilai": 10021.78,
-   "ubah": -97.82,
+   "nama": "Dolar Selandia Baru",
+   "nilai": 9852.73,
+   "ubah": -76.13,
    "per": 1
   },
   {
    "kode": "NOK",
-   "nama": "kroner Norwegia",
-   "nilai": 1881.99,
-   "ubah": -25.37,
+   "nama": "Kroner Norwegia",
+   "nilai": 1830.92,
+   "ubah": -28.46,
    "per": 1
   },
   {
    "kode": "GBP",
-   "nama": "poundsterling Inggris",
-   "nilai": 24002.9,
-   "ubah": -146.88,
+   "nama": "Poundsterling Inggris",
+   "nilai": 23592.58,
+   "ubah": -285.99,
    "per": 1
   },
   {
    "kode": "SGD",
-   "nama": "dolar Singapura",
-   "nilai": 14160.79,
-   "ubah": 16.76,
+   "nama": "Dolar Singapura",
+   "nilai": 14163.61,
+   "ubah": -52.67,
    "per": 1
   },
   {
    "kode": "SEK",
-   "nama": "kroner Swedia",
-   "nilai": 1796.93,
-   "ubah": -28.04,
+   "nama": "Kroner Swedia",
+   "nilai": 1744.3,
+   "ubah": -26.93,
    "per": 1
   },
   {
    "kode": "CHF",
-   "nama": "franc Swiss",
-   "nilai": 21701.4,
-   "ubah": -161.03,
+   "nama": "Franc Swiss",
+   "nilai": 21211.01,
+   "ubah": -229.72,
    "per": 1
   },
   {
    "kode": "JPY",
-   "nama": "yen Jepang",
-   "nilai": 11464.86,
-   "ubah": 60.97,
+   "nama": "Yen Jepang",
+   "nilai": 11387.84,
+   "ubah": -36.17,
    "per": 100
   },
   {
    "kode": "MMK",
-   "nama": "kyat Myanmar",
-   "nilai": 8.69,
-   "ubah": 0.05,
+   "nama": "Kyat Myanmar",
+   "nilai": 8.78,
+   "ubah": 0.02,
    "per": 1
   },
   {
    "kode": "INR",
-   "nama": "rupee India",
-   "nilai": 195.61,
-   "ubah": 2.43,
+   "nama": "Rupee India",
+   "nilai": 199.93,
+   "ubah": 1.26,
    "per": 1
   },
   {
    "kode": "KWD",
-   "nama": "dinar Kuwait",
-   "nilai": 58564.75,
-   "ubah": 258.58,
+   "nama": "Dinar Kuwait",
+   "nilai": 58802.84,
+   "ubah": 211.11,
    "per": 1
   },
   {
    "kode": "PKR",
-   "nama": "rupee Pakistan",
-   "nilai": 65.98,
-   "ubah": 0.48,
+   "nama": "Rupee Pakistan",
+   "nilai": 66.67,
+   "ubah": 0.11,
    "per": 1
   },
   {
    "kode": "PHP",
-   "nama": "peso Philipina",
-   "nilai": 286.41,
-   "ubah": -0.03,
+   "nama": "Peso Philipina",
+   "nilai": 287.39,
+   "ubah": 0.34,
    "per": 1
   },
   {
    "kode": "SAR",
-   "nama": "riyal Saudi Arabia",
-   "nilai": 4867.51,
-   "ubah": 30.25,
+   "nama": "Riyal Saudi Arabia",
+   "nilai": 4911.26,
+   "ubah": 11.17,
    "per": 1
   },
   {
    "kode": "LKR",
-   "nama": "rupee Sri Lanka",
-   "nilai": 54.9,
-   "ubah": 0.29,
+   "nama": "Rupee Sri Lanka",
+   "nilai": 55.34,
+   "ubah": 0.07,
    "per": 1
   },
   {
    "kode": "THB",
-   "nama": "baht Thailand",
-   "nilai": 538.83,
-   "ubah": -0.8,
+   "nama": "Baht Thailand",
+   "nilai": 540.51,
+   "ubah": -1.79,
    "per": 1
   },
   {
    "kode": "BND",
-   "nama": "dollar Brunei Darussalam",
-   "nilai": 14155.71,
-   "ubah": 20.3,
+   "nama": "Dolar Brunei Darussalam",
+   "nilai": 14154.58,
+   "ubah": -60.48,
    "per": 1
   },
   {
    "kode": "EUR",
-   "nama": "Euro",
-   "nilai": 20054.16,
-   "ubah": -117.86,
+   "nama": "Euro Euro",
+   "nilai": 19742.31,
+   "ubah": -191.21,
    "per": 1
   },
   {
    "kode": "CNY",
-   "nama": "Renminbi Tiongkok",
-   "nilai": 2736.45,
-   "ubah": 16.04,
+   "nama": "Yuan Renminbi Tiongkok",
+   "nilai": 2746.63,
+   "ubah": -8.58,
    "per": 1
   },
   {
    "kode": "KRW",
    "nama": "Won Korea",
-   "nilai": 13.66,
-   "ubah": 0.1,
+   "nilai": 13.74,
+   "ubah": -0.17,
    "per": 1
   }
  ],
  "riwayat": [
-  {
-   "mulai": "2026-04-29",
-   "akhir": "2026-05-05",
-   "kmk": "18/MK/EF.2/2026",
-   "usd": 17217.0
-  },
   {
    "mulai": "2026-05-13",
    "akhir": "2026-05-19",
@@ -337,7 +330,13 @@
    "akhir": "2026-12-01",
    "kmk": "56/MK/EF.2/2026",
    "usd": 18263.0
+  },
+  {
+   "mulai": "2026-12-23",
+   "akhir": "2026-12-29",
+   "kmk": "61/MK/EF.2/2026",
+   "usd": 18430.0
   }
  ],
- "diambil": "2026-12-22T15:03:39+00:00"
+ "diambil": "2026-12-23T01:45:04+00:00"
 }

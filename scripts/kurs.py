@@ -97,8 +97,10 @@ def riwayat_db():
         if not os.path.exists(f): continue
         t = ' '.join(x['isi'] for x in json.load(open(f, encoding='utf8')))
         per = re.search(r'(\d{1,2}\s+\w+\s+\d{4})\s+sampai dengan\s+(\d{1,2}\s+\w+\s+\d{4})', t)
-        u = next((r['nilai'] for r in baris_kmk(t) if r['kode'] == 'USD'), None)
-        if per and u and tgl(per.group(1)): out.append({'mulai': tgl(per.group(1)), 'akhir': tgl(per.group(2)), 'kmk': p['nomor_lengkap'], 'usd': u})
+        rows = baris_kmk(t)
+        u = next((r['nilai'] for r in rows if r['kode'] == 'USD'), None)
+        if per and u and tgl(per.group(1)): out.append({'mulai': tgl(per.group(1)), 'akhir': tgl(per.group(2)), 'kmk': p['nomor_lengkap'], 'usd': u,
+                                                     'k': {r['kode']: r['nilai'] for r in rows}})
     return out
 
 
@@ -127,12 +129,17 @@ def main():
         for r in baru['kurs']:
             if r['ubah'] is None: r['ubah'] = pv.get(r['kode'])
     riw = lama.get('riwayat', [])
-    if len(riw) < 8:
-        try: riw = riwayat_db() + riw
-        except Exception as e: print('kurs: riwayat db gagal:', e)
+    # riwayat menyimpan semua mata uang ('k'); minggu lama yang belum punya dilengkapi dari KMK di database
+    try:
+        rdb = {x['mulai']: x for x in riwayat_db()}
+        if len(riw) < 8: riw = list(rdb.values()) + riw
+        for x in riw:
+            if not x.get('k') and x.get('mulai') in rdb: x['k'] = rdb[x['mulai']]['k']
+    except Exception as e: print('kurs: riwayat db gagal:', e)
     riw = list({x['mulai']: x for x in riw if x.get('mulai') and x['mulai'] != baru['mulai']}.values())
     usd = next((r['nilai'] for r in baru['kurs'] if r['kode'] == 'USD'), None)
-    riw = sorted(riw + [{'mulai': baru['mulai'], 'akhir': baru['akhir'], 'kmk': baru['kmk'], 'usd': usd}], key=lambda x: x['mulai'])[-26:]
+    riw = sorted(riw + [{'mulai': baru['mulai'], 'akhir': baru['akhir'], 'kmk': baru['kmk'], 'usd': usd,
+                         'k': {r['kode']: r['nilai'] for r in baru['kurs']}}], key=lambda x: x['mulai'])[-26:]
     baru['riwayat'] = riw
     baru['diambil'] = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
     if {k: v for k, v in baru.items() if k != 'diambil'} == {k: v for k, v in lama.items() if k != 'diambil'}:

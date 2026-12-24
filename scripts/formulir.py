@@ -77,7 +77,9 @@ SUMBER_MANUAL = {
     3270: ['https://jdih.kemenkeu.go.id/api/download/c3a1e914-b4c4-4cd2-84c0-bc3414336e2a/192~PMK.03~2018Per.pdf'],  # PMK 192/2018
     2640: ['https://jdih.kemenkeu.go.id/api/download/fulltext/2017/107~PMK.03~2017Per.pdf'],             # PMK 107/2017
     2113: ['https://jdih.kemenkeu.go.id/api/download/24202f43-6418-4c17-a8b2-f97092774bc6/PER-21_PJ_2025.pdf'],  # PER-21/PJ/2025
-    2356: ['https://jdih.kemenkeu.go.id/download/d1ac538e-2d45-4a56-b8e0-3f98aba5056b/PER 4 2025 BT.pdf'],  # PER-4/PJ/2025
+    2356: ['https://jdih.kemenkeu.go.id/api/download/d1ac538e-2d45-4a56-b8e0-3f98aba5056b/PER 4 2025 BT.pdf'],  # PER-4/PJ/2025 (alamat /download/ lama sudah 404)
+    2183: ['https://www.pajak.go.id/sites/default/files/2021-06/PER26PJ2020.pdf',                        # PER-26/PJ/2020: naskah
+           'https://pajak.go.id/sites/default/files/lampiran/Lampiran%20Peraturan%20Direktur%20Jenderal%20Pajak%20Nomor%20_%20PER-26_PJ_2020.pdf'],  # + lampiran
     2846: ['https://jdih.kemenkeu.go.id/api/download/fulltext/2019/128~PMK.010~2019Per.pdf'],            # PMK 128/2019
     3820: ['https://jdih.kemenkeu.go.id/api/download/4bb47206-0084-4f49-b241-a60f920e55ca/54~PMK.03~2021Per.pdf'],  # PMK 54/2021
 }

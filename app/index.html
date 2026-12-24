@@ -685,6 +685,32 @@ em.nw{font:700 10.5px/1 var(--body);font-style:normal;color:#fff;background:#ea5
 #skS .skrl>div.hl b{color:var(--acc);font-size:17px!important}
 #skS .skrl>div.hl i{color:color-mix(in srgb,var(--acc) 65%,var(--mute))}
 @media (max-height:820px){#skS .skrl>div.hl b{font-size:15px!important}}
+</style><style id="skRapi">
+#skKb label{position:relative;display:block}
+#skKb label>span{position:absolute;left:12px;right:8px;top:8px;z-index:1;font:700 9.5px/1.15 var(--body);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none;letter-spacing:-.01em}
+#skS #skCalc #skKb input{height:52px!important;min-height:52px!important;padding:19px 12px 4px!important;font-size:14px!important;border-radius:14px}
+@media (max-height:820px){#skKb label>span{top:6px}#skS #skCalc #skKb input{height:46px!important;min-height:46px!important;padding-top:16px!important}}
+#skS #skCalc .skjb{min-height:62px!important;padding:10px 14px!important}#skS .skjb>span{gap:5px}
+@media (max-height:820px){#skS #skCalc .skjb{min-height:54px!important;padding:8px 13px!important}#skS .skjb>span{gap:4px}}
+#skS .skrl>div{cursor:pointer;-webkit-tap-highlight-color:transparent;position:relative;transition:opacity .15s}#skS .skrl>div:active{opacity:.55}
+#skS .skrl>div:not(.hl) b::after{content:'›';display:inline-block;margin-left:6px;color:var(--mute);font-weight:700;opacity:.6}
+#skS .skrl>div.hl b{text-align:right}
+#skS .skrl i{display:none!important}
+#skS .skrl>div:not(.hl){flex:1 1 0;align-content:center;padding:0!important}#skS .skrl>div.hl{flex:none;padding:10px 12px!important}#skS .skrl>div:not(.hl) span,#skS .skrl>div:not(.hl) b{align-self:center!important}
+#skS #skCalc .skt{margin-bottom:8px!important}#skS #skHist .skt{margin-bottom:6px!important}
+#skS .skrl{justify-content:space-between!important}
+#skS .skrl>div{grid-template-columns:auto minmax(0,1fr)!important;align-items:baseline!important;row-gap:0!important;padding:5px 0!important}
+#skS .skrl>div:first-child{padding-top:0!important}
+#skS .skrl span{grid-row:1!important;align-self:baseline!important;font-size:12.5px!important}
+#skS .skrl b{grid-row:1;grid-column:2}
+#skS .skrl i{grid-row:2;grid-column:1/3!important;min-height:0!important;line-height:1.25!important}
+#skS .skrl>div.hl{margin-top:4px!important;padding:8px 12px!important}
+#skS .skrl>div:not(.hl)+div.hl{border-top:0}
+@media (max-height:820px){
+ #skS #skCalc .skt{margin-bottom:6px!important}#skS #skHist .skt{margin-bottom:3px!important}
+ #skS .skrl>div{padding:2px 0!important}
+ #skS .skrl>div.hl{margin-top:1px!important;padding:5px 12px!important}
+}
 </style>
 <style>
 .offo{position:absolute;inset:0;z-index:67;display:flex;align-items:flex-end;justify-content:center;padding:12px;padding-bottom:max(12px,env(safe-area-inset-bottom,0px));background:rgb(20 23 31/.32);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .28s var(--ease)}
@@ -1138,6 +1164,8 @@ html.needdisc .dsc{opacity:1;visibility:visible;transition:none;background:var(-
 .kxv output small{font:700 11px/1 var(--body);color:var(--mute);margin-right:6px;letter-spacing:0}
 .kxlh{display:flex;justify-content:space-between;align-items:baseline;padding:0 4px;font:800 12px/1 var(--body);color:var(--mute);letter-spacing:.04em;text-transform:uppercase}.kxlh span{text-transform:none;letter-spacing:0;font-weight:600}
 .kxl{display:flex;flex-direction:column;gap:6px}
+#krB{overflow:hidden!important;padding-bottom:0!important}#krB>.kxv{flex:none}
+.kxsc{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:10px;margin:0 -16px;padding:2px 16px 16px}.kxsc>*{flex:none}
 .kxl button{display:grid;grid-template-columns:38px 1fr auto;gap:2px 10px;align-items:center;padding:9px 12px 9px 9px;text-align:left;background:var(--card);color:inherit;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line);transition:background .2s,box-shadow .2s,transform .15s}
 .kxl button:active{transform:scale(.985)}
 .kxl button.sel{background:color-mix(in srgb,var(--acc) 9%,var(--card));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--acc) 55%,transparent)}
@@ -2082,6 +2110,7 @@ SEED.peraturan.push(...PER_X);SEED.relasi_peraturan.push(...REL_X);
 
 /* tautan ke seri kalkulator (Tahap 5). Isi url/scheme APK masing-masing kalkulator. */
 const KALK={pph21:{nama:'Kalkulator PPh 21',url:'https://play.google.com/store/apps/details?id=com.kalkulator.pph21'},op:{nama:'Kalkulator PPh OP',url:''},umkm:{nama:'Kalkulator PPh Final UMKM',url:''},pny:{nama:'Kalkulator Penyusutan',url:''}};
+for(const k in KALK)if(!KALK[k].url)delete KALK[k]; /* aplikasi yang belum ada tautan Play Store-nya disembunyikan */
 const KALK_TOPIK={11:'pph21',17:'op',18:'umkm'},KALK_PER={23:'pny',14:'pph21',15:'pph21',22:'pph21',2578:'pph21',2579:'pph21',3693:'pph21',4351:'pph21'};
 const SYN=[['pajak gaji','pph 21'],['pajak karyawan','pph 21'],['bea cukai','kepabeanan'],['pajak impor','bea masuk'],['pajak bumi bangunan','pbb'],['pph pasal 21','pph 21'],['ppn','pajak pertambahan nilai'],['penyusutan','amortisasi'],['umkm','peredaran bruto tertentu']];
 const APP_INFO={name:'Database Peraturan Pajak',version:'0.1.0',build:'1',updated:'10 Desember 2026'};
@@ -2551,14 +2580,15 @@ function krRender(){const d=KR.d;if(!d)return;const u=d.kurs.find(x=>x.kode==='U
  const hero=()=>{const x=d.kurs.find(y=>y.kode===KR.kode)||u,nm=x.kode==='USD'?'Dolar Amerika Serikat':(krNama(x.nama)||x.kode);
   $('krH').innerHTML=`<div class="kxbig"><div><small><span>${krFlag(x.kode)}</span>${esc(nm.charAt(0).toUpperCase()+nm.slice(1))} · ${x.kode} ${x.per>1?x.per:1}</small><b><u>Rp</u>${krRp(x.nilai)}</b></div>${x.ubah==null?'':`<span class="kxpill ${arah(x)}">${tanda(x)}${krRp(Math.abs(x.ubah))}</span>`}</div>${krSpark(d.riwayat,x.kode)}${krPeriode(d)}`};hero();
  $('krB').innerHTML=`<label class="kxv"><div class="kxvh"><span>Konversi cepat</span><span id="krPer"></span></div><div class="kxvr"><input id="krIn" inputmode="decimal" enterkeyhint="done" placeholder="0" autocomplete="off" aria-label="Jumlah valas"><span class="kxcur" id="krSel" aria-live="polite"></span></div><output id="krOut"></output></label>
- <div class="kxlh">Semua mata uang<span>perubahan sepekan</span></div>
- <div class="kxl">${d.kurs.map(x=>`<button type="button" data-k="${x.kode}"${x.kode===KR.kode?' class="sel"':''}><span class="fl">${krFlag(x.kode)}</span><b>${x.kode}${x.per>1?' <small>per '+x.per+'</small>':''}</b><span class="nm">${esc(krNama(x.nama))}</span><i class="nv">${krRp(x.nilai)}</i>${x.ubah==null?'':`<i class="ch ${arah(x)}">${tanda(x)}${krRp(Math.abs(x.ubah))}</i>`}</button>`).join('')}</div>`;
+ <div class="kxsc" id="krSc"><div class="kxlh">Semua mata uang<span>perubahan sepekan</span></div>
+ <div class="kxl">${d.kurs.map(x=>`<button type="button" data-k="${x.kode}"${x.kode===KR.kode?' class="sel"':''}><span class="fl">${krFlag(x.kode)}</span><b>${x.kode}${x.per>1?' <small>per '+x.per+'</small>':''}</b><span class="nm">${esc(krNama(x.nama))}</span><i class="nv">${krRp(x.nilai)}</i>${x.ubah==null?'':`<i class="ch ${arah(x)}">${tanda(x)}${krRp(Math.abs(x.ubah))}</i>`}</button>`).join('')}</div></div>`;
  $('krF').innerHTML=`<p>Dasar pelunasan PPN, PPnBM, PPh, Bea Masuk, dan Bea Keluar. Sumber: Badan Kebijakan Fiskal Kemenkeu${d.diambil?' · dicek '+new Date(d.diambil).toLocaleString('id-ID',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''}.</p>${pid?`<button type="button" id="krKmk">Buka KMK</button>`:''}`;
  const per=()=>{const r=d.kurs.find(x=>x.kode===KR.kode);$('krPer').textContent=r?'1 '+r.kode+(r.per>1?' ×'+r.per:'')+' = Rp '+krRp(r.nilai):''};per();
  $('krIn').addEventListener('input',krHitung);$('krIn').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
  const lbl=()=>{const r=d.kurs.find(x=>x.kode===KR.kode);$('krSel').innerHTML=r?`<span>${krFlag(r.kode)}</span>${r.kode}${r.per>1?' <small>/'+r.per+'</small>':''}`:''};lbl();
  const pilih=k=>{KR.kode=k;try{localStorage.setItem('dbpp.kurs.kode',k)}catch(_){}hero();lbl();$('krB').querySelectorAll('.kxl button').forEach(b=>b.classList.toggle('sel',b.dataset.k===k));per();krHitung()};
- $('krB').querySelector('.kxl').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;pilih(b.dataset.k);haptic('tick');$('krB').scrollTo({top:0,behavior:'smooth'});setTimeout(()=>$('krIn').focus({preventScroll:true}),250)});
+ try{snapHaptic($('krSc'),'#krSc>.kxlh,#krSc>.kxl>button')}catch(_){}
+ $('krB').querySelector('.kxl').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;pilih(b.dataset.k);haptic('tick');$('krSc').scrollTo({top:0,behavior:'smooth'});setTimeout(()=>$('krIn').focus({preventScroll:true}),250)});
  if(pid)$('krKmk').addEventListener('click',()=>{krTutup();setTimeout(()=>openDetail(pid),220)});krHitung()}
 function krBuka(){if(!KR.d)return;krRender();$('kr').classList.add('on');$('kr').setAttribute('aria-hidden','false');lockBase();haptic('tick');krMuat(true)}
 function krTutup(){$('kr').classList.remove('on');$('kr').setAttribute('aria-hidden','true');lockBase()}
@@ -2636,13 +2666,13 @@ const SK_TIPE={
  '14_4':{lbl:'Dasar Pengenaan Pajak (DPP)',p:1,nama:'Denda',tot:'Total denda',solo:1,isi:'Dasar Pengenaan Pajak (DPP)',dasar:'Pasal 14 ayat (4)'},
  '13_3k':{lbl:'PPN / PPh potput kurang bayar',p:75,nama:'Kenaikan',isi:'PPN atau PPh potput kurang bayar/setor',dasar:'Pasal 13 ayat (3) huruf c, d'},
  '15_2':{lbl:'Kekurangan pajak dalam SKPKBT',p:100,nama:'Kenaikan',isi:'Kekurangan pajak dalam SKPKBT',dasar:'Pasal 15 ayat (2)'},
- '25_9':{lbl:'Pajak SK Keberatan − yang sudah dibayar',p:30,nama:'Denda',isi:'Pajak menurut SK Keberatan dikurangi yang sudah dibayar',dasar:'Pasal 25 ayat (9)'},
- '27_5d':{lbl:'Pajak Putusan Banding − yang sudah dibayar',p:60,nama:'Denda',isi:'Pajak menurut Putusan Banding dikurangi yang sudah dibayar',dasar:'Pasal 27 ayat (5d)'},
+ '25_9':{tot:'Sisa pajak + denda',sg:'Keputusan Keberatan',tah:'keberatan',lbl:'Nilai yang diajukan keberatan',p:30,nama:'Denda',isi:'nilai yang diajukan keberatan dikurangi yang dikabulkan dan yang sudah dibayar',dasar:'Pasal 25 ayat (9)'},
+ '27_5d':{tot:'Sisa pajak + denda',sg:'Putusan Banding',tah:'banding',lbl:'Nilai yang diajukan banding',p:60,nama:'Denda',isi:'nilai yang diajukan banding dikurangi yang dikabulkan dan yang sudah dibayar',dasar:'Pasal 27 ayat (5d)'},
  '27_5f':{lbl:'Tambahan pajak Putusan PK',p:60,nama:'Denda',isi:'Tambahan pajak menurut Putusan PK',dasar:'Pasal 27 ayat (5f)'},
- '8_3a':{lbl:'Pajak yang kurang dibayar',tot:'Total dilunasi',p:100,nama:'Denda',isi:'Pajak yang kurang dibayar',dasar:'Pasal 8 ayat (3a)'},
- '44b_38':{lbl:'Kerugian pada pendapatan negara',tot:'Total dilunasi',k:1,nama:'Denda',isi:'Kerugian pada pendapatan negara',dasar:'Pasal 44B ayat (2) huruf a'},
- '44b_39':{lbl:'Kerugian pada pendapatan negara',tot:'Total dilunasi',k:3,nama:'Denda',isi:'Kerugian pada pendapatan negara',dasar:'Pasal 44B ayat (2) huruf b'},
- '44b_39a':{lbl:'Pajak dalam faktur/bukti potong/setor',tot:'Total dilunasi',k:4,nama:'Denda',isi:'Pajak dalam faktur atau bukti potong/setor',dasar:'Pasal 44B ayat (2) huruf c'}};
+ '8_3a':{lbl:'Pajak yang kurang dibayar',tot:'Total dilunasi',p:100,nama:'Denda',isi:'Pajak yang kurang dibayar',dasar:'Pasal 8 ayat (3a)',cat:['Berlaku sejak UU HPP (sebelumnya 150%). Pengungkapan dapat dilakukan sepanjang dimulainya penyidikan belum diberitahukan kepada Penuntut Umum. Bila pengungkapan tidak sesuai keadaan sebenarnya, bukti permulaan dilanjutkan ke penyidikan (Pasal 8 ayat (3) dan (3b)).']},
+ '44b_38':{lbl:'Kerugian pada pendapatan negara',tot:'Total dilunasi',k:1,nama:'Denda',isi:'Kerugian pada pendapatan negara',dasar:'Pasal 44B ayat (2) huruf a',cat:['Bila disangka beberapa pasal: alternatif (satu peristiwa) dipakai denda paling tinggi; kumulatif (perbuatan terpisah) dendanya dijumlahkan per perbuatan (PMK 17/2025). Bila perkara sudah dilimpahkan ke pengadilan, pelunasan yang sama masih dapat dilakukan (Pasal 44B ayat (2a)).']},
+ '44b_39':{lbl:'Kerugian pada pendapatan negara',tot:'Total dilunasi',k:3,nama:'Denda',isi:'Kerugian pada pendapatan negara',dasar:'Pasal 44B ayat (2) huruf b',cat:['Bila disangka beberapa pasal: alternatif (satu peristiwa) dipakai denda paling tinggi; kumulatif (perbuatan terpisah) dendanya dijumlahkan per perbuatan (PMK 17/2025). Bila perkara sudah dilimpahkan ke pengadilan, pelunasan yang sama masih dapat dilakukan (Pasal 44B ayat (2a)).']},
+ '44b_39a':{lbl:'Pajak dalam faktur/bukti potong/setor',tot:'Total dilunasi',k:4,nama:'Denda',isi:'Pajak dalam faktur atau bukti potong/setor',dasar:'Pasal 44B ayat (2) huruf c',cat:['Bila disangka beberapa pasal: alternatif (satu peristiwa) dipakai denda paling tinggi; kumulatif (perbuatan terpisah) dendanya dijumlahkan per perbuatan (PMK 17/2025). Bila perkara sudah dilimpahkan ke pengadilan, pelunasan yang sama masih dapat dilakukan (Pasal 44B ayat (2a)).']}};
 const SK_SPT=[['mppn','Masa PPN',500000],['masa','Masa lain',100000],['badan','Tahunan Badan',1000000],['op','Tahunan OP',100000]];
 /* batas 24 bulan berlaku untuk semua jenis (UU KUP s.t.d.t.d. UU Cipta Kerja & UU HPP; imbalan bunga: PMK 81/2024) */
 const SK_TANPA_BATAS=new Set();
@@ -2677,7 +2707,11 @@ function skBatas(){const b=SK.d.bulan;return{min:b[0].mulai,max:b[b.length-1].ak
 function skErr(o,msg,el){o.innerHTML=`<small>Sanksi bunga</small><b>–</b><small>${esc(msg)}</small>`;$('skW').hidden=true;if(el){const x=document.querySelector(`.dpb[data-dp="${el}"]`);if(x)x.classList.add('err')}}
 function skRinci(rows,catatan){const R=$('skR');if(!R)return;
  if(!rows){R.className='skrz';R.innerHTML=`<span>${ic('calc',20)}</span><p>${esc(catatan||'Isi pokok pajak dan kedua tanggal untuk melihat rincian perhitungan.')}</p>`;return}
- R.className='skrl';R.innerHTML=rows.map(r=>`<div${r[3]?` class="${r[3]}"`:''}><span>${esc(r[0])}</span><b>${r[1]}</b><i>${esc(r[2]||'')}</i></div>`).join('')+(catatan?`<p class="warn">${esc(catatan)}</p>`:'')}
+ SK_RIN=rows;R.className='skrl';R.innerHTML=rows.map((r,i)=>`<div role="button" tabindex="0" data-ri="${i}"${r[3]?` class="${r[3]}"`:''}><span>${esc(r[0])}</span><b>${r[1]}</b></div>`).join('')+(catatan?`<p class="warn">${esc(catatan)}</p>`:'')}
+let SK_RIN=[];
+function skRinTap(el){const r=SK_RIN[+el.dataset.ri];if(!r)return;const x=r[4],tx=h=>{const d=document.createElement('div');d.innerHTML=h;return d.textContent};
+ if(typeof x==='string')return skXBuka(x,el);
+ const o=x||{};skXBuka({t:o.t||r[0],v:o.v||tx(r[1]),rp:/^Rp/.test(tx(r[1]))?1:0,rows:(o.rows||[]).map(q=>[q[0],String(q[1]).replace(/^(−?)Rp /,'$1Rp'),q[2]]),n:(o.n||[r[2]]).filter(Boolean).map(t=>typeof t==='string'?{t}:t)},el)}
 let SK_X={};const skLc=t=>/^[A-Z][a-z]/.test(t)?t.charAt(0).toLowerCase()+t.slice(1):t;
 function skHero(h){SK_X=Object.assign({},h);$('skH').textContent=h.j;$('skK').textContent=h.k||'';$('skBig').innerHTML=`${h.b}<small class="nwj">${h.s||''}</small>`;
  $('skM1L').textContent=h.l1;$('skM1').textContent=h.v1;$('skM2L').textContent=h.l2;$('skM2').textContent=h.v2}
@@ -2689,14 +2723,17 @@ function skHitungLain(o,J,T){const rp=v=>'Rp '+v.toLocaleString('id-ID'),pasal=J
    tag:['Tanpa bunga','Tanpa tanggal','Per SPT'],
    langkah:n?[['Jenis SPT',esc(sp[1]),'terlambat dilaporkan'],['Denda per SPT',rp(sp[2]),'besaran tetap Pasal 7 ayat (1)'],['Jumlah SPT',n+' SPT',''],['Denda',`${n} × ${rp(sp[2])} = ${rp(h)}`,'']]:null,kosong:'Isi jumlah SPT yang terlambat dilaporkan.'});
   if(!n)return skRinci(null,'Isi jumlah SPT yang terlambat dilaporkan.');
-  return skRinci([['Jenis SPT',esc(sp[1]),'terlambat dilaporkan'],['Denda per SPT',rp(sp[2]),'besaran tetap'],['Dasar hukum',esc(T.dasar),'UU KUP · tanpa bunga, tanpa tanggal'],['Denda',rp(h),`${n} × ${rp(sp[2])}`,'hl']])}
- const d=parseFloat(String(SKC.p).replace(/\D/g,''))||0,h=Math.round(T.p!=null?d*T.p/100:d*T.k),fak=T.p!=null?T.p+'%':T.k+'×';
+  return skRinci([['Jenis SPT',esc(sp[1]),'',null,{t:'Jenis SPT',rows:[['Jenis SPT',sp[1]],['Jumlah SPT terlambat',n+' SPT']],n:['SPT '+sp[1]+' yang terlambat dilaporkan melewati batas waktunya. Denda dikenakan per SPT.']}],['Denda per SPT',rp(sp[2]),'',null,'tarif'],['Dasar hukum',esc(T.dasar),'',null,{t:'Dasar hukum',rows:[['Ketentuan',T.dasar+' UU KUP']],n:['Denda administrasi berupa jumlah tetap, tanpa bunga dan tanpa menghitung tanggal.']}],['Denda',rp(h),'','hl','utama']])}
+ const d0=parseFloat(String(SKC.p).replace(/\D/g,''))||0,kb=T.sg?Math.min(d0,+(SKC.kb||0)):0,bd=T.sg?+(SKC.bd||0):0,d=T.sg?Math.max(0,d0-kb-bd):d0,h=Math.round(T.p!=null?d*T.p/100:d*T.k),fak=T.p!=null?T.p+'%':T.k+'×';
+ const SG=T.sg?{rows:[['Nilai yang diajukan '+T.tah,rp(d0)],['Dikabulkan di '+T.tah,'−'+rp(kb)],['Tetap terutang menurut '+T.sg,rp(d0-kb)],['Sudah dibayar sebelum keberatan','−'+rp(bd)],['Dasar pengenaan denda',rp(d),'tot']],n:[`Denda ${T.p}% dikenakan atas bagian yang ${T.tah==='banding'?'dibanding':'diajukan keberatan'} tetapi tidak dikabulkan, dikurangi yang sudah dibayar sebelum mengajukan keberatan (${T.dasar} UU KUP).`,'Jumlah yang sudah disetujui saat pembahasan akhir tidak dimasukkan: bagian itu wajib dilunasi sebelum keberatan diajukan.'].concat(T.tah==='banding'?['Bila banding diajukan, denda keberatan Pasal 25 ayat (9) tidak dikenakan.']:[])}:null;
+ if(T.sg&&d0&&!d){skHero({j:T.nama,k:pasal,b:'Rp 0',s:kb>=d0?'Dikabulkan seluruhnya · tidak ada denda':'Sudah dilunasi sebelum keberatan',l1:T.tot,v1:'Rp 0',l2:'Tarif',v2:T.p+'% dari dasar',dN:0,hN:0,id:J[0],nama:J[2],dasar:'UU KUP '+T.dasar,jelas:[],tag:[],langkah:null,kosong:'Tidak ada dasar pengenaan denda.'});
+  return skRinci([['Tetap terutang',rp(d0-kb),'',null,SG],['Sudah dibayar',rp(bd),'',null,SG],['Dasar hukum',esc(T.dasar),'',null,SG],[T.nama,'Rp 0','','hl',SG]])}
  skHero({j:T.nama,k:pasal,b:d?rp(h):'Rp 0',s:d?`dari ${rp(d)}`:'Isi '+T.lbl.charAt(0).toLowerCase()+T.lbl.slice(1),l1:T.tot||`Pokok + ${T.nama.toLowerCase()}`,v1:d?rp(T.solo?h:d+h):'Rp 0',solo:T.solo,l2:'Tarif',v2:T.p!=null?T.p+'% dari dasar':T.k+'× dasar',dN:d,hN:d?h:0,
-   id:J[0],nama:J[2],dasar:'UU KUP '+T.dasar,jelas:[`${T.nama} dihitung sekali dari ${T.isi||T.lbl}, ${T.p!=null?'sebesar '+T.p+'%':'sebesar '+T.k+' kali nilai tersebut'}. Tidak ada bunga per bulan, sehingga tanggal tidak memengaruhi hasil.`].concat(T.solo?['Dikenakan bila PKP tidak membuat, terlambat membuat, atau tidak mengisi lengkap faktur pajak (Pasal 14 ayat (1) huruf d dan e). PPN terutang tetap wajib disetor.']:[]).concat(T.k?['Nilai dasarnya adalah jumlah kerugian pada pendapatan negara. Denda ini ditambahkan di atas kerugian tersebut, sehingga yang dilunasi adalah kerugian ditambah denda.']:[]),
+   id:J[0],nama:J[2],dasar:'UU KUP '+T.dasar,jelas:[`${T.nama} dihitung sekali dari ${T.isi||T.lbl}, ${T.p!=null?'sebesar '+T.p+'%':'sebesar '+T.k+' kali nilai tersebut'}. Tidak ada bunga per bulan, sehingga tanggal tidak memengaruhi hasil.`].concat(T.solo?['Dikenakan bila PKP tidak membuat, terlambat membuat, atau tidak mengisi lengkap faktur pajak (Pasal 14 ayat (1) huruf d dan e). PPN terutang tetap wajib disetor.']:[]).concat(T.cat||[]).concat(T.k?[J[0]==='44b_39a'?'Nilai dasarnya adalah jumlah pajak yang tercantum dalam faktur pajak, bukti pemungutan, bukti pemotongan, atau bukti setoran. Yang dilunasi adalah jumlah pajak itu ditambah denda 4 kali.':'Nilai dasarnya adalah jumlah kerugian pada pendapatan negara. Denda ini ditambahkan di atas kerugian tersebut, sehingga yang dilunasi adalah kerugian ditambah denda.']:[]),
    tag:['Tanpa bunga','Tanpa tanggal',T.p!=null?T.p+'%':T.k+'×'],
    langkah:d?[[T.k?'Dasar denda':'Dasar pengenaan',rp(d),T.lbl],[T.nama,fak,T.p!=null?'dari nilai dasar':'kali nilai dasar'],[T.nama,`${rp(d)} × ${fak} = ${rp(h)}`,''],...(T.solo?[]:[[T.tot||`Pokok + ${T.nama.toLowerCase()}`,`${rp(d)} + ${rp(h)} = ${rp(d+h)}`,'']])]:null,kosong:'Isi '+T.lbl.charAt(0).toLowerCase()+T.lbl.slice(1)+'.'});
  if(!d)return skRinci(null,'Isi '+T.lbl.charAt(0).toLowerCase()+T.lbl.slice(1)+'.');
- skRinci([[T.k?'Dasar denda':'Dasar pengenaan',rp(d),T.lbl],[T.nama,fak,T.p!=null?'dari nilai dasar':'kali nilai dasar'],['Dasar hukum',esc(T.dasar),'UU KUP · tanpa bunga, tanpa tanggal'],[T.nama,rp(h),`${rp(d)} × ${fak}`,'hl']])}
+ skRinci([[T.k?'Dasar denda':'Dasar pengenaan',rp(d),'',null,SG||{rows:[[T.lbl,rp(d)]],n:['Nilai dasar yang dikalikan dengan tarif '+T.nama.toLowerCase()+'.']}],[T.nama,fak,'',null,'tarif'],['Dasar hukum',esc(T.dasar),'',null,{t:'Dasar hukum',rows:[['Ketentuan',T.dasar+' UU KUP']],n:['Dihitung sekali dari nilai dasar, tanpa bunga dan tanpa menghitung tanggal.']}],[T.nama,rp(h),'','hl','utama']])}
 function skHitung(){const o=$('skCalc');if(!o)return;const J=SK_JNS.find(x=>x[0]===SKC.j)||SK_JNS[0];if(SK_TIPE[J[0]])return skHitungLain(o,J,SK_TIPE[J[0]]);const lbl=J[1]==='imbalan'?'Imbalan bunga':'Sanksi bunga';
  const pokok=parseFloat(String(SKC.p).replace(/\./g,'').replace(',','.'))||0;let w='';
  document.querySelectorAll('#skCalc .dpb.err').forEach(x=>x.classList.remove('err'));
@@ -2721,10 +2758,12 @@ function skHitung(){const o=$('skCalc');if(!o)return;const J=SK_JNS.find(x=>x[0]
   [lbl,`${rp(pokok)} × ${skPct(t)} × ${n} = ${rp(hasil)}`,J[1]==='imbalan'?'kelebihan pembayaran × tarif × jumlah bulan':'pokok pajak × tarif × jumlah bulan'],
   [tot,`${rp(pokok)} + ${rp(hasil)} = ${rp(pokok+hasil)}`,'']]});
  skRinci([
-  ['Jumlah bulan',cap?`24 bulan`:`${n} bulan`,cap?`dari ${n0} bulan · maks 24 · bagian bulan = 1`:`${tg(SKC.a)} – ${tg(SKC.b)} · bagian bulan = 1`],
-  ['Tarif per bulan',skPct(t),`tarif ${skBln(e.bulan)} (tanggal mulai)`],
-  ['Dasar tarif',esc(e.kmk),RUMUS[J[1]]],
-  [lbl,rp(hasil),`${rp(pokok)} × ${skPct(t)} × ${n} bulan`,'hl']
+  ['Jumlah bulan',cap?`24 bulan (maks)`:`${n} bulan`,'',null,{t:'Jumlah bulan',v:n+' bulan',rows:[['Mulai · '+J[3],tg(SKC.a)],['Sampai · '+J[4],tg(SKC.b)],['Jumlah bulan sebenarnya',n0+' bulan'],...(cap?[['Dibatasi paling lama','24 bulan']]:[]),['Dipakai dalam perhitungan',n+' bulan','tot']],
+   n:[SK_TANPA_BATAS.has(J[0])?'Bagian bulan dihitung penuh 1 bulan. Untuk jenis ini tidak ada batas 24 bulan.':'Bagian bulan dihitung penuh 1 bulan, paling lama 24 bulan.']}],
+  ['Tarif per bulan',skPct(t),'',null,'tarif'],
+  ['Dasar tarif',esc(e.kmk),'',null,{t:'Dasar tarif',v:e.kmk,rows:[['Keputusan Menteri Keuangan',e.kmk],['Berlaku untuk bulan',skBln(e.bulan)],['Rumus tarif',RUMUS[J[1]]],['Tarif per bulan',skPct(t),'tot']],
+   n:['Tarif bunga ditetapkan Menteri Keuangan setiap bulan dari suku bunga acuan. Yang dipakai adalah tarif bulan saat jangka waktu mulai.']}],
+  [lbl,rp(hasil),'','hl','utama']
  ],w)}
 function skRender(){const d=SK.d,k=skKini();if(!d||!k||!$('skB'))return;const i=d.bulan.indexOf(k),pv=i>0?d.bulan[i-1]:null;
  const t=skIso(new Date()),lama=t>k.akhir;
@@ -2733,11 +2772,11 @@ function skRender(){const d=SK.d,k=skKini();if(!d||!k||!$('skB'))return;const i=
  <label>Jenis sanksi<button type="button" class="skjb" id="skJ" aria-haspopup="dialog"></button></label>
  <label><span id="skPL">Pokok pajak (Rp)</span><input id="skP" inputmode="numeric" enterkeyhint="done" placeholder="0" autocomplete="off" value=""></label>
  <div class="skr2"><div class="sk2" id="skDt"><label><span id="skAL"></span><button type="button" class="dpb" data-dp="skA" data-s="1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span></span></button><input id="skA" type="hidden" value="${SKC.a}"></label>
- <label><span id="skBL"></span><button type="button" class="dpb" data-dp="skBt" data-s="1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span></span></button><input id="skBt" type="hidden" value="${SKC.b}"></label></div><div class="skif" id="skIf" hidden><span class="skvh">Tarif sanksi</span><div class="skpill"><b id="skIfV"></b><small id="skIfS"></small></div></div><div class="skif" id="skSp" hidden><span class="skvh">Jenis SPT</span><div class="sksg">${SK_SPT.map(x=>`<button type="button" data-spt="${x[0]}">${x[1]}</button>`).join('')}</div></div></div></div></div>
+ <label><span id="skBL"></span><button type="button" class="dpb" data-dp="skBt" data-s="1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span></span></button><input id="skBt" type="hidden" value="${SKC.b}"></label></div><div class="skif" id="skIf" hidden><span class="skvh">Tarif sanksi</span><div class="skpill"><b id="skIfV"></b><small id="skIfS"></small></div></div><div class="sk2" id="skKb" hidden><label><span id="skK1L">Dikabulkan</span><input id="skK1" inputmode="numeric" enterkeyhint="next" placeholder="0" autocomplete="off"></label><label><span>Sudah dibayar dari nilai itu</span><input id="skK2" inputmode="numeric" enterkeyhint="done" placeholder="0" autocomplete="off"></label></div><div class="skif" id="skSp" hidden><span class="skvh">Jenis SPT</span><div class="sksg">${SK_SPT.map(x=>`<button type="button" data-spt="${x[0]}">${x[1]}</button>`).join('')}</div></div></div></div></div>
  <div class="skc" id="skHist"><div class="skt"><b>Rincian perhitungan</b></div><div id="skR"></div></div>
 `;
  const J=()=>SK_JNS.find(x=>x[0]===SKC.j)||SK_JNS[0];const lbl=()=>{const j=J(),T=SK_TIPE[j[0]],m=T?(T.t==='tetap'?'tetap':'persen'):'bunga';$('skAL').textContent=j[3];$('skBL').textContent=j[4];
-  $('skCap').textContent=m==='bunga'?'Maks 24 bulan':'Tanpa tanggal';$('skDt').hidden=m!=='bunga';$('skIf').hidden=m!=='persen';$('skSp').hidden=m!=='tetap';
+  $('skCap').textContent=m==='bunga'?'Maks 24 bulan':'Tanpa tanggal';$('skDt').hidden=m!=='bunga';$('skIf').hidden=m!=='persen'||!!(T&&T.sg);$('skKb').hidden=!(T&&T.sg);if(T&&T.sg){$('skK1L').textContent='Dikabulkan di '+T.tah;$('skK1').value=SKC.kb?(+SKC.kb).toLocaleString('id-ID'):'';$('skK2').value=SKC.bd?(+SKC.bd).toLocaleString('id-ID'):''}$('skSp').hidden=m!=='tetap';
   $('skPL').textContent=m==='bunga'?(j[1]==='imbalan'?'Kelebihan pembayaran pajak (Rp)':'Pokok pajak (Rp)'):m==='tetap'?'Jumlah SPT terlambat':T.lbl+' (Rp)';
   const P=$('skP'),v=m==='tetap'?SKC.ns:SKC.p;P.value=v?(+String(v).replace(/\D/g,'')).toLocaleString('id-ID'):'';P.placeholder=m==='tetap'?'1':'0';
   if(m==='persen'){$('skIfV').textContent=T.p!=null?`${T.nama} ${T.p}% dari nilai di atas`:`${T.nama} ${T.k}× nilai di atas`;$('skIfS').textContent='UU KUP '+T.dasar}
@@ -2746,6 +2785,7 @@ function skRender(){const d=SK.d,k=skKini();if(!d||!k||!$('skB'))return;const i=
  $('skJ').addEventListener('click',()=>skPilihBuka());SKJ_SET=v=>{SKC.j=v;lbl();simpan()};skJLabel();
  $('skP').addEventListener('input',e=>{const raw=e.target.value.replace(/\D/g,'');if((SK_TIPE[SKC.j]||{}).t==='tetap')SKC.ns=raw;else SKC.p=raw;const f=raw?(+raw).toLocaleString('id-ID'):'';if(e.target.value!==f){e.target.value=f}simpan()});
  $('skP').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
+ [['skK1','kb'],['skK2','bd']].forEach(([id,k])=>{const el=$(id);el.addEventListener('input',e=>{const raw=e.target.value.replace(/\D/g,'');SKC[k]=raw;const f=raw?(+raw).toLocaleString('id-ID'):'';if(e.target.value!==f)e.target.value=f;simpan()});el.addEventListener('keydown',e=>{if(e.key==='Enter'){if(id==='skK1')$('skK2').focus();else e.target.blur()}})});
  $('skA').addEventListener('change',e=>{SKC.a=e.target.value;simpan()});$('skBt').addEventListener('change',e=>{SKC.b=e.target.value;simpan()});
  $('skB').querySelectorAll('.dpb').forEach(b=>b.addEventListener('click',()=>{const L=skBatas();dpOpen(b.dataset.dp,b.dataset.dp==='skBt'?{min:SKC.a&&SKC.a>L.min?SKC.a:L.min}:L);$('dp').firstElementChild.dataset.p='4';$('dpX').hidden=true}));
  $('skSp').addEventListener('click',e=>{const b=e.target.closest('[data-spt]');if(!b)return;SKC.spt=b.dataset.spt;lbl();haptic('tick');simpan()});
@@ -2830,13 +2870,13 @@ function skXData(mode){const x=SK_X;if(!x||!x.j)return null;const H=t=>['',t,'se
  else if(tetap){const sp=SK_SPT.find(a=>a[0]===x.spt)||SK_SPT[0];rows=[['Jenis SPT',sp[1]],['Denda per SPT',skRp(sp[2])],['Jumlah SPT','× '+x.nSpt],T('Denda',skRp(x.hN))]}
  else rows=[[lblD,skRp(x.dN)],[Tp.nama,Tp.p!=null?'× '+Tp.p+'%':'× '+Tp.k],T(Tp.nama,skRp(x.hN))];
  return{t:x.j+' · '+x.k,v:x.b.replace(/^Rp /,'Rp'),rp:1,rows,n:[...(x.catatan?[{w:1,t:x.catatan}]:[]),...ring]}}
-function skXBuka(mode,box){const d=skXData(mode);if(!d)return;const S=$('skX').firstElementChild,r=$('skX').getBoundingClientRect(),b=box.getBoundingClientRect();
+function skXBuka(mode,box){haptic('light');const d=typeof mode==='object'?mode:skXData(mode);if(!d)return;const S=$('skX').firstElementChild,r=$('skX').getBoundingClientRect(),b=box.getBoundingClientRect();
  S.style.transition='none';S.style.setProperty('--zx',((b.left+b.width/2)-(r.left+r.width/2))+'px');S.style.setProperty('--zy',((b.top+b.height/2)-(r.top+r.height/2))+'px');void S.offsetWidth;S.style.transition='';
  $('skXT').textContent=d.t;const v=String(d.v);$('skXV').innerHTML=d.rp&&/^-?Rp/.test(v)?`<i>Rp</i><span>${esc(v.replace(/^-?Rp\s?/,(v[0]==='-'?'-':'')))}</span>`:`<span>${esc(v)}</span>`;
  $('skXB').innerHTML=d.rows.map(([l,x,c])=>c==='sec'?`<div class="skexh">${esc(x)}</div>`:`<div class="skexr${c?' '+c:''}"><span>${esc(l)}</span><span>${esc(x)}</span></div>`).join('')+d.n.map(o=>`<div class="skexn${o.w?' w':''}">${esc(o.t.trim())}</div>`).join('');
  $('skXB').scrollTop=0;$('skX').classList.add('on');$('skX').setAttribute('aria-hidden','false');lockBase();haptic('tick')}
-function skXTutup(){$('skX').classList.remove('on');$('skX').setAttribute('aria-hidden','true');lockBase()}
-$('skXX').addEventListener('click',skXTutup);$('skX').addEventListener('click',e=>{if(e.target===$('skX'))skXTutup()});
+function skXTutup(){if($('skX').classList.contains('on'))haptic('tick');$('skX').classList.remove('on');$('skX').setAttribute('aria-hidden','true');lockBase()}
+$('skXX').addEventListener('click',skXTutup);document.addEventListener('click',e=>{const r=e.target.closest('#skR [data-ri]');if(r)skRinTap(r)});document.addEventListener('keydown',e=>{if(e.key==='Enter'){const r=e.target.closest&&e.target.closest('#skR [data-ri]');if(r)skRinTap(r)}});$('skX').addEventListener('click',e=>{if(e.target===$('skX'))skXTutup()});
 document.querySelector('.slide[data-p="4"] .hero').addEventListener('click',e=>{const m1=e.target.closest('#skM1b'),m2=e.target.closest('#skM2b');if(m1)return skXBuka('total',m1);if(m2)return skXBuka('tarif',m2);skXBuka('utama',$('skBig'))});
 setTimeout(()=>{try{skMuat()}catch(_){}},0);
 /* berita yang halamannya galat di pajak.go.id (mis. 500) dilewati: disembunyikan 3 hari, lalu dicoba lagi */
@@ -3746,11 +3786,16 @@ function snapHaptic(sc,sel){if(!sc)return;let idx=-1,sentuh=0,akhir=0,pos=null,r
  let tSet=0,rapi=0;
  const rapikan=()=>{if(sentuh||rapi)return;if(!pos)ukur();if(!pos.length)return;const y=sc.scrollTop,max=sc.scrollHeight-sc.clientHeight;if(y<=2||y>=max-2)return;
   let lo=0,hi=pos.length-1,k=0;while(lo<=hi){const m=(lo+hi)>>1;if(pos[m]<=y){k=m;lo=m+1}else hi=m-1}
-  const a=pos[k]-2,b=k+1<pos.length?pos[k+1]-2:a,t=Math.min(max,(y-a)<(b-y)?a:b);if(Math.abs(t-y)<2)return;rapi=1;sc.scrollTo({top:t,behavior:'smooth'});setTimeout(()=>{rapi=0},450)};
+  const a=pos[k]-2,b=k+1<pos.length?pos[k+1]-2:a,t=Math.min(max,(y-a)<(b-y)?a:b);if(Math.abs(t-y)<2)return;geser(y,t)};
+ /* animasi sendiri dengan perlambatan halus (easeOutCubic) — lebih lembut dari scroll smooth bawaan, dan berhenti begitu jari menyentuh */
+ let anim=0;const henti=()=>{if(anim){cancelAnimationFrame(anim);anim=0}rapi=0};
+ const geser=(y0,t)=>{const d=t-y0,dur=Math.min(420,220+Math.abs(d)*3),t0=performance.now();rapi=1;
+  const f=n=>{const p=Math.min(1,(n-t0)/dur),e=1-Math.pow(1-p,3);sc.scrollTop=y0+d*e;if(p<1)anim=requestAnimationFrame(f);else{anim=0;setTimeout(()=>{rapi=0},30)}};anim=requestAnimationFrame(f)};
+ sc.addEventListener('touchstart',henti,{passive:true});sc.addEventListener('wheel',henti,{passive:true});
  /* rapikan hanya setelah gulir (termasuk luncuran) benar-benar berhenti: tiap event gulir menunda lagi, jadi luncuran tidak pernah dipotong */
  const nanti=ms=>{clearTimeout(tSet);tSet=setTimeout(rapikan,ms)};
  const adaEnd='onscrollend' in sc;
- if(adaEnd)sc.addEventListener('scrollend',()=>{if(!sentuh)nanti(60)},{passive:true});
+ if(adaEnd)sc.addEventListener('scrollend',()=>{if(!sentuh&&!rapi)nanti(90)},{passive:true});
  sc.addEventListener('touchstart',()=>clearTimeout(tSet),{passive:true});
  sc.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(cek);if(rapi)return;clearTimeout(tSet);if(!adaEnd&&!sentuh)nanti(180)},{passive:true})}
 snapHaptic($('scr0'),'#res>.itm');snapHaptic($('fmL').parentElement,'#fmL>.fmhd,#fmL>.fml>.fmr,#fmL>.fmmore');snapHaptic(($('svL')||{}).parentElement,'#svL>*');

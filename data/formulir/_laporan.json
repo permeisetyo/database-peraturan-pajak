@@ -1,27 +1,97 @@
 [
  {
-  "id": 2183,
-  "peraturan": "PER-26/PJ/2020",
-  "pdf": null,
+  "id": 1916,
+  "peraturan": "PER-12/PJ/2025",
+  "pdf": "naskah/1916.pdf",
   "coba": [
-   "tautan manual: 0/1 berkas",
-   "tautan manual: 0/1 berkas",
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
+   "unggahan manual"
   ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+  "ok": true,
+  "formulir": 10,
+  "halaman": 46,
+  "ukuran_kb": 1094,
+  "contoh": [
+   "Contoh format keputusan Direktur Jenderal Pajak tentang penunjukan sebagai pihak lain untuk memungut, menyetor, dan mela",
+   "Contoh format formulir pemberitahuan untuk ditunjuk sebagai pihak lain untuk memungut, menyetor, dan melaporkan pajak pe",
+   "Contoh format keputusan Direktur Jenderal Pajak tentang pencabutan sebagai pihak lain untuk memungut, menyetor, dan mela",
+   "Contoh format formulir pemberitahuan tidak memenuhi batasan kriteria tertentu sebagai pihak lain untuk memungut, menyeto",
+   "Contoh format surat keterangan terdaftar sebagai pihak lain untuk memungut, menyetor, dan melaporkan pajak pertambahan n",
+   "Contoh format kartu nomor identitas perpajakan",
+   "Contoh format formulir permohonan perubahan elemen data",
+   "Contoh format keputusan Direktur Jenderal Pajak mengenai perubahan atas keputusan Direktur Jenderal Pajak",
+   "Contoh format bukti penerimaan elektronik",
+   "Contoh format surat pemberitahuan masa pajak pertambahan nilai bagi pemungut pajak pertambahan nilai perdagangan melalui"
+  ]
  },
  {
   "id": 2356,
   "peraturan": "PER-4/PJ/2025",
-  "pdf": null,
+  "pdf": "naskah/2356.pdf",
   "coba": [
-   "tautan manual: 0/1 berkas",
-   "pajak.go.id: 0/1 berkas",
-   "file_pdf: 0/1 berkas"
+   "unggahan manual"
   ],
-  "ok": false,
-  "galat": "PDF tidak ditemukan di pajak.go.id, JDIH Kemenkeu, maupun JDIH BPK"
+  "ok": true,
+  "formulir": 11,
+  "halaman": 40,
+  "ukuran_kb": 794,
+  "contoh": [
+   "Contoh format Surat Pemberitahuan Pajak Terutang",
+   "Contoh format nota penghitungan Surat Ketetapan Pajak Pajak Bumi dan Bangunan",
+   "Contoh format Surat Ketetapan Pajak Pajak Bumi dan Bangunan",
+   "Contoh format nota penghitungan penyelesaian permohonan kelebihan pembayaran Pajak Bumi dan Bangunan",
+   "Contoh format surat pemberitahuan",
+   "Contoh format nota penghitungan Surat Tagihan Pajak Pajak Bumi dan Bangunan",
+   "Contoh format Surat Tagihan Pajak Pajak Bumi dan Bangunan",
+   "Contoh format tanda terima penyampaian skp pbb/spb/stp pbb/skpn/skplb",
+   "Contoh format nota penghitungan Surat Ketetapan Pajak nihil",
+   "Contoh format Surat Ketetapan Pajak nihil",
+   "Contoh format Surat Ketetapan Pajak lebih bayar"
+  ]
+ },
+ {
+  "id": 2053,
+  "peraturan": "PER-19/PJ/2021",
+  "pdf": "naskah/2053.pdf",
+  "coba": [
+   "unggahan manual"
+  ],
+  "ok": true,
+  "formulir": 1,
+  "halaman": 6,
+  "ukuran_kb": 345,
+  "contoh": [
+   "Contoh formulir hasil perhitungan potensi pajak atas belanja daerah"
+  ]
+ },
+ {
+  "id": 2143,
+  "peraturan": "PER-23/PJ/2021",
+  "pdf": "naskah/2143.pdf",
+  "coba": [
+   "unggahan manual"
+  ],
+  "ok": true,
+  "formulir": 17,
+  "halaman": 111,
+  "ukuran_kb": 5944,
+  "contoh": [
+   "Bentuk dan format spop",
+   "Bentuk dan format formulir l-1",
+   "Bentuk dan format formulir l-2a",
+   "Bentuk dan format formulir l-2b",
+   "Bentuk dan format formulir l-3a",
+   "Bentuk dan format formulir l-3b",
+   "Bentuk dan format formulir l-4a",
+   "Bentuk dan format formulir l-4b",
+   "Bentuk dan format formulir l-4c",
+   "Bentuk dan format formulir l-5a",
+   "Bentuk dan format formulir l-5b",
+   "Bentuk dan format formulir l-5c",
+   "Bentuk dan format formulir l-6a",
+   "Bentuk dan format formulir l-6b",
+   "Bentuk dan format formulir l-6c",
+   "Bentuk dan format formulir l-6d",
+   "Bentuk dan format formulir l-6e"
+  ]
  }
 ]

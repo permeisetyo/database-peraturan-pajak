@@ -1,0 +1,8 @@
+{
+  "keterangan": "Sidik jari SHA-256 sertifikat penanda tangan APK resmi. APK dengan tanda tangan lain dianggap salinan tidak resmi dan ditolak. Sebelum rilis Play Store, tambahkan sidik jari 'App signing key' dari Play Console (Setup > App signing).",
+  "sah": [
+    "784caf76e0c767bcf0b7db31eed9c2f78be02b1c9a6e612844d90272e497c71a"
+  ],
+  "wajibPlay": false,
+  "playStore": "https://play.google.com/store/apps/details?id=id.berhitungpajak.peraturan"
+}

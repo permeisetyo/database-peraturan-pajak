@@ -441,6 +441,9 @@ def main():
     snk = os.path.join(ROOT, 'data', 'sanksi.json')
     if os.path.exists(snk):
         shutil.copyfile(snk, os.path.join(DIST, 'sanksi.json'))
+    kam = os.path.join(ROOT, 'data', 'keamanan.json')   # sidik jari kunci APK resmi (aplikasi menolak salinan tidak resmi)
+    if os.path.exists(kam):
+        shutil.copyfile(kam, os.path.join(DIST, 'keamanan.json'))
     krs = os.path.join(ROOT, 'data', 'kurs.json')   # kurs pajak mingguan (scripts/kurs.py)
     if os.path.exists(krs):
         shutil.copyfile(krs, os.path.join(DIST, 'kurs.json'))

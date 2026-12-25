@@ -60,7 +60,11 @@ html[data-theme=dark] [data-p="3"]{--acc:#f0701f;--acc-soft:#3b1f0e;--acc-ink:#f
 html{height:var(--apph,100%)}#ps.kbup .cfX{opacity:0;pointer-events:none}#ps .cfX{transition:opacity .2s}
 .ocrn{margin:10px 0 0;padding:8px 10px;border-radius:10px;background:#fff7e6;color:#8a5a00;font-size:calc(var(--u)*12.5);line-height:1.45}
 </style>
-</head>
+<style id="kamCss">#kamX{position:fixed;inset:0;z-index:2147483647;background:var(--bg,#fff);display:flex;align-items:center;justify-content:center;padding:28px}
+#kamX .kamb{max-width:340px;text-align:center;font-family:var(--body);color:var(--ink)}
+#kamX .kami{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font:800 34px/1 var(--body);color:#fff;background:#dc2626}
+#kamX h2{font:800 21px/1.25 var(--head,var(--body));margin:0 0 12px}#kamX p{font-size:14.5px;line-height:1.5;color:var(--mute);margin:0 0 10px}
+#kamX .kamt{display:inline-block;margin-top:14px;padding:13px 22px;border-radius:999px;background:var(--accent,#7c3aed);color:#fff;font-weight:800;text-decoration:none}</style></head>
 <body>
 
 <style>
@@ -3980,8 +3984,29 @@ const UPD_BASE=(()=>{try{const c=UPD_URL||lsGet('dbpp.upd')||'';if(c)return c.re
  const C=window.Capacitor;if(C&&C.isNativePlatform&&C.isNativePlatform())return'';
  if(/^https?:$/.test(location.protocol)&&!/^(localhost|127\.|\[::1\])/.test(location.hostname))return new URL('.',location.href).href}catch(e){}return''})();
 let UPD_BUSY=0,UPD_BUSY_P=null;
+/* ===== Perlindungan salinan tidak resmi =====
+   APK yang dibongkar lalu ditandatangani ulang memiliki sidik jari sertifikat lain → aplikasi ditolak.
+   Daftar sidik jari sah: bawaan aplikasi + keamanan.json di GitHub Pages (bisa ditambah tanpa rilis ulang). */
+const KAM_AWAL=['784caf76e0c767bcf0b7db31eed9c2f78be02b1c9a6e612844d90272e497c71a'];
+const KAM_KEY='dbpp.keamanan',KAM_PS='https://play.google.com/store/apps/details?id=id.berhitungpajak.peraturan';
+let KAM_PLAY=true;
+function kamBlokir(url){if(document.getElementById('kamX'))return;const d=document.createElement('div');d.id='kamX';
+ d.innerHTML=`<div class="kamb"><div class="kami">!</div><h2>Versi aplikasi tidak resmi</h2><p>Aplikasi ini bukan salinan resmi Database Peraturan Pajak. Demi keamanan data Anda, versi ini tidak dapat digunakan.</p><p>Silakan pasang versi resmi yang gratis dan selalu diperbarui dari Google Play.</p><a class="kamt" href="${url||KAM_PS}">Buka Google Play</a></div>`;
+ document.body.appendChild(d);try{document.querySelectorAll('body>*:not(#kamX)').forEach(e=>e.setAttribute('inert',''))}catch(_){}}
+async function cekKeamanan(){const C=window.Capacitor;if(!(C&&C.isNativePlatform&&C.isNativePlatform()))return;
+ let P=null;try{P=(C.Plugins&&C.Plugins.AppTheme)||(C.registerPlugin&&C.registerPlugin('AppTheme'))}catch(_){}
+ if(!P||!P.infoAplikasi)return;
+ let info;try{info=await P.infoAplikasi()}catch(_){return}
+ const sig=(info&&info.sig||[]).map(x=>String(x).toLowerCase());if(!sig.length)return;   // gagal membaca: jangan memblokir pengguna sah
+ const nilai=c=>{const sah=new Set(KAM_AWAL.concat((c&&c.sah)||[]).map(x=>String(x).toLowerCase().replace(/[^0-9a-f]/g,'')));
+  const resmi=sig.some(x=>sah.has(x)),play=info.installer==='com.android.vending';
+  KAM_PLAY=resmi&&!(c&&c.wajibPlay&&!play);if(!resmi)kamBlokir(c&&c.playStore)};
+ let c=null;try{c=JSON.parse(localStorage.getItem(KAM_KEY)||'null')}catch(_){}
+ nilai(c);
+ if(UPD_BASE)try{const r=await fetch(UPD_BASE+'keamanan.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&Array.isArray(j.sah)){try{localStorage.setItem(KAM_KEY,JSON.stringify(j))}catch(_){}nilai(j)}}}catch(_){}}
+try{cekKeamanan()}catch(_){}
 function cekUpdate(manual,onProg){if(UPD_BUSY&&UPD_BUSY_P)return UPD_BUSY_P;return UPD_BUSY_P=cekUpdate0(manual,onProg)}
-async function cekUpdate0(manual,onProg){if(UPD_BUSY)return;if(!UPD_BASE){if(manual)toast('Sumber pembaruan belum diatur');return}
+async function cekUpdate0(manual,onProg){if(UPD_BUSY)return;if(!KAM_PLAY){if(manual)toast('Pembaruan data hanya untuk aplikasi resmi dari Google Play');return}if(!UPD_BASE){if(manual)toast('Sumber pembaruan belum diatur');return}
  UPD_BUSY=1;if(manual)$('dbVer').textContent='Memeriksa…';
  try{const v=await fetch(UPD_BASE+'versi.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject());lsSet('dbpp.updT',String(Date.now()));
   cekIndeks(v,manual);

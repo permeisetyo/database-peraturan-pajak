@@ -3400,6 +3400,9 @@ async function trfIsi(el,pid){const box=el.querySelector('[data-trf]');if(!box)r
   :'';
  box.onclick=e=>{const b=e.target.closest('[data-naskah]');if(b){e.preventDefault();bukaSumber0(b.dataset.naskah);return}
   const f=e.target.closest('[data-lpbuka]');if(f){e.preventDefault();if(!findLamp(f.dataset.lpbuka)&&la){DB.lampiran=(DB.lampiran||[]).concat([la])}openForm(f.dataset.lpbuka)}};
+ /* tabel tarif tidak ditampilkan di aplikasi: cukup arahkan ke lampiran naskah asli */
+ {const alt=!la&&asli?`<button class="trfa" data-naskah="${esc(asli)}">${ic('doc',15)}<span>Lihat naskah asli<small>tabel tarif ada di lampiran</small></span><i>›</i></button>`:'';
+  box.innerHTML=(lnk||alt)+`<p class="trfm">Lampiran peraturan ini berupa tabel tarif. Lihat langsung di naskah asli${la?' lampiran':''}.</p>`;return}
  if(!j||!j.baris||!j.baris.length){box.innerHTML=lnk+`<p class="trfm">Lampiran berupa tabel tarif yang panjang dan belum bisa disusun dari naskah.${la?' Lihat naskah asli lampiran di atas.':''}</p>`;return}
  const pos=j.baris.filter(x=>x.hs),kol=j.kolom,rentang=kol.length>1?`${kol[0]}–${kol[kol.length-1]}`:kol[0];
  box.innerHTML=lnk+`<div class="trfk"><small>${pos.length.toLocaleString('id-ID')} pos tarif · ${esc(rentang)}</small></div>
@@ -3478,7 +3481,7 @@ function cfSumCard(i){
  ${p.teks_ocr?'<p class="ocrn">Teks pasal peraturan ini dibaca dari naskah hasil pindaian (OCR), jadi mungkin ada salah baca. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}
  ${rinciB(p).length?sec('Mulai berlaku bertahap',`<ul class="brt">${rinciB(p).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`):''}
  ${r?sec('Ringkasan'+(r&&r.draf?' · draf, perlu diperiksa':''),r?`<div class="rk">${esc(r.isi)}</div>${r.poin_penting?`<ul class="rkp">${String(r.poin_penting).split('\n').filter(x=>x.trim()).map(x=>`<li>${esc(x.trim())}</li>`).join('')}</ul>`:''}${r.oleh==='tulis'?'<p class="nn">Ringkasan ini bukan teks resmi. Cocokkan dengan naskah resmi sebelum mengutip.</p>':r.oleh==='ekstrak'?'<p class="nn">Ringkasan disusun otomatis dari kalimat-kalimat pasal naskah. Cocokkan dengan naskah resmi sebelum mengutip.</p>':''}`:''):''}
- ${adaTrf?`<div class="sec">Lampiran · tabel tarif</div><div class="trf" data-trf><p class="trfm">Memuat tabel tarif…</p></div>`:''}
+ ${adaTrf?`<div class="sec">Lampiran</div><div class="trf" data-trf><p class="trfm">Memuat…</p></div>`:''}
  ${sec('Riwayat aturan ini',rw.a.length?`<div class="tl">${rw.a.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan ini terhadap aturan lain',rw.b.length?`<div class="tl">${rw.b.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan induk',tr.up.length?`<div class="tl">${tr.up.map(o=>tli(o,'Dilaksanakan dari','ref')).join('')}</div>`:'')}

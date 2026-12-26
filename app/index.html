@@ -951,6 +951,7 @@ html[data-theme=dark] .fvb{background:#0b0d12}
 .cnp textarea{display:block;width:100%;height:calc(var(--nh) - 62px);border:1px solid var(--line);border-radius:14px;background:var(--tile);color:var(--ink);padding:9px 12px;font:400 16px/1.45 var(--body);box-sizing:border-box;resize:none;outline:0;user-select:text;-webkit-user-select:text}
 .cnp textarea:focus{border-color:#0a6cff}
 .cfcap{flex:none;text-align:center;color:#fff;padding:4px 18px 0;min-height:64px}
+#ps{--bnh:0px}#ps.cfx{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 6px + var(--bnh))}
 .cfcap b{display:block;font:800 calc(var(--u)*19)/1.2 var(--head);letter-spacing:-.02em}
 .cfcap small{display:block;font-size:calc(var(--u)*12.5);opacity:.7;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cfd{display:flex;justify-content:center;gap:5px;margin-top:8px}.cfd i{width:6px;height:6px;border-radius:50%;background:rgb(255 255 255/.28);transition:background .2s,transform .2s}.cfd i.on{background:#fff;transform:scale(1.25)}
@@ -2338,7 +2339,7 @@ function closeForm(){const f=FV&&FV.file;if(FV&&FV.io){FV.io.disconnect();FV.io=
   if(S.slide===2&&f){const r=$('fmL').querySelector(`.fmr[data-fm="${CSS.escape(f)}"]`),l=findLamp(f);if(r&&l){const d=document.createElement('div');d.innerHTML=fmRow(l);r.replaceWith(d.firstElementChild)}}
   refreshLp()},320)}
 function refreshLp(){document.querySelectorAll('.lpi').forEach(x=>{const f=x.dataset.lp,l=findLamp(f)||Object.assign({file:f},FILES[f]||{});const n=document.createElement('div');n.innerHTML=lpItem(Object.assign({pid:l.peraturan_id},l),x.closest('#svL')?((per(l.pid||l.peraturan_id)||{}).nomor_lengkap||''):'');x.replaceWith(n.firstElementChild)})}
-async function fvDownload(){const file=FV.file,l=FV.l;
+async function fvDownload(){const file=FV.file,l=FV.l;if(!FILES[file]&&IK.cfg.interstitialUnduh)await ikInter();
  if(FILES[file]){delete FILES[file];saveFiles();IDB.del(file).catch(()=>{});for(let k=1;k<=(l.gambar||0);k++)IDB.del(file.replace(/\.pdf$/,'')+'-p'+k+'.png').catch(()=>{});fvState();toast('Formulir dihapus dari perangkat');return}
  let b;try{b=await cached(file)}catch(e){toast('Formulir bisa diunduh dari versi online atau APK');return}
  await IDB.put(file,b).catch(()=>{});
@@ -3591,7 +3592,7 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
    minT=Math.max(8,xr&&xr.height?xr.top:8)-vr.top,t=Math.max(batas-full,minT);   /* header kartu selalu utuh: tidak lebih tinggi dari tombol tutup */
   v.style.setProperty('--ky',Math.round(t-nt)+'px');
   if(t+full>batas){v.style.setProperty('--kh',Math.round(batas-t)+'px');ps.classList.add('kbsh')}else ps.classList.remove('kbsh');
-  ps.classList.add('kbup')}   /* hanya bergeser naik secukupnya, ukuran kartu tetap */
+  ps.classList.add('kbup');try{IK.nat&&IK.nat.sembunyi()}catch(_){}}   /* hanya bergeser naik secukupnya, ukuran kartu tetap */
  window.__cfKbd=cfKbd;
 
  addEventListener('resize',()=>{if(!$('ps').classList.contains('on'))return;
@@ -3603,8 +3604,8 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
 })();
 
 /* ============ pop-up umum ============ */
-function openKp(id){const k=$(id);if(id==='sc')scMax();k.classList.add('on');lockBase();if(id==='ps'){CFA.sp=0;CFA.ap=0;cancelAnimationFrame(CFA.raf);requestAnimationFrame(cfIntro)}}
-function closeKp(id,now){if(id==='sc')scUndo();if(id==='ps'&&!now&&$('ps').classList.contains('on')){cfOutro(()=>closeKp('ps',true));return}if(id==='fv'){$('fv').classList.remove('on');closeForm();return}if(id==='ps'&&CF.noting!=null)closeNote();$(id).classList.remove('on');lockBase();if(id==='ps'){CFS=[];setTimeout(()=>{if(S.slide===3)renderSimpan();bzRender();tpHero()},480)}}
+function openKp(id){const k=$(id);if(id==='ps'&&!k.classList.contains('on')){IK.buka++;ikBaca(true);if(IK.cfg.interstitialBuka&&IK.buka%Math.max(2,IK.cfg.bukaSetiap)===0)ikInter()}if(id==='sc')scMax();k.classList.add('on');lockBase();if(id==='ps'){CFA.sp=0;CFA.ap=0;cancelAnimationFrame(CFA.raf);requestAnimationFrame(cfIntro)}}
+function closeKp(id,now){if(id==='sc')scUndo();if(id==='ps'&&!now&&$('ps').classList.contains('on')){cfOutro(()=>closeKp('ps',true));return}if(id==='fv'){$('fv').classList.remove('on');closeForm();return}if(id==='ps'&&CF.noting!=null)closeNote();$(id).classList.remove('on');lockBase();if(id==='ps'){ikBaca(false);CFS=[];setTimeout(()=>{if(S.slide===3)renderSimpan();bzRender();tpHero()},480)}}
 document.querySelectorAll('.kp:not(.cfx)').forEach(k=>k.addEventListener('click',e=>{if(e.target!==k)return;if(k.id==='ag'){const x=document.activeElement;if(x&&/^(INPUT|TEXTAREA|SELECT)$/.test(x.tagName))x.blur();return}closeKp(k.id)}));
 document.querySelectorAll('[data-close]').forEach(b=>{if(b.classList.contains('x'))b.innerHTML=ic('x',16);b.addEventListener('click',()=>closeKp(b.dataset.close))});
 function lockBase(){const on=document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on,.kxo.on,.skex.on,.offo.on');['.top','.tabs','#view'].forEach(s=>{const e=document.querySelector(s);if(on)e.setAttribute('inert','');else e.removeAttribute('inert')})}
@@ -4004,6 +4005,44 @@ async function cekKeamanan(){const C=window.Capacitor;if(!(C&&C.isNativePlatform
  nilai(c);
  if(UPD_BASE)try{const r=await fetch(UPD_BASE+'keamanan.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&Array.isArray(j.sah)){try{localStorage.setItem(KAM_KEY,JSON.stringify(j))}catch(_){}nilai(j)}}}catch(_){}}
 try{cekKeamanan()}catch(_){}
+/* ===== Iklan (AdMob, hanya di APK) =====
+   Banner di bawah & native di atas layar baca (peraturan/topik), interstitial saat unduh formulir
+   dan sesekali saat membuka peraturan. Semua angka bisa diatur dari iklan.json di GitHub Pages. */
+const IKLAN_AWAL={aktif:true,uji:true,
+ banner:'ca-app-pub-3940256099942544/9214589741',interstitial:'ca-app-pub-3940256099942544/1033173712',native:'ca-app-pub-3940256099942544/2247696110',
+ jedaDetik:60,bukaSetiap:3,interstitialBuka:true,interstitialUnduh:true,bannerBaca:true,nativeBaca:true};
+const IK={cfg:Object.assign({},IKLAN_AWAL),siap:false,ad:null,nat:null,inter:false,akhir:0,buka:0,baca:false,bnh:0};
+try{const c=JSON.parse(localStorage.getItem('dbpp.iklan')||'null');if(c)Object.assign(IK.cfg,c)}catch(_){}
+const ikPremium=()=>{try{return localStorage.getItem('dbpp.premium')==='1'}catch(_){return false}};
+const ikBoleh=()=>IK.siap&&IK.cfg.aktif&&!ikPremium()&&KAM_PLAY!==false&&!document.getElementById('kamX');
+function ikMuatInter(){if(!ikBoleh()||!IK.cfg.interstitial)return;IK.inter=false;
+ IK.ad.prepareInterstitial({adId:IK.cfg.interstitial,isTesting:!!IK.cfg.uji}).then(()=>{IK.inter=true}).catch(()=>{IK.inter=false})}
+/* tampilkan interstitial bila sudah dimuat & jeda terpenuhi; selalu selesai (tidak pernah menahan pengguna) */
+function ikInter(){return new Promise(res=>{if(!ikBoleh()||!IK.inter||Date.now()-IK.akhir<IK.cfg.jedaDetik*1000)return res(false);
+ let selesai=false;const beres=v=>{if(selesai)return;selesai=true;try{h1&&h1.remove();h2&&h2.remove()}catch(_){}IK.akhir=Date.now();setTimeout(ikMuatInter,800);res(v)};
+ let h1,h2;Promise.resolve(IK.ad.addListener('interstitialAdDismissed',()=>beres(true))).then(x=>h1=x);
+ Promise.resolve(IK.ad.addListener('interstitialAdFailedToShow',()=>beres(false))).then(x=>h2=x);
+ IK.inter=false;IK.ad.showInterstitial().catch(()=>beres(false));setTimeout(()=>beres(false),90000)})}
+/* area kosong di atas kartu layar baca, untuk iklan native */
+function ikAreaAtas(){const ps=$('ps'),v=$('cfv');if(!ps||!v)return null;let best=null,bd=1e9;const cx=innerWidth/2;
+ ps.querySelectorAll('.cf').forEach(c=>{const r=c.getBoundingClientRect();if(!r.width)return;const d=Math.abs(r.left+r.width/2-cx);if(d<bd){bd=d;best=r}});
+ if(!best)return null;const atas=parseFloat(getComputedStyle(ps).paddingTop)||0,y=atas+6,h=Math.min(120,best.top-14-y);
+ const w=Math.min(best.width,440);return h>=64?{x:Math.round((innerWidth-w)/2),y:Math.round(y+(best.top-14-y-h)/2),w:Math.round(w),h:Math.round(h)}:null}
+async function ikBaca(on){IK.baca=on;if(!ikBoleh()){return}
+ try{if(on){
+   if(IK.cfg.bannerBaca&&IK.cfg.banner)IK.ad.showBanner({adId:IK.cfg.banner,adSize:'ADAPTIVE_BANNER',position:'BOTTOM_CENTER',margin:0,isTesting:!!IK.cfg.uji}).catch(()=>{});
+   if(IK.cfg.nativeBaca&&IK.nat&&IK.cfg.native)setTimeout(()=>{if(!IK.baca||$('ps').classList.contains('kbup'))return;const a=ikAreaAtas();if(a)IK.nat.tampil(Object.assign({adId:IK.cfg.native,gelap:true},a)).catch(()=>{})},700);
+  }else{IK.ad.removeBanner().catch(()=>{});if(IK.nat)IK.nat.sembunyi().catch(()=>{});ikTinggiBanner(0)}}catch(_){}}
+function ikTinggiBanner(h){IK.bnh=h||0;const ps=$('ps');if(!ps)return;ps.style.setProperty('--bnh',IK.bnh+'px');if(ps.classList.contains('on')){try{cfSize();cfLayout()}catch(_){}}}
+async function ikMulai(){const C=window.Capacitor;if(!(C&&C.isNativePlatform&&C.isNativePlatform()))return;
+ const P=(C.Plugins&&C.Plugins.AdMob)||null;if(!P||!P.initialize)return;IK.ad=P;IK.nat=(C.Plugins&&C.Plugins.IklanNative)||null;
+ if(UPD_BASE)try{const r=await fetch(UPD_BASE+'iklan.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&typeof j==='object'){Object.assign(IK.cfg,IKLAN_AWAL,j);try{localStorage.setItem('dbpp.iklan',JSON.stringify(j))}catch(_){}}}}catch(_){}
+ if(!IK.cfg.aktif||ikPremium())return;
+ try{await P.initialize({initializeForTesting:!!IK.cfg.uji});
+  try{const ci=await P.requestConsentInfo();if(ci&&ci.isConsentFormAvailable&&ci.status==='REQUIRED')await P.showConsentForm()}catch(_){}
+  P.addListener('bannerAdSizeChanged',x=>ikTinggiBanner(x&&x.height||0));
+  IK.siap=true;ikMuatInter()}catch(_){}}
+setTimeout(()=>{try{ikMulai()}catch(_){}},1500);
 function cekUpdate(manual,onProg){if(UPD_BUSY&&UPD_BUSY_P)return UPD_BUSY_P;return UPD_BUSY_P=cekUpdate0(manual,onProg)}
 async function cekUpdate0(manual,onProg){if(UPD_BUSY)return;if(!KAM_PLAY){if(manual)toast('Pembaruan data hanya untuk aplikasi resmi dari Google Play');return}if(!UPD_BASE){if(manual)toast('Sumber pembaruan belum diatur');return}
  UPD_BUSY=1;if(manual)$('dbVer').textContent='Memeriksa…';

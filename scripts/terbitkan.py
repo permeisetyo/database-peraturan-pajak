@@ -441,6 +441,10 @@ def main():
     snk = os.path.join(ROOT, 'data', 'sanksi.json')
     if os.path.exists(snk):
         shutil.copyfile(snk, os.path.join(DIST, 'sanksi.json'))
+    for nm in ('iklan.json',):   # pengaturan iklan AdMob (frekuensi, ID unit) — bisa diubah tanpa rilis ulang aplikasi
+        sp = os.path.join(ROOT, 'data', nm)
+        if os.path.exists(sp):
+            shutil.copyfile(sp, os.path.join(DIST, nm))
     kam = os.path.join(ROOT, 'data', 'keamanan.json')   # sidik jari kunci APK resmi (aplikasi menolak salinan tidak resmi)
     if os.path.exists(kam):
         shutil.copyfile(kam, os.path.join(DIST, 'keamanan.json'))

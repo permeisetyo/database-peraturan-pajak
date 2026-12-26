@@ -1,0 +1,14 @@
+{
+  "keterangan": "Pengaturan iklan AdMob untuk APK. 'uji': true memakai iklan uji Google; sebelum rilis ganti ID unit dengan milik akun AdMob Anda dan set 'uji' ke false. jedaDetik = jarak minimal antar-interstitial; bukaSetiap = interstitial tiap N kali membuka peraturan.",
+  "aktif": true,
+  "uji": true,
+  "banner": "ca-app-pub-3940256099942544/9214589741",
+  "interstitial": "ca-app-pub-3940256099942544/1033173712",
+  "native": "ca-app-pub-3940256099942544/2247696110",
+  "jedaDetik": 60,
+  "bukaSetiap": 3,
+  "interstitialBuka": true,
+  "interstitialUnduh": true,
+  "bannerBaca": true,
+  "nativeBaca": true
+}

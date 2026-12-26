@@ -2306,7 +2306,10 @@ function openBlob(b){const u=URL.createObjectURL(b),a=document.createElement('a'
 let FV=null;
 async function cached(url){const c=await IDB.get(url).catch(()=>null);if(c)return c;return ambilBerkas(url)}
 let FV_ORG=null;
-function openForm(file){$('fv').querySelector('.fvs').dataset.p=$('ps').classList.contains('on')?$('cfs').dataset.p:S.slide;const l=findLamp(file)||Object.assign({file},FILES[file]||{});if(!l)return;const p=per(l.peraturan_id||l.pid);FV={file,l};
+/* interstitial saat membuka formulir: 2 formulir gratis, berikutnya iklan; hitungan baru mulai setelah iklan benar-benar tampil */
+function openForm(file,lewat){if(!lewat&&IK.cfg.interstitialForm&&IK.ad&&ikBoleh()){
+ if(IK.fbebas>=Math.max(1,IK.cfg.formGratis)){ikInter().then(v=>{if(v)IK.fbebas=0;openFormAsli(file)});return}IK.fbebas++}openFormAsli(file)}
+function openFormAsli(file){$('fv').querySelector('.fvs').dataset.p=$('ps').classList.contains('on')?$('cfs').dataset.p:S.slide;const l=findLamp(file)||Object.assign({file},FILES[file]||{});if(!l)return;const p=per(l.peraturan_id||l.pid);FV={file,l};
  $('fvC').textContent=p?p.nomor_lengkap:'';
  $('fvT').textContent=judulLp(l.judul)||'Formulir';fvState();
  const n=l.gambar||0,base=file.replace(/\.pdf$/,'');
@@ -4010,8 +4013,8 @@ try{cekKeamanan()}catch(_){}
    dan sesekali saat membuka peraturan. Semua angka bisa diatur dari iklan.json di GitHub Pages. */
 const IKLAN_AWAL={aktif:true,uji:true,
  banner:'ca-app-pub-3940256099942544/9214589741',interstitial:'ca-app-pub-3940256099942544/1033173712',native:'ca-app-pub-3940256099942544/2247696110',
- jedaDetik:60,bukaSetiap:3,interstitialBuka:true,interstitialUnduh:true,bannerBaca:true,nativeBaca:true};
-const IK={cfg:Object.assign({},IKLAN_AWAL),siap:false,ad:null,nat:null,inter:false,akhir:0,buka:0,baca:false,bnh:0};
+ jedaDetik:60,bukaSetiap:3,interstitialBuka:true,interstitialUnduh:true,interstitialForm:true,formGratis:2,bannerBaca:true,nativeBaca:true};
+const IK={fbebas:0,cfg:Object.assign({},IKLAN_AWAL),siap:false,ad:null,nat:null,inter:false,akhir:0,buka:0,baca:false,bnh:0};
 try{const c=JSON.parse(localStorage.getItem('dbpp.iklan')||'null');if(c)Object.assign(IK.cfg,c)}catch(_){}
 const ikPremium=()=>{try{return localStorage.getItem('dbpp.premium')==='1'}catch(_){return false}};
 const ikBoleh=()=>IK.siap&&IK.cfg.aktif&&!ikPremium()&&KAM_PLAY!==false&&!document.getElementById('kamX');

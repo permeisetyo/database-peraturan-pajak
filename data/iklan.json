@@ -10,5 +10,7 @@
   "interstitialBuka": true,
   "interstitialUnduh": true,
   "bannerBaca": true,
-  "nativeBaca": true
+  "nativeBaca": true,
+  "interstitialForm": true,
+  "formGratis": 2
 }

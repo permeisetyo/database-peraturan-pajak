@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0852",
+  "versi": "2026.12.27.0854",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -182108,6 +182108,195 @@
    "peraturan_id": 2792,
    "isi": "PMK tentang tata cara pemberian imbalan bunga BPHTB kepada Wajib Pajak. Catatan: sejak 2011 BPHTB menjadi pajak daerah.",
    "poin_penting": "Imbalan bunga 2% sebulan, paling lama 24 bulan, sejak tanggal pembayaran yang menyebabkan kelebihan bayar BPHTB sampai terbit keputusan keberatan atau putusan banding.\nDasar perhitungannya jumlah kelebihan pembayaran BPHTB (sebagian atau seluruhnya).\nKepala KPPBB/KPP Pratama menerbitkan nota penghitungan dan SKPIB BPHTB.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3900,
+   "isi": "PMK tentang tarif cukai etil alkohol, minuman yang mengandung etil alkohol (MMEA), dan konsentrat yang mengandung etil alkohol, berlaku 1 April 2010. Catatan: tarif cukai MMEA telah beberapa kali diganti.",
+   "poin_penting": "Tarif cukai ditetapkan secara spesifik sebagaimana dalam lampiran.\nTata cara pemungutan diatur Peraturan Dirjen Bea dan Cukai; pita cukai yang telah dipesan dengan tarif lama diatur peralihannya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3961,
+   "isi": "PMK tentang penundaan pembayaran cukai bagi pengusaha pabrik atau importir BKC yang melunasi dengan pelekatan pita cukai. Telah diubah PMK 96 Tahun 2010.",
+   "poin_penting": "Penundaan diberikan atas pemesanan pita cukai: 2 bulan bagi pengusaha pabrik dan 1 bulan bagi importir, sejak tanggal dokumen pemesanan pita cukai.\nNilai penundaan bagi pengusaha pabrik paling banyak 2 kali nilai cukai rata-rata per bulan tertinggi dari pemesanan pita cukai 6 bulan terakhir.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4139,
+   "isi": "Perubahan PMK 69/PMK.04/2009 tentang penundaan pembayaran cukai.",
+   "poin_penting": "Mengubah antara lain perhitungan nilai penundaan, kewajiban pembayaran paling lambat 2 bulan sejak dokumen pemesanan pita cukai beserta pengecualiannya, dan pembekuan keputusan penundaan selama 6 bulan bila ditemukan pelanggaran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3976,
+   "isi": "PMK tentang pembayaran cukai secara berkala bagi pengusaha pabrik yang melunasi cukai dengan cara pembayaran.",
+   "poin_penting": "Syarat antara lain tidak pernah melanggar ketentuan cukai dalam 1 tahun terakhir, volume produksi BKC dalam negeri paling sedikit 10 juta liter per tahun, dan tidak mempunyai utang cukai.\nKeputusan pembayaran berkala berlaku paling lama 1 tahun sejak ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2645,
+   "isi": "PMK tentang pelunasan cukai. Telah diubah PMK 9 Tahun 2009 dan PMK 159 Tahun 2009.",
+   "poin_penting": "Cukai BKC buatan dalam negeri dilunasi saat dikeluarkan dari pabrik atau tempat penyimpanan; BKC impor dilunasi saat diimpor untuk dipakai.\nPelunasan dengan cara pembayaran, pelekatan pita cukai, atau pembubuhan tanda pelunasan cukai lainnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4098,
+   "isi": "Perubahan PMK 108/PMK.04/2008 tentang pelunasan cukai, berlaku 1 Februari 2009.",
+   "poin_penting": "Menambah huruf f pada Pasal 7 ayat (2) PMK 108/PMK.04/2008.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3097,
+   "isi": "Perubahan kedua PMK 108/PMK.04/2008 tentang pelunasan cukai, berlaku 1 Januari 2010.",
+   "poin_penting": "Mengubah Pasal 4 ayat (1), (2), dan (4) serta ketentuan lain PMK 108/PMK.04/2008.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2650,
+   "isi": "PMK tentang pedoman penyelenggaraan pembukuan di bidang cukai.",
+   "poin_penting": "Pengusaha pabrik, pengusaha tempat penyimpanan, importir BKC, dan penyalur yang wajib berizin wajib menyelenggarakan pembukuan (manual dan/atau elektronik).\nDikecualikan: pengusaha pabrik skala kecil, penyalur skala kecil, dan pengusaha tempat penjualan eceran yang wajib berizin (cukup pencatatan).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2670,
+   "isi": "PMK tentang kewajiban pencatatan bagi pengusaha pabrik skala kecil, penyalur skala kecil, dan pengusaha tempat penjualan eceran BKC yang wajib berizin.",
+   "poin_penting": "Pencatatan mencerminkan pemasukan, produksi, dan pengeluaran BKC yang sebenarnya (pabrik skala kecil) atau pemasukan dan pengeluaran BKC (penyalur dan tempat penjualan eceran), serta penerimaan dan pemakaian pita cukai.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2680,
+   "isi": "PMK tentang pemberitahuan BKC yang selesai dibuat.",
+   "poin_penting": "Wajib dibuat oleh pengusaha pabrik etil alkohol, MMEA, dan hasil tembakau.\nDiserahkan kepada kepala kantor bea dan cukai yang mengawasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2692,
+   "isi": "PMK tentang penyelenggaraan buku rekening BKC dan buku rekening kredit.",
+   "poin_penting": "Pejabat bea dan cukai wajib menyelenggarakan buku rekening BKC (antara lain untuk etil alkohol yang masih terutang cukai di pabrik).\nBuku rekening kredit diselenggarakan untuk pengusaha pabrik/importir yang mendapat kemudahan pembayaran berkala atau penundaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2717,
+   "isi": "PMK tentang pencacahan dan potongan atas etil alkohol dan MMEA.",
+   "poin_penting": "Pencacahan dilakukan atas etil alkohol di pabrik/tempat penyimpanan dan MMEA di pabrik: setiap awal bulan untuk bulan sebelumnya, atas permintaan pengusaha, atau bila ada dugaan pelanggaran.\nHasil pencacahan dituangkan dalam berita acara sesuai format lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2734,
+   "isi": "PMK tentang tata cara permohonan pembetulan surat tagihan atau surat keputusan keberatan, dan pengurangan/penghapusan sanksi administrasi di bidang cukai.",
+   "poin_penting": "Dirjen Bea dan Cukai karena jabatan atau atas permohonan dapat membetulkan kesalahan tulis, kesalahan hitung, dan/atau kekeliruan penerapan ketentuan.\nKesalahan tulis antara lain nama, alamat, NPPBKC, NPWP, dan nomor surat tagihan/keputusan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4008,
+   "isi": "Perubahan PMK 244/PMK.07/2010 tentang alokasi sementara DBH PBB tahun anggaran 2011.",
+   "poin_penting": "Mengubah Pasal 4 tentang alokasi DBH PBB.\nBerlaku sejak diundangkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2573,
+   "isi": "Perubahan PMK 203/PMK.07/2009 tentang alokasi sementara DBH PPh Pasal 25/29 orang pribadi dalam negeri dan PPh Pasal 21 tahun anggaran 2010.",
+   "poin_penting": "Mengubah lampiran rincian alokasi per daerah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4099,
+   "isi": "Perubahan PMK 212/PMK.07/2009 tentang alokasi definitif DBH PPh Pasal 25/29 orang pribadi dalam negeri dan PPh Pasal 21 tahun anggaran 2009.",
+   "poin_penting": "Mengubah lampiran rincian alokasi per daerah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3366,
+   "isi": "PMK tentang alokasi definitif DBH PPh Pasal 25/29 orang pribadi dalam negeri dan PPh Pasal 21 tahun anggaran 2009. Telah diubah PMK 9 Tahun 2010.",
+   "poin_penting": "Penerimaan PPh 25/29 OPDN dan PPh 21 dibagikan kepada daerah 20%, dirinci untuk provinsi dan kabupaten/kota.\nAlokasi per daerah didasarkan pada prognosa realisasi penerimaan; rincian dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2777,
+   "isi": "PMK tentang tata cara penyediaan anggaran, penghitungan, pembayaran, dan pertanggungjawaban subsidi pupuk.",
+   "poin_penting": "Jenis pupuk bersubsidi ditetapkan Menteri Pertanian, dan subsidi disalurkan melalui produsen pupuk.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3062,
+   "isi": "PMK tentang tata cara pemasukan dan pengeluaran kendaraan bermotor ke dan dari Kawasan Perdagangan Bebas dan Pelabuhan Bebas (Kawasan Bebas).",
+   "poin_penting": "Kendaraan bermotor dapat dimasukkan ke Kawasan Bebas dari luar Daerah Pabean, Tempat Penimbunan Berikat, Kawasan Bebas lain, atau tempat lain dalam Daerah Pabean.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2566,
+   "isi": "Perubahan ketiga PMK 100/PMK.01/2008 tentang organisasi dan tata kerja Departemen Keuangan.",
+   "poin_penting": "Mengubah beberapa ketentuan organisasi Departemen Keuangan.\nBerlaku sejak diundangkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2629,
+   "isi": "PMK tentang tata cara pengusulan, pengangkatan, dan pemberhentian Dewan Direktur Lembaga Pembiayaan Ekspor Indonesia (LPEI).",
+   "poin_penting": "Dewan Direktur LPEI paling banyak 10 orang, antara lain 3 pejabat dari instansi/lembaga di bidang fiskal dan pejabat dari instansi lain sesuai PMK.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2636,
+   "isi": "PMK tentang pembebasan bea masuk atas impor persenjataan, amunisi, perlengkapan militer dan kepolisian (termasuk suku cadang), serta barang dan bahan untuk menghasilkan barang keperluan pertahanan dan keamanan negara.",
+   "poin_penting": "Pembebasan bea masuk diberikan atas persenjataan, amunisi, perlengkapan militer dan kepolisian, termasuk suku cadang, untuk keperluan pertahanan dan keamanan negara, serta barang dan bahan terkait.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2840,
+   "isi": "Perubahan PMK 154/PMK.011/2008 tentang pembebasan bea masuk atas impor barang modal untuk pembangunan dan pengembangan industri pembangkit tenaga listrik untuk kepentingan umum.",
+   "poin_penting": "Mengubah beberapa ketentuan PMK 154/PMK.011/2008.\nBerlaku sejak diundangkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2862,
+   "isi": "Perubahan keduabelas KMK 89/KMK.04/2002 tentang tata cara pemberian pembebasan bea masuk dan cukai atas impor barang untuk keperluan badan internasional beserta pejabatnya yang bertugas di Indonesia.",
+   "poin_penting": "Menambah nomor 50 dan 51 pada Lampiran I butir V (kerja sama internasional lainnya).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3013,
+   "isi": "Perubahan PMK 51/PMK.04/2008 tentang tata cara penetapan tarif, nilai pabean, dan sanksi administrasi, serta penetapan Dirjen Bea dan Cukai atau pejabat bea dan cukai.",
+   "poin_penting": "Mengubah beberapa ketentuan PMK 51/PMK.04/2008.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3203,
+   "isi": "Perubahan keempat KMK 144/KMK.05/1997 tentang pembebasan bea masuk dan cukai atas impor barang kiriman hadiah untuk keperluan ibadah umum, amal, sosial, dan kebudayaan.",
+   "poin_penting": "Mengubah beberapa ketentuan KMK 144/KMK.05/1997.\nMengatur peralihan, antara lain terkait KMK 496/KMK.01/2000 tentang penetapan badan/lembaga penerima pembebasan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3504,
+   "isi": "Perubahan PMK 47/PMK.04/2009 tentang tata cara pemasukan dan pengeluaran barang ke dan dari Kawasan Perdagangan Bebas dan Pelabuhan Bebas.",
+   "poin_penting": "Pemasukan barang dari luar Daerah Pabean ke Kawasan Bebas hanya oleh pengusaha yang memiliki izin usaha dari Badan Pengusahaan Kawasan.\nPenimbunan barang yang belum diselesaikan kewajiban pabeannya dapat dilakukan di TPS atau tempat lain yang diperlakukan sama setelah mendapat izin.",
    "oleh": "tulis",
    "draf": false
   }

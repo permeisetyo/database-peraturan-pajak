@@ -138,9 +138,14 @@ def koreksi_relasi(db, jkode):
         return cache[pid]
     # "Pajak Penghasilan Pasal 22" dsb. adalah bagian judul peraturan, bukan tanda pencabutan sebagian
     JUDUL_PASAL = re.compile(r'(Penghasilan|Final|Penerapan|Pelaksanaan|Undang-Undang[^.;]{0,80}?)\s+Pasal\s+\d+[A-Z]?(\s+ayat\s+\(\d+\))?', re.I)
+    # judul pasal penutup ("KETENTUAN PENUTUP Pasal 28 Pada saat ...") juga bukan tanda pencabutan sebagian
+    KEPALA_PASAL = re.compile(r'\bPasal\s+\d+[A-Z]?\s*(\n|(?=Pada saat|Dengan berlaku|Dengan ditetapkan))')
     SEBAGIAN = re.compile(r'\b(Pasal\s+\d|Lampiran\b|huruf\s+[a-zA-Z]\b|angka\s+\d|ayat\s+\()', re.I)
+    # Nilai ulang MENCABUT dan MENCABUT_SEBAGIAN dari kalimat pencabutan di peraturan pencabut.
+    # Hanya diubah bila kalimatnya ditemukan; tanpa bukti, jenis relasi dibiarkan.
     for r in db['relasi_peraturan']:
-        if r['jenis_relasi'] != 'MENCABUT': continue
+        if r['jenis_relasi'] not in ('MENCABUT', 'MENCABUT_SEBAGIAN'): continue
+        ketemu = penuh = False
         for k in kalimat(r['dari_id']):
             pos = []
             for kd in KODE.semua(k):
@@ -149,10 +154,16 @@ def koreksi_relasi(db, jkode):
             pos.sort()
             for n, (i, e, pid) in enumerate(pos):
                 if pid != r['ke_id']: continue
+                ketemu = True
                 awal = pos[n - 1][1] if n else 0
-                if SEBAGIAN.search(JUDUL_PASAL.sub(' ', k[awal:i])):
-                    r['jenis_relasi'] = 'MENCABUT_SEBAGIAN'; ulang.add(r['ke_id'])
-            if r['jenis_relasi'] != 'MENCABUT': break
+                m = None
+                for m in re.finditer(r'Pada saat|Dengan berlakunya|Dengan ditetapkannya', k[:i]): pass
+                if m and m.start() > awal: awal = m.start()
+                if not SEBAGIAN.search(JUDUL_PASAL.sub(' ', KEPALA_PASAL.sub(' ', k[awal:i]))): penuh = True
+        if not ketemu: continue
+        j = 'MENCABUT' if penuh else 'MENCABUT_SEBAGIAN'   # satu kalimat pencabutan utuh sudah cukup
+        if j != r['jenis_relasi']:
+            r['jenis_relasi'] = j; ulang.add(r['ke_id'])
     for p in db['peraturan']:
         if p['id'] in ulang: p['ditinjau'] = False; p['status'] = None
     return len(ulang)

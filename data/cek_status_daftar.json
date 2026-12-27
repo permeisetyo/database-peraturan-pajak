@@ -1418,11 +1418,11 @@
 "dicek": "2026-12-27"
 },
 "69": {
-"kondisi": "galat",
-"galat": "halaman tak terduga",
-"url": "https://jdih.kemenkeu.go.id/dok/10-kmk-03-2011/summary",
-"dicek": "2026-12-27",
-"coba": 1
+"kondisi": "tidak_ada",
+"dicoba": [
+"10-kmk-03-2011"
+],
+"dicek": "2026-12-27"
 },
 "73": {
 "kondisi": "ok",
@@ -1445,39 +1445,43 @@
 "dicek": "2026-12-27"
 },
 "76": {
-"kondisi": "galat",
-"galat": "halaman tak terduga",
-"url": "https://jdih.kemenkeu.go.id/dok/1002-kmk-04-1985/summary",
-"dicek": "2026-12-27",
-"coba": 1
+"kondisi": "tidak_ada",
+"dicoba": [
+"1002-kmk-04-1985"
+],
+"dicek": "2026-12-27"
 },
 "77": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1003-kmk-04-1985/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "78": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1004-kmk-04-1985/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "81": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1007-kmk-04-1985/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "82": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1008-kmk-04-1985/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "84": {
 "kondisi": "ok",
@@ -1502,16 +1506,18 @@
 "85": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1010-kmk-04-1985/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "87": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1012-kmk-00-1991/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "88": {
 "kondisi": "ok",
@@ -1540,9 +1546,10 @@
 "94": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1056-kmk-01-1986/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "96": {
 "kondisi": "ok",
@@ -1557,9 +1564,10 @@
 "101": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1072-kmk-00-1992/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "103": {
 "kondisi": "ok",
@@ -1574,9 +1582,10 @@
 "104": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1080-kmk-01-1990/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "107": {
 "kondisi": "ok",
@@ -1621,16 +1630,18 @@
 "117": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/111-kmk-04-1993/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "118": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/111-kmk-04-2003/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "120": {
 "kondisi": "ok",
@@ -1657,9 +1668,10 @@
 "124": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1121-kmk-04-1991/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "128": {
 "kondisi": "ok",
@@ -1678,9 +1690,10 @@
 "129": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1131-kmk-00-1990/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "135": {
 "kondisi": "ok",
@@ -1717,9 +1730,10 @@
 "142": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/117-kmk-06-2008/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "146": {
 "kondisi": "ok",
@@ -1734,9 +1748,10 @@
 "147": {
 "kondisi": "galat",
 "galat": "halaman tak terduga",
+"cuplikan": "Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan Informasi Regulasi Infografis Regulasi Simplifikasi ... menkeu Profil Struktur Organisasi Berita JDIH Statistik Tautan JDIH JDIH Nasional Sekretariat Negara Kemenko Perekonomian Anggota Lainnya Temukan Kami",
 "url": "https://jdih.kemenkeu.go.id/dok/1183-kmk-04-1991/summary",
 "dicek": "2026-12-27",
-"coba": 1
+"coba": 2
 },
 "150": {
 "kondisi": "galat",

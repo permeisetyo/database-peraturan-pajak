@@ -1,8 +1,26 @@
 [
- {"id": 3682, "kode": "04/PMK.010/2005", "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2005/04~PMK.010~2005Per.htm",
-  "cek": "Cold Rolled Coil", "catatan": "teks lama berisi perubahan KMK 89/KMK.04/2002 (APT), bukan PMK pembebasan bea masuk CRC"},
- {"id": 1269, "kode": "527/KMK.03/2003", "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2003/527~KMK.03~2003Kep.htm",
-  "cek": "Angkutan Umum", "catatan": "teks lama tercampur pasal PP 23 Tahun 2018 (PPh final peredaran bruto tertentu)"},
- {"id": 2619, "kode": "105/PMK.06/2005", "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2005/105~PMK.06~2005Per.Htm",
-  "cek": "Harga Satuan", "catatan": "teks sudah benar; yang keliru judul di pajak.go.id (lihat KOREKSI_ENTRI)"}
+ {
+  "id": 3682,
+  "kode": "04/PMK.010/2005",
+  "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2005/04~PMK.010~2005Per.htm",
+  "cek": "Cold Rolled Coil",
+  "catatan": "teks lama berisi perubahan KMK 89/KMK.04/2002 (APT), bukan PMK pembebasan bea masuk CRC",
+  "selesai": "2026-12-27"
+ },
+ {
+  "id": 1269,
+  "kode": "527/KMK.03/2003",
+  "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2003/527~KMK.03~2003Kep.htm",
+  "cek": "Angkutan Umum",
+  "catatan": "teks lama tercampur pasal PP 23 Tahun 2018 (PPh final peredaran bruto tertentu)",
+  "selesai": "2026-12-27"
+ },
+ {
+  "id": 2619,
+  "kode": "105/PMK.06/2005",
+  "url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2005/105~PMK.06~2005Per.Htm",
+  "cek": "Harga Satuan",
+  "catatan": "teks sudah benar; yang keliru judul di pajak.go.id (lihat KOREKSI_ENTRI)",
+  "selesai": "2026-12-27"
+ }
 ]

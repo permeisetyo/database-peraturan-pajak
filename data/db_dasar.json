@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0502",
+  "versi": "2026.12.27.0504",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -147599,7 +147599,7 @@
    "catatan": null
   },
   {
-   "id": 2316,
+   "id": 2327,
    "dari_id": 3734,
    "ke_id": 2751,
    "jenis_relasi": "MENCABUT",
@@ -147607,7 +147607,7 @@
    "catatan": null
   },
   {
-   "id": 2317,
+   "id": 2328,
    "dari_id": 3981,
    "ke_id": 2819,
    "jenis_relasi": "MENCABUT",
@@ -147615,7 +147615,7 @@
    "catatan": null
   },
   {
-   "id": 2318,
+   "id": 2329,
    "dari_id": 3769,
    "ke_id": 3221,
    "jenis_relasi": "MENCABUT",
@@ -147623,7 +147623,7 @@
    "catatan": null
   },
   {
-   "id": 2319,
+   "id": 2330,
    "dari_id": 4167,
    "ke_id": 4450,
    "jenis_relasi": "MENCABUT",
@@ -147631,7 +147631,7 @@
    "catatan": null
   },
   {
-   "id": 2320,
+   "id": 2331,
    "dari_id": 55,
    "ke_id": 4647,
    "jenis_relasi": "MENCABUT",
@@ -147639,7 +147639,7 @@
    "catatan": null
   },
   {
-   "id": 2321,
+   "id": 2332,
    "dari_id": 1861,
    "ke_id": 4649,
    "jenis_relasi": "MENCABUT",
@@ -147647,7 +147647,7 @@
    "catatan": null
   },
   {
-   "id": 2322,
+   "id": 2333,
    "dari_id": 2295,
    "ke_id": 4657,
    "jenis_relasi": "MENCABUT",
@@ -147655,7 +147655,7 @@
    "catatan": null
   },
   {
-   "id": 2323,
+   "id": 2334,
    "dari_id": 2086,
    "ke_id": 4664,
    "jenis_relasi": "MENCABUT",
@@ -147663,7 +147663,7 @@
    "catatan": null
   },
   {
-   "id": 2324,
+   "id": 2335,
    "dari_id": 2397,
    "ke_id": 4669,
    "jenis_relasi": "MENCABUT",
@@ -147671,7 +147671,7 @@
    "catatan": null
   },
   {
-   "id": 2325,
+   "id": 2336,
    "dari_id": 2295,
    "ke_id": 4672,
    "jenis_relasi": "MENCABUT",
@@ -147679,7 +147679,7 @@
    "catatan": null
   },
   {
-   "id": 2326,
+   "id": 2337,
    "dari_id": 2284,
    "ke_id": 4674,
    "jenis_relasi": "MENCABUT",
@@ -175888,6 +175888,125 @@
    "peraturan_id": 4490,
    "isi": "Perubahan kelima PP 14/1993 tentang Jamsostek. Catatan: program Jamsostek kini diselenggarakan BPJS Ketenagakerjaan; ketentuannya diganti antara lain PP 44/2015 (JKK dan JKM) dan PP 46/2015 (JHT).",
    "poin_penting": "Jaminan kematian: santunan Rp10.000.000, santunan berkala Rp200.000 per bulan selama 24 bulan, dan biaya pemakaman Rp2.000.000.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4430,
+   "isi": "Peraturan Pemerintah tentang tata cara penetapan tarif, pengelolaan, serta penyelesaian keberatan, keringanan, dan pengembalian PNBP (pelaksanaan UU 9/2018). Mencabut PP 58/2020, PP 59/2020, dan PP 69/2020; berlaku sejak diundangkan (2025).",
+   "poin_penting": "Mengatur penyusunan dan penetapan tarif PNBP, perencanaan, penetapan PNBP terutang, pemungutan, pembayaran, penyetoran, pengelolaan dana, pelaporan, dan pertanggungjawaban PNBP.\nKeterlambatan pembayaran PNBP terutang dikenai denda 2% per bulan (bagian bulan dihitung penuh), paling lama 24 bulan.\nSurat Tagihan PNBP diterbitkan paling lama 24 bulan sejak penetapan PNBP terutang dari hasil verifikasi, monitoring, atau pemeriksaan.\nWajib Bayar yang menghitung sendiri wajib melapor realisasi dan PNBP terutang setiap semester paling lama 20 hari setelah periode berakhir; terlambat lapor didenda Rp1 juta.\nKeberatan diajukan tertulis dengan dokumen pendukung paling lama 3 bulan sejak Surat Ketetapan PNBP terbit.\nWajib Bayar dapat mengajukan keringanan dalam kondisi tertentu; selama permohonan diproses, denda 2% per bulan dihentikan sementara.\nPengembalian PNBP dibayarkan dengan pemindahbukuan dari rekening kas negara ke rekening penerima.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4258,
+   "isi": "Peraturan Pemerintah tentang pelayanan perizinan berusaha terintegrasi secara elektronik (Online Single Submission/OSS). Catatan: telah diganti PP 5/2021 tentang perizinan berusaha berbasis risiko.",
+   "poin_penting": "Perizinan berusaha diterbitkan melalui sistem OSS yang dikelola lembaga OSS, untuk dan atas nama menteri, kepala lembaga, gubernur, atau bupati/wali kota.\nPelaku usaha mendaftar untuk memperoleh Nomor Induk Berusaha (NIB), lalu izin usaha dan izin komersial/operasional dengan pemenuhan komitmen.\nNIB juga berlaku sebagai TDP, API, dan hak akses kepabeanan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4517,
+   "isi": "Peraturan Pemerintah pelaksanaan UU 25/2009 tentang Pelayanan Publik.",
+   "poin_penting": "Mengatur ruang lingkup pelayanan publik, sistem pelayanan terpadu, pedoman penyusunan standar pelayanan, pelayanan berjenjang, dan pengikutsertaan masyarakat.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4467,
+   "isi": "Peraturan Pemerintah tentang Standar Akuntansi Pemerintahan (SAP) berbasis akrual.",
+   "poin_penting": "SAP dinyatakan dalam Pernyataan SAP (PSAP) dan dilengkapi Kerangka Konseptual Akuntansi Pemerintahan.\nPSAP dapat dilengkapi Interpretasi PSAP dan Buletin Teknis yang disusun Komite SAP (KSAP).\nMenjadi acuan penyusunan laporan keuangan pemerintah pusat dan daerah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4312,
+   "isi": "Peraturan Pemerintah tentang kegiatan usaha hulu minyak dan gas bumi (pelaksanaan UU 22/2001). Telah beberapa kali diubah.",
+   "poin_penting": "Menteri menetapkan dan menawarkan Wilayah Kerja kepada badan usaha dan BUT setelah berkonsultasi dengan gubernur, melalui lelang atau penawaran langsung.\nMengatur ketentuan pokok kontrak kerja sama (penerimaan negara, pengembalian biaya, jangka waktu dan perpanjangan, penyelesaian perselisihan), penawaran participating interest kepada BUMD, dan kewajiban memasok kebutuhan dalam negeri.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4306,
+   "isi": "Perubahan PP 35/2004 tentang kegiatan usaha hulu migas.",
+   "poin_penting": "Disisipkan Pasal 103A–103D: dalam kepentingan nasional yang mendesak untuk mempercepat produksi migas, dapat dikecualikan beberapa ketentuan pokok kontrak kerja sama.\nKetentuan yang dapat dikecualikan: penawaran participating interest kepada BUMD, pengembalian biaya pada kontrak bagi hasil, jangka waktu kontrak di bekas wilayah kuasa Pertamina, dan besaran bagi hasil.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4423,
+   "isi": "Perubahan kedua PP 35/2004 tentang kegiatan usaha hulu migas.",
+   "poin_penting": "Menambahkan antara lain ketentuan tentang gas metana batubara (coalbed methane) sebagai bagian kegiatan usaha hulu gas bumi.\nMenyesuaikan definisi dan ketentuan pelaksanaan lainnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4374,
+   "isi": "Peraturan Pemerintah tentang pedoman pemberian insentif dan kemudahan penanaman modal di daerah.",
+   "poin_penting": "Pemberian insentif dan kemudahan oleh pemerintah daerah berdasarkan prinsip kepastian hukum, kesetaraan, transparansi, akuntabilitas, serta efektif dan efisien.\nInsentif dapat berupa pengurangan, keringanan, atau pembebasan pajak daerah dan retribusi daerah, pemberian dana stimulan, dan bantuan modal; kemudahan berupa penyediaan data, sarana, lahan, dan percepatan perizinan.\nDitetapkan dengan Perda sesuai kriteria tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4437,
+   "isi": "Peraturan Pemerintah tentang Sistem Pengendalian Intern Pemerintah (SPIP).",
+   "poin_penting": "Menteri/pimpinan lembaga, gubernur, dan bupati/wali kota wajib melakukan pengendalian atas penyelenggaraan kegiatan pemerintahan.\nUnsur SPIP: lingkungan pengendalian, penilaian risiko, kegiatan pengendalian, informasi dan komunikasi, serta pemantauan.\nPengawasan intern dilakukan BPKP dan aparat pengawasan intern pemerintah (inspektorat).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4202,
+   "isi": "Peraturan Pemerintah tentang tata cara penghapusan piutang negara/daerah.",
+   "poin_penting": "Piutang negara/daerah dapat dihapuskan secara bersyarat (dari pembukuan, tanpa menghapus hak tagih) atau mutlak (menghapus hak tagih).\nPenghapusan hanya dapat dilakukan setelah piutang diurus secara optimal oleh PUPN.\nKewenangan penghapusan berjenjang menurut nilai piutang (Menteri Keuangan, Presiden, atau Presiden dengan persetujuan DPR).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4302,
+   "isi": "Perubahan PP 14/2005 tentang tata cara penghapusan piutang negara/daerah.",
+   "poin_penting": "Pasal 19 dan Pasal 20 dihapus.\nPengurusan piutang perusahaan negara/daerah selanjutnya mengikuti peraturan di bidang perseroan terbatas dan BUMN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4250,
+   "isi": "Peraturan Pemerintah tentang pemeriksaan PNBP.",
+   "poin_penting": "Menteri Keuangan dapat berkoordinasi dengan instansi pemerintah dalam rangka pemeriksaan PNBP; hasilnya menjadi rekomendasi bagi instansi untuk meminta instansi pemeriksa (BPKP) memeriksa Wajib Bayar.\nMengatur tata cara, hak dan kewajiban Wajib Bayar dalam pemeriksaan, serta tindak lanjut hasil pemeriksaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4301,
+   "isi": "Peraturan Pemerintah tentang tata cara privatisasi Persero.",
+   "poin_penting": "Persero adalah BUMN berbentuk PT yang modalnya paling sedikit 51% dimiliki negara.\nPrivatisasi dapat dilakukan melalui penjualan saham di pasar modal, penjualan langsung kepada investor, atau penjualan kepada manajemen/karyawan.\nMengatur kriteria Persero yang dapat/tidak dapat diprivatisasi, komite privatisasi, dan persetujuan DPR.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4366,
+   "isi": "Peraturan Pemerintah tentang penggabungan, peleburan, pengambilalihan, dan perubahan bentuk badan hukum BUMN.",
+   "poin_penting": "Tujuan: meningkatkan efisiensi, kinerja, dan nilai BUMN serta memberi manfaat optimal bagi negara berupa dividen dan pajak.\nMengatur prakarsa, kajian, rancangan, persetujuan, dan tata cara masing-masing aksi korporasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4165,
+   "isi": "Peraturan Pemerintah tentang pendirian Persero di bidang pengelolaan aset (PT Perusahaan Pengelola Aset/PPA).",
+   "poin_penting": "Persero didirikan untuk mengelola aset negara eks-BPPN setelah pengakhiran tugas dan pembubaran BPPN, untuk dan atas nama Menteri Keuangan.\nPengelolaan meliputi restrukturisasi, penjualan, dan kerja sama atas aset tersebut.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4294,
+   "isi": "Peraturan Pemerintah tentang pengalihan bentuk Pertamina menjadi Persero.",
+   "poin_penting": "Pertamina yang didirikan dengan UU 8/1971 dialihkan bentuknya menjadi PT Pertamina (Persero).\nPersero menyelenggarakan usaha di bidang migas di dalam dan luar negeri serta kegiatan usaha terkait atau penunjang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4459,
+   "isi": "Peraturan Pemerintah tentang tata cara pemberian dan pemanfaatan insentif pemungutan pajak daerah dan retribusi daerah. Teks pasal di database belum lengkap; lihat naskah asli.",
+   "poin_penting": "Insentif diberikan kepada instansi pemungut jika target penerimaan tercapai, misalnya target kumulatif 15% (triwulan I), 40% (II), 75% (III), dan 100% (IV); insentif dibayarkan pada awal triwulan berikutnya.",
    "oleh": "tulis",
    "draf": false
   }

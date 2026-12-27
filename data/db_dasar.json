@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0512",
+  "versi": "2026.12.27.0513",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -147599,7 +147599,7 @@
    "catatan": null
   },
   {
-   "id": 2349,
+   "id": 2360,
    "dari_id": 3734,
    "ke_id": 2751,
    "jenis_relasi": "MENCABUT",
@@ -147607,7 +147607,7 @@
    "catatan": null
   },
   {
-   "id": 2350,
+   "id": 2361,
    "dari_id": 3981,
    "ke_id": 2819,
    "jenis_relasi": "MENCABUT",
@@ -147615,7 +147615,7 @@
    "catatan": null
   },
   {
-   "id": 2351,
+   "id": 2362,
    "dari_id": 3769,
    "ke_id": 3221,
    "jenis_relasi": "MENCABUT",
@@ -147623,7 +147623,7 @@
    "catatan": null
   },
   {
-   "id": 2352,
+   "id": 2363,
    "dari_id": 4167,
    "ke_id": 4450,
    "jenis_relasi": "MENCABUT",
@@ -147631,7 +147631,7 @@
    "catatan": null
   },
   {
-   "id": 2353,
+   "id": 2364,
    "dari_id": 55,
    "ke_id": 4647,
    "jenis_relasi": "MENCABUT",
@@ -147639,7 +147639,7 @@
    "catatan": null
   },
   {
-   "id": 2354,
+   "id": 2365,
    "dari_id": 1861,
    "ke_id": 4649,
    "jenis_relasi": "MENCABUT",
@@ -147647,7 +147647,7 @@
    "catatan": null
   },
   {
-   "id": 2355,
+   "id": 2366,
    "dari_id": 2295,
    "ke_id": 4657,
    "jenis_relasi": "MENCABUT",
@@ -147655,7 +147655,7 @@
    "catatan": null
   },
   {
-   "id": 2356,
+   "id": 2367,
    "dari_id": 2086,
    "ke_id": 4664,
    "jenis_relasi": "MENCABUT",
@@ -147663,7 +147663,7 @@
    "catatan": null
   },
   {
-   "id": 2357,
+   "id": 2368,
    "dari_id": 2397,
    "ke_id": 4669,
    "jenis_relasi": "MENCABUT",
@@ -147671,7 +147671,7 @@
    "catatan": null
   },
   {
-   "id": 2358,
+   "id": 2369,
    "dari_id": 2295,
    "ke_id": 4672,
    "jenis_relasi": "MENCABUT",
@@ -147679,7 +147679,7 @@
    "catatan": null
   },
   {
-   "id": 2359,
+   "id": 2370,
    "dari_id": 2284,
    "ke_id": 4674,
    "jenis_relasi": "MENCABUT",
@@ -176595,6 +176595,111 @@
    "peraturan_id": 4140,
    "isi": "PMK tentang Sensus Pajak Nasional (SPN) 2013.",
    "poin_penting": "SPN adalah pendataan objek pajak dengan mendatangi subjek pajak orang pribadi dan badan di lokasinya, untuk memperluas basis pajak.\nDilaksanakan oleh tim pusat, kantor wilayah, dan KPP yang dibentuk Menteri Keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2822,
+   "isi": "Perubahan ketiga PMK 36/PMK.03/2007 tentang batasan rumah sederhana, rumah sangat sederhana, rusunami, pondok boro, asrama, dan perumahan lainnya yang dibebaskan dari PPN. Catatan: batasan ini kemudian beberapa kali diperbarui (kini PMK tentang rumah umum yang dibebaskan PPN).",
+   "poin_penting": "Rumah sederhana/sangat sederhana yang dibebaskan PPN: luas bangunan paling luas 36 m², diperoleh tunai, dengan kredit bersubsidi/tidak bersubsidi, atau pembiayaan syariah.\nBatas harga jual per wilayah, antara lain Rp88 juta (Sumatera, Jawa, Sulawesi di luar Batam/Bintan/Karimun/Jabodetabek), Rp95 juta (Kalimantan, Maluku, NTT, NTB, dan wilayah lain), dan Rp145 juta (Papua dan Papua Barat).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2835,
+   "isi": "Perubahan Peraturan Bersama Menkeu dan Mendagri 186/PMK.07/2010 dan 53/2010 tentang tahapan persiapan pengalihan BPHTB menjadi pajak daerah.",
+   "poin_penting": "DJP menyelesaikan keberatan dan permohonan pelayanan BPHTB yang diterima sampai 31 Desember 2010, berdasarkan ketentuan yang berlaku saat pengajuan.\nDJP juga menindaklanjuti keputusan keberatan/pelayanan BPHTB yang belum ditindaklanjuti sampai tanggal tersebut.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3080,
+   "isi": "PMK tentang kriteria jasa penyiaran yang tidak bersifat iklan yang tidak dikenai PPN. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jasa penyiaran yang tidak bersifat iklan (penayangan pesan layanan masyarakat) tidak dikenai PPN.\nJasa periklanan terkait (oleh perusahaan periklanan, production house, atau pihak lain) tetap dikenai PPN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3179,
+   "isi": "Perubahan kedua PMK 84/PMK.01/2007 tentang organisasi dan tata kerja Pusat Pengolahan Data dan Dokumen Perpajakan (PPDDP).",
+   "poin_penting": "Menyesuaikan fungsi PPDDP dalam pengolahan data dan dokumen perpajakan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3182,
+   "isi": "Perubahan PMK 133/PMK.01/2011 tentang organisasi dan tata kerja Kantor Pengolahan Data dan Dokumen Perpajakan (KPDDP).",
+   "poin_penting": "Menyesuaikan fungsi KPDDP dalam penerimaan, pemindaian, perekaman, dan pengolahan dokumen perpajakan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3193,
+   "isi": "PMK tentang organisasi dan tata kerja Kantor Layanan Informasi dan Pengaduan (KLIP/Kring Pajak) DJP.",
+   "poin_penting": "KLIP adalah unit pelaksana teknis DJP untuk layanan informasi perpajakan, penanganan pengaduan, dan imbauan kepada Wajib Pajak melalui teknologi informasi dan komunikasi.\nFungsinya meliputi layanan informasi umum atas permintaan, penerimaan dan pengelolaan pengaduan, serta penyampaian informasi untuk peningkatan kualitas layanan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3275,
+   "isi": "PMK tentang pemungutan, penyetoran, dan pelaporan Pajak Penjualan serta perlakuan PPN/PPnBM bagi kontraktor PKP2B yang kontraknya ditandatangani sebelum 1 April 1985 (PT Arutmin Indonesia, PT BHP Kendilo Coal Indonesia, PT Kaltim Prima Coal, PT Kideco Jaya Agung, PT Adaro Indonesia, dan PT Berau Coal), berlaku 1 Januari 2013.",
+   "poin_penting": "Kontraktor wajib memungut, menyetor, dan melaporkan Pajak Penjualan atas perolehan jasa; PT Berau Coal juga atas perolehan barang tertentu.\nJenis barang/jasa dan tarif Pajak Penjualan tercantum dalam lampiran.\nPajak Penjualan didasarkan pada ketentuan peralihan dalam kontrak PKP2B (bukan PPN).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3428,
+   "isi": "Perubahan PMK 154/PMK.03/2010 tentang pemungutan PPh Pasal 22. Berlaku 60 hari sejak diundangkan. Catatan: PMK 154/2010 diganti PMK 34/2017.",
+   "poin_penting": "Pemungut PPh 22 dirinci: bank devisa dan DJBC atas impor; bendahara pemerintah dan KPA atas pembelian barang (UP maupun LS); serta badan usaha tertentu sesuai Pasal 1.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3486,
+   "isi": "PMK tentang saat lain sebagai saat pembuatan faktur pajak atas penyerahan BKP dengan karakteristik tertentu.",
+   "poin_penting": "BKP berkarakteristik tertentu: harga jualnya berfluktuasi mengikuti harga acuan pasar, dan kualitas/kadarnya dapat berubah selama pengiriman karena faktor alam (misalnya hasil tambang).\nFaktur pajak dibuat paling lambat saat pendapatan atas penyerahan sudah dapat dihitung secara final.\nJika sebelum itu ada pembayaran, faktur pajak dibuat saat pembayaran diterima; contohnya tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3494,
+   "isi": "Perubahan PMK 196/PMK.03/2007 tentang tata cara penyelenggaraan pembukuan dalam bahasa asing dan mata uang selain rupiah (bahasa Inggris dan dolar AS) serta penyampaian SPT Tahunan PPh badan.",
+   "poin_penting": "Mengubah syarat dan tata cara izin pembukuan dalam bahasa Inggris dan dolar AS, termasuk bagi Wajib Pajak kategori tertentu.\nMengatur ketentuan peralihan permohonan izin untuk tahun buku yang dimulai Januari–April.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3533,
+   "isi": "PMK tentang gas bumi yang termasuk jenis barang yang tidak dikenai PPN.",
+   "poin_penting": "Gas bumi sebagai hasil pertambangan yang diambil langsung dari sumbernya tidak dikenai PPN, meliputi gas bumi melalui pipa, LNG, dan CNG.\nLPG dalam tabung yang siap dikonsumsi masyarakat tidak termasuk dan tetap dikenai PPN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3567,
+   "isi": "Perubahan kedua KMK 231/KMK.03/2001 tentang perlakuan PPN dan PPnBM atas impor BKP yang dibebaskan dari bea masuk.",
+   "poin_penting": "Menyesuaikan daftar BKP yang dibebaskan bea masuk yang atas impornya tidak dipungut PPN/PPnBM.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3581,
+   "isi": "Perubahan PMK 62/PMK.01/2009 tentang organisasi dan tata kerja instansi vertikal DJP.",
+   "poin_penting": "Mengubah Pasal 80 tentang pembagian sektor Wajib Pajak yang diadministrasikan KPP tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3971,
+   "isi": "Perubahan PMK 85/PMK.03/2011 tentang tata cara pemotongan, penyetoran, dan pelaporan PPh atas bunga obligasi. Berlaku 20 hari sejak diundangkan.",
+   "poin_penting": "Disisipkan Pasal 3A tentang perhitungan bunga berjalan serta keuntungan/kerugian pada transaksi obligasi.\nPenjual obligasi wajib memberitahukan harga dan tanggal perolehan sebenarnya kepada pemotong; jika tidak dapat ditentukan, dipakai harga dan tanggal yang ditetapkan dalam PMK.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4030,
+   "isi": "PMK tentang tata cara penyetoran dan pelaporan penerimaan negara dari kegiatan usaha hulu migas serta penghitungan PPh migas yang dibayar dalam bentuk volume. Telah diubah PMK 70/2015.",
+   "poin_penting": "Bagian negara meliputi lifting yang menjadi hak negara dari total lifting berdasarkan kontrak kerja sama.\nMengatur penjualan/pengiriman lifting, penyetoran hasil penjualan ke rekening migas, dan konversi PPh migas dalam bentuk volume.",
    "oleh": "tulis",
    "draf": false
   }

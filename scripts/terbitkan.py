@@ -194,6 +194,19 @@ def tetapkan_status(db):
 # entri yang terbukti keliru (judul dan isi tidak cocok) -> dihapus setiap terbit
 HAPUS = {('UU', '123', 2021)}   # "UU 123 Tahun 2021": judul UU HPP, isi pasal Bea Meterai (sisa data awal)
 
+# entri yang judul/nomornya keliru di sumber (pajak.go.id) tetapi naskahnya benar -> dikoreksi setiap terbit
+KOREKSI_ENTRI = {
+    ('PMK', '105', 2005): {'nomor_lengkap': '105/PMK.06/2005',
+                           'judul': 'Penyesuaian harga satuan dan nilai kontrak kegiatan pemerintah tahun anggaran 2005'},
+}   # judul lama "PPN ... bahan baku makanan ternak/unggas ditanggung oleh pemerintah" tidak sesuai naskah resmi JDIH
+
+def koreksi_entri(db, jkode):
+    n = 0
+    for p in db['peraturan']:
+        k = KOREKSI_ENTRI.get((jkode.get(p['jenis_id']), str(p.get('nomor')), p.get('tahun')))
+        if k and any(p.get(a) != b for a, b in k.items()): p.update(k); n += 1
+    return n
+
 def hapus_keliru(db, jkode):
     buang = {p['id'] for p in db['peraturan'] if (jkode.get(p['jenis_id']), str(p.get('nomor')), p.get('tahun')) in HAPUS}
     if not buang: return 0
@@ -436,6 +449,8 @@ def main():
         masuk.append((s, p['nomor_lengkap'], bool(m.get('otomatis'))))
     hari = dt.date.today()
     nh = hapus_keliru(db, jkode)
+    nke = koreksi_entri(db, jkode)
+    if nke: print(f'Entri dikoreksi (judul/nomor): {nke}')
     ng = gabung_ganda(db)
     npa, npg = per_tanpa_awalan(db, jenis)
     if npa: print(f'PER tanpa awalan dilabeli ulang: {npa} (digabung dengan entri ganda: {npg})')

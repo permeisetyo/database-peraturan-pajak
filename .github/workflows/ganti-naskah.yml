@@ -1,0 +1,36 @@
+name: Ganti naskah yang tertukar
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/naskah_ganti.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-peraturan
+  cancel-in-progress: false
+
+jobs:
+  ganti:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: pip install -q -r requirements.txt
+      - run: python scripts/ganti_naskah.py
+      - name: Simpan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Ganti naskah tertukar dari JDIH Kemenkeu"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1

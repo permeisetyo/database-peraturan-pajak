@@ -23,7 +23,12 @@ def slug_jdih(p, jk):
     if m: s.append(f"{m.group(1)}-{m.group(2).lower()}-{m.group(3).lower().replace('.', '-')}-{m.group(4)}".replace('--', '-'))
     m = re.match(r'(PP|PERPRES|KEPPRES|PMK) (\d+) Tahun (\d{4})', nl)
     if m: s.append(f"{m.group(1).lower()}-{m.group(2)}-tahun-{m.group(3)}")
-    return list(dict.fromkeys(x for x in s if x))
+    v = []
+    for x in s:
+        v.append(x)
+        v.append(re.sub(r'-0+(\d)', r'-\1', x))          # 10-kmk-01-2006 -> 10-kmk-1-2006
+        v.append(re.sub(r'^0+(\d)', r'\1', x))            # 04-pmk-010-2005 -> 4-pmk-010-2005
+    return list(dict.fromkeys(x for x in v if x))[:4]
 
 DICABUT = re.compile(r'(?i)dicabut (?:dengan|oleh)\s+(' + jdih.KODE_RE + r')')
 

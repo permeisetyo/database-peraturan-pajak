@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0925",
+  "versi": "2026.12.27.0926",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -186954,6 +186954,370 @@
    "peraturan_id": 4877,
    "isi": "KMK tentang tarif bunga per bulan sebagai dasar penghitungan sanksi administratif berupa bunga dan pemberian imbalan bunga untuk periode Desember 2020.",
    "poin_penting": "Besaran tarif per jenis sanksi dan imbalan bunga tercantum dalam naskah asli (tabel tidak terbaca dalam teks).\nHanya berlaku untuk periode Desember 2020; tarif bulan lain ditetapkan dengan KMK tersendiri.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 592,
+   "isi": "KMK tentang penetapan jenis barang ekspor sumber daya alam dengan kewajiban memasukkan devisa hasil ekspor (DHE SDA) ke dalam sistem keuangan Indonesia, berlaku 1 Agustus 2023.",
+   "poin_penting": "Barang ekspor SDA sektor pertambangan, perkebunan, kehutanan, dan perikanan dalam lampiran wajib memasukkan DHE ke sistem keuangan Indonesia.\nMencabut KMK 744/KM.4/2020.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 535,
+   "isi": "KMK tentang penetapan perusahaan tertentu yang dimiliki secara langsung oleh BUMN sebagai pemungut PPN, berlaku 1 Juli 2022.",
+   "poin_penting": "Perusahaan dalam lampiran ditetapkan sebagai pemungut PPN.\nPerubahan nama badan usaha tidak menghapus penunjukan sebagai pemungut.\nMencabut KMK 30/KMK.03/2021.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1248,
+   "isi": "KMK tentang kegiatan usaha sektor pengolahan sumber daya alam dan sektor energi terbarukan sebagai tujuan investasi harta bersih dalam Program Pengungkapan Sukarela (PPS) Wajib Pajak.",
+   "poin_penting": "Termasuk sektor pendukung tertentu dari sektor pengolahan SDA dan energi terbarukan; daftar kegiatan usaha dalam lampiran.\nBerlaku sejak berlakunya Program Pengungkapan Sukarela (2022).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 154,
+   "isi": "KMK tentang penetapan aplikasi, prosedur pengajuan, tata naskah dinas elektronik, dan kode khusus naskah dinas usulan pembukaan rahasia bank secara elektronik (Akasia) di lingkungan DJP.",
+   "poin_penting": "Akasia adalah sistem informasi berbasis jaringan untuk merekam, mengunggah dokumen, menyetujui, dan mencetak surat permintaan pembukaan rahasia bank serta memantau prosesnya.\nTerdiri dari modul pengajuan usulan di KPP, Kanwil, dan Kantor Pusat DJP, modul pemrosesan di Kantor Pusat DJP, dan modul penyelesaian di Sekretariat Jenderal Kemenkeu.\nProsedur dan kode khusus naskah dinas tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 984,
+   "isi": "KMK tentang hari dan jam kerja khusus untuk pelayanan pada unit kerja tertentu di lingkungan DJP (2016).",
+   "poin_penting": "Unit kerja: Direktorat TIP serta KPP Pratama Lubuk Pakam, Tangerang Barat, Sleman, Sidoarjo Utara, dan Badung Selatan.\nPelayanan meliputi kelangsungan TIK DJP dan pelayanan VAT refund turis asing, pada maupun di luar hari dan jam kerja.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1467,
+   "isi": "KMK tentang penetapan bank persepsi yang bertindak sebagai penerima uang tebusan dalam pelaksanaan Pengampunan Pajak (tax amnesty).",
+   "poin_penting": "Bank persepsi dalam diktum ditunjuk menerima uang tebusan tanpa mengurangi kewajibannya dalam perjanjian TSA penerimaan.\nPenunjukan berlaku sampai 31 Maret 2017.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1572,
+   "isi": "KMK tentang penetapan tempat tertentu (bank) sebagai tempat penyampaian Surat Pernyataan Harta untuk Pengampunan Pajak.",
+   "poin_penting": "Penetapan berlaku sejak KMK ditetapkan sampai 31 Maret 2017.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 69,
+   "isi": "KMK tentang pedoman penanganan pengenaan sanksi Pasal 36A UU KUP terhadap pegawai pajak.",
+   "poin_penting": "Pegawai pajak meliputi PNS/CPNS DJP atau PNS lain yang diperbantukan, serta tenaga ahli yang ditunjuk Dirjen Pajak.\nPenanganan dilakukan berdasarkan laporan hasil audit aparat pengawas fungsional/internal DJP atau putusan pengadilan berkekuatan hukum tetap.\nPegawai yang mengetahui dugaan pelanggaran dapat melapor kepada Itjen Kemenkeu atau unit pengawasan internal DJP melalui berbagai saluran pengaduan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 139,
+   "isi": "KMK tentang penetapan nilai kekayaan negara berupa aset properti eks BPPN yang dikelola PT PPA (Persero).",
+   "poin_penting": "Nilai berdasarkan hasil penilaian independen (nilai pasar) dalam lampiran dan NJOP tahun yang sama dengan pengumuman penjualan.\nPT PPA wajib meneliti NJOP sebelum penjualan dan melaporkannya secara periodik kepada Dirjen Kekayaan Negara.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4825,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 1 Maret 2010 sampai dengan 31 Maret 2010.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4717,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 01 Juni 2009 sampai dengan 30 Juni 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4731,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 01 Juli 2009 sampai dengan 31 Juli 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4746,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 01 Agustus 2009 sampai dengan 31 Agustus 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4765,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 01 September 2009 sampai dengan 30 September 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4783,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 1 Februari 2009 sampai dengan 28 Februari 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4787,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 1 November 2009 sampai dengan 30 November 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4864,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 1 Maret 2009 sampai dengan 31 Maret 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4932,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 1 April 2009 sampai dengan 30 April 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4995,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 01 Mei 2009 sampai dengan 31 Mei 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4805,
+   "isi": "KMK tentang penetapan harga ekspor untuk penghitungan bea keluar untuk periode 1 Januari 2009 sampai dengan 31 Januari 2009.",
+   "poin_penting": "Harga ekspor (HE) untuk penghitungan bea keluar ditetapkan dalam lampiran, antara lain untuk kayu, rotan, dan kulit; tarif bea keluar kelapa sawit/CPO dan turunannya mengikuti harga referensi Menteri Perdagangan.\nBila masa berlakunya habis dan HE baru belum ditetapkan, HE ini tetap berlaku sampai ditetapkan yang baru.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 127,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT South Pasific Viscose.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 411,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Lotron Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 834,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Dawee Electronic Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 865,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Akzo Nobel Car Refinishes Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 880,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Indonesia G-shank Precision.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 886,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Asianet Spring Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 894,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Multi Busindo Elok.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 898,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Intertex Indonesia Internasional.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1776,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Riau Andalan Pulp And Paper.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.\nPembangunan kawasan berikat harus selesai paling lama 2 (dua) tahun sejak tanggal Keputusan Menteri Keuangan ini ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 432,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Daesung Eltec Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 435,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Busana Prima Global.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 438,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Pan Star Internasional.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 650,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Nichizai Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 655,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Plasindo Mas.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1394,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT John's Glove Factory.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1422,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Rainbow Indo Optical Industries.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1461,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Yeong Shin Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1735,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Banshu Electric Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 308,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Texmaco Micro Indo Utama.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK K.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 313,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Tasindo Tassa Industries.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK K.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1455,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Rotarindo Busana Intan.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1606,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Towa Kogyo Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1748,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Daelim Dharmala Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1755,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Jibuhin Bakrie Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1763,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Ochiai Menara Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 20 dan Pasal 21 KMK 291/KMK.05/1997.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 678,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Dong Joe Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 303,
+   "isi": "KMK tentang pemberian izin Entrepot Produksi untuk Tujuan Ekspor (EPTE) kepada PT Prima Inreksa Industries.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 26 KMK 855/KMK.01/1993.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 305,
+   "isi": "KMK tentang pemberian izin Entrepot Produksi untuk Tujuan Ekspor (EPTE) kepada PT Jvc Electronics Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nPenetapan dicabut bila perusahaan memenuhi ketentuan pencabutan dalam Pasal 26 KMK 855/KMK.01/1993.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1167,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Golden Bear Company Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1496,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Systech Indonesia.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4903,
+   "isi": "KMK tentang penetapan kawasan berikat dan pemberian persetujuan sebagai PKB merangkap PDKB kepada PT Aiwa Dharmala.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.\nSewaktu-waktu dapat dilakukan pemeriksaan kemudian oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 837,
+   "isi": "KMK tentang pemberian izin Entrepot Produksi untuk Tujuan Ekspor (EPTE) kepada PT Standjaja Putra Leather Industry.",
+   "poin_penting": "Merupakan keputusan individual atas perusahaan dan lokasi yang disebut dalam keputusan.\nPerusahaan wajib antara lain mematuhi peraturan perundang-undangan di bidang kepabeanan, perpajakan, dan cukai.",
    "oleh": "tulis",
    "draf": false
   }

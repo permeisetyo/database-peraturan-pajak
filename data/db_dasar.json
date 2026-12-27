@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0857",
+  "versi": "2026.12.27.0858",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -182822,6 +182822,181 @@
    "peraturan_id": 2925,
    "isi": "Perubahan KMK 90/KMK.04/2002 tentang tata cara pemberian pembebasan bea masuk dan cukai atas barang perwakilan negara asing dan pejabatnya.",
    "poin_penting": "Mengubah Pasal 6 KMK 90/KMK.04/2002.\nBerlaku sejak ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2930,
+   "isi": "PMK tentang pedoman penyelenggaraan pembukuan di bidang kepabeanan.",
+   "poin_penting": "Importir, eksportir, pengusaha TPS, pengusaha TPB, pengusaha PPJK, dan pengusaha pengangkutan wajib menyelenggarakan pembukuan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2936,
+   "isi": "PMK tentang pemeriksaan pabean di bidang impor.",
+   "poin_penting": "Terhadap barang impor dilakukan pemeriksaan pabean berdasarkan pemberitahuan pabean yang disampaikan importir, meliputi penelitian dokumen dan pemeriksaan fisik barang, dilakukan secara selektif.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2979,
+   "isi": "PMK tentang tata cara permohonan pembetulan surat penetapan tagihan kekurangan bea masuk dan/atau sanksi denda kepabeanan.",
+   "poin_penting": "Atas permohonan, Dirjen Bea dan Cukai dapat menambah, mengurangi, atau menghapus tagihan dalam surat penetapan yang terdapat kesalahan atau kekeliruan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2987,
+   "isi": "PMK tentang pengeluaran barang impor untuk dipakai.",
+   "poin_penting": "Pengeluaran barang dari kawasan pabean/tempat yang diperlakukan sama dengan TPS untuk dipakai wajib menggunakan PIB, kecuali barang tertentu seperti barang pindahan dan lainnya yang dikecualikan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3012,
+   "isi": "PMK tentang pembebasan atau keringanan bea masuk dan/atau cukai atas impor barang yang rusak, turun mutu, musnah, atau menyusut volume/beratnya.",
+   "poin_penting": "Pembebasan atau keringanan dapat diberikan bila kondisi tersebut terjadi dalam keadaan yang diatur PMK.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3022,
+   "isi": "PMK tentang pengeluaran barang impor untuk dipakai dengan pelayanan segera (rush handling).",
+   "poin_penting": "Barang yang karena karakteristiknya memerlukan pelayanan segera dapat dikeluarkan dari kawasan pabean sebelum pemberitahuan pabean impor diajukan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3027,
+   "isi": "PMK tentang ekspor kembali barang impor.",
+   "poin_penting": "Barang impor dapat dikeluarkan dari kawasan pabean atau tempat yang diperlakukan sama dengan TPS untuk diekspor kembali dalam keadaan yang diatur.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3035,
+   "isi": "Perubahan kedua KMK 22/KMK.01/2004 tentang penjualan obligasi negara dalam valuta asing di pasar perdana internasional.",
+   "poin_penting": "Mengubah beberapa ketentuan KMK 22/KMK.01/2004.\nBerlaku sejak ditetapkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3050,
+   "isi": "Perubahan PMK 40/PMK.07/2006 tentang petunjuk pelaksanaan lelang.",
+   "poin_penting": "Mengubah Pasal 10 tentang tempat pelaksanaan lelang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3078,
+   "isi": "PMK tentang penyediaan, pencairan, dan pertanggungjawaban dana Cadangan Benih Nasional (CBN) dan Bantuan Langsung Benih Unggul tahun anggaran 2007.",
+   "poin_penting": "CBN berupa benih padi, jagung (hibrida dan komposit), dan kedelai untuk pemulihan dan pengembangan, berpedoman pada Pedoman Umum CBN Menteri Pertanian.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3083,
+   "isi": "PMK tentang alokasi kurang bayar DBH pajak tahun anggaran 2005 dan 2006 yang dialokasikan dalam APBN-P 2007.",
+   "poin_penting": "Dialokasikan kepada daerah yang belum sepenuhnya menerima DBH pajak 2005–2006, bersumber dari rekening Saldo Anggaran Lebih.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3086,
+   "isi": "PMK tentang perkiraan alokasi DBH SDA perikanan tahun anggaran 2008.",
+   "poin_penting": "Alokasi per daerah merupakan perkiraan; rincian dalam lampiran.\nPenyaluran dilaksanakan secara triwulanan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3091,
+   "isi": "PMK tentang perkiraan alokasi DBH SDA kehutanan tahun anggaran 2008.",
+   "poin_penting": "Alokasi DBH SDA kehutanan per daerah tahun anggaran 2008 merupakan perkiraan, disusun berdasarkan perkiraan penerimaan dalam UU APBN 2008 (UU 45/2007); rincian dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3096,
+   "isi": "PMK tentang perkiraan alokasi DBH SDA pertambangan umum tahun anggaran 2008.",
+   "poin_penting": "Alokasi DBH SDA pertambangan umum per daerah tahun anggaran 2008 merupakan perkiraan, disusun berdasarkan perkiraan penerimaan dalam UU APBN 2008 (UU 45/2007); rincian dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3401,
+   "isi": "PMK tentang perkiraan alokasi DBH SDA pertambangan migas tahun anggaran 2008.",
+   "poin_penting": "Alokasi DBH SDA pertambangan minyak bumi dan gas bumi per daerah tahun anggaran 2008 merupakan perkiraan, disusun berdasarkan perkiraan penerimaan dalam UU APBN 2008 (UU 45/2007); rincian dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3402,
+   "isi": "PMK tentang perkiraan alokasi tambahan DBH SDA migas untuk Provinsi NAD tahun anggaran 2008.",
+   "poin_penting": "Didasarkan atas rencana penerimaan dalam UU APBN 2008.\nPenyaluran dilaksanakan secara triwulanan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3121,
+   "isi": "PMK tentang pengawasan impor atau ekspor barang larangan dan/atau pembatasan (lartas).",
+   "poin_penting": "Instansi teknis yang menetapkan ketentuan lartas wajib menyampaikannya kepada Menteri Keuangan, yang kemudian menetapkan barang yang dilarang/dibatasi untuk pengawasan DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3125,
+   "isi": "PMK tentang pembebasan bea masuk atas impor barang oleh pemerintah pusat atau daerah untuk kepentingan umum.",
+   "poin_penting": "Impor berupa pembelian yang dibiayai APBN/APBD atau hibah/bantuan luar negeri, untuk kepentingan masyarakat yang tidak mengutamakan keuntungan finansial.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3175,
+   "isi": "PMK tentang sistem akuntansi dan pelaporan keuangan pemerintah pusat (SAPP), berlaku 1 Januari 2008.",
+   "poin_penting": "SAPP terdiri atas Sistem Akuntansi BUN (SA-BUN) dan Sistem Akuntansi Instansi (SAI).\nUntuk SA-BUN dibentuk unit akuntansi BUN berjenjang, antara lain UABUN, UAPBUN, dan UAKBUN Daerah (KPPN).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3191,
+   "isi": "PMK tentang alokasi sementara DBH PPh Pasal 25/29 orang pribadi dalam negeri dan PPh Pasal 21 tahun anggaran 2008. Telah diubah PMK 92 Tahun 2008.",
+   "poin_penting": "Penerimaan PPh 25/29 OPDN dan PPh 21 dibagikan kepada daerah 20%.\nAlokasi sementara per daerah merupakan perkiraan; rincian dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3196,
+   "isi": "PMK tentang rincian alokasi dana tunjangan kependidikan tahun 2008 kepada daerah.",
+   "poin_penting": "Dana membantu daerah membayar tunjangan kependidikan guru PNS daerah, bersumber dari APBN 2008.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3301,
+   "isi": "Perubahan PMK 99/PMK.06/2006 tentang Modul Penerimaan Negara (MPN), berlaku surut sejak 1 Januari 2007.",
+   "poin_penting": "Mengubah antara lain Pasal 1 angka 1 (definisi).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3407,
+   "isi": "PMK tentang tata cara pembukaan dan pengelolaan rekening milik Bendahara Umum Negara.",
+   "poin_penting": "Rekening milik BUN digunakan antara lain untuk menampung seluruh penerimaan negara dan membayar seluruh pengeluaran negara dalam pelaksanaan APBN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3418,
+   "isi": "Perubahan KMK 347a/KMK.017/2000 tentang pengelolaan Rekening Pembangunan Daerah.",
+   "poin_penting": "Mengubah beberapa ketentuan pengelolaan Rekening Pembangunan Daerah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3572,
+   "isi": "Perubahan PMK 61/PMK.010/2006 tentang keringanan bea masuk atas impor chassis bus dengan mesin terpasang untuk pembuatan bus angkutan umum.",
+   "poin_penting": "Mengubah Pasal 1 ayat (1) tentang jenis chassis bus yang mendapat keringanan bea masuk.",
    "oleh": "tulis",
    "draf": false
   }

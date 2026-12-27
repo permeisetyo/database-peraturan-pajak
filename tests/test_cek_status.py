@@ -102,3 +102,7 @@ def test_yang_selesai_tidak_dicek_lagi(monkeypatch, tmp_path):
     dipanggil = []
     jalan(monkeypatch, tmp_path, lambda u: dipanggil.append(u) or R(200, ''), hasil_awal=awal)
     assert not any('527' in u for u in dipanggil)
+
+def test_halaman_umum_bukan_dokumen_diulang():
+    umum = '<html><body>' + 'Beranda Berita Layanan Pencarian Peraturan FAQ Hubungi Kami ' * 10 + '</body></html>'
+    assert C.urai(umum, '527/KMK.03/2003')[0] == 'galat'

@@ -55,6 +55,9 @@ def urai(html, nomor_target):
     kt = kunci(nomor_target)
     ada = {kunci(x) for x in re.findall(r'\S+(?: TAHUN \d{4})?', kepala)}
     # nomor yang tertulis di kepala halaman harus sama dengan peraturan yang dicek (JDIH membalas 200 untuk alamat apa pun)
+    if not m and not (ada - {None}):
+        # halaman tidak berbentuk halaman dokumen (sedang dimuat/galat server): ulangi nanti, jangan dianggap tidak ada
+        return 'galat', {'galat': 'halaman tak terduga'}
     if kt and kt not in ada and not re.search(re.escape(nomor_target), kepala, re.I):
         return 'beda_dokumen', {'kepala': kepala[-120:]}
     d = {'status': m.group(1) if m else None, 'dicabut_oleh': [], 'dicabut_sebagian_oleh': [], 'diubah_oleh': [],
@@ -96,6 +99,7 @@ def cek(p, jk):
         k, d = dari_jdih(s, p['nomor_lengkap'])
         if k == 'ok': return {'kondisi': 'ok', **d}
         if k == 'galat': galat = d
+        if k == 'beda_dokumen': print('  ! beda dokumen', s, d.get('kepala'), flush=True)
     if galat: return {'kondisi': 'galat', **galat}
     return {'kondisi': 'tidak_ada', 'dicoba': slug_jdih(p)}
 

@@ -114,18 +114,20 @@ def koreksi_relasi(db, jkode):
        ... dicabut") diubah menjadi MENCABUT_SEBAGIAN, dengan membaca kalimat pencabutan di pasal peraturan pencabut.
     Mengembalikan id peraturan yang statusnya perlu dihitung ulang."""
     norm = lambda x: re.sub(r'[^a-z0-9]', '', str(x).lower())
-    by = {norm(p.get('nomor_lengkap')): p for p in db['peraturan']}
+    by = {}
+    for p in db['peraturan']: by.setdefault(norm(p.get('nomor_lengkap')), []).append(p)   # entri bernomor sama beda tanda baca (140/KMK/03/2009) ikut kena
     ulang = set(); nid = max([r['id'] for r in db['relasi_peraturan']] + [0]) + 1
     tamb = list(RELASI_TAMBAHAN)
     f = os.path.join(ROOT, 'data', 'relasi_tambahan.json')   # pencabutan yang terbaca dari pasal penutup peraturan pencabut (dengan kutipan bukti)
     if os.path.exists(f):
         tamb += [(r['dari'], r['ke'], r.get('jenis', 'MENCABUT')) for r in json.load(open(f, encoding='utf8'))]
     for a, b, j in tamb:
-        pa, pb = by.get(norm(a)), by.get(norm(b))
-        if not pa or not pb: continue
-        db['relasi_peraturan'] = [r for r in db['relasi_peraturan'] if not (r['dari_id'] == pa['id'] and r['ke_id'] == pb['id'])]
-        db['relasi_peraturan'].append({'id': nid, 'dari_id': pa['id'], 'ke_id': pb['id'], 'jenis_relasi': j, 'pasal_terkait': None, 'catatan': None}); nid += 1
-        ulang.add(pb['id'])
+      for pa in by.get(norm(a), []):
+        for pb in by.get(norm(b), []):
+          if pa['id'] == pb['id']: continue
+          db['relasi_peraturan'] = [r for r in db['relasi_peraturan'] if not (r['dari_id'] == pa['id'] and r['ke_id'] == pb['id'])]
+          db['relasi_peraturan'].append({'id': nid, 'dari_id': pa['id'], 'ke_id': pb['id'], 'jenis_relasi': j, 'pasal_terkait': None, 'catatan': None}); nid += 1
+          ulang.add(pb['id'])
     kunci = {}
     for p in db['peraturan']:
         kunci[(jkode.get(p['jenis_id']), str(p.get('nomor')), p.get('tahun'))] = p['id']

@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0445",
+  "versi": "2026.12.27.0446",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -147599,7 +147599,7 @@
    "catatan": null
   },
   {
-   "id": 2272,
+   "id": 2283,
    "dari_id": 3734,
    "ke_id": 2751,
    "jenis_relasi": "MENCABUT",
@@ -147607,7 +147607,7 @@
    "catatan": null
   },
   {
-   "id": 2273,
+   "id": 2284,
    "dari_id": 3981,
    "ke_id": 2819,
    "jenis_relasi": "MENCABUT",
@@ -147615,7 +147615,7 @@
    "catatan": null
   },
   {
-   "id": 2274,
+   "id": 2285,
    "dari_id": 3769,
    "ke_id": 3221,
    "jenis_relasi": "MENCABUT",
@@ -147623,7 +147623,7 @@
    "catatan": null
   },
   {
-   "id": 2275,
+   "id": 2286,
    "dari_id": 4167,
    "ke_id": 4450,
    "jenis_relasi": "MENCABUT",
@@ -147631,7 +147631,7 @@
    "catatan": null
   },
   {
-   "id": 2276,
+   "id": 2287,
    "dari_id": 55,
    "ke_id": 4647,
    "jenis_relasi": "MENCABUT",
@@ -147639,7 +147639,7 @@
    "catatan": null
   },
   {
-   "id": 2277,
+   "id": 2288,
    "dari_id": 1861,
    "ke_id": 4649,
    "jenis_relasi": "MENCABUT",
@@ -147647,7 +147647,7 @@
    "catatan": null
   },
   {
-   "id": 2278,
+   "id": 2289,
    "dari_id": 2295,
    "ke_id": 4657,
    "jenis_relasi": "MENCABUT",
@@ -147655,7 +147655,7 @@
    "catatan": null
   },
   {
-   "id": 2279,
+   "id": 2290,
    "dari_id": 2086,
    "ke_id": 4664,
    "jenis_relasi": "MENCABUT",
@@ -147663,7 +147663,7 @@
    "catatan": null
   },
   {
-   "id": 2280,
+   "id": 2291,
    "dari_id": 2397,
    "ke_id": 4669,
    "jenis_relasi": "MENCABUT",
@@ -147671,7 +147671,7 @@
    "catatan": null
   },
   {
-   "id": 2281,
+   "id": 2292,
    "dari_id": 2295,
    "ke_id": 4672,
    "jenis_relasi": "MENCABUT",
@@ -147679,7 +147679,7 @@
    "catatan": null
   },
   {
-   "id": 2282,
+   "id": 2293,
    "dari_id": 2284,
    "ke_id": 4674,
    "jenis_relasi": "MENCABUT",
@@ -174754,6 +174754,111 @@
    "peraturan_id": 4321,
    "isi": "Peraturan Pemerintah tentang perlakuan perpajakan dan/atau PNBP di bidang usaha pertambangan mineral, bagi pemegang IUP, IUPK, IPR, dan Kontrak Karya.",
    "poin_penting": "Penghasilan usaha dihitung dengan harga pasar mineral/batuan atau harga yang sesungguhnya diterima.\nBiaya yang dapat dikurangkan meliputi penyelidikan umum, eksplorasi, studi kelayakan, operasi produksi, pascatambang, serta penyusutan/amortisasi.\nPada umumnya penghitungan dan tarif PPh mengikuti UU PPh, kecuali untuk IUPK Operasi Produksi perubahan dari Kontrak Karya yang belum berakhir.\nUntuk IUPK Operasi Produksi perubahan dari Kontrak Karya: PPh badan 25%, ditambah bagian pemerintah pusat 4% dan bagian pemerintah daerah 6% dari keuntungan bersih.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4293,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Kementerian Hukum. Mencabut PP 45/2024 (PNBP Kementerian Hukum dan HAM) untuk layanan yang kini berada di Kementerian Hukum. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: pelayanan jasa hukum, pelatihan fungsional perancang peraturan perundang-undangan, pelayanan kekayaan intelektual, penggunaan sarana dan prasarana, serta pelayanan peraturan perundang-undangan.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.\nImbalan jasa kurator oleh Balai Harta Peninggalan ditetapkan berdasarkan penetapan pengadilan yang berkekuatan hukum tetap.\nTarif Rp0 antara lain untuk layanan tertentu bagi kepentingan pemerintah; pengesahan akta pendirian, perubahan anggaran dasar, dan pembubaran koperasi; serta paten yang dihibahkan atau diwakafkan untuk kepentingan sosial/umum.\nBiaya tahunan paten mulai tahun ke-6 bagi lembaga pendidikan dan litbang pemerintah dapat dikenai tarif Rp0.\nDengan pertimbangan tertentu, tarif dapat ditetapkan sampai Rp0 atau 0%.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4499,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Badan Riset dan Inovasi Nasional (BRIN). Mencabut PP 13/2014 (Kemenristek), PP 51/2018 (BPPT), PP 8/2019 (BATAN), PP 14/2019 (LAPAN), dan PP 62/2021 (LIPI). Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: jasa penelitian, pengembangan, pengkajian, penerapan, ketenaganukliran, dan keantariksaan; pelatihan fungsional iptek; penggunaan sarana dan prasarana; pendidikan di Politeknik Teknologi Nuklir Indonesia; eduwisata; penggunaan kapal riset; royalti kekayaan intelektual; serta layanan riset dengan spesifikasi sesuai permintaan pengguna.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.\nLayanan pendidikan berdasarkan kontrak kerja sama dikenai tarif sebesar nilai kontrak.\nDengan pertimbangan tertentu, tarif dapat ditetapkan sampai Rp0 atau 0%.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4167,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Kementerian Dalam Negeri. Mencabut PP 64/2013. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: jasa pelatihan dan pengembangan kompetensi SDM bidang pemerintahan dan non-pemerintahan dalam negeri, sertifikasi kompetensi, serta layanan lain dalam lampiran.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.\nTarif Rp0 antara lain untuk koperasi serta usaha mikro dan kecil pada layanan tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4265,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Kementerian Energi dan Sumber Daya Mineral (ESDM). Mencabut PP 81/2019. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: pemanfaatan sumber daya alam, pelayanan bidang ESDM, penggunaan sarana dan prasarana, denda administratif, serta penempatan jaminan bidang ESDM.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.\nDengan pertimbangan tertentu, tarif dapat ditetapkan sampai Rp0 atau 0%.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4387,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Kementerian Perindustrian. Mencabut PP 47/2011. Berlaku 15 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: jasa pendidikan, pengujian, kalibrasi, pelatihan teknis, inspeksi teknik, teknologi proses dan mesin, sertifikasi, konsultansi, penggunaan sarana dan prasarana, denda administratif SIINas, royalti kekayaan intelektual, alih teknologi hasil litbang, dan jasa lainnya.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.\nDengan pertimbangan tertentu, tarif dapat ditetapkan sampai Rp0 atau 0%.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4231,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Badan Narkotika Nasional (BNN). Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: layanan Pusat Laboratorium Narkotika, Balai Besar/Balai/Loka Rehabilitasi, dan klinik pada BNN provinsi dan kabupaten/kota.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.\nTarif Rp0 antara lain untuk pengujian bagi penyidik (BNN, Polri, TNI, PPNS) dan untuk mahasiswa berprestasi yang tidak mampu pada layanan tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4406,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Mahkamah Agung dan badan peradilan di bawahnya. Mencabut PP 53/2008. Berlaku 60 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: biaya perkara berupa hak kepaniteraan pada pengadilan tingkat pertama, tingkat banding, Mahkamah Agung, dan hak kepaniteraan lainnya.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4447,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Arsip Nasional Republik Indonesia (ANRI). Mencabut PP 63/2014. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: jasa pendidikan dan pelatihan, pemeliharaan dan perawatan arsip, penggandaan/reproduksi/transkripsi, penerjemahan arsip, penelusuran silsilah keluarga, penataan arsip inaktif, pembuatan pedoman kearsipan, pembuatan program aplikasi, dan jasa lainnya.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4453,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Badan Informasi Geospasial (BIG). Mencabut PP 64/2014. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: penjualan produk informasi geospasial dasar dan tematik, buku, dan produk penginderaan jauh; jasa penyelenggaraan informasi geospasial; pelatihan; penggunaan sarana dan alat pengumpulan data geospasial; serta royalti.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 5028,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Lembaga Penerbangan dan Antariksa Nasional (LAPAN). Mencabut PP 21/2003. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: layanan Deputi Bidang Penginderaan Jauh, Deputi Bidang Sains Antariksa dan Atmosfer, dan Deputi Bidang Teknologi Penerbangan dan Antariksa.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.\nCatatan: PP ini telah dicabut oleh PP 13/2026 tentang PNBP pada BRIN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4164,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Kementerian Keuangan. Mencabut PP 1/2013. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: layanan Sekretariat Jenderal, Direktorat Jenderal Pajak, Direktorat Jenderal Bea dan Cukai, Direktorat Jenderal Perbendaharaan, Direktorat Jenderal Kekayaan Negara, Direktorat Jenderal Pengelolaan Pembiayaan dan Risiko, serta Badan Pendidikan dan Pelatihan Keuangan.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.\nTarif dapat ditetapkan lebih rendah dalam kondisi tertentu, seperti keadaan kahar atau proses penyelidikan, penyidikan, dan peradilan tindak pidana; ketentuannya diatur dengan PMK.\nSeluruh PNBP wajib disetor langsung secepatnya ke kas negara.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4230,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Badan Meteorologi, Klimatologi, dan Geofisika (BMKG). Mencabut PP 4/2012 sebagaimana diubah PP 19/2014. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: informasi MKG, jasa konsultasi, kalibrasi alat, penggunaan alat, penyelenggaraan Sekolah Tinggi MKG, pendidikan dan pelatihan, serta penggunaan gedung untuk kegiatan diklat/workshop/seminar.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4272,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Badan Nasional Penanggulangan Bencana (BNPB). Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: jasa penyelenggaraan pendidikan dan pelatihan penanggulangan bencana, lokakarya, dan sertifikasi profesi penanggulangan bencana.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4358,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Kementerian Ketenagakerjaan. Mencabut PP 65/2012 untuk jenis PNBP di bidang tenaga kerja. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: jasa pelatihan kerja, kompensasi penggunaan tenaga kerja asing (DKP-TKA), pengujian dan pemeriksaan K3, pelatihan K3, serta pendidikan dan pelatihan.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4394,
+   "isi": "Peraturan Pemerintah yang menetapkan jenis dan tarif Penerimaan Negara Bukan Pajak (PNBP) yang berlaku pada Badan Pengawas Obat dan Makanan (BPOM). Mencabut PP 48/2010. Berlaku 30 hari sejak diundangkan.",
+   "poin_penting": "Jenis PNBP meliputi: jasa registrasi, pendaftaran, notifikasi, dan evaluasi; inspeksi sarana produksi produk impor; sertifikasi; pengujian; kalibrasi; pelatihan laboratorium; uji profisiensi; penjualan baku pembanding dan hewan uji; serta kerja sama penelitian.\nRincian jenis dan besaran tarif tercantum dalam lampiran PP.",
    "oleh": "tulis",
    "draf": false
   }

@@ -106,3 +106,7 @@ def test_yang_selesai_tidak_dicek_lagi(monkeypatch, tmp_path):
 def test_halaman_umum_bukan_dokumen_diulang():
     umum = '<html><body>' + 'Beranda Berita Layanan Pencarian Peraturan FAQ Hubungi Kami ' * 10 + '</body></html>'
     assert C.urai(umum, '527/KMK.03/2003')[0] == 'galat'
+
+def test_kerangka_situs_tanpa_dokumen():
+    kerangka = '<html><body>Dokumen Hukum Informasi Perihal Dokumen Hukum Peraturan Monografi Artikel Hukum Putusan Pengadilan ' * 4 + '</body></html>'
+    assert C.urai(kerangka, '10/KMK.03/2011')[0] == 'tidak_ada'

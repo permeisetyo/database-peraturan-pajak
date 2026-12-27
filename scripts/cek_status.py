@@ -55,6 +55,9 @@ def urai(html, nomor_target):
     kt = kunci(nomor_target)
     ada = {kunci(x) for x in re.findall(r'\S+(?: TAHUN \d{4})?', kepala)}
     # nomor yang tertulis di kepala halaman harus sama dengan peraturan yang dicek (JDIH membalas 200 untuk alamat apa pun)
+    if not m and 'Beranda Dokumen' not in t and 'Dokumen Hukum' in t:
+        # kerangka situs (menu saja) tanpa isi dokumen: JDIH tidak punya dokumen di alamat ini
+        return 'tidak_ada', {}
     if not m and not (ada - {None}):
         # halaman tidak berbentuk halaman dokumen (sedang dimuat/galat server): ulangi nanti, jangan dianggap tidak ada
         return 'galat', {'galat': 'halaman tak terduga', 'cuplikan': t[:150] + ' ... ' + t[-150:]}
@@ -134,7 +137,7 @@ def main():
         d['hasil'][str(i)] = h; n += 1
         print(i, P[i]['nomor_lengkap'], json.dumps(h, ensure_ascii=False)[:220], flush=True)
         if n % 25 == 0: simpan(); print(n, 'dicek', flush=True)
-        if beruntun >= 10: time.sleep(120)
+        if beruntun >= 10: time.sleep(20)
         if beruntun >= 30: print('JDIH tidak bisa dihubungi; berhenti.', flush=True); break
     simpan()
     from collections import Counter

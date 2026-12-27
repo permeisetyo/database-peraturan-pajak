@@ -136,6 +136,8 @@ def koreksi_relasi(db, jkode):
             except Exception: t = ''
             cache[pid] = [k for k in re.split(r'(?<=[.;])\s+', t) if re.search(r'dicabut', k, re.I)]
         return cache[pid]
+    # "Pajak Penghasilan Pasal 22" dsb. adalah bagian judul peraturan, bukan tanda pencabutan sebagian
+    JUDUL_PASAL = re.compile(r'(Penghasilan|Final|Penerapan|Pelaksanaan|Undang-Undang[^.;]{0,80}?)\s+Pasal\s+\d+[A-Z]?(\s+ayat\s+\(\d+\))?', re.I)
     SEBAGIAN = re.compile(r'\b(Pasal\s+\d|Lampiran\b|huruf\s+[a-zA-Z]\b|angka\s+\d|ayat\s+\()', re.I)
     for r in db['relasi_peraturan']:
         if r['jenis_relasi'] != 'MENCABUT': continue
@@ -148,7 +150,7 @@ def koreksi_relasi(db, jkode):
             for n, (i, e, pid) in enumerate(pos):
                 if pid != r['ke_id']: continue
                 awal = pos[n - 1][1] if n else 0
-                if SEBAGIAN.search(k[awal:i]):
+                if SEBAGIAN.search(JUDUL_PASAL.sub(' ', k[awal:i])):
                     r['jenis_relasi'] = 'MENCABUT_SEBAGIAN'; ulang.add(r['ke_id'])
             if r['jenis_relasi'] != 'MENCABUT': break
     for p in db['peraturan']:

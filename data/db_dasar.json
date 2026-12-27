@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0451",
+  "versi": "2026.12.27.0455",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -147599,7 +147599,7 @@
    "catatan": null
   },
   {
-   "id": 2294,
+   "id": 2305,
    "dari_id": 3734,
    "ke_id": 2751,
    "jenis_relasi": "MENCABUT",
@@ -147607,7 +147607,7 @@
    "catatan": null
   },
   {
-   "id": 2295,
+   "id": 2306,
    "dari_id": 3981,
    "ke_id": 2819,
    "jenis_relasi": "MENCABUT",
@@ -147615,7 +147615,7 @@
    "catatan": null
   },
   {
-   "id": 2296,
+   "id": 2307,
    "dari_id": 3769,
    "ke_id": 3221,
    "jenis_relasi": "MENCABUT",
@@ -147623,7 +147623,7 @@
    "catatan": null
   },
   {
-   "id": 2297,
+   "id": 2308,
    "dari_id": 4167,
    "ke_id": 4450,
    "jenis_relasi": "MENCABUT",
@@ -147631,7 +147631,7 @@
    "catatan": null
   },
   {
-   "id": 2298,
+   "id": 2309,
    "dari_id": 55,
    "ke_id": 4647,
    "jenis_relasi": "MENCABUT",
@@ -147639,7 +147639,7 @@
    "catatan": null
   },
   {
-   "id": 2299,
+   "id": 2310,
    "dari_id": 1861,
    "ke_id": 4649,
    "jenis_relasi": "MENCABUT",
@@ -147647,7 +147647,7 @@
    "catatan": null
   },
   {
-   "id": 2300,
+   "id": 2311,
    "dari_id": 2295,
    "ke_id": 4657,
    "jenis_relasi": "MENCABUT",
@@ -147655,7 +147655,7 @@
    "catatan": null
   },
   {
-   "id": 2301,
+   "id": 2312,
    "dari_id": 2086,
    "ke_id": 4664,
    "jenis_relasi": "MENCABUT",
@@ -147663,7 +147663,7 @@
    "catatan": null
   },
   {
-   "id": 2302,
+   "id": 2313,
    "dari_id": 2397,
    "ke_id": 4669,
    "jenis_relasi": "MENCABUT",
@@ -147671,7 +147671,7 @@
    "catatan": null
   },
   {
-   "id": 2303,
+   "id": 2314,
    "dari_id": 2295,
    "ke_id": 4672,
    "jenis_relasi": "MENCABUT",
@@ -147679,7 +147679,7 @@
    "catatan": null
   },
   {
-   "id": 2304,
+   "id": 2315,
    "dari_id": 2284,
    "ke_id": 4674,
    "jenis_relasi": "MENCABUT",
@@ -175258,6 +175258,237 @@
    "peraturan_id": 4234,
    "isi": "Peraturan Pemerintah tentang PNBP dari penggunaan kawasan hutan untuk kepentingan pembangunan di luar kegiatan kehutanan, berlaku sejak diundangkan.",
    "poin_penting": "Berlaku untuk penggunaan kawasan hutan di daerah aliran sungai atau pulau yang luas kawasan hutannya di atas 30%.\nPNBP per tahun = (L1 × tarif) + (L2 × 4 × tarif) + (L3 × 2 × tarif), dengan L1 = area terganggu permanen untuk sarana penunjang dan bukaan tambang, L2 = area terganggu temporer yang dapat direklamasi, dan L3 = area terganggu permanen yang tidak dapat direklamasi (hektare).\nTarif per hektare per tahun ditetapkan dalam lampiran PP sesuai jenis penggunaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4377,
+   "isi": "Peraturan Pemerintah tentang PPh bagi orang pribadi yang bertolak ke luar negeri (fiskal luar negeri), berlaku mulai 1 Januari 1995. Mencabut Keppres 90/1993. Telah beberapa kali diubah dan kemudian diganti; fiskal luar negeri dihapus sejak 2011.",
+   "poin_penting": "Besarnya: Rp250.000 per keberangkatan dengan pesawat udara, Rp100.000 dengan kapal laut, dan Rp50.000 melalui darat.\nDikecualikan antara lain anggota korps diplomatik, pegawai perwakilan asing, staf PBB, dan tenaga ahli kerja sama teknik yang bukan WNI.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4426,
+   "isi": "Perubahan pertama PP 46/1994 tentang PPh bagi orang pribadi yang bertolak ke luar negeri. Teks pasal perubahannya belum lengkap di database; lihat naskah asli.",
+   "poin_penting": "Mengubah ketentuan fiskal luar negeri dalam PP 46/1994; selanjutnya diubah lagi dengan PP 17/1998.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4215,
+   "isi": "Perubahan kedua PP 46/1994 tentang PPh bagi orang pribadi yang bertolak ke luar negeri, berlaku 26 Januari 1998.",
+   "poin_penting": "Besarnya dinaikkan menjadi Rp1.000.000 per keberangkatan dengan pesawat udara, Rp500.000 dengan kapal laut, dan Rp200.000 melalui darat.\nKini hanya bernilai historis; fiskal luar negeri dihapus sejak 2011.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4267,
+   "isi": "Perubahan PP 48/1994 tentang PPh atas penghasilan dari pengalihan hak atas tanah dan/atau bangunan. Catatan: rezim ini kemudian diganti (kini PP 34/2016).",
+   "poin_penting": "PPh atas pengalihan hak atas tanah/bangunan sebesar 5% dari jumlah bruto nilai pengalihan.\nPengalihan rumah sederhana, rumah sangat sederhana, dan rumah susun sederhana oleh badan yang usaha pokoknya pengalihan tanah/bangunan dikenai 2%.\nTata cara pembayaran bagi badan yang usaha pokoknya pengalihan tanah/bangunan diatur Menteri Keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4497,
+   "isi": "Perubahan kedua PP 48/1994 tentang PPh atas penghasilan dari pengalihan hak atas tanah dan/atau bangunan, berlaku 1 Januari 2000. Teks pasal perubahannya belum lengkap di database; lihat naskah asli.",
+   "poin_penting": "Mengubah ketentuan PPh atas pengalihan hak atas tanah/bangunan dalam PP 48/1994.\nKini hanya bernilai historis (pengaturan sekarang PP 34/2016).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4240,
+   "isi": "Perubahan PP 50/1994 (pelaksanaan UU PPN) mengenai kelompok kendaraan bermotor yang dikenai PPnBM (Pasal 23).",
+   "poin_penting": "Kelompok kendaraan bermotor dikenai PPnBM dengan tarif 20%, 25%, dan 35%.\nContoh tarif 20%: kendaraan roda dua sampai 250 cc, kecuali yang dibuat di dalam negeri.\nKini hanya bernilai historis.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4316,
+   "isi": "Perubahan PP 50/1994 (pelaksanaan UU PPN) mengenai kelompok kendaraan bermotor yang dikenai PPnBM (Pasal 23).",
+   "poin_penting": "Kelompok kendaraan bermotor dirumuskan ulang dengan tarif PPnBM 20%, 25%, dan 35%.\nKini hanya bernilai historis.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4201,
+   "isi": "Perubahan PP 50/1994 (pelaksanaan UU PPN) mengenai PPnBM kendaraan bermotor buatan dalam negeri, berlaku 2 Februari 1998.",
+   "poin_penting": "Mengubah Pasal 23 ayat (4) tentang perlakuan PPnBM untuk sedan/station wagon di bawah 1.600 cc dan jip, kombi, minibus, van, serta pick-up buatan dalam negeri dengan kandungan lokal tertentu.\nKini hanya bernilai historis.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4433,
+   "isi": "Perubahan ketiga PP 50/1994 (pelaksanaan UU PPN) mengenai kelompok kendaraan bermotor yang dikenai PPnBM. Catatan: kemudian digantikan PP 143/2000.",
+   "poin_penting": "Kelompok kendaraan bermotor dikenai PPnBM dengan tarif 10%, 15%, 30%, 40%, dan 50%.\nTarif 10% antara lain untuk kendaraan angkutan orang tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4287,
+   "isi": "Peraturan Pemerintah tentang tata cara penyitaan dalam rangka penagihan pajak dengan surat paksa (pelaksanaan UU 19/1997). Catatan: digantikan PP 135/2000.",
+   "poin_penting": "Penyitaan dilaksanakan jurusita pajak berdasarkan Surat Perintah Melaksanakan Penyitaan, jika utang pajak tidak dilunasi dalam 2 × 24 jam sejak Surat Paksa diberitahukan.\nBarang yang dapat disita meliputi barang bergerak (termasuk mobil, perhiasan, uang tunai, simpanan bank, obligasi, dan saham) dan barang tidak bergerak.\nPenyitaan disaksikan paling sedikit 2 orang dewasa dan dituangkan dalam berita acara.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4331,
+   "isi": "Peraturan Pemerintah tentang tata cara penjualan barang sitaan yang dikecualikan dari lelang dalam rangka penagihan pajak (pelaksanaan UU 19/1997). Catatan: digantikan PP 136/2000.",
+   "poin_penting": "Jika utang pajak tidak dilunasi 14 hari setelah penyitaan, barang sitaan (uang tunai, simpanan bank, surat berharga, dan sejenisnya) dijual, digunakan, atau dipindahbukukan untuk melunasi utang pajak.\nPejabat dan jurusita pajak serta keluarganya dilarang membeli barang sitaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4401,
+   "isi": "Peraturan Pemerintah tentang penyanderaan dalam rangka penagihan pajak dengan surat paksa (pelaksanaan UU 19/1997). Catatan: digantikan PP 137/2000.",
+   "poin_penting": "Penyanderaan dapat dilakukan setelah lewat 14 hari sejak Surat Paksa diberitahukan.\nSyaratnya: utang pajak paling sedikit Rp100 juta dan penanggung pajak diragukan itikad baiknya.\nDilaksanakan dengan izin tertulis Menteri Keuangan (pajak pusat) atau gubernur (pajak daerah).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4328,
+   "isi": "Peraturan Pemerintah tentang perlakuan PPN dan PPnBM di Kawasan Berikat (bonded zone) Daerah Industri Pulau Batam. Berlakunya ditunda berkali-kali dan kemudian digantikan PP 63/2003.",
+   "poin_penting": "PPN dan PPnBM tidak dipungut atas penyerahan dan impor BKP/JKP kepada pengusaha di kawasan berikat Batam yang digunakan untuk menghasilkan barang ekspor.\nAtas penyerahan, impor, dan pemanfaatan BKP/JKP lainnya di kawasan tersebut tetap terutang PPN dan PPnBM.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4178,
+   "isi": "Peraturan Pemerintah tentang PPh ditanggung pemerintah atas penghasilan pekerja sampai sebesar Upah Minimum Regional (UMR). Catatan: digantikan PP 72/2001.",
+   "poin_penting": "PPh atas penghasilan pekerja sampai sebesar UMR ditanggung pemerintah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4448,
+   "isi": "Perubahan PP 19/1997 tentang Pajak Daerah mengenai penghitungan Pajak Hotel dan Restoran. Catatan: rezim ini digantikan PP 65/2001.",
+   "poin_penting": "Mengubah Pasal 19 tentang cara menghitung Pajak Hotel dan Restoran: tarif dikalikan dasar pengenaan pajak, dengan ketentuan pemungutan yang disesuaikan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4376,
+   "isi": "Peraturan Pemerintah tentang persentase Nilai Jual Kena Pajak (NJKP) PBB yang pertama, berlaku 1 Januari 1986. Catatan: digantikan PP 12/1994.",
+   "poin_penting": "NJKP ditetapkan 20% dari NJOP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4177,
+   "isi": "Peraturan Pemerintah tentang persentase NJKP PBB, berlaku tahun 1994. Mencabut PP 46/1985. Catatan: digantikan PP 48/1997.",
+   "poin_penting": "NJKP 40% untuk objek perumahan milik perseorangan dengan NJOP Rp1 miliar atau lebih, dan 20% untuk objek lainnya.\nTarif 40% tidak berlaku untuk objek milik PNS, ABRI, dan pensiunan (termasuk janda/duda) yang penghasilannya semata-mata dari gaji atau pensiun.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4390,
+   "isi": "Peraturan Pemerintah tentang besarnya NJKP PBB, berlaku tahun pajak 1998. Mencabut PP 12/1994. Catatan: digantikan PP 74/1998.",
+   "poin_penting": "NJKP 40% untuk objek perumahan perseorangan dengan NJOP Rp1 miliar atau lebih dan objek tertentu lainnya; 20% untuk objek lainnya.\nPengecualian tarif 40% bagi PNS, ABRI, dan pensiunan yang penghasilannya semata-mata dari gaji atau pensiun.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4480,
+   "isi": "Peraturan Pemerintah tentang besarnya NJKP PBB. Mencabut PP 48/1997. Catatan: kemudian digantikan PP 46/2000 dan PP 25/2002.",
+   "poin_penting": "NJKP 40% untuk objek perumahan perseorangan dengan NJKP/NJOP Rp1 miliar atau lebih dan objek tertentu lainnya; 20% untuk objek lainnya.\nPNS, ABRI, dan pensiunan yang penghasilannya semata-mata dari gaji atau pensiun dikecualikan dari tarif 40%.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4225,
+   "isi": "Peraturan Pemerintah tentang Pajak Daerah (pelaksanaan UU 18/1997). Catatan: digantikan PP 65/2001.",
+   "poin_penting": "Mengatur objek, subjek, dasar pengenaan, dan tarif pajak daerah, antara lain PKB, BBNKB, dan pajak kabupaten/kota.\nObjek PKB adalah kepemilikan/penguasaan kendaraan bermotor, tidak termasuk alat berat yang tidak dipakai sebagai alat angkut di jalan umum.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4241,
+   "isi": "Peraturan Pemerintah tentang Retribusi Daerah (pelaksanaan UU 18/1997). Catatan: digantikan PP 66/2001.",
+   "poin_penting": "Retribusi dibagi menjadi Retribusi Jasa Umum (misalnya pelayanan kesehatan, persampahan, dan biaya cetak KTP), Retribusi Jasa Usaha (misalnya pemakaian kekayaan daerah, pasar grosir, terminal, dan tempat khusus parkir), dan Retribusi Perizinan Tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4246,
+   "isi": "Peraturan Pemerintah tentang Pajak Bahan Bakar Kendaraan Bermotor (pelaksanaan UU 18/1997). Catatan: digantikan PP 65/2001.",
+   "poin_penting": "Subjek pajak adalah konsumen bahan bakar; wajib pajak (pemungut) adalah penyedia bahan bakar.\nDasar pengenaan adalah harga jual bahan bakar, dengan tarif 5%.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4300,
+   "isi": "Peraturan Pemerintah tentang pembagian hasil penerimaan BPHTB antara pemerintah pusat dan daerah, berlaku 1 Januari 1998. Catatan: dicabut PP 114/2000.",
+   "poin_penting": "Penerimaan BPHTB disetor seluruhnya ke kas negara, lalu dibagi 20% untuk pusat dan 80% untuk daerah.\nBagian pusat digunakan antara lain untuk perbaikan administrasi pertanahan, khususnya sertifikasi tanah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4305,
+   "isi": "Peraturan Pemerintah tentang pelaporan atau pemberitahuan perolehan hak atas tanah dan/atau bangunan, berlaku 1 Januari 1998.",
+   "poin_penting": "PPAT/notaris dan kepala kantor lelang/pejabat lelang wajib melaporkan perolehan hak atas tanah/bangunan beserta salinan SSB kepada kantor pelayanan PBB setempat.\nKepala Kantor Pertanahan wajib memberitahukan perolehan hak tertentu.\nPejabat yang tidak memenuhi kewajiban pelaporan dikenai sanksi sesuai peraturan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4311,
+   "isi": "Peraturan Pemerintah tentang pengenaan BPHTB karena hibah wasiat, berlaku 1 Januari 1998. Catatan: digantikan PP 111/2000.",
+   "poin_penting": "Hibah wasiat kepada keluarga sedarah garis lurus satu derajat, termasuk suami/istri, dikenai 0% dari BPHTB yang seharusnya terutang.\nHibah wasiat kepada orang pribadi lainnya dan kepada badan hukum sosial, keagamaan, pendidikan, kesehatan, atau kebudayaan yang nirlaba dikenai 50%.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4317,
+   "isi": "Peraturan Pemerintah tentang pengenaan BPHTB karena pemberian Hak Pengelolaan, berlaku 1 Januari 1998. Catatan: digantikan PP 112/2000.",
+   "poin_penting": "BPHTB 0% dari yang seharusnya terutang jika penerima Hak Pengelolaan adalah instansi pemerintah pusat atau daerah; penerima lainnya dikenai persentase tertentu.\nTerutang sejak tanggal surat keputusan pemberian Hak Pengelolaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4400,
+   "isi": "Peraturan Pemerintah tentang pengawasan barang kena cukai (pelaksanaan UU 11/1995). Catatan: digantikan PP 72/2008.",
+   "poin_penting": "Pengusaha pabrik, tempat penyimpanan, tempat penjualan eceran etil alkohol dan minuman mengandung etil alkohol, serta importir tertentu wajib memiliki NPPBKC dari Menteri Keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4286,
+   "isi": "Peraturan Pemerintah tentang perlakuan perpajakan bagi PKP berstatus Entrepot Produksi untuk Tujuan Ekspor (EPTE) dan perusahaan pengolahan di Kawasan Berikat.",
+   "poin_penting": "Impor barang modal dan bahan ke EPTE/Kawasan Berikat diberi penangguhan PPN dan PPnBM.\nPenyerahan BKP antar-PKP EPTE tidak dipungut PPN/PPnBM; penyerahan dari daerah pabean lain untuk diolah lebih lanjut mendapat perlakuan khusus.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4299,
+   "isi": "Peraturan Pemerintah tentang Tempat Penimbunan Berikat (TPB) (pelaksanaan UU Kepabeanan 1995).",
+   "poin_penting": "TPB adalah bangunan, tempat, atau kawasan untuk menimbun, mengolah, memamerkan, atau menyediakan barang untuk dijual dengan perlakuan khusus kepabeanan, cukai, dan pajak.\nBarang impor yang masuk TPB diberi penangguhan bea masuk, pembebasan cukai, serta tidak dipungut PPN, PPnBM, dan PPh 22.\nPenyerahan BKP dari dalam negeri ke TPB juga diberi fasilitas; penyelenggara dan pengusaha TPB harus berkedudukan di Indonesia.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4304,
+   "isi": "Peraturan Pemerintah tentang Bea Masuk Antidumping dan Bea Masuk Imbalan (pelaksanaan UU Kepabeanan 1995).",
+   "poin_penting": "Bea masuk antidumping dapat dikenakan jika harga ekspor barang lebih rendah dari nilai normalnya dan impornya menyebabkan kerugian industri dalam negeri.\nBea masuk imbalan dapat dikenakan jika barang mendapat subsidi di negara pengekspor dan impornya menyebabkan kerugian.\nMengatur penyelidikan, tindakan sementara, dan penetapan besarnya bea masuk tersebut.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4472,
+   "isi": "Peraturan Pemerintah tentang PPh final atas usaha jasa konstruksi dan jasa konsultan, berlaku 1 Januari 1997. Catatan: digantikan PP 140/2000.",
+   "poin_penting": "Tarif final dari imbalan bruto: pelaksanaan konstruksi 2%; perencanaan konstruksi, pengawasan konstruksi, dan jasa konsultan 4%.\nKonsultan hukum dan konsultan pajak tidak termasuk.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4330,
+   "isi": "Peraturan Pemerintah tentang PPh final atas penghasilan perusahaan modal ventura dari penjualan saham atau pengalihan penyertaan modal pada perusahaan pasangan usaha.",
+   "poin_penting": "PPh final 0,1% dari jumlah bruto nilai transaksi, jika perusahaan pasangan usaha memenuhi syarat (antara lain usaha kecil/menengah atau sektor tertentu).\nJika pasangan usaha tidak memenuhi syarat, penghasilan dikenai PPh berdasarkan ketentuan umum UU PPh.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4461,
+   "isi": "Peraturan Pemerintah tentang perubahan tarif bea meterai, berlaku 21 April 1995. Catatan: digantikan PP 24/2000, lalu UU 10/2020.",
+   "poin_penting": "Surat perjanjian, akta notaris, akta PPAT, dan dokumen lain yang ditentukan dikenai bea meterai Rp2.000.\nDokumen yang menyebut penerimaan uang dengan nominal di atas Rp250.000 sampai Rp1 juta dikenai Rp1.000; sampai Rp250.000 tidak terutang.\nCek dan bilyet giro dikenai Rp1.000 tanpa batas nominal.",
    "oleh": "tulis",
    "draf": false
   }

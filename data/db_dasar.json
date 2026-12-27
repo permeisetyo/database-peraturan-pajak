@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0507",
+  "versi": "2026.12.27.0510",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -147599,7 +147599,7 @@
    "catatan": null
   },
   {
-   "id": 2338,
+   "id": 2349,
    "dari_id": 3734,
    "ke_id": 2751,
    "jenis_relasi": "MENCABUT",
@@ -147607,7 +147607,7 @@
    "catatan": null
   },
   {
-   "id": 2339,
+   "id": 2350,
    "dari_id": 3981,
    "ke_id": 2819,
    "jenis_relasi": "MENCABUT",
@@ -147615,7 +147615,7 @@
    "catatan": null
   },
   {
-   "id": 2340,
+   "id": 2351,
    "dari_id": 3769,
    "ke_id": 3221,
    "jenis_relasi": "MENCABUT",
@@ -147623,7 +147623,7 @@
    "catatan": null
   },
   {
-   "id": 2341,
+   "id": 2352,
    "dari_id": 4167,
    "ke_id": 4450,
    "jenis_relasi": "MENCABUT",
@@ -147631,7 +147631,7 @@
    "catatan": null
   },
   {
-   "id": 2342,
+   "id": 2353,
    "dari_id": 55,
    "ke_id": 4647,
    "jenis_relasi": "MENCABUT",
@@ -147639,7 +147639,7 @@
    "catatan": null
   },
   {
-   "id": 2343,
+   "id": 2354,
    "dari_id": 1861,
    "ke_id": 4649,
    "jenis_relasi": "MENCABUT",
@@ -147647,7 +147647,7 @@
    "catatan": null
   },
   {
-   "id": 2344,
+   "id": 2355,
    "dari_id": 2295,
    "ke_id": 4657,
    "jenis_relasi": "MENCABUT",
@@ -147655,7 +147655,7 @@
    "catatan": null
   },
   {
-   "id": 2345,
+   "id": 2356,
    "dari_id": 2086,
    "ke_id": 4664,
    "jenis_relasi": "MENCABUT",
@@ -147663,7 +147663,7 @@
    "catatan": null
   },
   {
-   "id": 2346,
+   "id": 2357,
    "dari_id": 2397,
    "ke_id": 4669,
    "jenis_relasi": "MENCABUT",
@@ -147671,7 +147671,7 @@
    "catatan": null
   },
   {
-   "id": 2347,
+   "id": 2358,
    "dari_id": 2295,
    "ke_id": 4672,
    "jenis_relasi": "MENCABUT",
@@ -147679,7 +147679,7 @@
    "catatan": null
   },
   {
-   "id": 2348,
+   "id": 2359,
    "dari_id": 2284,
    "ke_id": 4674,
    "jenis_relasi": "MENCABUT",
@@ -176364,6 +176364,132 @@
    "peraturan_id": 2884,
    "isi": "PMK tentang petunjuk pelaksanaan dan petunjuk teknis jabatan fungsional di bidang keuangan negara. Mencabut sejumlah PMK juklak jabatan fungsional sebelumnya, termasuk juklak JF Asisten Pemeriksa Pajak.",
    "poin_penting": "Jabatan fungsional yang diatur: Analis Keuangan Negara (AKN), Pengelola Keuangan Negara (PKN), Penilai, dan Pelelang.\nKategori keterampilan: Terampil, Mahir, Penyelia; kategori keahlian: Ahli Pertama, Ahli Muda, Ahli Madya, Ahli Utama.\nMengatur pengangkatan, uji kompetensi, penilaian kinerja, kenaikan jenjang, dan pemberhentian.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4115,
+   "isi": "PMK tentang PPh ditanggung pemerintah (DTP) atas bunga atau imbalan surat berharga negara (SBN) yang diterbitkan di pasar internasional dan atas penghasilan pihak ketiga atas jasa kepada pemerintah dalam penerbitan/pembelian kembali SBN tersebut, untuk tahun anggaran 2016.",
+   "poin_penting": "PPh atas bunga/imbalan SBN internasional dan atas imbalan jasa pihak ketiga (misalnya arranger, agen) ditanggung pemerintah.\nPPh DTP dicatat sebagai belanja subsidi pajak sesuai PMK tentang mekanisme pajak ditanggung pemerintah.\nPembayaran subsidi dilaksanakan Dirjen Pajak c.q. Direktur Potensi, Kepatuhan, dan Penerimaan selaku kuasa pengguna anggaran.\nBerlaku untuk tahun anggaran 2016.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3361,
+   "isi": "PMK tentang PPh ditanggung pemerintah (DTP) atas bunga atau imbalan surat berharga negara (SBN) yang diterbitkan di pasar internasional dan atas penghasilan pihak ketiga atas jasa kepada pemerintah dalam penerbitan/pembelian kembali SBN tersebut, untuk tahun anggaran 2015.",
+   "poin_penting": "PPh atas bunga/imbalan SBN internasional dan atas imbalan jasa pihak ketiga (misalnya arranger, agen) ditanggung pemerintah.\nPPh DTP dicatat sebagai belanja subsidi pajak sesuai PMK tentang mekanisme pajak ditanggung pemerintah.\nPembayaran subsidi dilaksanakan Dirjen Pajak c.q. Direktur Potensi, Kepatuhan, dan Penerimaan selaku kuasa pengguna anggaran.\nBerlaku untuk tahun anggaran 2015.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3030,
+   "isi": "PMK tentang PPh ditanggung pemerintah (DTP) atas bunga atau imbalan surat berharga negara (SBN) yang diterbitkan di pasar internasional dan atas penghasilan pihak ketiga atas jasa kepada pemerintah dalam penerbitan/pembelian kembali SBN tersebut, untuk tahun anggaran 2014.",
+   "poin_penting": "PPh atas bunga/imbalan SBN internasional dan atas imbalan jasa pihak ketiga (misalnya arranger, agen) ditanggung pemerintah.\nPPh DTP dicatat sebagai belanja subsidi pajak sesuai PMK tentang mekanisme pajak ditanggung pemerintah.\nPembayaran subsidi dilaksanakan Dirjen Pajak c.q. Direktur Potensi, Kepatuhan, dan Penerimaan selaku kuasa pengguna anggaran.\nBerlaku untuk tahun anggaran 2014.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2695,
+   "isi": "PMK tentang PPh ditanggung pemerintah (DTP) atas bunga atau imbalan surat berharga negara (SBN) yang diterbitkan di pasar internasional dan atas penghasilan pihak ketiga atas jasa kepada pemerintah dalam penerbitan/pembelian kembali SBN tersebut, untuk tahun anggaran 2013.",
+   "poin_penting": "PPh atas bunga/imbalan SBN internasional dan atas imbalan jasa pihak ketiga (misalnya arranger, agen) ditanggung pemerintah.\nPPh DTP dicatat sebagai belanja subsidi pajak sesuai PMK tentang mekanisme pajak ditanggung pemerintah.\nPembayaran subsidi dilaksanakan Dirjen Pajak c.q. Direktur Potensi, Kepatuhan, dan Penerimaan selaku kuasa pengguna anggaran.\nBerlaku untuk tahun anggaran 2013.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3016,
+   "isi": "PMK tentang PPh ditanggung pemerintah (DTP) atas bunga atau imbalan surat berharga negara (SBN) yang diterbitkan di pasar internasional dan atas penghasilan pihak ketiga atas jasa kepada pemerintah dalam penerbitan/pembelian kembali SBN tersebut, untuk tahun anggaran 2012.",
+   "poin_penting": "PPh atas bunga/imbalan SBN internasional dan atas imbalan jasa pihak ketiga (misalnya arranger, agen) ditanggung pemerintah.\nPPh DTP dicatat sebagai belanja subsidi pajak sesuai PMK tentang mekanisme pajak ditanggung pemerintah.\nPembayaran subsidi dilaksanakan Dirjen Pajak c.q. Direktur Potensi, Kepatuhan, dan Penerimaan selaku kuasa pengguna anggaran.\nBerlaku untuk tahun anggaran 2012.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3079,
+   "isi": "PMK tentang PPh ditanggung pemerintah (DTP) atas bunga atau imbalan surat berharga negara (SBN) yang diterbitkan di pasar internasional dan atas penghasilan pihak ketiga atas jasa kepada pemerintah dalam penerbitan/pembelian kembali SBN tersebut, untuk tahun anggaran 2011.",
+   "poin_penting": "PPh atas bunga/imbalan SBN internasional dan atas imbalan jasa pihak ketiga (misalnya arranger, agen) ditanggung pemerintah.\nPPh DTP dicatat sebagai belanja subsidi pajak sesuai PMK tentang mekanisme pajak ditanggung pemerintah.\nPembayaran subsidi dilaksanakan Dirjen Pajak c.q. Direktur Potensi, Kepatuhan, dan Penerimaan selaku kuasa pengguna anggaran.\nBerlaku untuk tahun anggaran 2011.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2701,
+   "isi": "Perubahan PMK 226/PMK.03/2021 tentang insentif pajak atas barang untuk penanganan pandemi COVID-19 dan perpanjangan fasilitas PPh bagi SDM kesehatan.",
+   "poin_penting": "PKP yang menyerahkan barang dengan fasilitas PPN DTP wajib membuat faktur pajak melalui e-Faktur dengan cap \"PPN DITANGGUNG PEMERINTAH EKSEKUSI PMK NOMOR 226/PMK.03/2021\" (atau mengisinya di kolom referensi) dan membuat laporan realisasi.\nMengatur perlakuan atas penyerahan yang dilakukan setelah masa fasilitas berakhir.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3732,
+   "isi": "PMK tentang Account Representative (AR) pada Kantor Pelayanan Pajak.",
+   "poin_penting": "AR adalah jabatan pelaksana pada KPP dengan beberapa tingkatan.\nTugas AR meliputi analisis dan pengawasan kepatuhan Wajib Pajak, intensifikasi dan ekstensifikasi berbasis pendataan dan pemetaan subjek/objek pajak, serta pelayanan dan edukasi.\nAR bertanggung jawab kepada pejabat pengawas yang menjadi atasan langsungnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3859,
+   "isi": "PMK tentang petunjuk pelaksanaan jabatan fungsional Penyuluh Pajak.",
+   "poin_penting": "Penyuluh Pajak adalah pelaksana teknis fungsional di bidang penyuluhan perpajakan, kategori keahlian.\nJenjangnya Ahli Pertama, Ahli Muda, dan Ahli Madya.\nMengatur tugas, pengangkatan, angka kredit/kinerja, kenaikan jenjang, dan pemberhentian.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3864,
+   "isi": "PMK tentang petunjuk pelaksanaan jabatan fungsional Asisten Penyuluh Pajak.",
+   "poin_penting": "Asisten Penyuluh Pajak adalah jabatan fungsional kategori keterampilan di bidang penyuluhan perpajakan.\nJenjangnya Terampil, Mahir, dan Penyelia.\nMengatur tugas, pengangkatan, kinerja, kenaikan jenjang, dan pemberhentian.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3237,
+   "isi": "Perubahan PMK 210/PMK.01/2017 tentang organisasi dan tata kerja instansi vertikal Direktorat Jenderal Pajak.",
+   "poin_penting": "Jenis KPP: KPP Wajib Pajak Besar (Satu sampai Empat), KPP Khusus, KPP Madya, dan KPP Pratama.\nKPP melaksanakan pelayanan, edukasi, pengawasan, dan penegakan hukum di bidang PPh, PPN, PPnBM, dan pajak tidak langsung lainnya.\nFungsi KPP antara lain pencapaian target penerimaan, pendaftaran dan penghapusan NPWP, pengukuhan dan pencabutan PKP, pengawasan, dan pemeriksaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4072,
+   "isi": "PMK tentang mekanisme pengawasan pemotongan/pemungutan dan penyetoran pajak pusat atas belanja yang bersumber dari APBD.",
+   "poin_penting": "Bendahara pengeluaran SKPD memotong/memungut pajak atas pembayaran dari uang persediaan; PA/KPA SKPD atas pembayaran langsung.\nPajak yang diawasi meliputi PPh dan PPN yang dipotong/dipungut atas belanja daerah.\nBendahara pengeluaran SKPD dan Kuasa BUD membuat Rekapitulasi Transaksi Harian (RTH) belanja daerah sebagai dasar pengawasan pemotongan/pemungutan dan penyetoran pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3756,
+   "isi": "PMK tentang PPh ditanggung pemerintah atas pembayaran recurrent cost Sistem Perbendaharaan dan Anggaran Negara (SPAN), berlaku 1 Januari 2018.",
+   "poin_penting": "PPh atas pembayaran recurrent cost SPAN yang dibiayai rupiah murni ditanggung pemerintah.\nRecurrent cost adalah biaya yang dibayar pemerintah kepada pelaksana kontrak SPAN, misalnya garansi dan pemeliharaan.\nPPh DTP tersebut merupakan PPh Pasal 23 yang menjadi kredit pajak bagi pelaksana kontrak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3988,
+   "isi": "PMK tentang pelayanan perizinan berusaha terintegrasi secara elektronik (OSS) di bidang kepabeanan, cukai, dan perpajakan. Teks di database berupa terjemahan bahasa Inggris. Catatan: rezim OSS 2018 kemudian diganti PP 5/2021.",
+   "poin_penting": "Mengatur layanan perizinan kepabeanan, cukai (termasuk NPPBKC), dan perpajakan (termasuk NPWP) yang terintegrasi dengan sistem OSS.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3322,
+   "isi": "PMK tentang perlakuan perpajakan bagi Wajib Pajak dan PKP yang menggunakan skema Kontrak Investasi Kolektif (KIK) tertentu dalam rangka pendalaman sektor keuangan (Dana Investasi Real Estat/DIRE).",
+   "poin_penting": "Untuk PPh, special purpose company (SPC) dalam skema KIK-DIRE dianggap satu kesatuan dengan KIK.\nDividen dari SPC kepada KIK tidak diperhitungkan dalam penghasilan kena pajak KIK dan tidak dipotong PPh 23.\nSyaratnya, KIK melampirkan dalam SPT Tahunan pernyataan efektif DIRE dari OJK, keterangan OJK bahwa SPC termasuk skema KIK, dan pernyataan bermeterai bahwa SPC dibentuk semata-mata untuk DIRE.\nJuga mengatur perlakuan PPh atas pengalihan tanah/bangunan (merujuk PP 48/1994) dan perlakuan PPN dalam skema tersebut.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3523,
+   "isi": "PMK tentang perubahan rincian Dana Bagi Hasil (DBH) Pajak tahun anggaran 2015.",
+   "poin_penting": "DBH PPh Pasal 25/29 orang pribadi dalam negeri dan PPh Pasal 21 diubah menjadi sekitar Rp23,78 triliun.\nDBH PBB diubah menjadi sekitar Rp24,28 triliun, termasuk bagian pusat yang dibagikan kepada seluruh kabupaten/kota.\nRincian per daerah tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 3980,
+   "isi": "Perubahan PMK 79/PMK.02/2012 tentang tata cara penyetoran dan pelaporan penerimaan negara dari kegiatan usaha hulu migas dan penghitungan PPh migas dalam bentuk volume.",
+   "poin_penting": "Menyesuaikan beberapa ketentuan penyetoran, pelaporan, dan penghitungan PPh migas berupa volume minyak/gas bumi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 2880,
+   "isi": "PMK tentang penimbunan, pemasukan, pengeluaran, dan pengangkutan barang kena cukai.",
+   "poin_penting": "Barang kena cukai yang belum dilunasi cukainya dan dipakai sebagai bahan baku/penolong dapat ditimbun di pabrik.\nPengusaha pabrik orang pribadi non-PKP wajib mencatat pemasukan, penimbunan, dan pemakaian barang kena cukai.\nSetiap pengeluaran barang kena cukai dari pabrik atau tempat penyimpanan wajib diberitahukan kepada kepala kantor bea cukai yang mengawasi.",
    "oleh": "tulis",
    "draf": false
   }

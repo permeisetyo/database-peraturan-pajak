@@ -5566,7 +5566,7 @@
  },
  {
   "peraturan_id": 1985,
-  "isi": "PER tentang pedoman teknis pemotongan, penyetoran, dan pelaporan PPh Pasal 21 dan/atau Pasal 26 sehubungan dengan pekerjaan, jasa, dan kegiatan orang pribadi. Catatan: ketentuan PPh 21 kini mengacu pada PMK 168/2023 (tarif efektif rata-rata/TER).",
+  "isi": "PER tentang pedoman teknis pemotongan, penyetoran, dan pelaporan PPh Pasal 21 dan/atau Pasal 26 sehubungan dengan pekerjaan, jasa, dan kegiatan orang pribadi. Catatan: telah dicabut PER-16/PJ/2016; ketentuan PPh 21 kini mengacu pada PMK 168/2023 (tarif efektif rata-rata/TER).",
   "poin_penting": "Pemotong meliputi pemberi kerja (orang pribadi, badan, cabang/unit), bendahara pemerintah, dana pensiun, dan penyelenggara kegiatan.\nBiaya jabatan 5% dari penghasilan bruto, maksimal Rp500.000 sebulan (Rp6 juta setahun); biaya pensiun 5%, maksimal Rp200.000 sebulan (Rp2,4 juta setahun).\nBukan pegawai dengan imbalan tidak berkesinambungan: DPP 50% dari penghasilan bruto.\nPenerima tanpa NPWP dikenai tarif 20% lebih tinggi; selisihnya diperhitungkan bila NPWP dimiliki sebelum pemotongan Masa Desember.\nPPh 21/26 terutang saat pembayaran atau saat terutangnya penghasilan."
  },
  {
@@ -5608,5 +5608,60 @@
   "peraturan_id": 2381,
   "isi": "Perubahan PER-34/PJ/2014 tentang uji coba perluasan wilayah kerja PPDDP dan KPDDP ke seluruh KPP.",
   "poin_penting": "Mengganti lampiran pembagian wilayah kerja pengolahan data dan dokumen perpajakan.\nMenambah pengaturan bila terjadi pembentukan, pemekaran, penggabungan, atau pemecahan wilayah administrasi pemerintahan."
+ },
+ {
+  "peraturan_id": 2086,
+  "isi": "PER tentang tata cara pendaftaran dan pemberian NPWP, pelaporan usaha dan pengukuhan PKP, penghapusan NPWP dan pencabutan pengukuhan PKP, serta perubahan data dan pemindahan Wajib Pajak. Mencabut PER-44/PJ/2008. Telah diubah PER-38/PJ/2013. Catatan: ketentuan ini kemudian diganti PER-04/PJ/2020.",
+  "poin_penting": "Wajib Pajak yang memenuhi syarat subjektif dan objektif wajib mendaftar ke KPP sesuai tempat tinggal/kedudukan dan tempat kegiatan usaha untuk memperoleh NPWP.\nOrang pribadi tanpa usaha/pekerjaan bebas wajib mendaftar paling lama akhir bulan berikutnya setelah penghasilan sebulan yang disetahunkan melebihi PTKP.\nMengatur juga Wajib Pajak orang pribadi pengusaha tertentu (pedagang pengecer dengan satu atau lebih tempat usaha), pengukuhan dan pencabutan PKP, serta pembatalan pencabutan."
+ },
+ {
+  "peraturan_id": 2122,
+  "isi": "PER tentang pedoman pemeriksaan terhadap Wajib Pajak yang mempunyai hubungan istimewa (pemeriksaan transfer pricing). Mencabut KEP-01/PJ.07/1993.",
+  "poin_penting": "Pedoman pemeriksaan transfer pricing tercantum dalam lampiran, beserta format surat dan dokumen yang diperlukan.\nPemeriksaan yang SP2-nya terbit sebelum PER ini dan belum selesai dilanjutkan berdasarkan PER ini."
+ },
+ {
+  "peraturan_id": 2188,
+  "isi": "PER tentang pelaksana pembubuhan tanda bea meterai lunas dengan teknologi percetakan. Mencabut KEP-152/PJ./2000. Catatan: sejak UU 10/2020 tentang Bea Meterai, ketentuan bea meterai telah berubah.",
+  "poin_penting": "Pelaksana pembubuhan adalah perusahaan percetakan sekuriti berizin Botasupal dan ditetapkan Bank Indonesia sebagai pencetak warkat (cek, bilyet giro, dan sejenisnya).\nHarus mengajukan permohonan izin tertulis kepada Dirjen Pajak melalui KPP tempat terdaftar.\nKPP menerbitkan izin atau perpanjangan izin paling lambat 7 hari kerja sejak permohonan diterima lengkap."
+ },
+ {
+  "peraturan_id": 2326,
+  "isi": "PER tentang tata cara penyetoran PPh final peredaran bruto tertentu (PP 46/2013) melalui ATM. Catatan: PP 46/2013 telah diganti PP 23/2018 dan kemudian PP 55/2022.",
+  "poin_penting": "Wajib Pajak PP 46/2013 dapat menyetor PPh melalui ATM bank persepsi dengan memasukkan NPWP, masa pajak, dan jumlah setoran.\nStruk ATM berlaku sebagai Bukti Penerimaan Negara (BPN); jika tidak tercetak atau tidak terbaca, dapat meminta cetak ulang di kantor cabang bank persepsi."
+ },
+ {
+  "peraturan_id": 2413,
+  "isi": "PER tentang tata cara penyelesaian keberatan, permohonan pelayanan lain, banding, gugatan, dan peninjauan kembali BPHTB dalam masa peralihan BPHTB menjadi pajak daerah.",
+  "poin_penting": "Kantor Pusat DJP menyelesaikan permohonan pengurangan dan pembetulan BPHTB sesuai kewenangannya yang diterima sampai 31 Desember 2010.\nKanwil DJP atau KPP Pratama menyelesaikan keberatan BPHTB dan permohonan pelayanan BPHTB lainnya sesuai kewenangan; Kanwil menyelesaikan keberatan sampai terbit surat keputusan keberatan."
+ },
+ {
+  "peraturan_id": 1879,
+  "isi": "PER tentang tata cara penetapan Wajib Pajak atas objek PBB yang belum jelas Wajib Pajaknya dan pencabutan penetapan tersebut.",
+  "poin_penting": "Kepala KPP Pratama dapat menetapkan subjek pajak sebagai Wajib Pajak PBB berdasarkan hasil penelitian, dalam Surat Keputusan Penetapan Wajib Pajak.\nSubjek pajak yang ditetapkan dapat mengajukan pencabutan penetapan secara tertulis, perseorangan, paling lama 3 bulan sejak surat keputusan diterima (kecuali keadaan di luar kekuasaannya)."
+ },
+ {
+  "peraturan_id": 1979,
+  "isi": "PER tentang tata cara pemberitahuan Wajib Pajak BUT atas penanaman kembali penghasilan kena pajak setelah dikurangi pajak (branch profit tax).",
+  "poin_penting": "Penghasilan kena pajak setelah dikurangi PPh dari BUT yang seluruhnya ditanamkan kembali di Indonesia dikecualikan dari PPh Pasal 26 ayat (4).\nBUT wajib memberitahukan secara tertulis bentuk penanaman kembali, realisasinya, dan saat mulai berproduksi komersial bagi perusahaan baru.\nPenanaman kembali harus dilakukan paling lama akhir tahun pajak berikutnya setelah penghasilan diperoleh.\nJika pemberitahuan tidak disampaikan atau tidak lengkap, BUT dianggap tidak memenuhi syarat pengecualian."
+ },
+ {
+  "peraturan_id": 2347,
+  "isi": "PER yang mencabut KEP-272/PJ/2002 tentang petunjuk pelaksanaan pengamatan, pemeriksaan bukti permulaan, dan penyidikan tindak pidana perpajakan.",
+  "poin_penting": "KEP-272/PJ/2002 tidak berlaku lagi sejak PER ini ditetapkan."
+ },
+ {
+  "peraturan_id": 2459,
+  "isi": "PER yang mencabut PER-04/PJ/2012 tentang pedoman penggunaan metode dan teknik pemeriksaan untuk menguji kepatuhan pemenuhan kewajiban perpajakan.",
+  "poin_penting": "PER-04/PJ/2012 tidak berlaku lagi sejak PER ini ditetapkan."
+ },
+ {
+  "peraturan_id": 2023,
+  "isi": "PER yang mencabut PER-5/PJ/2011 tentang tata cara pengajuan dan penelitian permohonan pengembalian kelebihan pembayaran PPh yang seharusnya tidak terutang bagi Wajib Pajak dalam negeri.",
+  "poin_penting": "PER-5/PJ/2011 tidak berlaku lagi.\nPermohonan yang diajukan berdasarkan PER-5/PJ/2011 sebelum pencabutan tetap diselesaikan sesuai ketentuan peralihan."
+ },
+ {
+  "peraturan_id": 2041,
+  "isi": "PER tentang pencabutan beberapa PER Dirjen Pajak terkait terbitnya PMK di bidang ketentuan umum dan tata cara perpajakan.",
+  "poin_penting": "PER yang dicabut tercantum dalam lampiran.\nBerlaku sejak tanggal ditetapkan."
  }
 ]

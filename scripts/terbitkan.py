@@ -218,6 +218,44 @@ def gabung_ganda(db):
         if p['id'] in LABEL: p.update(LABEL[p['id']])
     return n
 
+def per_tanpa_awalan(db, jenis):
+    """Peraturan Dirjen yang tercatat sebagai KEP dengan nomor 'N/PJ/TTTT' (tanpa awalan 'PER-'), padahal sumbernya
+    halaman '.../per-N-pj-TTTT' atau judulnya 'Peraturan Direktur Jenderal ...': dilabeli ulang menjadi PER-N/PJ/TTTT.
+    Bila PER-N/PJ/TTTT juga sudah tercatat (biasanya entri JDIH tanpa teks), keduanya digabung: yang punya teks
+    dipertahankan, relasi dipindahkan, dan status Dicabut dari entri lain ikut terbawa."""
+    by = {p['nomor_lengkap']: p for p in db['peraturan']}
+    teks = lambda p: os.path.exists(os.path.join(PASAL, f"{p['id']}.json"))
+    buang = {}; n = 0
+    for p in list(db['peraturan']):
+        if p['jenis_id'] != jenis['KEP'] or p['id'] in buang: continue
+        m = re.fullmatch(r'0*(\d+)/PJ/(\d{4})', p.get('nomor_lengkap') or '')
+        if not m: continue
+        kode = f'PER-{m.group(1)}/PJ/{m.group(2)}'
+        q = by.get(kode)
+        url = p.get('url_sumber') or ''; judul = (p.get('judul') or '').lower()
+        mirip = q is not None and (not q.get('judul') or q['judul'].lower()[:30] == judul[:30])
+        if '/kep-' in url or '-kep-' in url: continue
+        if not ('-per-' in url or 'perdjp-' in url or judul.startswith('peraturan dir') or mirip
+                or (int(m.group(2)) >= 2008 and re.search(r'/peraturan/[A-Za-z0-9]+-\d+-pj-\d{4}$', url))): continue
+        tetap, lain = (q, p) if (q and teks(q)) else (p, q)
+        if q:
+            for k in ('judul', 'tgl_ditetapkan', 'url_sumber', 'file_pdf'):
+                if not tetap.get(k) and lain.get(k): tetap[k] = lain[k]
+            if lain.get('status') == 'Dicabut' and tetap.get('status') != 'Dicabut':
+                tetap['status'] = 'Dicabut'; tetap['status_jdih'] = lain.get('status_jdih') or 'Dicabut'
+                tetap['ditinjau'] = lain.get('ditinjau', False)
+            buang[lain['id']] = tetap['id']
+        tetap.update({'jenis_id': jenis['PER'], 'nomor': f'{m.group(1)}/PJ', 'nomor_lengkap': kode})
+        n += 1
+    if buang:
+        db['peraturan'] = [p for p in db['peraturan'] if p['id'] not in buang]
+        for r in db['relasi_peraturan']:
+            r['dari_id'] = buang.get(r['dari_id'], r['dari_id']); r['ke_id'] = buang.get(r['ke_id'], r['ke_id'])
+        db['relasi_peraturan'] = [r for r in db['relasi_peraturan'] if r['dari_id'] != r['ke_id']]
+        for t in ('peraturan_topik', 'ringkasan', 'lampiran', 'peraturan_tag', 'pasal'):
+            db[t] = [x for x in db.get(t, []) if x.get('peraturan_id') not in buang]
+    return n, len(buang)
+
 def terapkan_tambahan(db):
     """Teks pasal hasil tahap 'lengkapi' (tarik_massal/lengkapi.py): jumlah pasal, penanda OCR, berlaku bertahap."""
     tamb = json.load(open(os.path.join(ROOT, 'data', 'teks_tambahan.json'), encoding='utf8')) if os.path.exists(os.path.join(ROOT, 'data', 'teks_tambahan.json')) else {}
@@ -388,6 +426,8 @@ def main():
     hari = dt.date.today()
     nh = hapus_keliru(db, jkode)
     ng = gabung_ganda(db)
+    npa, npg = per_tanpa_awalan(db, jenis)
+    if npa: print(f'PER tanpa awalan dilabeli ulang: {npa} (digabung dengan entri ganda: {npg})')
     if ng: print(f'Entri ganda digabung: {ng}')
     if nh: print(f'Entri keliru dihapus: {nh}')
     ada = {p['nomor_lengkap'] for p in db['peraturan']}

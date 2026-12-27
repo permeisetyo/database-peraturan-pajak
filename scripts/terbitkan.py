@@ -380,8 +380,10 @@ def main():
     terapkan_tambahan(db)
     nt = terapkan_topik_tambahan(db)
     nr = terapkan_ringkasan_tulis(db)
-    ne = terapkan_ringkasan_ekstrak(db)
-    if ne: print(f'Ringkasan ekstraktif: {ne} peraturan')
+    # Ringkasan hanya yang ditulis dan ditinjau manusia (data/ringkasan_tulis.json); ringkasan otomatis/ekstraktif tidak dipakai.
+    nb = len(db.get('ringkasan', []))
+    db['ringkasan'] = [r for r in db.get('ringkasan', []) if r.get('oleh') == 'tulis']
+    if nb - len(db['ringkasan']): print(f'Ringkasan otomatis dibuang: {nb - len(db["ringkasan"])}')
     nf = terapkan_formulir(db)
     if nf: print(f'Formulir: {nf}')
     nl = terapkan_lampiran_tarif(db)

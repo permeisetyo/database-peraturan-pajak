@@ -26,7 +26,7 @@ def _n(x): return str(int(x)) if x.isdigit() else x.lstrip('0') or x
 def normalisasi(teks):
     t = re.sub(r'\s+', ' ', teks or '').strip()
     # PER-8/PJ/2026, SE-12/PJ/2026, KEP-123/PJ/2010, PER-22/BC/2021, PER-02/PJ.7/2009
-    m = re.search(r'\b(PER|SE|KEP)\s*-?\s*0*(\d+[A-Z]?)\s*/\s*(PJ|BC|PB|PJ\.\d+|BC\.\d+)\s*/\s*(\d{4})\b', t, re.I)
+    m = re.search(r'\b(PER|SE|KEP)\s*-?\s*0*(\d+[A-Z]?)\s*/\s*(PJ|BC|PB|PJ\.\d+|BC\.\d+)\.?\s*/\s*(\d{4})\b', t, re.I)
     if m:
         j, no, unit, th = m.group(1).upper(), _n(m.group(2)), m.group(3).upper(), int(m.group(4))
         return j, f'{no}/{unit}', th, f'{j}-{no}/{unit}/{th}'
@@ -52,6 +52,7 @@ def normalisasi(teks):
         elif 'direktur jenderal' in depan or unit.startswith('PJ'): j = 'KEP'
         else: j = 'KMK'
         if re.fullmatch(r'(KMK|PMK)\.\d+', unit): return j, no, th, f'{no}/{unit}/{th}'
+        if j in ('PER', 'SE', 'KEP'): return j, f'{no}/{unit}', th, f'{j}-{no}/{unit}/{th}'
         return j, f'{no}/{unit}', th, f'{no}/{unit}/{th}'
     # "PMK 8 TAHUN 2026" / "Undang-Undang Nomor 6 Tahun 1983"
     m = re.search(r'(?:nomor|no\.)?\s*0*(\d+[A-Z]?)\s+tahun\s+(\d{4})', t, re.I)

@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       menit:
-        description: 'Lama jalan (menit)'
+        description: 'Lama jalan (menit, paling lama 320)'
         default: '300'
       uji:
         description: 'Slug JDIH untuk uji (kosongkan untuk jalan biasa)'
@@ -12,6 +12,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:            # jangan ada dua pengecekan berjalan bersamaan (hasilnya saling menimpa)
+  group: cek-status
+  cancel-in-progress: false
 
 jobs:
   cek:
@@ -23,14 +27,20 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q -r requirements.txt
-      - run: |
-          if [ -n "${{ inputs.uji }}" ]; then python scripts/cek_status.py --uji ${{ inputs.uji }}; else python scripts/cek_status.py --menit "${{ inputs.menit || '300' }}"; fi
+      - name: Cek
+        env:
+          UJI: ${{ inputs.uji }}
+          MENIT: ${{ inputs.menit || '300' }}
+        run: |
+          if [ -n "$UJI" ]; then python scripts/cek_status.py --uji $UJI; else python scripts/cek_status.py --menit "$MENIT"; fi
       - name: Simpan
-        if: always()
+        if: always() && inputs.uji == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/cek_status_daftar.json
           git diff --cached --quiet && exit 0
           git commit -q -m "Cek status peraturan lama"
-          for i in 1 2 3 4 5; do git pull --rebase -X ours -q && git push -q && exit 0; sleep $((i*5)); done
+          # file ini hanya ditulis workflow ini; bila bentrok, pakai hasil jalan ini (-X theirs = komit kita saat rebase)
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1

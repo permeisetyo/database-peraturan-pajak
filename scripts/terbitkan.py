@@ -205,6 +205,11 @@ def koreksi_entri(db, jkode):
     for p in db['peraturan']:
         k = KOREKSI_ENTRI.get((jkode.get(p['jenis_id']), str(p.get('nomor')), p.get('tahun')))
         if k and any(p.get(a) != b for a, b in k.items()): p.update(k); n += 1
+        # spasi tak terputus yang tersimpan rusak (dua kali salah kodekan): "BANGUNANÃƒâ€šÃ‚Â "
+        j = p.get('judul') or ''
+        if re.search('[ÃÂ]|â€', j):
+            b = re.sub(r'\s+', ' ', re.sub('(?:[ÃÂ].?|â€.)+', ' ', j)).strip()
+            if b != j: p['judul'] = b; n += 1
     return n
 
 def hapus_keliru(db, jkode):

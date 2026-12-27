@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0501",
+  "versi": "2026.12.27.0502",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -175692,6 +175692,202 @@
    "peraturan_id": 4319,
    "isi": "Peraturan Pemerintah tentang pajak atas bunga deposito berjangka dan tabungan. Catatan: digantikan PP 13/1988.",
    "poin_penting": "Pengenaan PPh atas bunga deposito berjangka dan tabungan milik penduduk Indonesia ditangguhkan sampai waktu yang ditentukan pemerintah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4245,
+   "isi": "Peraturan Pemerintah tentang penindakan di bidang kepabeanan (pelaksanaan UU 10/1995).",
+   "poin_penting": "Pejabat bea dan cukai berwenang melakukan penindakan untuk mencari dan menemukan dugaan pelanggaran UU Kepabeanan.\nPenindakan meliputi penghentian dan pemeriksaan sarana pengangkut; pemeriksaan barang, bangunan, dokumen, atau orang; pencegahan barang dan sarana pengangkut; serta penguncian, penyegelan, atau pelekatan tanda pengaman.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4253,
+   "isi": "Peraturan Pemerintah tentang penindakan di bidang cukai (pelaksanaan UU 11/1995).",
+   "poin_penting": "Pejabat bea dan cukai berwenang melakukan penindakan untuk mencari dan menemukan dugaan pelanggaran UU Cukai.\nMengatur tindakan penghentian, pemeriksaan, pencegahan, dan penyegelan dalam pengawasan barang kena cukai.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4255,
+   "isi": "Peraturan Pemerintah tentang pengenaan sanksi administrasi di bidang cukai (pelaksanaan UU 11/1995).",
+   "poin_penting": "Sanksi administrasi berupa denda hanya dikenakan atas pelanggaran administrasi yang secara nyata diatur dalam UU Cukai.\nBentuknya: denda dengan besaran pasti, denda berupa kelipatan nilai cukai, atau denda minimum–maksimum yang ditetapkan berjenjang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4259,
+   "isi": "Peraturan Pemerintah tentang izin pengusaha barang kena cukai (pelaksanaan UU 11/1995).",
+   "poin_penting": "Pengusaha pabrik, tempat penyimpanan, dan tempat penjualan eceran etil alkohol serta minuman mengandung etil alkohol wajib memiliki izin dari Menteri Keuangan.\nDikecualikan antara lain pembuat barang kena cukai tertentu dan tempat penjualan eceran etil alkohol dengan penjualan kecil.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4420,
+   "isi": "Peraturan Pemerintah tentang penyidikan tindak pidana di bidang kepabeanan dan cukai.",
+   "poin_penting": "Penyidikan dilakukan PPNS Direktorat Jenderal Bea dan Cukai; dalam situasi tertentu juga oleh penyidik Polri.\nPPNS DJBC diangkat Menteri Kehakiman atas usul Menteri Keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4425,
+   "isi": "Peraturan Pemerintah tentang senjata api dinas Direktorat Jenderal Bea dan Cukai.",
+   "poin_penting": "Rencana kebutuhan senjata api dinas disusun Dirjen Bea dan Cukai dan diajukan Menteri Keuangan kepada Panglima ABRI (kini TNI) dan Kapolri.\nMengatur pengadaan, perizinan, dan penggunaan senjata api dinas.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4232,
+   "isi": "Peraturan Pemerintah tentang kegiatan perusahaan PMA (berdasarkan UU 1/1967) di bidang ekspor dan impor. Catatan: kerangka UU 1/1967 telah diganti UU 25/2007 tentang Penanaman Modal.",
+   "poin_penting": "Perusahaan PMA produksi dapat mengekspor hasil produksinya sendiri dan hasil produksi perusahaan lain di dalam negeri.\nPerdagangan ekspor juga dapat dilakukan perusahaan PMA yang khusus didirikan untuk itu, termasuk pembelian barang untuk diekspor.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4239,
+   "isi": "Peraturan Pemerintah tentang pemilikan saham dalam perusahaan PMA. Catatan: kerangka UU 1/1967 telah diganti UU 25/2007 tentang Penanaman Modal.",
+   "poin_penting": "Perusahaan PMA berbentuk PT menurut hukum Indonesia dan berkedudukan di Indonesia.\nPMA dapat berupa patungan dengan modal Indonesia atau langsung, yang seluruh modalnya dimiliki pihak asing.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4506,
+   "isi": "Perubahan PP 20/1994 tentang pemilikan saham dalam perusahaan PMA.",
+   "poin_penting": "Menghapus ketentuan Pasal 9 ayat (4) PP 20/1994.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4336,
+   "isi": "Peraturan Pemerintah tentang Hak Guna Usaha (HGU), Hak Guna Bangunan (HGB), dan Hak Pakai atas tanah. Catatan: telah diganti PP 18/2021.",
+   "poin_penting": "Mengatur subjek, terjadinya, jangka waktu, kewajiban, hak, peralihan, dan hapusnya HGU, HGB, dan Hak Pakai.\nPemegang HGU yang tidak lagi memenuhi syarat wajib melepaskan atau mengalihkannya dalam 1 tahun; jika tidak, hak hapus karena hukum.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4219,
+   "isi": "Peraturan Pemerintah tentang pengeluaran atau pemasukan mata uang rupiah dari/ke wilayah Indonesia, berlaku 2 Februari 1998.",
+   "poin_penting": "Membawa rupiah keluar/masuk lebih dari Rp5.000.000 wajib mengisi formulir Bank Indonesia.\nMembawa lebih dari Rp10.000.000 wajib terlebih dahulu memperoleh izin Bank Indonesia.\nPelanggaran dikenai denda administrasi paling banyak Rp10.000.000.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4256,
+   "isi": "Peraturan Pemerintah tentang informasi keuangan tahunan perusahaan.",
+   "poin_penting": "Perusahaan wajib menyampaikan laporan keuangan tahunan (neraca, laba rugi, dan lainnya) kepada menteri yang membidangi perdagangan.\nLaporan keuangan tahunan tersebut merupakan dokumen umum yang dapat diketahui masyarakat.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4268,
+   "isi": "Peraturan Pemerintah tentang penggabungan, peleburan, dan pengambilalihan perseroan terbatas.",
+   "poin_penting": "Penggabungan dan peleburan dilakukan tanpa likuidasi terlebih dahulu.\nMengatur rancangan, persetujuan RUPS, pengumuman, serta akibat hukum penggabungan, peleburan, dan pengambilalihan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4216,
+   "isi": "Peraturan Pemerintah tentang permohonan pernyataan pailit untuk kepentingan umum oleh kejaksaan.",
+   "poin_penting": "Kejaksaan dapat mengajukan permohonan pailit ke Pengadilan Niaga tempat kedudukan debitor atas nama kepentingan umum.\nAlasan antara lain debitor mempunyai dua atau lebih kreditur dan tidak membayar sedikitnya satu utang yang jatuh tempo, serta tidak ada pihak lain yang mengajukan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4345,
+   "isi": "Peraturan Pemerintah tentang penambahan penyertaan modal negara ke dalam PT Asuransi Jasa Indonesia (Persero), terhitung 1 November 1997.",
+   "poin_penting": "Penambahan berasal dari konversi tagihan negara berupa pokok pinjaman Rekening Dana Investasi (RDI) menjadi penyertaan modal.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4441,
+   "isi": "Peraturan Pemerintah tentang sektor usaha perusahaan pasangan usaha modal ventura untuk keperluan UU PPh (Pasal 4 ayat 3 huruf m).",
+   "poin_penting": "Menetapkan sektor-sektor usaha pasangan usaha yang bagian labanya, bila diterima perusahaan modal ventura, dikecualikan dari objek PPh.\nPengaturan lebih lanjut oleh Menteri Keuangan dengan memperhatikan saran menteri teknis.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4218,
+   "isi": "Peraturan Pemerintah tentang penetapan Badan Pelaksana Bursa Komoditi (Bapebti) sebagai penyelenggara penyediaan informasi muatan dan ruang kapal.",
+   "poin_penting": "Bapebti menyediakan informasi muatan dan jasa angkutan laut serta sarana transaksi muatan dan ruang kapal.\nPelaksanaannya berdasarkan ketentuan Menteri Perdagangan dan Menteri Perhubungan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4417,
+   "isi": "Perubahan PP 22/1997 tentang jenis dan penyetoran PNBP, berlaku 20 April 1998.",
+   "poin_penting": "Menyesuaikan daftar jenis PNBP dalam lampiran PP 22/1997, antara lain terkait Provisi Sumber Daya Hutan (PP 51/1998).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4427,
+   "isi": "Peraturan Pemerintah tentang tarif PNBP pada Departemen Pertambangan dan Energi di bidang pertambangan umum.",
+   "poin_penting": "Tarif PNBP pertambangan umum ditetapkan dalam lampiran PP.\nPNBP terutang dihitung dengan mengalikan tarif dengan jumlah satuan; untuk intan, tarif dikalikan harga jual.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4415,
+   "isi": "Peraturan Pemerintah tentang tarif PNBP pada Departemen Agama.",
+   "poin_penting": "Tarif PNBP Departemen Agama ditetapkan dalam bentuk satuan rupiah sebagaimana tercantum dalam lampiran PP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4457,
+   "isi": "Peraturan Pemerintah tentang tarif PNBP pada LAPAN. Catatan: kemudian diganti PP 21/2003, lalu PP 14/2019, dan kini PP 13/2026 (BRIN).",
+   "poin_penting": "Tarif dalam satuan rupiah; produk data penginderaan jauh untuk pertahanan keamanan dan penelitian instansi tertentu dapat dikenai tarif khusus.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4212,
+   "isi": "Peraturan Pemerintah tentang tarif PNBP pada Departemen Kehakiman di bidang Pengadilan Niaga.",
+   "poin_penting": "Tarif registrasi perkara di Pengadilan Niaga ditetapkan dalam PP.\nSeluruh penerimaan wajib disetor langsung ke kas negara.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4491,
+   "isi": "Peraturan Pemerintah tentang tunjangan perbaikan penghasilan bagi penerima pensiun serta janda/dudanya.",
+   "poin_penting": "Tunjangan bulanan bagi pensiunan PNS, pejabat negara, hakim, dan penerima pensiun lainnya beserta janda/dudanya.\nBesarnya antara lain 15% dari penghasilan untuk April 1998–Maret 1999, lalu 15% ditambah jumlah tertentu untuk periode berikutnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4199,
+   "isi": "Peraturan Pemerintah tentang penyelenggaraan program Jaminan Sosial Tenaga Kerja (Jamsostek). Catatan: program Jamsostek kini diselenggarakan BPJS Ketenagakerjaan; ketentuannya diganti antara lain PP 44/2015 (JKK dan JKM) dan PP 46/2015 (JHT).",
+   "poin_penting": "Program meliputi Jaminan Kecelakaan Kerja (JKK), Jaminan Kematian (JKM), Jaminan Hari Tua (JHT), dan Jaminan Pemeliharaan Kesehatan (JPK).\nIuran JKK 0,24%–1,74% dari upah sebulan menurut kelompok usaha; JKM 0,30%; JPK 6% (berkeluarga) atau 3% (lajang); semuanya ditanggung pengusaha.\nIuran JHT 5,70% dari upah: 3,70% ditanggung pengusaha dan 2% ditanggung tenaga kerja.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4505,
+   "isi": "Perubahan PP 14/1993 tentang Jamsostek (setelah PP 79/1998). Catatan: program Jamsostek kini diselenggarakan BPJS Ketenagakerjaan; ketentuannya diganti antara lain PP 44/2015 (JKK dan JKM) dan PP 46/2015 (JHT).",
+   "poin_penting": "Jaminan kematian: santunan Rp3.000.000 dan biaya pemakaman Rp600.000.\nBesaran santunan cacat dalam lampiran disesuaikan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4276,
+   "isi": "Perubahan ketiga PP 14/1993 tentang Jamsostek. Catatan: program Jamsostek kini diselenggarakan BPJS Ketenagakerjaan; ketentuannya diganti antara lain PP 44/2015 (JKK dan JKM) dan PP 46/2015 (JHT).",
+   "poin_penting": "Jaminan kematian: santunan Rp5.000.000 dan biaya pemakaman Rp1.000.000.\nJika tidak ada janda/duda/anak, dibayar kepada keturunan sedarah garis lurus sampai derajat kedua.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4449,
+   "isi": "Perubahan keempat PP 14/1993 tentang Jamsostek. Catatan: program Jamsostek kini diselenggarakan BPJS Ketenagakerjaan; ketentuannya diganti antara lain PP 44/2015 (JKK dan JKM) dan PP 46/2015 (JHT).",
+   "poin_penting": "Jaminan kematian: santunan Rp6.000.000, santunan berkala Rp200.000 selama 24 bulan, dan biaya pemakaman Rp1.500.000.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4490,
+   "isi": "Perubahan kelima PP 14/1993 tentang Jamsostek. Catatan: program Jamsostek kini diselenggarakan BPJS Ketenagakerjaan; ketentuannya diganti antara lain PP 44/2015 (JKK dan JKM) dan PP 46/2015 (JHT).",
+   "poin_penting": "Jaminan kematian: santunan Rp10.000.000, santunan berkala Rp200.000 per bulan selama 24 bulan, dan biaya pemakaman Rp2.000.000.",
    "oleh": "tulis",
    "draf": false
   }

@@ -57,7 +57,7 @@ def urai(html, nomor_target):
     # nomor yang tertulis di kepala halaman harus sama dengan peraturan yang dicek (JDIH membalas 200 untuk alamat apa pun)
     if not m and not (ada - {None}):
         # halaman tidak berbentuk halaman dokumen (sedang dimuat/galat server): ulangi nanti, jangan dianggap tidak ada
-        return 'galat', {'galat': 'halaman tak terduga'}
+        return 'galat', {'galat': 'halaman tak terduga', 'cuplikan': t[:150] + ' ... ' + t[-150:]}
     if kt and kt not in ada and not re.search(re.escape(nomor_target), kepala, re.I):
         return 'beda_dokumen', {'kepala': kepala[-120:]}
     d = {'status': m.group(1) if m else None, 'dicabut_oleh': [], 'dicabut_sebagian_oleh': [], 'diubah_oleh': [],

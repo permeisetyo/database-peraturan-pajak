@@ -4,6 +4,8 @@ on:
     inputs:
       slug:
         default: ''
+permissions:
+  contents: write
 jobs:
   f:
     runs-on: ubuntu-latest
@@ -14,5 +16,6 @@ jobs:
       - run: pip install -q -r requirements.txt
       - env: {SLUG: "${{ inputs.slug }}"}
         run: python scripts/_ambil_fixture.py $SLUG
-      - uses: actions/upload-artifact@v4
-        with: {name: fixture, path: fixture}
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan uji-fixture; git rm -rqf --cached . ; git add fixture; git commit -qm fixture; git push -qf origin uji-fixture

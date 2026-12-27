@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0426",
+  "versi": "2026.12.27.0427",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -174572,6 +174572,55 @@
    "peraturan_id": 4573,
    "isi": "Undang-undang Dokumen Perusahaan: mengatur pembuatan, penyimpanan, pengalihan ke media lain, dan pemusnahan dokumen perusahaan.",
    "poin_penting": "Catatan, bukti pembukuan, dan data pendukung administrasi keuangan wajib disimpan 10 tahun sejak akhir tahun buku.\nDokumen dapat dialihkan ke mikrofilm atau media lain, dan hasilnya merupakan alat bukti yang sah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 34,
+   "isi": "Perubahan PP 55/2022 yang menata ulang PPh final 0,5% bagi Wajib Pajak dengan peredaran bruto tertentu (UMKM) dan menegaskan bahwa suap atau gratifikasi tidak dapat dibiayakan. Berlaku sejak diundangkan (April 2026).",
+   "poin_penting": "Pengeluaran berupa suap, gratifikasi, atau pemberian lain dalam tindak pidana korupsi/suap, termasuk kepada pejabat publik asing, bukan biaya pengurang penghasilan bruto (Pasal 20A).\nPPh final 0,5% kini hanya untuk Wajib Pajak orang pribadi serta badan berbentuk perseroan perorangan yang didirikan 1 orang dan koperasi, dengan peredaran bruto tidak melebihi Rp4,8 miliar setahun. PT selain perseroan perorangan, CV, firma, dan BUMDes tidak lagi termasuk, kecuali dalam masa peralihan.\nPenghasilan orang pribadi dari jasa pekerjaan bebas tidak termasuk penghasilan yang dikenai PPh final 0,5%. Jasa ini meliputi tenaga ahli (pengacara, akuntan, arsitek, dokter, konsultan, notaris, PPAT, penilai, aktuaris), seniman dan kreator konten/influencer, olahragawan, pengajar, agen asuransi, distributor MLM, dan profesi sejenis.\nTidak dapat memakai PPh final: Wajib Pajak yang memilih tarif Pasal 17 (wajib memberitahukan ke DJP), perseroan perorangan yang didirikan orang berkeahlian khusus untuk jasa sejenis pekerjaan bebas, penerima fasilitas Pasal 31A/PP 94/2010/KEK, dan BUT.\nJuga tidak dapat memakai PPh final: orang pribadi yang peredaran brutonya digabung dengan seluruh perseroan perorangan yang didirikannya melebihi Rp4,8 miliar, serta koperasi yang sudah lewat 4 tahun pajak sejak terdaftar.\nPasal 59 tentang jangka waktu tertentu dihapus; batas waktu yang tersisa hanya untuk koperasi (4 tahun pajak).\nPeredaran bruto dihitung dari seluruh penghasilan usaha dan pekerjaan bebas tahun pajak sebelumnya, final maupun tidak final, termasuk dari luar negeri. Peredaran bruto suami-istri yang pisah harta atau istri yang memilih menjalankan kewajiban sendiri digabungkan.\nPeralihan untuk orang pribadi: yang jangka waktunya berakhir 2024 dapat memakai PPh final untuk 2025 dan 2026; yang berakhir 2025 (juga perseroan perorangan) dapat memakai PPh final untuk 2026.\nPeralihan untuk badan: koperasi yang jangka waktunya berakhir 2024–2029 dapat memakai PPh final sampai 2029; CV, firma, PT, dan BUMDes boleh tetap memakai PPh final sampai jangka waktu lamanya berakhir.\nPeralihan untuk yang kini dikecualikan: pendiri perseroan perorangan berkeahlian khusus dan yang peredaran bruto gabungannya melebihi Rp4,8 miliar masih dapat memakai PPh final sampai akhir 2026.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4168,
+   "isi": "Perubahan PP 16/2009 tentang PPh atas bunga obligasi. Catatan: PP 16/2009 beserta perubahan ini telah dicabut dan diganti PP 91/2021.",
+   "poin_penting": "Bunga obligasi dikenai PPh final, kecuali yang diterima dana pensiun yang disahkan Menteri Keuangan dan bank; bunga obligasi yang diterima bank dikenai tarif umum.\nTarif final atas bunga, diskonto obligasi berkupon, dan diskonto obligasi tanpa bunga: 15% untuk Wajib Pajak dalam negeri dan BUT, 20% (atau tarif P3B) untuk Wajib Pajak luar negeri.\nBunga/diskonto obligasi yang diterima reksadana terdaftar di OJK: 5% untuk 2014–2020 dan 10% untuk 2021 dan seterusnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4296,
+   "isi": "Peraturan Pemerintah yang mencabut PP 17/2009 tentang PPh atas penghasilan dari transaksi derivatif berupa kontrak berjangka yang diperdagangkan di bursa.",
+   "poin_penting": "PP 17/2009 dicabut dan dinyatakan tidak berlaku sejak PP ini diundangkan.\nPPh final yang telah dipungut berdasarkan PP 17/2009 dikembalikan melalui mekanisme pengembalian kelebihan pembayaran pajak yang seharusnya tidak terutang.\nSetelah pencabutan ini, penghasilan dari transaksi derivatif tersebut kembali dikenai PPh berdasarkan ketentuan umum.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4208,
+   "isi": "Peraturan Pemerintah tentang PPh final atas bunga simpanan yang dibayarkan koperasi kepada anggota koperasi orang pribadi, berlaku mulai 1 Januari 2009.",
+   "poin_penting": "Tarif 0% untuk bunga simpanan sampai Rp240.000 per bulan.\nTarif 10% dari jumlah bruto untuk bunga simpanan lebih dari Rp240.000 per bulan.\nKoperasi yang membayar bunga simpanan wajib memotong PPh final pada saat pembayaran.\nTata cara pemotongan, penyetoran, dan pelaporan diatur dengan Peraturan Menteri Keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4220,
+   "isi": "Peraturan Pemerintah tentang bantuan atau sumbangan, termasuk zakat dan sumbangan keagamaan wajib, yang dikecualikan dari objek PPh. Berlaku mulai 1 Januari 2009.",
+   "poin_penting": "Bantuan, sumbangan, zakat, dan sumbangan keagamaan wajib bukan objek PPh, sepanjang tidak ada hubungan usaha, pekerjaan, kepemilikan, atau penguasaan antara para pihak.\nZakat yang dikecualikan adalah zakat yang diterima badan atau lembaga amil zakat yang dibentuk atau disahkan pemerintah dan penerima zakat yang berhak.\nSumbangan keagamaan wajib yang dikecualikan adalah yang diterima lembaga keagamaan yang dibentuk atau disahkan pemerintah dan penerima sumbangan yang berhak.\nBantuan atau sumbangan dapat berupa uang atau barang kepada orang pribadi atau badan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4469,
+   "isi": "Peraturan Pemerintah tentang PPN tidak dipungut atas penyerahan avtur untuk angkutan udara luar negeri. Mencabut PP 26/2005.",
+   "poin_penting": "PPN tidak dipungut atas penyerahan avtur kepada badan usaha angkutan udara niaga nasional untuk angkutan udara luar negeri.\nUntuk maskapai asing, fasilitas diberikan berdasarkan asas timbal balik dengan negara kedudukan maskapai tersebut.\nFaktur Pajak wajib dibuat dan diberi keterangan \"PPN tidak dipungut berdasarkan Peraturan Pemerintah Nomor 71 Tahun 2012\".\nJika avtur dialihkan penggunaannya atau dipindahtangankan, PPN wajib dibayar paling lama 30 hari; jika tidak, DJP menerbitkan SKPKB beserta sanksinya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4405,
+   "isi": "Perubahan PP 46/2007 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas (KPBPB) Batam. Selanjutnya PP 46/2007 telah diubah lagi, antara lain dengan PP 62/2019 dan PP 41/2021.",
+   "poin_penting": "Batam ditetapkan sebagai KPBPB untuk jangka waktu 70 tahun.\nWilayahnya meliputi Pulau Batam, Tonton, Setokok, Nipah, Rempang, Galang, Galang Baru, dan Janda Berias beserta gugusannya.\nBatas dan titik koordinat wilayah KPBPB Batam ditetapkan dalam PP ini.",
    "oleh": "tulis",
    "draf": false
   }

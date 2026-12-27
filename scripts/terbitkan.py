@@ -166,6 +166,15 @@ def koreksi_relasi(db, jkode):
         j = 'MENCABUT' if penuh else 'MENCABUT_SEBAGIAN'   # satu kalimat pencabutan utuh sudah cukup
         if j != r['jenis_relasi']:
             r['jenis_relasi'] = j; ulang.add(r['ke_id'])
+    # Peraturan yang lebih rendah tidak dapat mencabut peraturan yang lebih tinggi (mis. "PER-16/PJ/2016 mencabut
+    # PMK 101 Tahun 2016"): relasi semacam itu salah baca rujukan, jadi diturunkan menjadi MERUJUK.
+    TINGKAT = {'UU': 1, 'PERPPU': 1, 'PP': 2, 'PERPRES': 2, 'KEPPRES': 2, 'PMK': 3, 'KMK': 3, 'PER': 4, 'KEP': 4, 'SE': 4}
+    byid = {p['id']: p for p in db['peraturan']}
+    for r in db['relasi_peraturan']:
+        if r['jenis_relasi'] not in ('MENCABUT', 'MENCABUT_SEBAGIAN'): continue
+        a, b = byid.get(r['dari_id']), byid.get(r['ke_id'])
+        if a and b and TINGKAT.get(jkode.get(a['jenis_id']), 9) > TINGKAT.get(jkode.get(b['jenis_id']), 9):
+            r['jenis_relasi'] = 'MERUJUK'; ulang.add(r['ke_id'])
     for p in db['peraturan']:
         if p['id'] in ulang: p['ditinjau'] = False; p['status'] = None
     return len(ulang)

@@ -47,6 +47,8 @@ def normalisasi(teks):
         depan = t[:m.start()].lower()
         if 'peraturan menteri' in depan or unit.startswith('PMK'): j = 'PMK'
         elif 'keputusan menteri' in depan: j = 'KMK'
+        elif 'peraturan direktur jenderal' in depan[-80:]: j = 'PER'
+        elif 'surat edaran' in depan[-80:]: j = 'SE'
         elif 'direktur jenderal' in depan or unit.startswith('PJ'): j = 'KEP'
         else: j = 'KMK'
         if re.fullmatch(r'(KMK|PMK)\.\d+', unit): return j, no, th, f'{no}/{unit}/{th}'
@@ -73,7 +75,7 @@ def instansi(jenis, nomor):
 def semua(teks):
     """Semua rujukan peraturan di dalam teks (untuk membaca pasal penutup)."""
     hasil = []
-    for m in re.finditer(r'(?:(?:Peraturan|Keputusan|Surat Edaran)[A-Za-z ]{0,60}?Nomor\s+[A-Z0-9./ -]{1,40}?(?:Tahun\s+\d{4}|/\d{4}))', teks or ''):
+    for m in re.finditer(r'(?:(?:Peraturan|Keputusan|Surat Edaran)[A-Za-z ]{0,60}?(?:Nomor\s+|(?=(?:PER|KEP|SE)-))[A-Z0-9./ -]{1,40}?(?:Tahun\s+\d{4}|/\d{4}))', teks or ''):
         k = normalisasi(m.group(0))
         if k and k not in hasil: hasil.append(k)
     return hasil

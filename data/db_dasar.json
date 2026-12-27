@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0918",
+  "versi": "2026.12.27.0920",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -185463,6 +185463,426 @@
    "peraturan_id": 1288,
    "isi": "KMK tentang pemungutan dan/atau penyetoran PPN, PPnBM, dan PPh Pasal 22 dalam rangka impor (1990).",
    "poin_penting": "PPN, PPnBM, dan PPh 22 impor dipungut berdasarkan UU PPN dan UU PPh.\nDPP PPN/PPnBM impor adalah nilai impor, yaitu CIF atau C&F ditambah bea masuk, bea masuk tambahan, dan pungutan lain.\nDipungut bersamaan dengan penyelesaian bea masuk dan bea masuk tambahan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1292,
+   "isi": "KMK tentang PPh Pasal 22, PPN, dan/atau PPnBM untuk kegiatan impor atas dasar inden.",
+   "poin_penting": "Importir yang mengimpor untuk dan atas nama pemesan (indentor) wajib mencantumkan q.q. nama, alamat, dan NPWP indentor pada setiap PIUD dan SSP.\nImportir wajib melunasi PPh 22, PPN, dan/atau PPnBM impor untuk dan atas nama indentor.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1594,
+   "isi": "KMK tentang keringanan PBB atas unit hunian rumah susun sederhana yang dibangun selain oleh Perum Perumnas, berlaku tahun pajak 1990. Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Keringanan PBB dalam KMK 1336/KMK.04/1989 (rumah Perum Perumnas) berlaku juga untuk rumah susun sederhana yang dibangun pihak lain.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1638,
+   "isi": "KMK tentang perlakuan perpajakan atas biaya penelitian dan pengembangan (R&D) perusahaan (1990).",
+   "poin_penting": "Biaya R&D meliputi biaya nyata untuk pengembangan produk dan peningkatan efisiensi, termasuk teknologi proses.\nPembebanannya dibedakan menjadi tiga kategori, antara lain yang harus disusutkan/diamortisasi sesuai ketentuan.\nBiaya R&D yang telah dikeluarkan sebelum KMK berlaku tetap dapat dikurangkan dari penghasilan bruto.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1639,
+   "isi": "KMK tentang perlakuan PPh atas biaya latihan karyawan, pemagangan, dan beasiswa (1990).",
+   "poin_penting": "Biaya nyata untuk program latihan karyawan, pemagangan, dan beasiswa dengan ikatan kontrak kerja dapat dikurangkan dari penghasilan bruto.\nUang saku pemagang bulanan diperlakukan seperti honorarium tenaga lepas bulanan; yang harian seperti penghasilan harian.\nBeasiswa bagi karyawan yang juga menerima gaji diperlakukan sebagai tambahan gaji.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 276,
+   "isi": "KMK tentang pengkreditan pajak masukan (1989). Disusun berdasarkan UU PPN 1984 versi awal; ketentuan ini telah banyak berubah dengan perubahan UU PPN.",
+   "poin_penting": "Pajak masukan yang dapat dikreditkan adalah atas perolehan BKP/JKP yang berhubungan langsung dengan kegiatan usaha (produksi, distribusi, pemasaran, dan manajemen).\nPengkreditan dilakukan dalam masa pajak yang sama dengan syarat Faktur Pajak tertentu; yang belum dikreditkan dapat dikreditkan melalui pembetulan SPT Masa atau cara lain yang ditentukan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 975,
+   "isi": "KMK tentang PPN dan PPnBM ditanggung pemerintah atas impor peralatan untuk Palang Merah Indonesia c.q. Lembaga Transfusi Darah (pelaksanaan Keppres 18 Tahun 1986).",
+   "poin_penting": "PPN dan PPnBM atas impor peralatan dalam lampiran ditanggung pemerintah; ketentuan KMK 558/KMK.04/1986 berlaku juga.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 389,
+   "isi": "KMK tentang PPN dan PPnBM ditanggung pemerintah atas impor peralatan dan bahan baku untuk transfusi darah oleh Markas Besar PMI (1987).",
+   "poin_penting": "PPN dan PPnBM atas impor tersebut ditanggung pemerintah; ketentuan KMK 558/KMK.04/1986 berlaku juga.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1404,
+   "isi": "KMK tentang penundaan pembayaran PPN atas penyerahan jasa pencarian sumber dan pemboran minyak, gas bumi, dan panas bumi kepada kontraktor (1989).",
+   "poin_penting": "Jasa meliputi survei seismik, geologi, geofisika, geokimia, evaluasi data, dan jasa pemboran.\nPPN atas penyerahan jasa tersebut kepada kontraktor ditunda dan dibayar kontraktor ke kas negara pada waktu yang ditentukan.\nPajak masukan pengusaha jasa tetap dapat dikreditkan atau diminta kembali.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1415,
+   "isi": "KMK tentang penangguhan pembayaran PPN atas impor atau perolehan barang modal tertentu (1989).",
+   "poin_penting": "Barang modal tertentu adalah mesin dan peralatan pabrik (tidak termasuk suku cadang) untuk menghasilkan BKP/JKP.\nPenangguhan PPN/PPnBM diberikan kepada PKP; dilaksanakan BKPM untuk perusahaan PMA/PMDN dan DJP untuk perusahaan lain.\nMencabut KMK 827/KMK.04/1984.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1491,
+   "isi": "KMK tentang tata cara pengembalian kelebihan pembayaran PPN dan/atau PPnBM (1989). Disusun berdasarkan UU PPN 1984 versi awal; ketentuan ini telah banyak berubah dengan perubahan UU PPN.",
+   "poin_penting": "Kelebihan pembayaran meliputi kelebihan pajak masukan dalam suatu masa pajak dan pembayaran pajak keluaran yang seharusnya tidak terutang.\nPermohonan diajukan kepada kepala KPP tempat PKP dikukuhkan; pembayaran pendahuluan dan/atau pengembalian diperhitungkan kembali dalam SPT Masa.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1495,
+   "isi": "KMK tentang pendataan objek dan subjek PBB (1989). Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Pendataan merupakan bagian dari pemungutan PBB.\nData awal disusun melalui penyampaian dan pengembalian SPOP, verifikasi data, atau identifikasi objek dan subjek PBB, dengan tata cara yang ditetapkan Dirjen Pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1579,
+   "isi": "KMK tentang pembagian biaya pemungutan PBB (berlaku surut sejak 1 April 1989). Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Biaya pemungutan PBB diberikan kepada aparat Direktorat PBB, aparat pemerintah daerah, dan untuk pembiayaan kegiatan pemungutan, dengan imbangan menurut peran masing-masing.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1621,
+   "isi": "KMK tentang PPN ditanggung pemerintah atas penyerahan kapling siap bangun (KSB) (1989).",
+   "poin_penting": "KSB adalah lahan matang terencana dalam lingkungan perumahan dengan prasarana jalan sederhana serta utilitas umum dan fasilitas sosial (listrik, air bersih, MCK, dan lainnya).\nPPN atas penyerahan KSB ditanggung pemerintah; PKP tidak memungut PPN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1653,
+   "isi": "KMK tentang tata cara pemungutan dan penatausahaan PPN ditanggung pemerintah atas penyerahan kertas koran serta surat kabar dan/atau majalah.",
+   "poin_penting": "PPN atas penyerahan kertas koran untuk penerbitan dan atas surat kabar/majalah yang seluruh halamannya memakai kertas koran (kecuali sampul) ditanggung pemerintah.\nPenerbit harus memiliki Surat Keterangan PPN DTP yang dimohonkan melalui penyalur utama kertas koran (PT Inpers); importir/pabrikan membuat Faktur Pajak atas nama penyalur q.q. penerbit.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1666,
+   "isi": "KMK tentang tata cara pemungutan dan penatausahaan PPN ditanggung pemerintah atas impor kertas koran untuk penerbitan surat kabar dan majalah (pelaksanaan Keppres 42 Tahun 1988).",
+   "poin_penting": "PPN atas impor kertas koran tersebut ditanggung pemerintah; importir harus memiliki Surat Keterangan PPN DTP.\nImportir menghitung sendiri PPN yang seharusnya dan mencantumkannya dalam PPUD dan SSP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 120,
+   "isi": "KMK tentang bentuk, ukuran, pengadaan, dan tata cara penyampaian Faktur Pajak (1988). Catatan: ketentuan Faktur Pajak kini diatur dalam peraturan Dirjen Pajak tentang e-Faktur yang lebih baru.",
+   "poin_penting": "Faktur Pajak berbentuk standar ukuran kuarto, sekurang-kurangnya 2 lembar (lembar ke-1 untuk pembeli sebagai bukti pajak masukan).\nPPUD yang dilampiri SSP dianggap sebagai Faktur Pajak; formulir Faktur Pajak diadakan sendiri oleh PKP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 221,
+   "isi": "KMK tentang penentuan klasifikasi dan besarnya NJOP sebagai dasar pengenaan PBB, berlaku 1 Januari 1989. Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Klasifikasi dan NJOP tanah dan bangunan dalam Lampiran I dan II; objek perkebunan, perhutanan, peternakan, perikanan, dan pertambangan menurut Lampiran III–VI.\nObjek bernilai tinggi dapat dinilai dengan individual appraisal per bidang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 227,
+   "isi": "KMK tentang pelaksanaan pengenaan PPN atas penyerahan jasa telekomunikasi (1989).",
+   "poin_penting": "Jasa telekomunikasi oleh Perum Telekomunikasi, PT Indosat, atau pengusaha lain dikenai PPN.\nPengusaha wajib melaporkan usahanya untuk dikukuhkan sebagai PKP paling lambat 30 hari setelah usaha dimulai.\nPPN mulai terutang 15 Januari 1989 untuk pembayaran tunai, dan sejak pembayaran kuitansi Februari 1989 untuk pelanggan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 397,
+   "isi": "KMK tentang tata cara penundaan pembayaran PPN dan PPnBM atas impor barang modal oleh pengusaha tertentu (pelaksanaan Keppres 37 Tahun 1986).",
+   "poin_penting": "Impor barang modal yang berhubungan langsung dengan proses menghasilkan jasa diberi penundaan PPN/PPnBM menurut jangka waktu dalam daftar, tanpa bunga Pasal 19 ayat (2) UU KUP.\nPengusaha wajib mengajukan permohonan tertulis kepada Dirjen Pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 463,
+   "isi": "KMK tentang tata cara pembebanan dan penatausahaan PPN dalam rangka Keppres 65 Tahun 1986 (PPN ditanggung pemerintah atas koran), berlaku surut sejak 16 Oktober 1986.",
+   "poin_penting": "Penerbit koran yang menyerahkan koran dengan PPN DTP wajib membuat Faktur Pajak rangkap 3.\nBerdasarkan dokumen dan laporan, Dirjen Pajak meminta Dirjen Anggaran menerbitkan SPM nihil.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1092,
+   "isi": "KMK tentang pedoman penerbitan surat ketetapan PPN dan PPnBM serta penghitungan sanksi bunga (1987).",
+   "poin_penting": "PPN/PPnBM yang kurang atau tidak dibayar untuk satu atau lebih masa pajak dalam satu tahun takwim/tahun buku dapat ditagih dengan satu SKP.\nBunga Pasal 13 ayat (2) UU KUP dihitung mulai akhir setiap masa pajak sampai dengan saat SKP diterbitkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1715,
+   "isi": "KMK tentang tata cara pemungutan dan penatausahaan PPN ditanggung pemerintah atas impor kertas koran untuk penerbitan surat kabar dan/atau majalah (1987).",
+   "poin_penting": "PPN atas impor kertas koran untuk penerbitan ditanggung pemerintah; importir harus memiliki Surat Keterangan PPN DTP dari Dirjen Pajak.\nImportir menghitung sendiri PPN yang seharusnya terutang dan mencantumkannya dalam PPUD dan SSP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 330,
+   "isi": "KMK tentang tata cara pemungutan dan pelaporan PPN dan PPnBM oleh Kantor Perbendaharaan Negara atas pembayaran kepada PKP rekanan pemerintah (1986). Catatan: disusun berdasarkan UU perpajakan 1983/1984 versi awal; ketentuannya telah banyak berubah.",
+   "poin_penting": "PPN/PPnBM terutang oleh PKP rekanan dipungut KPN yang melakukan pembayaran.\nPPN yang dipungut sebesar 10/110 dari jumlah pembayaran; tata caranya dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 407,
+   "isi": "KMK tentang tata cara pendaftaran objek PBB (1986). Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Subjek pajak diberi SPOP, wajib mengisinya dengan jelas, benar, dan lengkap, lalu mengembalikannya ke kantor DJP setempat.\nBila SPOP tidak dikembalikan dalam jangka waktu yang ditetapkan, diterbitkan Surat Teguran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 76,
+   "isi": "KMK tentang tata cara pendaftaran objek PBB, berlaku 1 Januari 1986. Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Subjek pajak diberi SPOP, wajib mengisinya dengan jelas, benar, dan lengkap, lalu mengembalikannya ke kantor DJP setempat.\nBila SPOP tidak dikembalikan dalam jangka waktu yang ditetapkan, diterbitkan Surat Teguran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 778,
+   "isi": "KMK tentang norma penghitungan khusus penghasilan kena pajak tenaga asing di bidang pengeboran migas sebagai dasar PPh Pasal 21 (berlaku surut sejak 1 April 1986).",
+   "poin_penting": "Penghasilan kena pajak per bulan: General Manager US$9.300, Manager US$7.700, Supervisor/Tool Pusher US$4.800, dan kelompok lain sesuai daftar.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1353,
+   "isi": "KMK tentang tata cara pembebanan dan penatausahaan PPN atas impor dalam rangka Keppres 18 Tahun 1986 (PPN ditanggung pemerintah).",
+   "poin_penting": "Importir BKP dengan PPN DTP harus memiliki Surat Keterangan PPN DTP, menghitung sendiri PPN yang seharusnya terutang, dan mencantumkannya dalam PPUD dan SSP.\nBank devisa/DJBC menerbitkan STS atau bukti pungutan dan membubuhkan cap 'PPN ditanggung oleh Pemerintah'.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1357,
+   "isi": "KMK tentang tata cara pembebanan dan penatausahaan PPN atas penyerahan BKP/JKP dalam rangka Keppres 18 Tahun 1986.",
+   "poin_penting": "Pengusaha yang menyerahkan BKP tertentu dengan PPN DTP wajib dikukuhkan sebagai PKP dan membuat Faktur Pajak rangkap 3 (kecuali perusahaan air bersih).\nPajak masukan atas perolehan untuk menghasilkan BKP/JKP yang PPN-nya DTP tidak dapat dikreditkan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1442,
+   "isi": "KMK tentang pembebasan bea masuk dan PPN/PPnBM ditanggung pemerintah atas impor barang untuk produksi perahu layar motor (PLM) Caraka Jaya.",
+   "poin_penting": "Barang dipakai khusus oleh perusahaan pembuat PLM, tidak untuk diperdagangkan atau dipindahtangankan; DJBC dapat memeriksa barang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1445,
+   "isi": "KMK tentang pembebasan bea masuk dan PPN/PPnBM ditanggung pemerintah atas impor barang terkait usaha utama PT IPTN, PT PINDAD, PT PAL, dan Perum DAHANA.",
+   "poin_penting": "Perusahaan wajib melaporkan daftar barang yang diimpor setiap awal triwulan kepada Dirjen Bea dan Cukai untuk penghitungan pajak yang ditanggung; DJBC dapat memeriksa barang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1502,
+   "isi": "KMK tentang pelaksanaan Keppres 29 Tahun 1986 tentang pembayaran PPh terutang atas proyek pemerintah yang dibiayai pinjaman/hibah luar negeri (berlaku surut sejak 1 Januari 1984).",
+   "poin_penting": "PPh terutang oleh kontraktor, pemasok, dan konsultan proyek pemerintah yang dibiayai pinjaman/hibah luar negeri dan ditanggung pemerintah dikreditkan dari PPh terutang atas seluruh penghasilannya.\nPelaksanaannya diatur Dirjen Pajak dan Dirjen Anggaran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1543,
+   "isi": "KMK tentang pengurangan PBB terutang atas objek pajak tertentu (1986). Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Pengurangan dapat diberikan karena kondisi tertentu objek yang berhubungan dengan subjek pajak atau sebab tertentu lainnya, atau karena bencana alam atau sebab luar biasa lain.\nPermohonan diajukan paling lambat 60 hari sejak SPPT diterima; keputusan diterbitkan dalam 90 hari.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1746,
+   "isi": "KMK tentang penetapan pembayaran PBB yang dilakukan sebelum SPPT terbit sebagai pembayaran pendahuluan PBB 1986. Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "PBB 1986 ditagih berdasarkan SPPT, SKP, atau STP; pembayaran sebelum SPPT terbit menjadi pembayaran pendahuluan.\nSelisih kurang ditagih tambahan, selisih lebih direstitusi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 77,
+   "isi": "KMK tentang klasifikasi dan besarnya NJOP sebagai dasar pengenaan PBB, berlaku 1 Januari 1986. Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Klasifikasi dan NJOP tanah dan bangunan dalam Lampiran I dan II; objek perkebunan, pertambangan, dan perhutanan menurut Lampiran III–V.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 78,
+   "isi": "KMK tentang badan atau perwakilan organisasi internasional yang menggunakan objek PBB dan tidak dikenakan PBB, berlaku 1 Januari 1986.",
+   "poin_penting": "Badan/perwakilan organisasi internasional dalam lampiran tidak dikenakan PBB atas objek yang digunakannya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 81,
+   "isi": "KMK tentang pelimpahan wewenang penagihan PBB kepada gubernur/bupati/wali kota (1986). Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Wewenang penagihan PBB dilimpahkan kepada Gubernur DKI Jakarta dan bupati/wali kota daerah tingkat II atau pejabat yang ditunjuk, dengan koordinasi aparat DJP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 85,
+   "isi": "KMK tentang pembagian biaya pemungutan PBB (1986). Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Biaya pemungutan PBB diberikan kepada aparat Direktorat Ipeda dan pemerintah daerah menurut peran masing-masing; besarnya diatur bersama Dirjen Pajak dan Dirjen PUOD.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 207,
+   "isi": "KMK tentang dasar penghitungan, pemungutan, penyetoran, dan pelaporan PPN atas hasil tembakau buatan dalam negeri (1985). Catatan: PPN hasil tembakau kini diatur PMK tersendiri yang lebih baru.",
+   "poin_penting": "PPN dihitung dengan tarif efektif dikalikan harga jual pabrik; potongan harga wajar ditetapkan 15%.\nPPN dipungut bendaharawan khusus penerimaan DJBC bersamaan dengan pembelian pita cukai atau pelunasan utang cukai.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 357,
+   "isi": "KMK tentang peraturan peralihan pelaksanaan UU PPN 1984 (berlaku 1 April 1985).",
+   "poin_penting": "Penyerahan sebelum 1 April 1985 yang pelunasannya sesudah 31 Maret 1985 tetap dikenai Pajak Penjualan 1951.\nImpor yang bea masuknya diselesaikan sebelum 1 April 1985 dikenai Pajak Penjualan; sesudah 31 Maret 1985 dikenai PPN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 359,
+   "isi": "KMK tentang fasilitas bea masuk dan pajak penjualan/PPN atas pemasukan mesin, peralatan, software, dan bahan baku produksi PT IPTN Nurtanio (impor sebelum 1 April 1985).",
+   "poin_penting": "Barang dipergunakan khusus bagi perusahaan, tidak untuk diperdagangkan atau dipindahtangankan, dan wajib dilaporkan setiap 3 bulan kepada Dirjen Bea dan Cukai.\nDJBC berwenang meneliti barang yang tersimpan di entrepot perusahaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 370,
+   "isi": "KMK tentang fasilitas bea masuk dan pajak penjualan/PPN atas pemasukan mesin, peralatan, software, dan bahan baku produksi PT PINDAD (impor sebelum 1 April 1985).",
+   "poin_penting": "Barang dipergunakan khusus bagi perusahaan, tidak untuk diperdagangkan atau dipindahtangankan, dan wajib dilaporkan setiap 3 bulan kepada Dirjen Bea dan Cukai.\nDJBC berwenang meneliti barang yang tersimpan di entrepot perusahaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 375,
+   "isi": "KMK tentang fasilitas bea masuk dan pajak penjualan/PPN atas pemasukan mesin, peralatan, software, dan bahan baku produksi PT PAL (impor sebelum 1 April 1985).",
+   "poin_penting": "Barang dipergunakan khusus bagi perusahaan, tidak untuk diperdagangkan atau dipindahtangankan, dan wajib dilaporkan setiap 3 bulan kepada Dirjen Bea dan Cukai.\nDJBC berwenang meneliti barang yang tersimpan di entrepot perusahaan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 426,
+   "isi": "KMK tentang tata cara penggunaan stiker dalam pemungutan, pelunasan, dan pelaporan PPN 1984 atas pita rekaman suara (kaset isi).",
+   "poin_penting": "Setiap kaset isi yang beredar wajib dibubuhi stiker PPN 1984 yang dikeluarkan Dirjen Pajak.\nPajak masukan atas pembelian kaset kosong dapat dipakai sebagai bukti pembayaran PPN untuk meminta stiker.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 460,
+   "isi": "KMK tentang tata cara pemungutan, pembayaran, dan pelaporan PPN atas penyerahan bukan BBM (elpiji, pelumas, aspal, lilin, dan lain-lain) oleh Pertamina (1985).",
+   "poin_penting": "Bukan BBM adalah BKP dan Pertamina adalah PKP; harga jual yang ditetapkan Pertamina belum termasuk PPN.\nPPN terutang di tempat penyerahan dengan masa pajak satu bulan takwim; Pertamina wajib menerbitkan Faktur Pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 462,
+   "isi": "KMK tentang tata cara pemungutan, pembayaran, dan pelaporan PPN atas penyerahan BBM oleh Pertamina (1985). Catatan: tarif PPN kini mengikuti UU HPP.",
+   "poin_penting": "BBM (avigas, avtur, bensin, minyak tanah, solar, diesel, minyak bakar) adalah BKP dan Pertamina adalah PKP.\nPenyerahan BBM terutang PPN 10% dari harga jual; Pertamina wajib menerbitkan Faktur Pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 628,
+   "isi": "KMK tentang macam dan jenis BKP yang dikenakan PPnBM (1985). Catatan: jenis barang mewah dan tarif PPnBM telah berkali-kali diganti; kini PPnBM kendaraan bermotor diatur PP 73 Tahun 2019 beserta perubahannya, dan selain kendaraan bermotor diatur PMK 96/PMK.03/2021.",
+   "poin_penting": "PPnBM dikenakan sebagai tambahan PPN atas penyerahan oleh pabrikan atau impor BKP dalam lampiran, dengan tarif 10% (Lampiran I) dan tarif lain (Lampiran II).\nDirjen Pajak memberi penegasan atas barang yang serupa.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 921,
+   "isi": "KMK tentang pembayaran PPN terutang oleh kontraktor proyek pemerintah yang dibiayai pinjaman luar negeri atau hibah (1985).",
+   "poin_penting": "Jasa pemborongan oleh kontraktor proyek tersebut terutang PPN.\nPPN atas impor BKP khusus untuk proyek tersebut ditanggung pemerintah; pembelian BKP dalam negeri oleh kontraktor tetap dikenai PPN.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1406,
+   "isi": "KMK tentang dasar penghitungan, tarif, serta tata cara pembayaran/pemungutan PPh dari WP yang melakukan kegiatan usaha impor (PPh Pasal 22 impor, 1985). Catatan: disusun berdasarkan UU perpajakan 1983/1984 versi awal; ketentuannya telah banyak berubah.",
+   "poin_penting": "Atas pemasukan barang ke daerah pabean oleh WP importir terutang PPh Pasal 22 impor, dengan dasar penghitungan penghasilan neto yang ditentukan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1586,
+   "isi": "KMK tentang tata cara pengembalian PPN atas penyerahan BBM super dan premium kepada kedutaan/konsulat negara asing dan lembaga internasional tertentu.",
+   "poin_penting": "Penyerahan tersebut tidak dipungut PPN dan dilayani Pertamina melalui SPBU yang ditunjuk, dengan harga jual tanpa PPN.\nSPBU dapat meminta pengembalian PPN yang telah dibayarnya kepada DJP dengan melampirkan bukti pembelian yang disetujui.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1613,
+   "isi": "KMK tentang pembebasan bea masuk, PPN, dan PPh Pasal 22 atas pemasukan barang untuk perkeretaapian oleh Perusahaan Jawatan Kereta Api.",
+   "poin_penting": "Meliputi lokomotif, gerbong, perlengkapan dan suku cadang, kendaraan atas rel, serta rel dan perlengkapannya.\nBarang harus nyata-nyata dipakai untuk perkeretaapian dan disetujui terlebih dahulu oleh Dirjen Bea dan Cukai.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 170,
+   "isi": "KMK tentang peninjauan kembali besarnya tarif, batas kekayaan minimum kena pajak, dan batas nilai lainnya dalam Ordonansi Pajak Kekayaan 1932.",
+   "poin_penting": "Mencabut KEP-958/MK/II/9/1973 tentang batas kekayaan minimum kena pajak dan batas nilai lainnya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 998,
+   "isi": "KMK tentang batasan dan ukuran pengusaha kecil yang tidak dikenakan PPN 1984 (1984). Catatan: batasan pengusaha kecil kini Rp4,8 miliar setahun (PMK 197/PMK.03/2013).",
+   "poin_penting": "Pengusaha kecil adalah yang peredaran bruto penyerahan BKP/JKP-nya tidak lebih dari Rp60.000.000 setahun dan modal usahanya tidak lebih dari Rp10.000.000; tidak berlaku bagi PKP yang menyerahkan barang mewah.\nPenyerahannya dibebaskan dari PPN, kecuali bila memilih dikukuhkan sebagai PKP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1785,
+   "isi": "KMK tentang batas dan ukuran pengusaha kecil yang tidak dikenakan PPN 1984 (1983). Catatan: batasan pengusaha kecil kini Rp4,8 miliar setahun (PMK 197/PMK.03/2013).",
+   "poin_penting": "Pengusaha kecil adalah yang peredaran bruto penyerahan BKP/JKP-nya tidak lebih dari Rp24.000.000 setahun atau modal usahanya tidak lebih dari Rp10.000.000.\nPenyerahannya dibebaskan dari PPN dan PPnBM, kecuali bila memilih dikukuhkan sebagai PKP.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1569,
+   "isi": "KMK tentang pelaksanaan pemotongan PPh atas penghasilan tenaga ahli atau persekutuan tenaga ahli sebagai WP dalam negeri (berlaku surut sejak 1 Januari 1984). Catatan: disusun berdasarkan UU perpajakan 1983/1984 versi awal; ketentuannya telah banyak berubah.",
+   "poin_penting": "Atas honorarium atau imbalan jasa tenaga ahli di Indonesia diterapkan tarif lapisan terendah 15% atas perkiraan penghasilan neto 30% dari penghasilan bruto.\nPemotongan PPh 21 tersebut merupakan pembayaran pendahuluan PPh terutang tenaga ahli.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1770,
+   "isi": "KMK tentang tata cara pendaftaran dan pemberian NPWP (1984). Catatan: NPWP kini menggunakan NIK bagi orang pribadi dan format 16 digit (PMK 112/PMK.03/2022).",
+   "poin_penting": "Dirjen Pajak dapat menentukan tempat pendaftaran selain kantor inspeksi pajak.\nTidak wajib mendaftar: WP yang hanya berpenghasilan dari satu pemberi kerja atau yang penghasilan netonya tidak melebihi PTKP.\nSetiap WP hanya memiliki satu NPWP berupa 10 angka (7 angka nomor pokok, 1 angka pengecekan, dan 2 angka kode kantor).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1784,
+   "isi": "KMK tentang badan-badan pemungut PPh Pasal 22, dasar pemungutan, tarif, dan tata caranya (1984). Catatan: PPh Pasal 22 kini diatur PMK 34/PMK.010/2017 dan perubahannya.",
+   "poin_penting": "Pemungut: DJBC, Ditjen Anggaran, bendaharawan rutin dan proyek pusat/daerah, serta badan lain yang membayar dari belanja negara/daerah.\nPPh 22 terutang dan dipungut saat pemungutan bea masuk atau saat pembayaran barang/jasa, dengan dasar penghasilan neto impor atau penyerahan yang dibayar dari belanja negara/daerah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1786,
+   "isi": "KMK tentang macam dan jenis barang yang dikenakan PPnBM (1983). Catatan: jenis barang mewah dan tarif PPnBM telah berkali-kali diganti; kini PPnBM kendaraan bermotor diatur PP 73 Tahun 2019 beserta perubahannya, dan selain kendaraan bermotor diatur PMK 96/PMK.03/2021.",
+   "poin_penting": "PPnBM dikenakan sebagai tambahan PPN atas penyerahan oleh pabrikan atau impor BKP dalam lampiran, dengan tarif menurut lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1787,
+   "isi": "KMK tentang pedoman penghitungan kredit PPN bagi pengusaha (kecil) yang memilih dikukuhkan sebagai PKP (1984). Catatan: disusun berdasarkan UU perpajakan 1983/1984 versi awal; ketentuannya telah banyak berubah.",
+   "poin_penting": "Pajak keluaran = tarif × harga jual BKP yang diperdagangkan.\nPajak masukan atas BKP yang langsung diekspor atau diserahkan kepada PKP dapat dikreditkan; pengusaha wajib mencatat perolehan, penyerahan, dan persediaan serta melaporkan dalam 20 hari setelah akhir masa pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1790,
+   "isi": "KMK tentang pedoman penghitungan kredit PPN bagi pengusaha yang memilih norma penghitungan PPh (peredaran bruto kurang dari Rp60 juta setahun) (1984). Catatan: disusun berdasarkan UU perpajakan 1983/1984 versi awal; ketentuannya telah banyak berubah.",
+   "poin_penting": "Tarif PPN 10%; pajak masukan yang dapat dikreditkan dihitung 75% dari pajak keluaran (pedoman pengkreditan).\nPengusaha wajib mencatat peredaran bruto sebagai DPP dan menyetor pajak yang terutang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1794,
+   "isi": "KMK tentang besarnya biaya jabatan dan biaya pensiun yang dapat dikurangkan dari penghasilan bruto (1984). Catatan: besarnya biaya jabatan kini diatur PMK 250/PMK.03/2008 (5%, maksimal Rp6.000.000 setahun).",
+   "poin_penting": "Biaya jabatan 5% dari penghasilan bruto, maksimal Rp360.000 setahun atau Rp30.000 sebulan.\nBiaya pensiun 5%, maksimal Rp120.000 setahun atau Rp10.000 sebulan.",
    "oleh": "tulis",
    "draf": false
   }

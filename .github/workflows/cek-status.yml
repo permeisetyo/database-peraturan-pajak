@@ -6,6 +6,9 @@ on:
       menit:
         description: 'Lama jalan (menit)'
         default: '300'
+      uji:
+        description: 'Slug JDIH untuk uji (kosongkan untuk jalan biasa)'
+        default: ''
 
 permissions:
   contents: write
@@ -20,7 +23,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q -r requirements.txt
-      - run: python scripts/cek_status.py --menit "${{ inputs.menit || '300' }}"
+      - run: |
+          if [ -n "${{ inputs.uji }}" ]; then python scripts/cek_status.py --uji ${{ inputs.uji }}; else python scripts/cek_status.py --menit "${{ inputs.menit || '300' }}"; fi
       - name: Simpan
         if: always()
         run: |

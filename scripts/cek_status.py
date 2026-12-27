@@ -34,8 +34,11 @@ def dari_jdih(slug):
             print('  ! jdih', path, type(e).__name__, flush=True); continue
         if r.status_code != 200:
             print('  ! jdih', path, r.status_code, flush=True); continue
-        t = re.sub(r'\s+', ' ', BeautifulSoup(r.text, 'html.parser').get_text(' '))
-        if slug.split('-')[0].lstrip('0') not in t: continue
+        import html as H
+        raw = H.unescape(r.text.replace('\\u0026', '&').replace('\\"', '"'))
+        t = re.sub(r'\s+', ' ', BeautifulSoup(r.text, 'html.parser').get_text(' ') + ' ' + re.sub(r'<[^>]+>', ' ', raw))
+        if not re.search(r'(?i)' + re.escape(slug.split('-')[0].lstrip('0') or '0') + r'\s*/?\s*(KMK|PMK|KM)|TAHUN', t):
+            print('  ? jdih tanpa isi', path, len(r.text), flush=True); continue
         st = None
         m = re.search(r'\b(Tidak Berlaku|Dicabut|Berlaku|Diubah)\b\s*(?:Fulltext|Abstrak)', t)
         if m: st = m.group(1)
@@ -62,7 +65,10 @@ def dari_djp(url):
     return {'url': url, 'status': m.group(1) if m else None, 'dicabut_dengan': list(dict.fromkeys(pc))}
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument('--menit', type=float, default=300); a = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument('--menit', type=float, default=300); a.add_argument('--uji', nargs='*'); a = a.parse_args()
+    if a.uji:
+        for sl in a.uji: print(sl, dari_jdih(sl)); 
+        return
     batas = time.time() + a.menit * 60
     d = json.load(open(F, encoding='utf8'))
     db = json.load(open(os.path.join(ROOT, 'data', 'db_dasar.json'), encoding='utf8'))
@@ -74,7 +80,7 @@ def main():
         if time.time() > batas: break
         p = P[i]; h = {}
         u = p.get('url_sumber') or ''
-        if 'pajak.go.id/id/peraturan/' in u: h['djp'] = dari_djp(u)
+        if 'pajak.go.id/id/peraturan/' in u and os.getenv('PAKAI_DJP'): h['djp'] = dari_djp(u)
         if jk.get(p['jenis_id']) not in ('PER', 'KEP', 'SE'):
             for s in slug_jdih(p, jk):
                 x = dari_jdih(s)

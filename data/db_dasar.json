@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0417",
+  "versi": "2026.12.27.0426",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -147599,7 +147599,7 @@
    "catatan": null
   },
   {
-   "id": 2239,
+   "id": 2250,
    "dari_id": 3734,
    "ke_id": 2751,
    "jenis_relasi": "MENCABUT",
@@ -147607,7 +147607,7 @@
    "catatan": null
   },
   {
-   "id": 2240,
+   "id": 2251,
    "dari_id": 3981,
    "ke_id": 2819,
    "jenis_relasi": "MENCABUT",
@@ -147615,7 +147615,7 @@
    "catatan": null
   },
   {
-   "id": 2241,
+   "id": 2252,
    "dari_id": 3769,
    "ke_id": 3221,
    "jenis_relasi": "MENCABUT",
@@ -147623,7 +147623,7 @@
    "catatan": null
   },
   {
-   "id": 2242,
+   "id": 2253,
    "dari_id": 4167,
    "ke_id": 4450,
    "jenis_relasi": "MENCABUT",
@@ -147631,7 +147631,7 @@
    "catatan": null
   },
   {
-   "id": 2243,
+   "id": 2254,
    "dari_id": 55,
    "ke_id": 4647,
    "jenis_relasi": "MENCABUT",
@@ -147639,7 +147639,7 @@
    "catatan": null
   },
   {
-   "id": 2244,
+   "id": 2255,
    "dari_id": 1861,
    "ke_id": 4649,
    "jenis_relasi": "MENCABUT",
@@ -147647,7 +147647,7 @@
    "catatan": null
   },
   {
-   "id": 2245,
+   "id": 2256,
    "dari_id": 2295,
    "ke_id": 4657,
    "jenis_relasi": "MENCABUT",
@@ -147655,7 +147655,7 @@
    "catatan": null
   },
   {
-   "id": 2246,
+   "id": 2257,
    "dari_id": 2086,
    "ke_id": 4664,
    "jenis_relasi": "MENCABUT",
@@ -147663,7 +147663,7 @@
    "catatan": null
   },
   {
-   "id": 2247,
+   "id": 2258,
    "dari_id": 2397,
    "ke_id": 4669,
    "jenis_relasi": "MENCABUT",
@@ -147671,7 +147671,7 @@
    "catatan": null
   },
   {
-   "id": 2248,
+   "id": 2259,
    "dari_id": 2295,
    "ke_id": 4672,
    "jenis_relasi": "MENCABUT",
@@ -147679,7 +147679,7 @@
    "catatan": null
   },
   {
-   "id": 2249,
+   "id": 2260,
    "dari_id": 2284,
    "ke_id": 4674,
    "jenis_relasi": "MENCABUT",
@@ -174278,6 +174278,300 @@
    "peraturan_id": 4224,
    "isi": "Perubahan PP 36/1977 tentang pengakhiran kegiatan usaha asing di bidang perdagangan.",
    "poin_penting": "Perusahaan PMA di bidang produksi dapat menjual hasil produksinya untuk pasar dalam negeri sampai tingkat penyalur dengan mendirikan perusahaan patungan bersama perusahaan nasional sebagai penyalur/agen.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4570,
+   "isi": "Perubahan pertama UU PPh 1984, berlaku mulai 1 Januari 1992. Undang-undang ini menyesuaikan beberapa pasal objek pajak, biaya, penyusutan, pembukuan, dan pemotongan PPh Pasal 23.",
+   "poin_penting": "Objek pajak dipertegas: imbalan pekerjaan termasuk gaji, upah, honorarium, komisi, bonus, gratifikasi, dan uang pensiun; hadiah undian dan penghargaan juga objek pajak.\nImbalan dalam bentuk natura/kenikmatan bukan objek pajak penerima dan tidak boleh dibiayakan pemberi kerja, kecuali untuk daerah terpencil.\nDividen yang diterima PT dalam negeri, koperasi, dan BUMN/BUMD dari penyertaan pada badan usaha di Indonesia bukan objek pajak.\nPenghasilan tertentu Reksa Dana (dividen, bunga obligasi, keuntungan penjualan sekuritas yang dibagikan) dan bagian laba Modal Ventura bukan objek pajak.\nPenanaman modal di daerah terpencil boleh memakai masa penyusutan lebih pendek.\nPMA, Kontrak Karya, dan Kontrak Bagi Hasil dapat diizinkan membukukan dalam bahasa asing dan mata uang selain rupiah, tetapi SPT tetap dalam bahasa Indonesia dan rupiah.\nPPh Pasal 23 diubah, antara lain potongan 15% dari jumlah bruto atas dividen dari perseroan dalam negeri.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4521,
+   "isi": "Perubahan kedua UU PPh 1984, berlaku mulai 1 Januari 1995. Undang-undang ini menata ulang subjek dan objek pajak, tarif, PTKP, serta pemotongan dan angsuran PPh.",
+   "poin_penting": "Tarif Pasal 17 untuk Wajib Pajak dalam negeri dan BUT: 10% sampai Rp25 juta, 15% di atas Rp25 juta sampai Rp50 juta, dan 30% di atas Rp50 juta.\nPTKP setahun Rp1.728.000 untuk diri Wajib Pajak dan Rp864.000 tambahan karena kawin, ditambah tanggungan.\nSubjek pajak meliputi orang pribadi, warisan belum terbagi, badan, dan bentuk usaha tetap.\nPemotongan PPh Pasal 21 oleh pemberi kerja dan pihak lain yang membayar imbalan pekerjaan, jasa, atau kegiatan orang pribadi dalam negeri.\nPPh Pasal 26 sebesar 20% atas penghasilan tertentu yang dibayarkan kepada Wajib Pajak luar negeri, termasuk atas laba BUT setelah pajak.\nAngsuran PPh Pasal 25 setiap bulan dihitung dari PPh terutang tahun lalu dikurangi kredit pajak.\nFasilitas perpajakan untuk penanaman modal di bidang atau daerah tertentu diatur dengan Peraturan Pemerintah (Pasal 31A).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4538,
+   "isi": "Perubahan ketiga UU PPh 1984, berlaku mulai 1 Januari 2001. Undang-undang ini memisahkan tarif orang pribadi dan badan, menaikkan PTKP, serta memperluas dasar pemotongan dan pengenaan final.",
+   "poin_penting": "Tarif orang pribadi dalam negeri: 5% sampai Rp25 juta, 10% di atas Rp25 juta–Rp50 juta, 15% di atas Rp50 juta–Rp100 juta, 25% di atas Rp100 juta–Rp200 juta, 35% di atas Rp200 juta.\nTarif badan dalam negeri dan BUT: 10% sampai Rp50 juta, 15% di atas Rp50 juta–Rp100 juta, 30% di atas Rp100 juta.\nPTKP setahun Rp2.880.000 untuk diri Wajib Pajak dan Rp1.440.000 tambahan karena kawin, ditambah tanggungan.\nSubjek pajak dalam negeri termasuk orang pribadi yang berada di Indonesia lebih dari 183 hari dalam 12 bulan.\nPenghasilan tertentu dapat dikenai pajak bersifat final yang diatur dengan Peraturan Pemerintah (Pasal 4 ayat 2).\nTarif dan besaran tertentu dapat diubah dengan Keputusan Menteri Keuangan sesuai kewenangan dalam undang-undang ini.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4575,
+   "isi": "Perubahan pertama UU KUP 1983, berlaku mulai 1 Januari 1995. Untuk hak dan kewajiban perpajakan tahun 1994 dan sebelumnya tetap berlaku UU KUP sebelum perubahan.",
+   "poin_penting": "Definisi Wajib Pajak, badan, SPT, dan surat ketetapan pajak diperinci ulang; diperkenalkan SKPKBT, SKPLB, dan SKPN.\nPembetulan sendiri SPT yang menambah utang pajak dikenai bunga 2% sebulan atas pajak kurang bayar.\nSKPKB dikenai bunga 2% sebulan paling lama 24 bulan sejak saat terutangnya pajak atau berakhirnya masa/tahun pajak.\nPengembalian kelebihan pembayaran yang terlambat dari batas waktu diberi imbalan bunga 2% sebulan oleh pemerintah.\nMengatur ulang keberatan, banding, pemeriksaan, penyidikan, dan sanksi pidana perpajakan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4535,
+   "isi": "Perubahan kedua UU KUP 1983, berlaku mulai 1 Januari 2001. Undang-undang ini antara lain mengatur denda keterlambatan SPT, pembetulan, restitusi, keberatan, banding ke badan peradilan pajak, dan daluwarsa penagihan.",
+   "poin_penting": "Denda keterlambatan SPT: Rp50.000 untuk SPT Masa dan Rp100.000 untuk SPT Tahunan.\nPembetulan SPT atas kemauan sendiri dapat dilakukan dalam 2 tahun sesudah berakhirnya masa/tahun pajak, sepanjang belum dilakukan pemeriksaan.\nRestitusi diproses melalui pemeriksaan (Pasal 17B); Wajib Pajak kriteria tertentu dapat memperoleh pengembalian pendahuluan (Pasal 17C).\nKeberatan diajukan hanya kepada Direktur Jenderal Pajak atas SKPKB, SKPKBT, SKPLB, SKPN, dan pemotongan atau pemungutan oleh pihak ketiga.\nBanding diajukan hanya kepada badan peradilan pajak; putusannya bukan keputusan tata usaha negara.\nHak penagihan pajak daluwarsa setelah 10 tahun sejak saat terutangnya pajak atau berakhirnya masa/tahun pajak.\nPetugas pajak yang salah menghitung atau menetapkan pajak sehingga merugikan negara dapat dikenai sanksi (Pasal 36A).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4523,
+   "isi": "Perubahan pertama UU PPN 1984, berlaku mulai 1 Januari 1995. Undang-undang ini memperluas pengertian penyerahan, mewajibkan pengukuhan PKP, menambah ketentuan khusus, dan menetapkan rentang tarif PPnBM.",
+   "poin_penting": "Tarif PPN 10% dan 0% untuk ekspor BKP; tarif PPN dapat diubah dengan Peraturan Pemerintah menjadi paling rendah 5% dan paling tinggi 15%.\nTarif PPnBM paling rendah 10% dan paling tinggi 50%; ekspor barang mewah dikenai 0%.\nPengusaha yang melakukan penyerahan kena pajak wajib dikukuhkan sebagai PKP serta memungut, menyetor, dan melaporkan PPN/PPnBM (Pasal 3A).\nKetentuan khusus: pemungut PPN (Pasal 16A), kegiatan membangun sendiri (Pasal 16C), dan penyerahan aktiva yang semula tidak untuk diperjualbelikan (Pasal 16D).\nPenundaan pembayaran PPN yang diberikan sebelumnya berakhir paling lambat 31 Desember 1999; PPN di sektor pertambangan berdasarkan kontrak tetap mengikuti kontraknya sampai kontrak berakhir.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4542,
+   "isi": "Perubahan kedua UU PPN 1984, berlaku mulai 1 Januari 2001. Undang-undang ini antara lain memperluas definisi daerah pabean, menaikkan batas atas tarif PPnBM, dan menegaskan fasilitas PPN melalui Peraturan Pemerintah.",
+   "poin_penting": "Tarif PPnBM paling rendah 10% dan paling tinggi 75%; ekspor barang mewah dikenai 0%.\nJenis barang dan jasa yang tidak dikenai PPN ditetapkan dengan Peraturan Pemerintah (Pasal 4A).\nFasilitas PPN tidak dipungut atau dibebaskan, sementara atau selamanya, dapat diberikan dengan Peraturan Pemerintah untuk kegiatan atau kawasan tertentu (Pasal 16B).\nDaerah pabean meliputi wilayah darat, perairan, ruang udara, serta tempat tertentu di ZEE dan landas kontinen.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4572,
+   "isi": "Undang-undang yang menetapkan Perppu 1/1984 menjadi undang-undang. Isinya menangguhkan mulai berlakunya UU PPN 1984 (UU 8/1983).",
+   "poin_penting": "Mulai berlakunya UU PPN 1984 ditangguhkan dari 1 Juli 1984 sampai paling lambat 1 Januari 1986.\nTanggal mulai berlakunya UU PPN ditetapkan dengan Peraturan Pemerintah setelah kesiapan pelaksanaan dinilai.\nKini hanya bernilai historis; UU PPN berlaku sejak 1 April 1985.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4519,
+   "isi": "Undang-undang yang menetapkan Perppu 1/1997 menjadi undang-undang. Isinya menangguhkan mulai berlakunya UU 21/1997 tentang BPHTB.",
+   "poin_penting": "Mulai berlakunya UU BPHTB ditangguhkan enam bulan, dari 1 Januari 1998 sampai 30 Juni 1998.\nKini hanya bernilai historis: BPHTB menjadi pajak daerah sejak UU 28/2009 dan kini diatur dalam UU 1/2022 (HKPD).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4547,
+   "isi": "Undang-undang Bea Perolehan Hak atas Tanah dan Bangunan (BPHTB) yang asli, mulai berlaku 1 Juli 1998 setelah ditangguhkan. Catatan: BPHTB kemudian dialihkan menjadi pajak daerah oleh UU 28/2009 (berlaku 2011) dan kini diatur dalam UU 1/2022 (HKPD).",
+   "poin_penting": "Objek: perolehan hak atas tanah dan/atau bangunan karena pemindahan hak (jual beli, tukar-menukar, hibah, hibah wasiat, pemasukan ke badan, pemisahan hak, lelang, putusan hakim, hadiah) atau pemberian hak baru.\nTidak dikenakan atas perolehan oleh perwakilan diplomatik, negara untuk kepentingan umum, organisasi internasional tertentu, karena konversi hak tanpa perubahan nama, wakaf, waris, atau untuk ibadah.\nTarif 5% dari Nilai Perolehan Objek Pajak Kena Pajak (NPOP dikurangi NPOPTKP).\nNPOP: harga transaksi untuk jual beli dan lelang; nilai pasar untuk perolehan lainnya.\nNPOPTKP semula Rp30 juta, dapat diubah dengan Peraturan Pemerintah.\nPajak terutang untuk jual beli, tukar-menukar, dan hibah sejak tanggal akta dibuat dan ditandatangani.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4546,
+   "isi": "Perubahan atas UU 21/1997 tentang BPHTB, berlaku mulai 1 Januari 2001. Catatan: BPHTB kemudian menjadi pajak daerah (UU 28/2009, kini UU 1/2022).",
+   "poin_penting": "NPOPTKP ditetapkan secara regional paling banyak Rp60 juta.\nUntuk waris atau hibah wasiat kepada orang pribadi yang sedarah dalam garis keturunan lurus satu derajat ke atas atau ke bawah, termasuk suami/istri, NPOPTKP paling banyak Rp300 juta.\nObjek pajak diperluas dengan waris serta penggabungan, peleburan, dan pemekaran usaha; pengenaan atas waris dan hibah wasiat diatur lebih lanjut dengan Peraturan Pemerintah.\nObjek pajak, pengecualian, dan saat terutangnya pajak dirumuskan ulang.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4540,
+   "isi": "Undang-undang Pajak Daerah dan Retribusi Daerah yang pertama. Catatan: undang-undang ini telah diganti UU 28/2009 dan kini UU 1/2022 (HKPD).",
+   "poin_penting": "Pajak provinsi: PKB, BBNKB, dan Pajak Bahan Bakar Kendaraan Bermotor.\nPajak kabupaten/kota: hotel dan restoran, hiburan, reklame, penerangan jalan, galian golongan C, dan pemanfaatan air bawah tanah/permukaan.\nTarif paling tinggi: PKB 5%, BBNKB 10%, PBBKB 5%, hotel dan restoran 10%, hiburan 35%, reklame 25%, penerangan jalan 10%, galian C 20%, air 20%.\nTarif PKB, BBNKB, dan PBBKB seragam secara nasional melalui Peraturan Pemerintah; tarif pajak lainnya ditetapkan dengan Peraturan Daerah.\nJuga mengatur jenis retribusi daerah serta tata cara pemungutan, keberatan, dan sanksi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4558,
+   "isi": "Perubahan atas UU 18/1997 tentang Pajak Daerah dan Retribusi Daerah, berlaku sejak diundangkan pada akhir 2000. Catatan: telah diganti UU 28/2009 dan kini UU 1/2022 (HKPD).",
+   "poin_penting": "Pajak provinsi: PKB dan kendaraan di atas air, BBNKB dan kendaraan di atas air, PBBKB, serta pajak pengambilan dan pemanfaatan air bawah tanah dan air permukaan.\nJenis pajak kabupaten/kota dan retribusi dirumuskan ulang; daerah dapat menetapkan jenis pajak lain dengan Peraturan Daerah sepanjang memenuhi kriteria undang-undang.\nPerda pajak dan retribusi yang sudah diajukan untuk pengesahan dan tidak bertentangan dengan undang-undang ini dapat dilaksanakan tanpa pengesahan tersebut.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4518,
+   "isi": "Undang-undang Perseroan Terbatas yang lama. Catatan: telah dicabut dan diganti UU 40/2007 tentang Perseroan Terbatas.",
+   "poin_penting": "Mengatur pendirian, anggaran dasar, modal dan saham, RUPS, direksi, komisaris, penggabungan, peleburan, pengambilalihan, serta pembubaran perseroan.\nModal dasar perseroan paling sedikit Rp20 juta, kecuali undang-undang bidang usaha tertentu menentukan lain.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4564,
+   "isi": "Undang-undang Perseroan Terbatas yang menggantikan UU 1/1995. Sebagian ketentuannya telah diubah, antara lain oleh UU Cipta Kerja (kini UU 6/2023).",
+   "poin_penting": "Mengatur pendirian dan pengesahan badan hukum, modal dan saham, RUPS, direksi, dewan komisaris, laporan tahunan, penggabungan, peleburan, pengambilalihan, pemisahan, serta pembubaran dan likuidasi.\nNaskah asli menetapkan modal dasar paling sedikit Rp50 juta; ketentuan ini telah diubah oleh UU Cipta Kerja.\nPerseroan wajib menyisihkan sebagian laba bersih untuk cadangan sampai paling sedikit 20% dari modal ditempatkan dan disetor, jika saldo laba positif.\nPerseroan di bidang atau terkait sumber daya alam wajib melaksanakan Tanggung Jawab Sosial dan Lingkungan, yang dianggarkan sebagai biaya perseroan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4520,
+   "isi": "Undang-undang Perbendaharaan Negara: mengatur pengelolaan dan pertanggungjawaban keuangan negara dalam pelaksanaan APBN dan APBD.",
+   "poin_penting": "Mengatur kewenangan pejabat perbendaharaan, pelaksanaan pendapatan dan belanja, pengelolaan uang, piutang, utang, investasi, serta barang milik negara/daerah.\nJuga mengatur akuntansi dan pelaporan keuangan pemerintah, penyelesaian kerugian negara, dan pengelolaan keuangan Badan Layanan Umum.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4525,
+   "isi": "Undang-undang Informasi dan Transaksi Elektronik (ITE). Telah diubah oleh UU 19/2016 dan UU 1/2024.",
+   "poin_penting": "Informasi elektronik, dokumen elektronik, dan hasil cetaknya merupakan alat bukti hukum yang sah.\nMengatur tanda tangan elektronik, penyelenggaraan sertifikasi dan sistem elektronik, transaksi elektronik, serta perbuatan yang dilarang dan sanksi pidananya.\nRelevan bagi perpajakan antara lain untuk keabsahan dokumen dan tanda tangan elektronik seperti e-Faktur dan SPT elektronik.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4528,
+   "isi": "Undang-undang Kewarganegaraan Republik Indonesia: mengatur siapa yang menjadi WNI serta cara memperoleh, kehilangan, dan memperoleh kembali kewarganegaraan.",
+   "poin_penting": "Mengenal kewarganegaraan ganda terbatas bagi anak sampai usia 18 tahun, dengan kewajiban memilih paling lambat 3 tahun setelahnya.\nMengatur pewarganegaraan (naturalisasi) dan sebab-sebab kehilangan kewarganegaraan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4531,
+   "isi": "Undang-undang Mahkamah Agung. Telah diubah oleh UU 5/2004 dan UU 3/2009.",
+   "poin_penting": "Mengatur kedudukan, susunan, kekuasaan, dan hukum acara Mahkamah Agung sebagai pengadilan negara tertinggi.\nTermasuk kewenangan kasasi dan peninjauan kembali; dalam perkara pajak, peninjauan kembali atas putusan Pengadilan Pajak diajukan ke Mahkamah Agung.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4567,
+   "isi": "Perubahan pertama UU 14/1985 tentang Mahkamah Agung.",
+   "poin_penting": "Menyesuaikan susunan, syarat dan masa jabatan hakim agung, serta pembinaan organisasi, administrasi, dan finansial pengadilan di bawah Mahkamah Agung (sistem satu atap).\nMengatur pembatasan perkara yang dapat diajukan kasasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4555,
+   "isi": "Perubahan kedua UU 14/1985 tentang Mahkamah Agung.",
+   "poin_penting": "Menyesuaikan ketentuan hakim agung, pengawasan hakim (termasuk hubungan dengan Komisi Yudisial), dan beberapa ketentuan hukum acara di Mahkamah Agung.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4533,
+   "isi": "Undang-undang Tindak Pidana Pencucian Uang yang pertama. Catatan: telah diubah UU 25/2003, lalu keduanya dicabut dan diganti UU 8/2010.",
+   "poin_penting": "Menetapkan perbuatan pencucian uang sebagai tindak pidana, membentuk PPATK, dan mewajibkan penyedia jasa keuangan melaporkan transaksi keuangan mencurigakan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4552,
+   "isi": "Perubahan atas UU 15/2002 tentang Tindak Pidana Pencucian Uang. Catatan: telah dicabut dan diganti UU 8/2010.",
+   "poin_penting": "Memperluas tindak pidana asal dan memperketat kewajiban pelaporan transaksi keuangan mencurigakan serta transaksi tunai.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4574,
+   "isi": "Undang-undang Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang yang berlaku sekarang; menggantikan UU 15/2002 jo. UU 25/2003.",
+   "poin_penting": "Tindak pidana di bidang perpajakan termasuk tindak pidana asal pencucian uang.\nMenyembunyikan atau menyamarkan asal-usul harta hasil tindak pidana diancam penjara paling lama 20 tahun dan denda paling banyak Rp5 miliar.\nMenerima atau menguasai harta yang diketahui atau patut diduga hasil tindak pidana diancam penjara paling lama 5 tahun dan denda paling banyak Rp1 miliar.\nMengatur kewajiban pelaporan pihak pelapor, kewenangan PPATK, serta penundaan transaksi dan pemblokiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4534,
+   "isi": "Undang-undang Badan Pemeriksa Keuangan (BPK): mengatur kedudukan, keanggotaan, tugas, dan wewenang BPK dalam memeriksa pengelolaan dan tanggung jawab keuangan negara.",
+   "poin_penting": "BPK memeriksa keuangan pemerintah pusat, pemerintah daerah, BUMN/BUMD, dan lembaga lain yang mengelola keuangan negara.\nMengatur penilaian dan penetapan kerugian negara serta penyampaian hasil pemeriksaan kepada DPR, DPD, dan DPRD.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4541,
+   "isi": "Undang-undang Jasa Konstruksi yang lama. Catatan: telah dicabut dan diganti UU 2/2017 tentang Jasa Konstruksi.",
+   "poin_penting": "Mengatur usaha dan pengikatan jasa konstruksi, kualifikasi, penyelenggaraan pekerjaan, kegagalan bangunan, dan peran masyarakat jasa konstruksi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4543,
+   "isi": "Undang-undang Badan Usaha Milik Negara (BUMN): mengatur bentuk Persero dan Perum, pendirian, pengurusan, pengawasan, restrukturisasi, dan privatisasi BUMN. Telah beberapa kali diubah.",
+   "poin_penting": "BUMN berbentuk Persero (modal terbagi atas saham, minimal 51% dimiliki negara) atau Perum (seluruh modal milik negara, tidak terbagi atas saham).\nMengatur peran menteri sebagai RUPS/pemilik modal, direksi, komisaris/dewan pengawas, dan kewajiban pelayanan umum.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4545,
+   "isi": "Undang-undang Penerimaan Negara Bukan Pajak (PNBP) yang lama. Catatan: telah dicabut dan diganti UU 9/2018 tentang PNBP.",
+   "poin_penting": "Kelompok PNBP: pengelolaan dana pemerintah, pemanfaatan sumber daya alam, kekayaan negara dipisahkan, pelayanan pemerintah, putusan pengadilan dan denda administrasi, hibah, dan penerimaan lain yang diatur undang-undang.\nJenis dan tarif PNBP ditetapkan dengan undang-undang atau Peraturan Pemerintah, dengan mempertimbangkan dampaknya bagi masyarakat, biaya penyelenggaraan, dan keadilan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4548,
+   "isi": "Undang-undang Perbankan Syariah: mengatur kelembagaan bank umum syariah, BPRS, dan unit usaha syariah, beserta kegiatan usaha, prinsip syariah, tata kelola, dan pengawasannya.",
+   "poin_penting": "Kegiatan usaha bank syariah wajib sesuai prinsip syariah dengan fatwa MUI melalui Dewan Syariah Nasional.\nMengatur pemisahan (spin-off) unit usaha syariah dari bank umum konvensional.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4549,
+   "isi": "Undang-undang Minyak dan Gas Bumi: mengatur kegiatan usaha hulu (eksplorasi dan eksploitasi) melalui kontrak kerja sama serta kegiatan usaha hilir (pengolahan, pengangkutan, penyimpanan, dan niaga). Sebagian pasalnya telah dibatalkan Mahkamah Konstitusi dan diubah UU Cipta Kerja.",
+   "poin_penting": "Kegiatan hulu dilaksanakan berdasarkan kontrak kerja sama; kontraktor wajib membayar penerimaan negara berupa pajak dan PNBP.\nKegiatan hilir dilaksanakan dengan izin usaha.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4550,
+   "isi": "Undang-undang Perjanjian Internasional: mengatur pembuatan, pengesahan, pemberlakuan, dan pengakhiran perjanjian internasional oleh Pemerintah Indonesia.",
+   "poin_penting": "Perjanjian tertentu disahkan dengan undang-undang, yang lain dengan peraturan presiden.\nRelevan bagi perpajakan karena persetujuan penghindaran pajak berganda (P3B/tax treaty) merupakan perjanjian internasional.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4551,
+   "isi": "Undang-undang Penanggulangan Bencana: mengatur penyelenggaraan penanggulangan bencana pada tahap prabencana, tanggap darurat, dan pascabencana.",
+   "poin_penting": "Membentuk BNPB di tingkat pusat dan BPBD di daerah.\nMengatur hak dan kewajiban masyarakat, peran lembaga usaha dan internasional, serta pendanaan dan pengelolaan bantuan bencana.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4553,
+   "isi": "Undang-undang Penanaman Modal: berlaku untuk penanaman modal dalam negeri dan asing di semua sektor. Sebagian ketentuannya diubah UU Cipta Kerja.",
+   "poin_penting": "Asas perlakuan sama bagi penanam modal dalam negeri dan asing; PMA wajib berbentuk perseroan terbatas berdasarkan hukum Indonesia.\nFasilitas penanaman modal diberikan kepada perluasan usaha atau penanaman modal baru yang memenuhi kriteria tertentu, antara lain menyerap banyak tenaga kerja, prioritas tinggi, infrastruktur, alih teknologi, industri pionir, atau di daerah tertentu.\nBentuk fasilitas antara lain pengurangan penghasilan neto, pembebasan atau keringanan bea masuk dan PPN impor barang modal, serta percepatan penyusutan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4554,
+   "isi": "Undang-undang Pelayanan Publik: mengatur standar, penyelenggaraan, pengawasan, dan pengaduan pelayanan publik oleh penyelenggara negara dan korporasi.",
+   "poin_penting": "Penyelenggara wajib menyusun dan menerapkan standar pelayanan serta menyediakan sarana pengaduan.\nPengawasan eksternal dilakukan antara lain oleh Ombudsman.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4556,
+   "isi": "Undang-undang Jabatan Notaris. Telah diubah oleh UU 2/2014.",
+   "poin_penting": "Mengatur pengangkatan, kewenangan, kewajiban, dan larangan notaris, bentuk dan sifat akta otentik, protokol notaris, serta pengawasannya.\nRelevan bagi perpajakan antara lain dalam pembuatan akta yang menjadi dasar pengenaan BPHTB dan PPh atas pengalihan hak atas tanah/bangunan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4557,
+   "isi": "Undang-undang Pemerintahan Daerah. Catatan: telah dicabut dan diganti UU 23/2014 tentang Pemerintahan Daerah.",
+   "poin_penting": "Mengatur pembagian urusan pemerintahan, kepala daerah dan DPRD, keuangan daerah, serta pembinaan dan pengawasan pemerintahan daerah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4561,
+   "isi": "Undang-undang Kementerian Negara: mengatur kedudukan, tugas, fungsi, susunan organisasi, serta pembentukan, pengubahan, dan pembubaran kementerian.",
+   "poin_penting": "Kementerian dibagi menurut urusan pemerintahan, dan jumlahnya dibatasi undang-undang (kemudian diubah UU 61/2024).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4562,
+   "isi": "Undang-undang Kawasan Ekonomi Khusus (KEK): mengatur pembentukan, pengelolaan, dan fasilitas di KEK. Sebagian ketentuannya diubah UU Cipta Kerja.",
+   "poin_penting": "Wajib pajak yang berusaha di KEK diberi fasilitas PPh, dan dapat diberi tambahan sesuai karakteristik zona.\nImpor ke KEK dapat diberi penangguhan bea masuk, pembebasan cukai untuk bahan baku/penolong, serta tidak dipungut PPN/PPnBM dan PPh impor.\nPenanam modal dapat diberi pengurangan PBB untuk waktu tertentu.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4563,
+   "isi": "Undang-undang Sistem Jaminan Sosial Nasional (SJSN): mengatur program jaminan kesehatan, jaminan kecelakaan kerja, jaminan hari tua, jaminan pensiun, dan jaminan kematian.",
+   "poin_penting": "Kepesertaan bersifat wajib, dengan iuran dari pemberi kerja dan pekerja; iuran penerima bantuan dibayar pemerintah.\nPenyelenggaraannya oleh badan penyelenggara jaminan sosial, yang kemudian diatur dengan UU 24/2011 tentang BPJS.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4565,
+   "isi": "Undang-undang APBN Tahun Anggaran 2009. Kini hanya bernilai historis.",
+   "poin_penting": "Menetapkan rincian pendapatan negara (penerimaan perpajakan dan PNBP), belanja pemerintah pusat, transfer ke daerah, defisit, dan pembiayaan untuk tahun anggaran 2009.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4571,
+   "isi": "Undang-undang Mata Uang: menetapkan rupiah sebagai mata uang Indonesia dan mengatur ciri, pengelolaan, serta penggunaan rupiah.",
+   "poin_penting": "Rupiah wajib digunakan untuk setiap transaksi pembayaran, penyelesaian kewajiban dengan uang, dan transaksi keuangan lain di wilayah Indonesia, dengan pengecualian tertentu seperti transaksi APBN tertentu dan perdagangan internasional.\nTidak menggunakan rupiah dalam transaksi tersebut diancam kurungan paling lama 1 tahun dan denda paling banyak Rp200 juta.\nMengatur pemalsuan, perusakan, dan peredaran rupiah palsu beserta sanksi pidananya.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 4573,
+   "isi": "Undang-undang Dokumen Perusahaan: mengatur pembuatan, penyimpanan, pengalihan ke media lain, dan pemusnahan dokumen perusahaan.",
+   "poin_penting": "Catatan, bukti pembukuan, dan data pendukung administrasi keuangan wajib disimpan 10 tahun sejak akhir tahun buku.\nDokumen dapat dialihkan ke mikrofilm atau media lain, dan hasilnya merupakan alat bukti yang sah.",
    "oleh": "tulis",
    "draf": false
   }

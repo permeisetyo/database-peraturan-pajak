@@ -179,6 +179,22 @@ def koreksi_relasi(db, jkode):
         if p['id'] in ulang: p['ditinjau'] = False; p['status'] = None
     return len(ulang)
 
+STATUS_JDIH = os.path.join(ROOT, 'data', 'status_jdih.json')
+
+def terapkan_status_jdih(db):
+    """Status hasil pengecekan ke JDIH Kemenkeu (data/status_jdih.json, dari scripts/cek_status.py, disetujui pengguna):
+    peraturan yang di JDIH tertulis dicabut ikut berstatus Dicabut, walau pencabutnya belum ada di database."""
+    if not os.path.exists(STATUS_JDIH): return 0
+    ss = {re.sub(r'[^a-z0-9]', '', x['nomor'].lower()): x for x in json.load(open(STATUS_JDIH, encoding='utf8'))}
+    n = 0
+    for p in db['peraturan']:
+        x = ss.get(re.sub(r'[^a-z0-9]', '', (p.get('nomor_lengkap') or '').lower()))
+        if not x or x.get('status') != 'Dicabut': continue
+        if p.get('status') != 'Dicabut': n += 1
+        p['status_jdih'] = 'Dicabut'; p['ditinjau'] = False; p['status'] = None
+        p['dicabut_oleh_jdih'] = x.get('dicabut_oleh') or []
+    return n
+
 def tetapkan_status(db):
     """Status peraturan yang belum ditinjau diturunkan dari relasi: dicabut > diubah > berlaku.
     Peraturan yang sudah ditinjau manual tidak disentuh."""
@@ -480,6 +496,8 @@ def main():
     if nt: print(f'Topik tambahan diterapkan: {nt} pasangan peraturan-topik')
     nk = koreksi_relasi(db, jkode)
     if nk: print(f'Relasi/status dikoreksi: {nk} peraturan')
+    nj = terapkan_status_jdih(db)
+    if nj: print(f'Status dari JDIH (dicabut): {nj} peraturan')
     tetapkan_status(db)
     n = rapikan_semua_pasal()
     grup = {}

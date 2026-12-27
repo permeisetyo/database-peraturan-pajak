@@ -112,7 +112,7 @@ def main():
         for sl in a.uji:
             print(sl, dari_jdih(sl, sl), flush=True)
             t = re.sub(r'\s+', ' ', BeautifulSoup(jdih.SES.get(f'{jdih.BASE}/dok/{sl}/summary', timeout=25).text, 'html.parser').get_text(' '))
-            i = t.find('Beranda Dokumen'); print('   KEPALA:', t[i:i + 500]); j = t.find('Riwayat Dokumen'); print('   RIWAYAT:', t[j:j + 400] if j >= 0 else '-', flush=True)
+            i = t.find('Beranda Dokumen'); print('   KEPALA:', t[i:i + 500] if i >= 0 else 'TEKS(' + str(len(t)) + '): ' + t[:300] + ' ... ' + t[-300:]); j = t.find('Riwayat Dokumen'); print('   RIWAYAT:', t[j:j + 400] if j >= 0 else '-', flush=True)
         return
     batas = time.time() + min(a.menit, 320) * 60          # job dibatasi 340 menit; sisakan waktu untuk menyimpan
     d = json.load(open(F, encoding='utf8'))

@@ -29,9 +29,11 @@ DICABUT = re.compile(r'(?i)dicabut (?:dengan|oleh)\s+(' + jdih.KODE_RE + r')')
 
 def dari_jdih(slug):
     for path in (f'/dok/{slug}/summary', f'/dok/{slug}'):
-        try: r = jdih.ambil(jdih.BASE + path)
-        except Exception: continue
-        if r.status_code != 200: continue
+        try: r = jdih.SES.get(jdih.BASE + path, timeout=25); time.sleep(1)
+        except Exception as e:
+            print('  ! jdih', path, type(e).__name__, flush=True); continue
+        if r.status_code != 200:
+            print('  ! jdih', path, r.status_code, flush=True); continue
         t = re.sub(r'\s+', ' ', BeautifulSoup(r.text, 'html.parser').get_text(' '))
         if slug.split('-')[0].lstrip('0') not in t: continue
         st = None
@@ -42,9 +44,12 @@ def dari_jdih(slug):
     return None
 
 def dari_djp(url):
-    try: r = djp.ambil(url)
-    except Exception: return None
-    if r.status_code != 200: return None
+    t0 = time.time()
+    try: r = djp.SES.get(url, timeout=25)
+    except Exception as e:
+        print('  ! djp', url, type(e).__name__, f'{time.time()-t0:.0f}s', flush=True); return None
+    if r.status_code != 200:
+        print('  ! djp', url, r.status_code, flush=True); return None
     soup = BeautifulSoup(r.text, 'html.parser')
     t = re.sub(r'\s+', ' ', soup.get_text(' '))
     m = re.search(r'Status Peraturan\s+(\w+(?: \w+)?)', t)
@@ -75,6 +80,7 @@ def main():
                 x = dari_jdih(s)
                 if x: h['jdih'] = x; break
         d['hasil'][str(i)] = h; n += 1
+        print(i, p['nomor_lengkap'], json.dumps(h, ensure_ascii=False)[:200], flush=True)
         if n % 25 == 0:
             json.dump(d, open(F, 'w', encoding='utf8'), ensure_ascii=False); print(n, 'dicek', flush=True)
     json.dump(d, open(F, 'w', encoding='utf8'), ensure_ascii=False)

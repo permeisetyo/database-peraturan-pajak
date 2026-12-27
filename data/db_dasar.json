@@ -1,7 +1,7 @@
 {
  "info_db": {
-  "versi": "2026.12.26.2353",
-  "diperbarui": "2026-12-26",
+  "versi": "2026.12.27.0129",
+  "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
  "jenis_peraturan": [
@@ -147599,7 +147599,7 @@
    "catatan": null
   },
   {
-   "id": 2206,
+   "id": 2217,
    "dari_id": 3734,
    "ke_id": 2751,
    "jenis_relasi": "MENCABUT",
@@ -147607,7 +147607,7 @@
    "catatan": null
   },
   {
-   "id": 2207,
+   "id": 2218,
    "dari_id": 3981,
    "ke_id": 2819,
    "jenis_relasi": "MENCABUT",
@@ -147615,7 +147615,7 @@
    "catatan": null
   },
   {
-   "id": 2208,
+   "id": 2219,
    "dari_id": 3769,
    "ke_id": 3221,
    "jenis_relasi": "MENCABUT",
@@ -147623,7 +147623,7 @@
    "catatan": null
   },
   {
-   "id": 2209,
+   "id": 2220,
    "dari_id": 4167,
    "ke_id": 4450,
    "jenis_relasi": "MENCABUT",
@@ -147631,7 +147631,7 @@
    "catatan": null
   },
   {
-   "id": 2210,
+   "id": 2221,
    "dari_id": 55,
    "ke_id": 4647,
    "jenis_relasi": "MENCABUT",
@@ -147639,7 +147639,7 @@
    "catatan": null
   },
   {
-   "id": 2211,
+   "id": 2222,
    "dari_id": 1861,
    "ke_id": 4649,
    "jenis_relasi": "MENCABUT",
@@ -147647,7 +147647,7 @@
    "catatan": null
   },
   {
-   "id": 2212,
+   "id": 2223,
    "dari_id": 2295,
    "ke_id": 4657,
    "jenis_relasi": "MENCABUT",
@@ -147655,7 +147655,7 @@
    "catatan": null
   },
   {
-   "id": 2213,
+   "id": 2224,
    "dari_id": 2086,
    "ke_id": 4664,
    "jenis_relasi": "MENCABUT",
@@ -147663,7 +147663,7 @@
    "catatan": null
   },
   {
-   "id": 2214,
+   "id": 2225,
    "dari_id": 2397,
    "ke_id": 4669,
    "jenis_relasi": "MENCABUT",
@@ -147671,7 +147671,7 @@
    "catatan": null
   },
   {
-   "id": 2215,
+   "id": 2226,
    "dari_id": 2295,
    "ke_id": 4672,
    "jenis_relasi": "MENCABUT",
@@ -147679,7 +147679,7 @@
    "catatan": null
   },
   {
-   "id": 2216,
+   "id": 2227,
    "dari_id": 2284,
    "ke_id": 4674,
    "jenis_relasi": "MENCABUT",

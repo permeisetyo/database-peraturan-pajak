@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.27.0912",
+  "versi": "2026.12.27.0914",
   "diperbarui": "2026-12-27",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -147110,14 +147110,6 @@
    "catatan": null
   },
   {
-   "id": 12274,
-   "dari_id": 864,
-   "ke_id": 306,
-   "jenis_relasi": "MENCABUT",
-   "pasal_terkait": null,
-   "catatan": null
-  },
-  {
    "id": 12275,
    "dari_id": 3586,
    "ke_id": 310,
@@ -151201,6 +151193,14 @@
    "id": 12785,
    "dari_id": 284,
    "ke_id": 582,
+   "jenis_relasi": "MENCABUT",
+   "pasal_terkait": null,
+   "catatan": null
+  },
+  {
+   "id": 12786,
+   "dari_id": 864,
+   "ke_id": 306,
    "jenis_relasi": "MENCABUT",
    "pasal_terkait": null,
    "catatan": null
@@ -184735,6 +184735,223 @@
    "peraturan_id": 224,
    "isi": "KMK tentang keringanan PPh kepada WP yang melakukan restrukturisasi utang usaha melalui lembaga khusus yang dibentuk pemerintah (Prakarsa Jakarta).",
    "poin_penting": "Debitur yang menyelesaikan restrukturisasi utang usaha tahun 2000–2002 melalui Satgas Prakarsa Jakarta dapat diberi keringanan PPh terbatas berdasarkan rekomendasi Ketua KKSK.\nDirjen Pajak menerbitkan surat keputusan keringanan untuk masing-masing debitur.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 864,
+   "isi": "KMK tentang pengecualian pembayaran PPh orang pribadi yang bertolak ke luar negeri dalam wilayah kerja sama ekonomi subregional Indonesia–Australia (AIDA), kecuali Bali, serta WNA yang bekerja pada kantor perwakilan perusahaan asing. Catatan: kewajiban pembayaran PPh bagi orang pribadi yang bertolak ke luar negeri (fiskal luar negeri) dihapus mulai 1 Januari 2011 berdasarkan UU 36 Tahun 2008.",
+   "poin_penting": "Keberangkatan dari pelabuhan laut dan bandar udara di Kalimantan, Sulawesi, Maluku, Maluku Utara, Papua, NTT, dan NTB dalam kawasan AIDA dikecualikan dari pembayaran PPh fiskal.\nWNA yang bekerja untuk kantor perwakilan perusahaan asing dengan IKTA dari BKPM dibebaskan dari pembayaran PPh saat bertolak; kantor perwakilan wajib memotong dan menyetor PPh 21/26-nya.\nMencabut KMK 153/KMK.04/2000.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 875,
+   "isi": "KMK tentang pelaksanaan pembayaran PPh orang pribadi yang akan bertolak ke luar negeri (pelaksanaan PP 42 Tahun 2000). Catatan: kewajiban pembayaran PPh bagi orang pribadi yang bertolak ke luar negeri (fiskal luar negeri) dihapus mulai 1 Januari 2011 berdasarkan UU 36 Tahun 2008.",
+   "poin_penting": "Besarnya Rp1.000.000 setiap kali bertolak dengan pesawat udara dan Rp500.000 dengan kapal laut.\nBagi WP orang pribadi dalam negeri, pembayaran tersebut merupakan PPh Pasal 25 yang dapat dikreditkan dalam SPT Tahunan; bila ditanggung pemberi kerja, merupakan PPh Pasal 21 pegawai.\nMencabut KMK 638/KMK.04/1994 beserta perubahannya (30/KMK.04/1998 dan 392/KMK.04/1999).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1349,
+   "isi": "KMK tentang pengecualian dari kewajiban pembayaran PPh orang pribadi yang akan bertolak ke luar negeri. Catatan: kewajiban pembayaran PPh bagi orang pribadi yang bertolak ke luar negeri (fiskal luar negeri) dihapus mulai 1 Januari 2011 berdasarkan UU 36 Tahun 2008.",
+   "poin_penting": "Dikecualikan antara lain korps diplomatik dan staf organisasi internasional (bukan WNI) beserta keluarganya, pejabat negara/TNI/Polri/PNS yang bertugas dinas dengan paspor dinas, pasukan perdamaian PBB, TKI, pelintas batas dengan Pas Lintas Batas, penduduk Batam yang telah memenuhi kewajiban PPh-nya, dan orang asing dengan visa turis/transit/kunjungan.\nKetentuan pelaksanaannya ditetapkan dengan Keputusan Dirjen Pajak.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1285,
+   "isi": "KMK tentang Wajib Pajak tertentu (WP non efektif) yang dikecualikan dari sanksi denda karena tidak menyampaikan SPT tepat waktu, berlaku 1 Januari 2001.",
+   "poin_penting": "WP non efektif meliputi WP orang pribadi yang telah meninggal dunia tetapi belum ada pemberitahuan resmi dari ahli waris, WP badan yang tidak lagi berusaha tetapi belum dibubarkan, dan WP yang tidak diketahui lagi alamatnya.\nWP tersebut dikecualikan dari denda keterlambatan penyampaian SPT.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1306,
+   "isi": "KMK tentang penggunaan bahasa asing dalam pembukuan atau pencatatan Wajib Pajak, berlaku 1 Januari 2001.",
+   "poin_penting": "Bahasa asing yang diizinkan adalah bahasa Inggris.\nWP wajib memberitahukan secara tertulis ke KPP paling lama 3 bulan setelah dimulainya tahun buku berbahasa Inggris.\nSPT dan lampirannya tetap diisi dalam bahasa Indonesia, kecuali lampiran laporan keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1678,
+   "isi": "KMK tentang pembagian dan penggunaan biaya pemungutan PBB. Catatan: PBB perdesaan dan perkotaan kini menjadi pajak daerah.",
+   "poin_penting": "Imbangan bagian DJP dan daerah: sektor pedesaan 10%:90%, perkotaan 20%:80%, perkebunan 60%:40%, perhutanan 65%:35%, pertambangan 70%:30%.\nBagian DJP digunakan antara lain untuk kegiatan operasional pemungutan PBB, insentif pegawai, komputerisasi, dan peningkatan SDM.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1733,
+   "isi": "KMK tentang bentuk, ukuran, warna, isi, dan teks stiker lunas PPN atas produk rekaman suara di atas pita kaset, CD, VCD, dan sejenisnya.",
+   "poin_penting": "Menetapkan spesifikasi stiker lunas PPN (berukuran sekitar 1,5 x 6,0 cm, berwarna berbeda untuk setiap jenis media).\nMencabut KMK 238/KMK.04/1992, 425/KMK.04/1996, dan 582/KMK.04/1996.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1006,
+   "isi": "KMK tentang pemotongan PPh Pasal 26 atas penghasilan WP luar negeri selain BUT dari penjualan saham perseroan terbatas dalam negeri yang bukan emiten/perusahaan publik.",
+   "poin_penting": "Dipotong 20% dari perkiraan penghasilan neto; bagi WPLN dari negara mitra P3B, pemotongan hanya bila hak pemajakan ada pada Indonesia.\nPembeli ditunjuk sebagai pemotong; perseroan hanya mencatat akta pemindahan hak bila WPLN membuktikan PPh 26 telah dilunasi.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1381,
+   "isi": "KMK tentang PPh WP badan (termasuk koperasi) yang usaha pokoknya penjualan atau pengalihan hak atas tanah dan/atau bangunan (pelaksanaan PP 79 Tahun 1999). Catatan: sejak 2008 pengalihan hak atas tanah/bangunan oleh pengembang dikenai PPh final (PP 71 Tahun 2008 dan perubahannya).",
+   "poin_penting": "Penghasilannya dikenai PPh tidak final berdasarkan Pasal 16 ayat (1) dan Pasal 17 UU PPh.\nMulai 1 Januari 2000 wajib membayar angsuran PPh Pasal 25.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 284,
+   "isi": "KMK tentang penunjukan pejabat untuk penagihan pajak pusat, serta tata cara dan jadwal waktu pelaksanaan penagihan pajak.",
+   "poin_penting": "Kepala KPP ditunjuk sebagai pejabat penagihan PPh, PPN, dan PPnBM; Kepala KPPBB untuk PBB dan BPHTB; pejabat berwenang mengangkat dan memberhentikan jurusita pajak.\nSurat Teguran diterbitkan setelah 7 hari sejak jatuh tempo; Surat Paksa diterbitkan bila utang tidak dilunasi 21 hari sejak Surat Teguran.\nMencabut KMK 608/KMK.04/1994 sebagaimana telah diubah KMK 267/KMK.04/1995.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 390,
+   "isi": "KMK tentang pengenaan PPh atas pembelian valuta asing, sifat, dan tata cara pelunasan serta pelaporannya.",
+   "poin_penting": "Pembelian valuta asing dari bank atau pedagang valuta asing resmi dikenai PPh 5% dari jumlah bruto nilai pembelian.\nDikecualikan pembelian oleh bank/pedagang valuta asing, untuk melunasi utang usaha, atau untuk kewajiban penerbitan L/C.\nPenjual menyetor PPh atas nama pembeli.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 798,
+   "isi": "KMK tentang faktor penyesuaian besarnya PTKP, berlaku mulai Tahun Pajak 1999. Catatan: besarnya PTKP kini diatur dengan PMK 101/PMK.010/2016.",
+   "poin_penting": "Faktor penyesuaian 1 2/3 kali; PTKP menjadi Rp2.880.000 untuk diri WP, tambahan Rp1.440.000 untuk WP kawin, tambahan Rp2.880.000 untuk istri yang berpenghasilan dari usaha/pekerjaan yang tidak berhubungan dengan usaha suami, dan tambahan Rp1.440.000 untuk setiap tanggungan (paling banyak 3 orang).",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1250,
+   "isi": "KMK tentang bagian penghasilan pegawai harian, mingguan, dan pegawai tidak tetap lainnya yang tidak dikenakan pemotongan PPh Pasal 21, berlaku 1 Januari 1999. Catatan: batasan ini telah berkali-kali diganti; kini PPh 21 diatur dengan PMK 168 Tahun 2023.",
+   "poin_penting": "Penghasilan bruto sampai Rp24.000 sehari tidak dipotong PPh, kecuali bila jumlahnya melebihi Rp240.000 sebulan atau dibayar bulanan.\nTidak berlaku untuk honorarium atau komisi penjaja barang dan petugas dinas luar asuransi.\nMencabut KMK 601/KMK.04/1994.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 324,
+   "isi": "KMK tentang kode Kanwil DJP dan KPP (berlaku surut sejak 22 Desember 2006).",
+   "poin_penting": "Kode Kanwil dan KPP ditetapkan dalam lampiran; pelaksanaannya diatur Keputusan Dirjen Pajak.\nMencabut KMK 58/KMK.01/2006 beserta perubahannya, terakhir KMK 423/KMK.01/2006.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 568,
+   "isi": "KMK tentang organisasi dan tata kerja Kanwil DJP Jakarta I, KPP Madya, dan KPP Pratama di lingkungannya (organisasi modern 2004).",
+   "poin_penting": "Kanwil bertugas melaksanakan bimbingan teknis, evaluasi, dan pengendalian pelaksanaan tugas perpajakan.\nFungsinya antara lain pengamanan rencana penerimaan, bimbingan penggalian potensi pajak, dukungan teknis komputer, serta pengolahan data.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 599,
+   "isi": "KMK tentang penghapusan piutang PBB pada Kanwil DJP Kalimantan Barat dan Kalimantan Tengah (2004).",
+   "poin_penting": "Menghapus piutang pajak yang tidak dapat ditagih lagi pada kanwil tersebut; rincian besarnya penghapusan ditetapkan Dirjen Pajak atas nama Menteri Keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 164,
+   "isi": "KMK tentang penghapusan piutang pajak pada Kanwil IX DJP Bandung (2003).",
+   "poin_penting": "Menghapus piutang pajak yang tidak dapat ditagih lagi pada kanwil tersebut; rincian besarnya penghapusan ditetapkan Dirjen Pajak atas nama Menteri Keuangan.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 340,
+   "isi": "KMK tentang pemungutan cukai atas barang kena cukai asal luar negeri yang dimasukkan ke kawasan berikat di daerah industri Pulau Batam.",
+   "poin_penting": "BKC asal luar negeri yang dimasukkan ke kawasan berikat Batam wajib dilunasi cukainya, dengan pita cukai yang didesain khusus sebelum diedarkan.\nPengusaha wajib memiliki NPPBKC sebagai Pengusaha BKC Khusus Kawasan Berikat Batam; pita cukai dipesan kepada Dirjen Bea dan Cukai dengan formulir CK-1 Batam.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 818,
+   "isi": "KMK tentang pembentukan tim koordinasi pelaksanaan audit pajak ekspor tahun 2002.",
+   "poin_penting": "Tim pelaksana mengaudit eksportir yang menunggak atau diduga memanipulasi pembayaran pajak ekspor dan melaporkan hasilnya kepada tim pengarah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 506,
+   "isi": "KMK tentang pembentukan tim koordinasi pelaksanaan audit pajak ekspor (2001).",
+   "poin_penting": "Tim pengarah memberi arahan dan melaporkan hasil audit kepada Menteri Keuangan.\nTim pelaksana menyusun kerangka kerja dan kriteria audit atas eksportir yang menunggak pajak ekspor.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 578,
+   "isi": "KMK tentang pembentukan tim rekonsiliasi data dana bagi hasil PPh Pasal 21 dan PPh Pasal 25/29 orang pribadi (2001).",
+   "poin_penting": "Menetapkan susunan tim pengarah dan pelaksana rekonsiliasi data dana bagi hasil PPh orang pribadi antara pusat dan daerah.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 331,
+   "isi": "KMK tentang PPN tidak dipungut atas impor suku cadang pesawat VVIP TNI AU untuk perjalanan Presiden dan Wakil Presiden.",
+   "poin_penting": "PPN tidak dipungut sepanjang impor tersebut dibebaskan dari bea masuk berdasarkan peraturan kepabeanan; pelaksanaannya oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 423,
+   "isi": "KMK tentang PPN tidak dipungut atas impor suku cadang pesawat F-5 untuk kesiapan operasional TNI AU.",
+   "poin_penting": "PPN tidak dipungut atas suku cadang dalam lampiran, sepanjang impor tersebut dibebaskan dari bea masuk berdasarkan peraturan kepabeanan; pelaksanaannya oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 612,
+   "isi": "KMK tentang PPN tidak dipungut atas impor suku cadang pesawat C-130 dan F-27/F-28 untuk dukungan penerbangan VVIP.",
+   "poin_penting": "PPN tidak dipungut sepanjang impor tersebut dibebaskan dari bea masuk berdasarkan peraturan kepabeanan; pelaksanaannya oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 736,
+   "isi": "KMK tentang PPN tidak dipungut atas impor combat jacket level IV oleh Kepolisian RI.",
+   "poin_penting": "PPN tidak dipungut sepanjang impor tersebut dibebaskan dari bea masuk berdasarkan peraturan kepabeanan; pelaksanaannya oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1596,
+   "isi": "KMK tentang PPN tidak dipungut atas impor kantong darah, reagensia uji saring darah, dan sarana transfusi darah lainnya oleh Palang Merah Indonesia.",
+   "poin_penting": "PPN tidak dipungut sepanjang impor tersebut dibebaskan dari bea masuk berdasarkan peraturan kepabeanan; pelaksanaannya oleh DJBC.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 1456,
+   "isi": "KMK tentang pelaksanaan pembagian hasil penerimaan PPh orang pribadi dalam negeri dan PPh Pasal 21 antara pemerintah pusat dan daerah (pelaksanaan PP 115 Tahun 2000).",
+   "poin_penting": "Dibagi 80% untuk pemerintah pusat dan 20% untuk pemerintah daerah tempat WP terdaftar.\nDJP menyiapkan data pembagian sementara menjelang awal tahun anggaran dan data pembagian definitif menjelang triwulan keempat, dirinci per KPP, provinsi, dan kabupaten/kota.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 448,
+   "isi": "KMK tentang perlakuan perpajakan dan kepabeanan di Kawasan Pengembangan Ekonomi Terpadu (KAPET). Catatan: fasilitas KAPET kini diatur dalam ketentuan yang lebih baru.",
+   "poin_penting": "Pengusaha di KAPET diberi fasilitas PPh antara lain penyusutan dan/atau amortisasi dipercepat.\nPDKB di KAPET dapat diberi PPN/PPnBM tidak dipungut atas impor barang modal dan bahan untuk diolah serta pemasukan BKP dari daerah pabean; PKB/PDKB diberi penangguhan bea masuk.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 914,
+   "isi": "KMK tentang perlakuan perpajakan dan kepabeanan untuk KAPET Betano, Natarbora, dan Viqueque (Timor Timur, 1999).",
+   "poin_penting": "Pengusaha berizin Badan Pengelola KAPET diberi pembebasan PPh 22 impor barang modal/bahan baku, pilihan penyusutan dipercepat, dan PPN/PPnBM tidak dipungut atas barang modal.\nPKB/PDKB di kawasan tersebut diberi penangguhan bea masuk.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 317,
+   "isi": "KMK tentang penurunan tarif pajak ekspor/bea masuk atas komoditi pertanian tertentu, berlaku 1 Februari 1998.",
+   "poin_penting": "Tarif yang diturunkan tercantum dalam lampiran.",
+   "oleh": "tulis",
+   "draf": false
+  },
+  {
+   "peraturan_id": 537,
+   "isi": "KMK tentang besarnya tarif serta tata cara pembayaran dan penyetoran pajak ekspor atas komoditi tertentu (1998).",
+   "poin_penting": "Pajak ekspor = tarif × Harga Patokan Ekspor × jumlah satuan × kurs; bila tidak ada HPE, dihitung dari harga FOB dalam PEB.\nBarang dan tarifnya tercantum dalam Lampiran I.",
    "oleh": "tulis",
    "draf": false
   }

@@ -104,7 +104,11 @@ def main():
     a.add_argument('--menit', type=float, default=300); a.add_argument('--uji', nargs='*')
     a = a.parse_args()
     if a.uji:
-        for sl in a.uji: print(sl, dari_jdih(sl, sl), flush=True)
+        import jdih
+        for sl in a.uji:
+            print(sl, dari_jdih(sl, sl), flush=True)
+            t = re.sub(r'\s+', ' ', BeautifulSoup(jdih.SES.get(f'{jdih.BASE}/dok/{sl}/summary', timeout=25).text, 'html.parser').get_text(' '))
+            i = t.find('Beranda Dokumen'); print('   KEPALA:', t[i:i + 500]); j = t.find('Riwayat Dokumen'); print('   RIWAYAT:', t[j:j + 400] if j >= 0 else '-', flush=True)
         return
     batas = time.time() + min(a.menit, 320) * 60          # job dibatasi 340 menit; sisakan waktu untuk menyimpan
     d = json.load(open(F, encoding='utf8'))

@@ -42,7 +42,7 @@ def dari_jdih(slug):
         st = None
         m = re.search(r'\b(Tidak Berlaku|Dicabut|Berlaku|Diubah)\b\s*(?:Fulltext|Abstrak)', t)
         if m: st = m.group(1)
-        pc = [KD.normalisasi(x)[3] for x in DICABUT.findall(t) if KD.normalisasi(x)]
+        pc = [KD.normalisasi(m.group(1))[3] for m in DICABUT.finditer(t) if KD.normalisasi(m.group(1))]
         return {'url': jdih.BASE + path, 'status': st, 'dicabut_dengan': list(dict.fromkeys(pc))}
     return None
 

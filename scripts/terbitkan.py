@@ -398,6 +398,9 @@ def terapkan_tambahan(db):
         p['n_pasal'] = len(json.load(open(f, encoding='utf8')))
         if info.get('ocr'): p['teks_ocr'] = True
         else: p.pop('teks_ocr', None)
+        # naskah resmi tidak tersedia online: teks dari salinan yang diketik ulang (scripts/naskah_tempel.py)
+        if info.get('salinan'): p['teks_salinan'] = True
+        else: p.pop('teks_salinan', None)
         if info.get('pdf') and not p.get('file_pdf'): p['file_pdf'] = info['pdf']
 
 def terapkan_lampiran_tarif(db):

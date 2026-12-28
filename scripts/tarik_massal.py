@@ -22,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATUS = os.path.join(ROOT, 'data', 'status_massal.json')
 TAHUN_AWAL = 1983
 # judul yang memuat kata "pajak" tapi bukan peraturan yang perlu dibaca (mis. KMK kurs mingguan)
+TEGAS = r'pajak penghasilan|pajak pertambahan nilai|pajak penjualan atas barang mewah|\bpph\b|\bppn\b|ppnbm|bea masuk|bea keluar|\bcukai\b|kepabeanan|bea meterai|pajak bumi|ditanggung pemerintah|\bdtp\b'
 ABAIKAN = r'nilai kurs|kurs sebagai dasar|pengangkatan|pemberhentian|penunjukan pejabat|organisasi dan tata kerja|tunjangan|anggaran'
 
 def perlu(meta):
@@ -29,7 +30,11 @@ def perlu(meta):
     # "Penerimaan Negara Bukan Pajak" memuat kata "Pajak": dibuang dulu, supaya aturan PNBP murni tidak dianggap relevan
     # (aturan yang mengatur perpajakan DAN PNBP, mis. PP 18/2025, tetap lolos karena kata pajaknya yang lain)
     tk = re.sub(r'(?i)penerimaan\s+negara\s+bukan\s+pajak|\bpnbp\b|bukan\s+pajak', ' ', teks)
-    return topik.relevan(tk) and not re.search(ABAIKAN, teks.lower())
+    if not topik.relevan(tk): return False
+    # kata 'abaikan' (anggaran, tunjangan, ...) hanya menolak bila tidak ada istilah pajak yang tegas:
+    # aturan DTP selalu memuat "Tahun Anggaran", mis. PMK 59/2026 (PPh DTP bunga SBN valas) dan PMK 72/2025
+    if re.search(TEGAS, tk.lower()): return True
+    return not re.search(ABAIKAN, teks.lower())
 
 def cari_db(db, kode, nomor, tahun):
     j = {x['id']: x['kode'] for x in db['jenis_peraturan']}

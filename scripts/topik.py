@@ -30,7 +30,7 @@ ATURAN = [  # (pola regex, id topik)
 ]
 CADANGAN = [(r'penagihan', 62), (r'kepabeanan|bea masuk', 71), (r'pertambahan nilai|\bppn\b', 21)]  # hanya bila belum ada subtopik di induknya
 INDUK = {1: [*range(11, 20), 81], 2: [*range(21, 30), 83], 3: [*range(31, 40), 84], 6: [*range(61, 70), 85], 4: [*range(41, 50), 86], 7: [*range(71, 80), 87]}
-KATA_RELEVAN = r'pajak|pph|ppn|ppnbm|bea masuk|kepabeanan|faktur|npwp|surat paksa|penagihan|perpajakan|coretax|bumi dan bangunan'
+KATA_RELEVAN = r'pajak|pph|ppn|ppnbm|bea masuk|bea keluar|cukai|pabean|kepabeanan|faktur|npwp|surat paksa|penagihan|perpajakan|coretax|bumi dan bangunan'
 
 def usul(teks):
     t = (teks or '').lower()

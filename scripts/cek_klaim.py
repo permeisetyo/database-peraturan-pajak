@@ -26,7 +26,7 @@ for it in d:
         teks = ''
         if pdf:
             u = pdf[0] if pdf[0].startswith('http') else jdih.BASE + pdf[0]
-            try: teks = lengkapi.teks_pdf(jdih.ambil(u).content) or ''
+            try: teks = lengkapi.teks_pdf(jdih.ambil(u).content)[0] or ''
             except Exception as e: h['galat_pdf'] = str(e)
             h['pdf'] = u
         h['panjang_naskah'] = len(teks)

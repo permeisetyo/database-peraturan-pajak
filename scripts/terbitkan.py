@@ -208,14 +208,16 @@ JUDUL_TAMBAHAN = os.path.join(ROOT, 'data', 'judul_tambahan.json')
 
 def terapkan_judul_tambahan(db):
     """Judul untuk peraturan yang judulnya kosong (biasanya peraturan lama yang hanya dikenal dari naskah pencabutnya):
-    data/judul_tambahan.json. Judul yang sudah ada tidak ditimpa."""
+    data/judul_tambahan.json. Judul peraturan yang sudah punya naskah tidak ditimpa."""
     if not os.path.exists(JUDUL_TAMBAHAN): return 0
     jj = {re.sub(r'[^a-z0-9]', '', x['nomor'].lower()): x['judul'] for x in json.load(open(JUDUL_TAMBAHAN, encoding='utf8'))}
     n = 0
     for p in db['peraturan']:
-        if (p.get('judul') or '').strip(): continue
         j = jj.get(re.sub(r'[^a-z0-9]', '', (p.get('nomor_lengkap') or '').lower()))
-        if j: p['judul'] = j; n += 1
+        if not j or p.get('judul') == j: continue
+        # judul yang sudah ada hanya diganti bila peraturan belum punya naskah sendiri (judulnya pun dulu dari daftar ini)
+        if (p.get('judul') or '').strip() and os.path.exists(os.path.join(PASAL, f"{p['id']}.json")): continue
+        p['judul'] = j; n += 1
     return n
 
 TIDAK_BERLAKU = os.path.join(ROOT, 'data', 'tidak_berlaku.json')

@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.28.0719",
+  "versi": "2026.12.28.0721",
   "diperbarui": "2026-12-28",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -10700,11 +10700,13 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku",
+   "status_jdih": "Tidak berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": null,
-   "n_pasal": 2
+   "n_pasal": 2,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 367,
@@ -12422,11 +12424,13 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku",
+   "status_jdih": "Tidak berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": null,
-   "n_pasal": 10
+   "n_pasal": 10,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 429,
@@ -15210,11 +15214,13 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku",
+   "status_jdih": "Tidak berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": null,
-   "n_pasal": 1
+   "n_pasal": 1,
+   "sebab_tb": "einmalig",
+   "ket_tb": "Einmalig menurut tinjauan konsultan: persetujuan penyaluran dana dukungan infrastruktur tertentu."
   },
   {
    "id": 530,
@@ -20028,11 +20034,13 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku",
+   "status_jdih": "Tidak berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": null,
-   "n_pasal": 4
+   "n_pasal": 4,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 704,
@@ -23300,11 +23308,13 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku",
+   "status_jdih": "Tidak berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": null,
-   "n_pasal": 3
+   "n_pasal": 3,
+   "sebab_tb": "einmalig",
+   "ket_tb": "Einmalig menurut tinjauan konsultan: penghapusan satu persediaan pita cukai tertentu."
   },
   {
    "id": 822,
@@ -30962,11 +30972,13 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku",
+   "status_jdih": "Tidak berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": null,
-   "n_pasal": 5
+   "n_pasal": 5,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 1100,
@@ -49060,11 +49072,13 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku",
+   "status_jdih": "Tidak berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": null,
-   "n_pasal": 2
+   "n_pasal": 2,
+   "sebab_tb": "einmalig",
+   "ket_tb": "Einmalig menurut tinjauan konsultan: pengadaan pita cukai khusus tahun 2007."
   },
   {
    "id": 1758,
@@ -70802,10 +70816,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 3,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "einmalig",
+   "ket_tb": "Einmalig: isinya hanya mencabut peraturan lain; tugasnya selesai saat terbit."
   },
   {
    "id": 2615,
@@ -70964,10 +70980,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 6,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 2621,
@@ -96980,10 +96998,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 2,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "einmalig",
+   "ket_tb": "Einmalig menurut tinjauan konsultan: perpanjangan sementara yang masa berlakunya sudah habis."
   },
   {
    "id": 3589,
@@ -98119,10 +98139,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 5,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3631,
@@ -98361,10 +98383,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 5,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3641,
@@ -99503,10 +99527,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 4,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3684,
@@ -100074,10 +100100,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 4,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "einmalig",
+   "ket_tb": "Einmalig menurut tinjauan konsultan: bea masuk anti dumping untuk jangka waktu tertentu yang sudah berakhir."
   },
   {
    "id": 3705,
@@ -103917,10 +103945,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 5,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3848,
@@ -104341,11 +104371,13 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
-   "status": "Berlaku",
+   "status_jdih": "Tidak berlaku",
+   "status": "Dicabut",
    "pembaca": 3,
    "berlaku_rinci": null,
-   "n_pasal": 1
+   "n_pasal": 1,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3864,
@@ -104478,10 +104510,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 6,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3869,
@@ -104643,10 +104677,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 6,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3875,
@@ -104956,10 +104992,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 6,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3887,
@@ -105260,10 +105298,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 5,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3898,
@@ -105347,14 +105387,16 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 5,
-   "status": "Berlaku",
+   "status": "Dicabut",
    "berlaku_rinci": [
     "Dengan berlakunya Peraturan Menteri Keuangan ini, pita cukai yang telah dipesan berdasarkan permohonan penyediaan pita cukai dengan tarif cukai sebagaimana dimaksud dalam Peraturan Menteri Keuangan Nomor 90/PMK.04/2006 tentang Penetapan Tarif Cukai Minuman Dan Konsentrat Yang Mengandung Etil Alkohol dan tidak direalisasikan dengan dokumen pemesanan pita cukai sampai dengan tanggal 31 Maret 2010, tidak dikenakan biaya pengganti pencetakan pita cukai.",
     "1. Peraturan Menteri Keuangan Nomor 89/PMK.04/2006 tentang Penetapan Tarif Cukai Etil Alkohol Atau Etanol dan Peraturan Menteri Keuangan Nomor 90/PMK.04/2006 tentang Penetapan Tarif Cukai Minuman Dan Konsentrat Yang Mengandung Etil Alkohol, dicabut dan dinyatakan tidak berlaku;.",
     "2. Lampiran IV nomor a, nomor a1, nomor a2, nomor a3, dan nomor a4, serta Lampiran VI nomor a, nomor a1, dan nomor a2, sebagaimana ditetapkan dalam Peraturan Menteri Keuangan Nomor 620/PMK.03/2004 tentang Jenis Barang Kena Pajak yang Tergolong Mewah Selain Kendaraan Bermotor yang Dikenakan Pajak Penjualan atas Barang Mewah sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Menteri Keuangan Nomor 103/PMK.03/2009 , dinyatakan tidak berlaku."
-   ]
+   ],
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3901,
@@ -105627,10 +105669,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 5,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3911,
@@ -106082,10 +106126,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 4,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3928,
@@ -107179,10 +107225,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 3,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3969,
@@ -107206,10 +107254,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 3,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 3970,
@@ -108778,10 +108828,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 9,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 4029,
@@ -108916,10 +108968,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 3,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 4034,
@@ -109294,10 +109348,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 3,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "einmalig",
+   "ket_tb": "Einmalig menurut tinjauan konsultan: bea masuk anti dumping untuk jangka waktu tertentu yang sudah berakhir."
   },
   {
    "id": 4048,
@@ -110644,10 +110700,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 2,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 4096,
@@ -110698,10 +110756,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 2,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 4098,
@@ -112854,10 +112914,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 2,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "einmalig",
+   "ket_tb": "Einmalig: isinya hanya mencabut peraturan lain; tugasnya selesai saat terbit."
   },
   {
    "id": 4176,
@@ -112881,10 +112943,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 5,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 4177,
@@ -113868,10 +113932,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 8,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 4214,
@@ -115021,10 +115087,12 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": null,
+   "status_jdih": "Tidak berlaku",
    "n_pasal": 9,
-   "status": "Berlaku",
-   "berlaku_rinci": null
+   "status": "Dicabut",
+   "berlaku_rinci": null,
+   "sebab_tb": "lain",
+   "ket_tb": "Dinyatakan tidak berlaku berdasarkan tinjauan konsultan; pencabutan resminya tidak ditemukan di JDIH Kemenkeu."
   },
   {
    "id": 4256,

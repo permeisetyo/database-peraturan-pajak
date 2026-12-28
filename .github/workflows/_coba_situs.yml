@@ -1,0 +1,15 @@
+name: _coba_situs
+on:
+  workflow_dispatch:
+    inputs:
+      url: {default: ''}
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q requests beautifulsoup4
+      - env: {URL: "${{ inputs.url }}"}
+        run: python scripts/_coba_situs.py $URL

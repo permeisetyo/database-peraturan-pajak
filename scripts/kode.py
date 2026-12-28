@@ -106,9 +106,10 @@ FRASA_CABUT = re.compile(r'(?i)dicabut\s+dan\s+dinyatakan\s+tidak\s+berlaku|diny
 def kalimat_cabut(teks):
     """Potong teks pasal menjadi satuan pencabutan: per ayat ('(1) ...') dan per kalimat yang diawali
     'Pada saat' / 'Dengan berlakunya' / 'Dengan ditetapkannya'. Titik dan titik koma di dalam daftar (a. ...; b. ...)
-    tidak memotong, supaya daftar panjang peraturan yang dicabut tetap satu satuan."""
+    tidak memotong, supaya daftar panjang peraturan yang dicabut tetap satu satuan; butir yang diawali 'Pasal'
+    ('c. Pasal 31 ayat (4) PMK ...') juga tidak memotong."""
     t = re.sub(r'\s+', ' ', teks or '')
-    bagian = re.split(r'(?:(?<=[.;:])|^)\s*(?=\(\d+[a-z]?\)\s)|(?<=\.)\s+(?=(?:Pada saat|Dengan berlakunya|Dengan ditetapkannya|Peraturan [A-Za-z ]{0,40}ini mulai|Keputusan [A-Za-z ]{0,40}ini mulai|Pasal\s+[IVX\d]+\b))', t)
+    bagian = re.split(r'(?:(?<=[.;:])|^)\s*(?=\(\d+[a-z]?\)\s)|(?<=\.)(?<!\b[a-z]\.)(?<!\b\d\.)(?<!\b\d\d\.)\s+(?=(?:Pada saat|Dengan berlakunya|Dengan ditetapkannya|Peraturan [A-Za-z ]{0,40}ini mulai|Keputusan [A-Za-z ]{0,40}ini mulai|Pasal\s+[IVX\d]+\b))', t)
     return [b for b in bagian if b and FRASA_CABUT.search(b)]
 
 # akhir kalimat: titik lalu huruf kapital, bukan singkatan ("No. 5", "PT. Abadi", "Tbk.") dan bukan nomor butir ("1. ")

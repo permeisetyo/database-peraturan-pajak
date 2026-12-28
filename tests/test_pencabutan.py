@@ -84,3 +84,17 @@ def test_kalimat_cabut_memotong_per_ayat():
          '(2) Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.')
     k = K.kalimat_cabut(t)
     assert len(k) == 1 and '5/PMK.03/2010' in k[0]
+
+def test_butir_daftar_diawali_pasal_tidak_memotong():
+    # PMK 82 Tahun 2024 Pasal 57: butir "c. Pasal 31 ayat (4) PMK ..." dulu memotong daftar, sehingga butir a-b ikut
+    # hilang dan pencabutan sebagian terbaca sebagai pencabutan utuh
+    t = ('Pada saat Peraturan Menteri ini mulai berlaku: a. Peraturan Menteri Keuangan Nomor 109/PMK.04/2010 tentang '
+         'Tata Cara Pembebasan Cukai (Berita Negara Republik Indonesia Tahun 2010 Nomor 263); c. Pasal 31 ayat (4) '
+         'Peraturan Menteri Keuangan Nomor 59/PMK.04/2017 tentang Tidak Dipungut Cukai (Berita Negara Republik Indonesia '
+         'Tahun 2017 Nomor 651); dan d. Pasal 13 ayat (1) Peraturan Menteri Keuangan Nomor 203/PMK.04/2017 tentang '
+         'Ketentuan Ekspor dan Impor Barang (Berita Negara Republik Indonesia Tahun 2017 Nomor 1900), dicabut dan '
+         'dinyatakan tidak berlaku.')
+    ks = K.kalimat_cabut(t)
+    assert len(ks) == 1
+    h = {x[0][3]: x[1] for x in K.dicabut_dari_kalimat(ks[0])}
+    assert h == {'109/PMK.04/2010': False, '59/PMK.04/2017': True, '203/PMK.04/2017': True}

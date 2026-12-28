@@ -113,6 +113,10 @@ def main():
     if a.uji:
         import jdih
         for sl in a.uji:
+            if sl.startswith('?'):   # coba halaman pencarian: ?q=PER-10/PJ/2011
+                r = jdih.ambil(f'{jdih.BASE}/search{sl}'); soup = BeautifulSoup(r.text, 'html.parser')
+                sl2 = list(dict.fromkeys(x['href'] for x in soup.select('a[href^="/dok/"]')))
+                print('CARI', sl, r.status_code, len(r.text), sl2[:8], flush=True); continue
             print(sl, dari_jdih(sl, sl), flush=True)
             t = re.sub(r'\s+', ' ', BeautifulSoup(jdih.SES.get(f'{jdih.BASE}/dok/{sl}/summary', timeout=25).text, 'html.parser').get_text(' '))
             i = t.find('Beranda Dokumen'); print('   KEPALA:', t[i:i + 500] if i >= 0 else 'TEKS(' + str(len(t)) + '): ' + t[:300] + ' ... ' + t[-300:]); j = t.find('Riwayat Dokumen'); print('   RIWAYAT:', t[j:j + 400] if j >= 0 else '-', flush=True)

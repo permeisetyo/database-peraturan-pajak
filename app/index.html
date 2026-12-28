@@ -3395,7 +3395,11 @@ function trfBaris(x,kol){if(x.g)return `<p class="trfg">${esc(x.g)}</p>`;
  return `<div class="trfr"><div class="trfh"><b>${esc(x.hs)}</b><span>${esc(x.u||'')}</span></div><div class="trft">${x.t.map((v,i)=>`<i><small>${esc(kol[i])}</small>${trfV(v)}</i>`).join('')}</div></div>`}
 async function trfIsi(el,pid){const box=el.querySelector('[data-trf]');if(!box)return;const j=await trfMuat(pid);if(!box.isConnected)return;
  const p=per(pid)||{},asli=p.url_sumber&&/^https?:/.test(p.url_sumber)&&!/^https?:\/\/[^/]+\/?$/.test(p.url_sumber)?p.url_sumber:(j&&j.pdf)||p.file_pdf||'';
- const la=(j&&j.lampiran&&j.lampiran.file)?(findLamp(j.lampiran.file)||j.lampiran):null;
+ const la=(j&&j.lampiran&&j.lampiran.file)?(findLamp(j.lampiran.file)||j.lampiran):((DB.lampiran||[]).find(l=>l.peraturan_id===pid&&l.jenis==='naskah'&&l.file)||null);
+ /* naskah lampiran yang sudah dibuka lewat tombol di kotak tabel tarif tidak diulang di daftar Lampiran */
+ if(la){const s=el.querySelector('[data-lpsec]');if(s){s.querySelectorAll('.lpi').forEach(x=>{if(x.dataset.lp===la.file)x.remove()});
+  s.querySelectorAll('.lpl').forEach(x=>{if(!x.querySelector('.lpi')){const k=x.previousElementSibling;if(k&&k.classList.contains('lpk'))k.remove();x.remove()}});
+  const n=s.querySelectorAll('.lpi').length;if(!n)s.remove();else{const h=s.querySelector('.sec');if(h)h.textContent=h.textContent.replace(/^Lampiran · \d+/,'Lampiran · '+n)}}}
  const lnk=la?`<button class="trfa" data-lpbuka="${esc(la.file)}">${ic('doc',15)}<span>Lihat naskah asli lampiran<small>${esc(la.halaman||'')}${la.gambar?` · ${la.gambar} halaman`:''}</small></span><i>›</i></button>`
   :'';
  box.onclick=e=>{const b=e.target.closest('[data-naskah]');if(b){e.preventDefault();bukaSumber0(b.dataset.naskah);return}
@@ -3489,7 +3493,7 @@ function cfSumCard(i){
  ${sec('Aturan ini terhadap aturan lain',rw.b.length?`<div class="tl">${rw.b.map(x=>tli(x.o,x.lbl,x.c,'',x.r.pasal_terkait)).join('')}</div>`:'')}
  ${sec('Aturan induk',tr.up.length?`<div class="tl">${tr.up.map(o=>tli(o,'Dilaksanakan dari','ref')).join('')}</div>`:'')}
  ${sec('Aturan pelaksana · '+tr.down.length,tr.down.length?`<div class="tl">${tr.down.map(o=>tli(o,o._j.nama)).join('')}</div>`:'')}
- ${sec('Lampiran · '+lp.length+(lp.some(l=>l.file)?(lp.every(l=>l.jenis==='naskah')?' · ketuk untuk membuka':' formulir · ketuk untuk membuka'):''),lp.length?lampHTML(lp):'')}
+ ${lp.length?`<div data-lpsec>${sec('Lampiran · '+lp.length+(lp.some(l=>l.file)?(lp.every(l=>l.jenis==='naskah')?' · ketuk untuk membuka':' formulir · ketuk untuk membuka'):''),lampHTML(lp))}</div>`:''}
 
  ${np?`<p class="nn">Geser ke kiri untuk membaca pasal ›</p>`:''}
  ${k?`<div class="lnk">`:''}${k?(k.url?`<a href="${esc(k.url)}" target="_blank" rel="noopener" data-act="kalkurl">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`:`<a href="#" data-act="kalk" data-k="${esc(k.nama)}">${ic('calc',15)}Hitung di ${esc(k.nama)} ↗</a>`):''}${k?'</div>':''}</div>${np?csbHtml():''}`;

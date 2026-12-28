@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F = os.path.join(ROOT, 'data', 'cek_status_daftar.json')
-SELESAI = ('ok', 'tidak_ada', 'tidak_dicek')
+SELESAI = ('ok', 'tidak_ada')
 MAKS_COBA = 3
 
 def kunci(s):
@@ -94,9 +94,52 @@ def dari_jdih(slug, nomor_target):
     d['url'] = url
     return k, d
 
+DIRJEN = re.compile(r'^(PER|KEP|SE)-0*(\d+[A-Z]?)/(PJ|BC)\.?(\d*)/(\d{4})$', re.I)
+SLUG_DIRJEN = re.compile(r'^(?:perdjp-|kepdjp-|se-|perdjbc-|kepdjbc-)?(per|kep|se)-0*(\d+[a-z]?)-?(pj|bc)-?(\d*)-*(\d{4})-?$')
+
+def kunci_slug(sl):
+    m = SLUG_DIRJEN.match(sl.lower())
+    return (m.group(1), m.group(2), m.group(3), m.group(4).lstrip('0'), m.group(5)) if m else None
+
+def slug_dirjen(p):
+    """Alamat JDIH yang mungkin untuk peraturan Dirjen; formatnya beragam (per-14-pj-2019, perdjp-per-06-pj-2019,
+    kepdjp-kep-425-pj-2019, per-8pj2025, se-se-01-pj-41-1995, kep-06-pj-1995)."""
+    m = DIRJEN.match((p.get('nomor_lengkap') or '').replace(' ', ''))
+    if not m: return [], None
+    j, no, u, sub, th = m.group(1).lower(), m.group(2).lower(), m.group(3).lower(), m.group(4), m.group(5)
+    no2 = no.zfill(2) if no[:1].isdigit() and len(re.match(r'\d+', no).group()) < 2 else no
+    us = f'{u}-{sub}' if sub else u
+    awal = {'per': 'perdjp-per', 'kep': 'kepdjp-kep', 'se': 'se-se'}[j] if u == 'pj' else j
+    c = [f'{j}-{no}-{us}-{th}', f'{j}-{no2}-{us}-{th}', f'{awal}-{no2}-{us}-{th}', f'{awal}-{no}-{us}-{th}', f'{j}-{no}{u}{sub}{th}']
+    return list(dict.fromkeys(c)), (j, no, u, sub.lstrip('0'), th)
+
+def cari_dirjen(p, kt):
+    """Pencarian JDIH (?q=nomor&tahun=) -- hanya hasil yang alamatnya bernomor sama yang dipakai."""
+    import jdih, urllib.parse
+    try:
+        r = jdih.SES.get(f"{jdih.BASE}/search?q={urllib.parse.quote(p['nomor_lengkap'])}&tahun={kt[4]}", timeout=25)
+    except Exception:
+        return []
+    finally:
+        time.sleep(1)
+    if r.status_code != 200: return []
+    sl = [x['href'].split('/dok/')[1].split('?')[0] for x in BeautifulSoup(r.text, 'html.parser').select('a[href^="/dok/"]')]
+    return [x for x in dict.fromkeys(sl) if kunci_slug(x) == kt]
+
 def cek(p, jk):
     if jk.get(p['jenis_id']) in ('PER', 'KEP', 'SE'):
-        return {'kondisi': 'tidak_dicek', 'alasan': 'peraturan Dirjen tidak dimuat JDIH Kemenkeu'}
+        cand, kt = slug_dirjen(p)
+        u = p.get('url_sumber') or ''
+        if not kt and 'jdih.kemenkeu.go.id/dok/' in u: cand, kt = [], ('', '', '', '', '')
+        if not kt: return {'kondisi': 'tidak_ada', 'alasan': 'nomor tidak terbaca'}
+        if 'jdih.kemenkeu.go.id/dok/' in u: cand.insert(0, u.rstrip('/').split('/dok/')[-1].replace('/summary', ''))
+        galat = None
+        for s in list(dict.fromkeys(cand)) + (cari_dirjen(p, kt) if kt[0] else []):
+            k, d = dari_jdih(s, p['nomor_lengkap'])
+            if k == 'ok': return {'kondisi': 'ok', **d}
+            if k == 'galat': galat = d
+        if galat: return {'kondisi': 'galat', **galat}
+        return {'kondisi': 'tidak_ada', 'dicoba': cand, 'alasan': 'tidak ada di JDIH Kemenkeu'}
     galat = None
     for s in slug_jdih(p):
         k, d = dari_jdih(s, p['nomor_lengkap'])

@@ -36,13 +36,15 @@
  "topik": [],
  "status": "setuju",
  "diambil": "2026-12-28",
- "pasal_terbaca": 0,
+ "pasal_terbaca": 1,
  "catatan_cek": [
-  "Pemecah pasal gagal: Batang tubuh tidak ditemukan (tidak ada \"BAB I\" / \"Pasal 1\" / \"Pasal I\")."
+  "Pemecah pasal gagal: Batang tubuh tidak ditemukan (tidak ada \"BAB I\" / \"Pasal 1\" / \"Pasal I\").",
+  "Teks dari naskah JDIH: https://jdih.kemenkeu.go.id/api/download/04630e4f-2a1d-4934-8001-c829df7ab7d0/177~PMK.04~2010Per.pdf"
  ],
  "formulir_terbaca": 0,
  "halaman": 1,
  "ket_berlaku": "Pada tanggal diundangkan",
  "otomatis": true,
- "sumber": "jdih"
+ "sumber": "jdih",
+ "naskah_url": "https://jdih.kemenkeu.go.id/api/download/04630e4f-2a1d-4934-8001-c829df7ab7d0/177~PMK.04~2010Per.pdf"
 }

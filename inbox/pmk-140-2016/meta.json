@@ -70,10 +70,11 @@
  ],
  "status": "setuju",
  "diambil": "2026-12-28",
- "pasal_terbaca": 0,
+ "pasal_terbaca": 17,
  "catatan_cek": [
-  "Tautan PDF tidak ditemukan di halaman JDIH."
+  "Teks dari naskah JDIH: https://jdih.kemenkeu.go.id/api/download/fulltext/2016/140~PMK.010~2016Per.pdf"
  ],
  "otomatis": true,
- "sumber": "jdih"
+ "sumber": "jdih",
+ "naskah_url": "https://jdih.kemenkeu.go.id/api/download/fulltext/2016/140~PMK.010~2016Per.pdf"
 }

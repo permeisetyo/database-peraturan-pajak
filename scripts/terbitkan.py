@@ -482,6 +482,23 @@ def perbaiki_berlaku(db):
         if (p.get('tgl_berlaku'), p.get('ket_berlaku'), p.get('berlaku_rinci')) != lama: n += 1
     return n
 
+DIKECUALIKAN = os.path.join(ROOT, 'data', 'dikecualikan.json')
+
+def saring_publik(db):
+    """Salinan db untuk aplikasi tanpa peraturan di data/dikecualikan.json (bukan aturan pajak/cukai/pabean).
+    db_dasar.json tetap menyimpannya; menghapus nomor dari daftar itu mengembalikannya ke aplikasi."""
+    if not os.path.exists(DIKECUALIKAN): return db, set()
+    nn = {re.sub(r'[^a-z0-9]', '', x['nomor'].lower()) for x in json.load(open(DIKECUALIKAN, encoding='utf8'))}
+    buang = {p['id'] for p in db['peraturan'] if re.sub(r'[^a-z0-9]', '', (p.get('nomor_lengkap') or '').lower()) in nn}
+    if not buang: return db, set()
+    pub = dict(db)
+    pub['peraturan'] = [p for p in db['peraturan'] if p['id'] not in buang]
+    for t, v in db.items():
+        if t != 'peraturan' and isinstance(v, list) and v and isinstance(v[0], dict) and 'peraturan_id' in v[0]:
+            pub[t] = [x for x in v if x.get('peraturan_id') not in buang]
+    pub['relasi_peraturan'] = [r for r in db['relasi_peraturan'] if r['dari_id'] not in buang and r['ke_id'] not in buang]
+    return pub, buang
+
 def main():
     db = json.load(open(DB, encoding='utf8'))
     jenis = {j['kode']: j['id'] for j in db['jenis_peraturan']}; jkode = {v: k for k, v in jenis.items()}
@@ -594,16 +611,18 @@ def main():
             if os.path.exists(tujuan): shutil.rmtree(tujuan)
             shutil.move(os.path.join(INBOX, s), tujuan)
     os.makedirs(DIST, exist_ok=True)
-    data = json.dumps(db, ensure_ascii=False, separators=(',', ':')).encode('utf8')
+    pub, dikec = saring_publik(db)
+    if dikec: print(f'Dikecualikan dari aplikasi (data/dikecualikan.json): {len(dikec)}')
+    data = json.dumps(pub, ensure_ascii=False, separators=(',', ':')).encode('utf8')
     open(os.path.join(DIST, 'db.json'), 'wb').write(data)
-    iv, iu = buat_indeks(db)
-    json.dump({'versi': db['info_db']['versi'], 'diperbarui': db['info_db']['diperbarui'], 'jumlah_peraturan': len(db['peraturan']),
+    iv, iu = buat_indeks(pub)
+    json.dump({'versi': db['info_db']['versi'], 'diperbarui': db['info_db']['diperbarui'], 'jumlah_peraturan': len(pub['peraturan']),
                'url_db': 'db.json', 'ukuran': len(data), 'sha256': hashlib.sha256(data).hexdigest(),
                'url_indeks': 'indeks.json', 'indeks': iv, 'ukuran_indeks': iu},
               open(os.path.join(DIST, 'versi.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     if os.path.isdir(PASAL):
         if os.path.exists(os.path.join(DIST, 'pasal')): shutil.rmtree(os.path.join(DIST, 'pasal'))
-        shutil.copytree(PASAL, os.path.join(DIST, 'pasal'))
+        shutil.copytree(PASAL, os.path.join(DIST, 'pasal'), ignore=shutil.ignore_patterns(*[f'{i}.json' for i in dikec]))
     # gambar & PDF formulir (folder lampiran/) TIDAK lagi ikut ke situs Pages (batas ukuran situs 1 GB):
     # aplikasi mengambilnya langsung dari repo lewat raw.githubusercontent.com. Set LAMPIRAN_DI_PAGES=1 untuk cara lama.
     if os.path.exists(os.path.join(DIST, 'lampiran')) and os.environ.get('LAMPIRAN_DI_PAGES') != '1':

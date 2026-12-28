@@ -22,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATUS = os.path.join(ROOT, 'data', 'status_massal.json')
 TAHUN_AWAL = 1983
 # judul yang memuat kata "pajak" tapi bukan peraturan yang perlu dibaca (mis. KMK kurs mingguan)
+TOLAK = r'dana bagi hasil|organisasi dan tata kerja|alokasi (sementara|definitif)'
 TEGAS = r'pajak penghasilan|pajak pertambahan nilai|pajak penjualan atas barang mewah|\bpph\b|\bppn\b|ppnbm|bea masuk|bea keluar|\bcukai\b|kepabeanan|bea meterai|pajak bumi|ditanggung pemerintah|\bdtp\b'
 ABAIKAN = r'nilai kurs|kurs sebagai dasar|pengangkatan|pemberhentian|penunjukan pejabat|organisasi dan tata kerja|tunjangan|anggaran'
 
@@ -33,6 +34,7 @@ def perlu(meta):
     if not topik.relevan(tk): return False
     # kata 'abaikan' (anggaran, tunjangan, ...) hanya menolak bila tidak ada istilah pajak yang tegas:
     # aturan DTP selalu memuat "Tahun Anggaran", mis. PMK 59/2026 (PPh DTP bunga SBN valas) dan PMK 72/2025
+    if re.search(TOLAK, teks.lower()): return False   # selalu bukan aturan pajak, walau menyebut cukai/pajak
     if re.search(TEGAS, tk.lower()): return True
     return not re.search(ABAIKAN, teks.lower())
 

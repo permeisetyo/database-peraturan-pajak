@@ -127,6 +127,20 @@ _PENUTUP_RE = re.compile(r'(BERITA|LEMBARAN)\s+NEGARA\s+REPUBLIK\s+INDONESIA\s+T
 LAMPIRAN_DIPOTONG = '\n\n[Lampiran tidak ditampilkan karena berupa tabel panjang. Lihat naskah resmi.]'
 
 
+# Catatan tanda tangan elektronik di kaki halaman naskah resmi (BSrE/BSSN): bukan isi peraturan
+_TTE = re.compile(r'(?:Dokumen\s+ini\s+(?:telah\s+)?(?:di)?tanda\s*tangani\s+(?:secara\s+elektronik\s+)?menggunakan\s+sertifikat\s+elektronik'
+                  r'\s+yang\s+diterbitkan\s+oleh\s+Balai\s+(?:Besar\s+)?Sertifikasi\s+Elektronik\s*(?:\(\s*BSrE\s*\))?(?:\s*,?\s*BSSN)?\.?\s*)?'
+                  r'(?:Untuk\s+memastikan\s+keaslian\s+tanda\s+tangan\s+elektronik[^\n]*?(?:verify\s*PDF\b|tte\.\w+\.go\.id\S*)\.?)'
+                  r'|Dokumen\s+ini\s+(?:telah\s+)?(?:di)?tanda\s*tangani\s+(?:secara\s+elektronik\s+)?menggunakan\s+sertifikat\s+elektronik'
+                  r'\s+yang\s+diterbitkan\s+oleh\s+Balai\s+(?:Besar\s+)?Sertifikasi\s+Elektronik\s*(?:\(\s*BSrE\s*\))?(?:\s*,?\s*BSSN)?\.?', re.I)
+
+def hapus_tte(teks):
+    """Buang catatan "Dokumen ini telah ditandatangani menggunakan sertifikat elektronik ... BSrE, BSSN. Untuk memastikan
+    keaslian ... verifyPDF" yang ikut terbaca dari kaki halaman PDF."""
+    if not teks or not re.search(r'(?i)bsre|keaslian\s+tanda\s+tangan\s+elektronik', teks): return teks
+    t = re.sub(r'(?<=\S)[ \t]{2,}', ' ', _TTE.sub(' ', teks))
+    return re.sub(r'[ \t]+$', '', re.sub(r'[ \t]+\n', '\n', t), flags=re.M).strip()
+
 def potong_lampiran(teks, batas=150000):
     """Lampiran (mis. tabel tarif bea masuk hasil OCR) yang ikut masuk ke teks pasal penutup dipotong:
     setelah keterangan pengundangan "BERITA/LEMBARAN NEGARA ... TAHUN ... NOMOR ...", atau di judul LAMPIRAN

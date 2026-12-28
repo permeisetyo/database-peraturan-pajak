@@ -35,3 +35,14 @@ Agar setiap orang mengetahuinya
     assert h[0]['bab'] == 'BAB I · KETENTUAN UMUM' and h[1]['bab'] == 'BAB II · CONTOH BAB KEDUA'
     assert h[0]['isi'].split('\n')[1] == '1. Contoh istilah pertama adalah uraian yang berlanjut ke baris berikutnya.'
     assert h[1]['isi'].split('\n') == ['(1) Contoh ayat satu yang memuat:', 'a. huruf a; dan', 'b. huruf b.', '(2) Contoh ayat dua.']
+
+
+def test_catatan_tte_dibuang():
+    import teks as T
+    t = ('(1) Pasal satu.\n  a. huruf Dokumen ini telah ditandatangani menggunakan sertifikat elektronik yang diterbitkan oleh '
+         'Balai Besar Sertifikasi Elektronik (BSrE), BSSN. Untuk memastikan keaslian tanda tangan elektronik, silakan pindai '
+         'QR Code pada laman https://satu.kemenkeu.go.id atau unggah dokumen pada laman https://tte.komdigi.go.id/verifyPDF lanjut.\n  b. dua')
+    assert T.hapus_tte(t) == '(1) Pasal satu.\n  a. huruf lanjut.\n  b. dua'
+    # istilah "Sertifikat Elektronik" di isi pasal tidak disentuh
+    s = 'Sertifikat Elektronik adalah sertifikat yang memuat Tanda Tangan Elektronik.'
+    assert T.hapus_tte(s) == s

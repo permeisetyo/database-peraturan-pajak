@@ -6,7 +6,9 @@ import jdih, lengkapi
 from ganti_naskah import teks_html
 from cek_harian import muat, simpan, INBOX
 for s in sorted(os.listdir(INBOX)):
-    f = os.path.join(INBOX, s, 'meta.json'); m = muat(f, None)
+    f = os.path.join(INBOX, s, 'meta.json')
+    if not os.path.isfile(f): continue
+    m = muat(f, None)
     if not m or m.get('sumber') != 'jdih' or m.get('pasal_terbaca'): continue
     base = m['url_sumber'].rstrip('/')
     links = []

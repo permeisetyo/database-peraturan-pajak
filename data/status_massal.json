@@ -1,5 +1,5 @@
 {
- "jumlah": 5474,
+ "jumlah": 5683,
  "djp": {
   "UU": {
    "cursor": null,
@@ -210,7 +210,7 @@
    "selesai": true
   }
  },
- "terakhir_jalan": "2026-12-28T12:05+00:00",
+ "terakhir_jalan": "2026-12-28T13:29+00:00",
  "selesai": false,
  "djp_pembaca": 3,
  "tahap": "pantau",
@@ -853,7 +853,11 @@
   "5059": 2,
   "5060": 2,
   "5064": 2,
-  "5077": 2
+  "5077": 2,
+  "5179": 1,
+  "5177": 1,
+  "5175": 1,
+  "5174": 1
  },
  "lengkapi_versi": 4
 }

@@ -18,6 +18,8 @@ def kunci(s):
     return (k[0], str(k[1]).split('/')[0].lower().lstrip('0'), k[2]) if k else None
 
 def main():
+    if os.environ.get('DJP_API') != '1':
+        sys.exit('Memakai API pajak.go.id (dilarang robots.txt untuk akses otomatis). Jalankan dengan DJP_API=1 bila memang perlu.')
     ap = argparse.ArgumentParser(); ap.add_argument('--tipe', default=','.join(djp.TIPE)); ap.add_argument('--menit', type=float, default=150)
     a = ap.parse_args(); batas = time.time() + a.menit * 60
     db = json.load(open(DB, encoding='utf8'))

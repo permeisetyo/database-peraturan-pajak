@@ -8,6 +8,9 @@ on:
       menit:
         description: 'Lama satu jalan (menit, maks 330)'
         default: '330'
+      sisir_ulang:
+        description: 'Tahun JDIH yang disisir ulang sekali jalan, mis. 2019-2025 (kosong = hanya tahun berjalan)'
+        default: ''
 
 permissions:
   contents: write
@@ -44,7 +47,7 @@ jobs:
         run: pip install -q -r requirements.txt
       - name: Sisir JDIH
         if: steps.cek.outputs.selesai != '1'
-        run: python scripts/tarik_massal.py --menit "${{ inputs.menit || '330' }}"
+        run: python scripts/tarik_massal.py --menit "${{ inputs.menit || '330' }}" --sisir-ulang "${{ inputs.sisir_ulang || '' }}"
       - name: Masukkan ke database
         if: steps.cek.outputs.selesai != '1'
         run: python scripts/terbitkan.py

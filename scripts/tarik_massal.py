@@ -26,7 +26,10 @@ ABAIKAN = r'nilai kurs|kurs sebagai dasar|pengangkatan|pemberhentian|penunjukan 
 
 def perlu(meta):
     teks = ' '.join(filter(None, [meta.get('judul'), meta.get('Subyek'), meta.get('Bidang')]))
-    return topik.relevan(teks) and not re.search(ABAIKAN, teks.lower())
+    # "Penerimaan Negara Bukan Pajak" memuat kata "Pajak": dibuang dulu, supaya aturan PNBP murni tidak dianggap relevan
+    # (aturan yang mengatur perpajakan DAN PNBP, mis. PP 18/2025, tetap lolos karena kata pajaknya yang lain)
+    tk = re.sub(r'(?i)penerimaan\s+negara\s+bukan\s+pajak|\bpnbp\b|bukan\s+pajak', ' ', teks)
+    return topik.relevan(tk) and not re.search(ABAIKAN, teks.lower())
 
 def cari_db(db, kode, nomor, tahun):
     j = {x['id']: x['kode'] for x in db['jenis_peraturan']}
@@ -92,24 +95,52 @@ def proses_item_djp(db, it, hasil):
         elif m: print('  !', m['gagal'])
     except Exception as e: print('  ! gagal', it.get('href'), e)
 
-def pantau(db, st, habis, hasil):
-    """Setelah penyisiran selesai: tiap jalan cukup periksa halaman terbaru tiap jenis di pajak.go.id
-    dan dua halaman pertama JDIH tahun berjalan, untuk peraturan yang baru terbit."""
-    print('Mode pantau: memeriksa peraturan terbaru', flush=True)
-    import lengkapi as LK
-    for tipe in (djp.TIPE if LK.djp_hidup() else []):
-        if habis(): return
-        try: items, _ = djp.daftar(tipe)
-        except Exception as e: print('  ! daftar gagal', tipe, e); continue
-        for it in items: proses_item_djp(db, it, hasil)
-    th = dt.date.today().year
-    for hal in (1, 2):
-        try: kartu, _ = jdih.daftar_tahun(th, hal)
-        except Exception as e: print('  ! JDIH gagal', e); break
+MAKS_HAL_PANTAU = 400  # seluruh daftar JDIH tahun berjalan dibaca tiap jalan (2026: 22 halaman @10 dokumen, ±1 menit)
+
+def dikenal(db, slug_, teks):
+    """Dokumen JDIH ini sudah ada di database (lengkap), sudah antre di inbox, atau memang tidak relevan."""
+    if not perlu({'judul': teks}): return True
+    k = KODE.normalisasi(teks) or KODE.normalisasi(slug_.replace('-', ' '))
+    if not k: return False
+    return bool(sudah_lengkap(db, k[0], k[1], k[2]) or os.path.exists(os.path.join(INBOX, slug(k[0], k[1], k[2]), 'meta.json')))
+
+def pantau_jdih(db, habis, hasil, tahun=None, maks=MAKS_HAL_PANTAU):
+    """Baca daftar JDIH tahun tertentu sebanyak `maks` halaman. Tidak berhenti di halaman yang 'sudah dikenal':
+    urutan daftar JDIH tidak mengikuti waktu unggah, peraturan bertanggal lama yang baru diunggah bisa muncul jauh
+    di bawah (mis. PMK 60/2026 dan KMK harga ekspor bea keluar 2026 yang terlewat oleh pantauan 2 halaman)."""
+    th = tahun or dt.date.today().year
+    n = 0
+    for hal in range(1, maks + 1):
+        if habis(): break
+        try: kartu, berikut = jdih.daftar_tahun(th, hal)
+        except Exception as e: print('  ! JDIH gagal', th, hal, e); break
+        if not kartu: break
+        n += sum(1 for s_, t_ in kartu if not dikenal(db, s_, t_))
         for slug_, teks in kartu: proses_jdih(db, slug_, teks, hasil)
+        if not berikut: break
+    print(f'  JDIH {th}: {hal} halaman dibaca, {n} dokumen relevan belum ada', flush=True)
+
+def pantau(db, st, habis, hasil, halaman=MAKS_HAL_PANTAU):
+    """Mode pantau: seluruh daftar JDIH Kemenkeu tahun berjalan (dan tahun lalu pada Januari-Februari, untuk
+    peraturan bertanggal akhir tahun yang baru diunggah).
+    Daftar API pajak.go.id tidak dipakai lagi secara bawaan: robots.txt pajak.go.id melarang akses otomatis ke
+    /api/, dan sejak 27-12-2026 server GitHub tidak dilayani. Set DJP_API=1 untuk memakainya lagi."""
+    print('Mode pantau: memeriksa peraturan terbaru', flush=True)
+    if os.environ.get('DJP_API') == '1':
+        import lengkapi as LK
+        for tipe in (djp.TIPE if LK.djp_hidup() else []):
+            if habis(): return
+            try: items, _ = djp.daftar(tipe)
+            except Exception as e: print('  ! daftar gagal', tipe, e); continue
+            for it in items: proses_item_djp(db, it, hasil)
+    hari = dt.date.today()
+    pantau_jdih(db, habis, hasil, hari.year, halaman)
+    if hari.month <= 2 and not habis(): pantau_jdih(db, habis, hasil, hari.year - 1, halaman)
 
 def tarik_djp(db, st, habis, hasil):
     """Tahap 1: semua peraturan di pajak.go.id (UU, PP, Perpres, PMK, KMK, PER Dirjen Pajak), terbaru dulu."""
+    if os.environ.get('DJP_API') != '1':
+        print('pajak.go.id (API) dilewati: set DJP_API=1 untuk memakainya', flush=True); return
     if st.get('djp_pembaca', 1) < djp.PEMBACA:
         # pembaca naskah diperbarui: sisir ulang daftar pajak.go.id; yang sudah lengkap tetap dilewati
         st['djp'] = {}; st['djp_pembaca'] = djp.PEMBACA; st['selesai'] = False
@@ -137,13 +168,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--menit', type=float, default=300); ap.add_argument('--jenis', default='')
     ap.add_argument('--dari', type=int, default=0); ap.add_argument('--maks', type=int, default=0)
+    ap.add_argument('--halaman', type=int, default=MAKS_HAL_PANTAU, help='batas halaman JDIH per tahun pada mode pantau')
+    ap.add_argument('--sisir-ulang', default='', help='tahun JDIH yang disisir ulang sekali jalan, mis. 2019-2025 atau 2021,2023')
     a = ap.parse_args()
     batas = time.time() + a.menit * 60
     db = muat(DB, None); st = muat(STATUS, {'jumlah': 0})
     hasil = []
     def habis(): return time.time() > batas or (a.maks and len(hasil) >= a.maks)
     if st.get('tahap') == 'pantau' and st.get('djp_pembaca', 1) >= djp.PEMBACA and not a.jenis:
-        pantau(db, st, habis, hasil)
+        pantau(db, st, habis, hasil, a.halaman)
+        # sisir ulang tahun-tahun lalu: menangkap peraturan yang diunggah ke JDIH setelah penyisiran awal selesai
+        for bag in filter(None, a.sisir_ulang.split(',')):
+            d1, _, d2 = bag.partition('-')
+            for th in range(int(d2 or d1), int(d1) - 1, -1):
+                if habis(): break
+                pantau_jdih(db, habis, hasil, th, 400)
         # sisa waktu: lengkapi teks pasal yang belum ada (pajak.go.id, PDF, atau OCR untuk naskah pindaian)
         import lengkapi
         lengkapi.lengkapi(db, st, habis); simpan(STATUS, st)

@@ -264,7 +264,7 @@ html[data-theme=dark] .bs.chg{background:#3a2f0e;color:#f4cf5b}html[data-theme=d
   <div class="mini"><button type="button" id="nwM1"><small id="nwM1k"></small><b id="nwM1v"></b></button><button type="button" id="nwM2"><small id="nwM2k"></small><b id="nwM2v"></b></button></div></div>
  <div class="sbar" id="sBar" role="button" tabindex="0" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span id="sBarT"></span><em id="sBarF"></em><button type="button" class="sbx" id="sBarX" aria-label="Hapus pencarian dan filter" hidden></button></div>
  <div class="lh"><b id="resT">Hasil pencarian</b><button type="button" id="sortBtn">Urut: <b id="sortV"></b></button></div>
- <div class="lgd" aria-label="Keterangan status"><span><i class="dot"></i>Berlaku</span><span><i class="dot chg"></i>Diubah</span><span><i class="dot rev"></i>Dicabut</span><span><i class="dot fut"></i>Belum berlaku</span></div>
+ <div class="lgd" aria-label="Keterangan status"><span><i class="dot"></i>Berlaku</span><span><i class="dot chg"></i>Diubah</span><span><i class="dot rev"></i>Tidak berlaku</span><span><i class="dot fut"></i>Belum berlaku</span></div>
  <div class="scr" id="scr0"><div class="list" id="res"></div><p class="demo">Data uji · cocokkan dengan naskah resmi di JDIH sebelum dipakai</p></div>
 </article>
 
@@ -2181,7 +2181,7 @@ function build(src){
  I.pand={};(d.panduan||[]).forEach(x=>I.pand[x.topik_id]=x);
  /* status otomatis — urutan prioritas sesuai rancangan */
  d.peraturan.forEach(p=>{const inc=(I.rTo[p.id]||[]).map(r=>r.jenis_relasi);
-  p.status=inc.includes('MENCABUT')?'Dicabut':(p.tgl_berlaku&&p.tgl_berlaku>today)?'Belum berlaku':inc.includes('MENCABUT_SEBAGIAN')?'Berlaku sebagian':inc.includes('MENGUBAH')?'Berlaku (diubah)':'Berlaku';
+  p.status=(inc.includes('MENCABUT')||p.sebab_tb)?'Tidak berlaku':(p.tgl_berlaku&&p.tgl_berlaku>today)?'Belum berlaku':inc.includes('MENCABUT_SEBAGIAN')?'Berlaku sebagian':inc.includes('MENGUBAH')?'Berlaku (diubah)':'Berlaku';
   const tops=(I.ptop[p.id]||[]).map(t=>I.top[t]).filter(Boolean);p._tops=tops;
   p._root=[...new Set(tops.map(t=>t.induk_id||t.id))];
   p._doc=' '+norm([p.nomor_lengkap,p.singkatan,p.judul,p._j.nama,tops.map(t=>t.nama).join(' '),(I.tags[p.id]||[]).join(' '),p.nomor&&p.tahun?`${p.nomor} ${p.tahun}`:''].join(' '))+' ';
@@ -2189,7 +2189,7 @@ function build(src){
  DB=d;IX=I;
 }
 const per=id=>IX.per[id];
-const stCls=s=>s==='Berlaku'?'':s==='Berlaku (diubah)'?'chg':s==='Berlaku sebagian'?'part':s==='Dicabut'?'rev':'fut';
+const stCls=s=>s==='Berlaku'?'':s==='Berlaku (diubah)'?'chg':s==='Berlaku sebagian'?'part':s==='Tidak berlaku'?'rev':'fut';
 const yr=p=>p.tahun||0;
 const sortH=(a,b)=>a._j.tingkat_hierarki-b._j.tingkat_hierarki||yr(b)-yr(a)||a.id-b.id;
 const sortN=(a,b)=>yr(b)-yr(a)||b.id-a.id;
@@ -2228,7 +2228,7 @@ function search(q,f){
  const sets=qSets(q);let out=[];const IH=idxHits(sets);
  DB.peraturan.forEach(p=>{
   if(f.top&&!p._root.includes(f.top))return;
-  if(f.st==='berlaku'&&(p.status==='Dicabut'||p.status==='Belum berlaku'))return;
+  if(f.st==='berlaku'&&(p.status==='Tidak berlaku'||p.status==='Belum berlaku'))return;
   if(f.jn.length&&!f.jn.includes(p._j.kode))return;
   if(f.yr&&yr(p)!==f.yr)return;
   if(!sets.length){out.push({p,s:0,h:[]});return}
@@ -2242,7 +2242,7 @@ function search(q,f){
   const tk=norm(q).split(' '),exact=tk.includes(String(p.nomor))&&(tk.includes(p._j.kode.toLowerCase())||!!p.tahun)&&(!p.tahun||tk.includes(String(p.tahun)));
   const jw=norm(p.judul||'').split(' ').length,fokus=jdAll?40*Math.min(1,tk.length/Math.max(1,jw))+(norm(p.judul||'')===norm(q)?100:0):0;
   const sk=(exact?1000:0)+(frasa?500:jdAll?300:t?150:0)+fokus+(rgAll?80:0)+(h.length?40+Math.min(h.length,20):ix?30:0)
-   +(p.status==='Dicabut'||p.status==='Belum berlaku'?0:6)+(12-p._j.tingkat_hierarki)*.3+(yr(p)||0)/1e4;
+   +(p.status==='Tidak berlaku'||p.status==='Belum berlaku'?0:6)+(12-p._j.tingkat_hierarki)*.3+(yr(p)||0)/1e4;
   out.push({p,s:sk,h,ix});
  });
  if(f.sort==='terbaru'||(!sets.length&&f.sort==='relevansi'))out.sort((a,b)=>tglP(b.p).localeCompare(tglP(a.p))||sortN(a.p,b.p));else if(f.sort==='hierarki')out.sort((a,b)=>sortH(a.p,b.p));else out.sort((a,b)=>b.s-a.s||sortH(a.p,b.p));
@@ -2466,7 +2466,7 @@ function renderPick(){
  if(pkMode==='yr'){const ys=[...new Set(DB.peraturan.map(yr).filter(Boolean))].sort((a,b)=>b-a);$('pkC').textContent='Filter';$('pkT').textContent='Tahun peraturan';$('pkR').hidden=true;
   $('pkO').innerHTML=[0,...ys].map(y=>`<button role="radio" aria-checked="${S.yr===y}" data-v="${y}"><span><b>${y||'Semua tahun'}</b><small>${y?DB.peraturan.filter(p=>yr(p)===y).length+' peraturan':DB.peraturan.length+' peraturan'}</small></span><i class="rad"></i></button>`).join('');return}
  if(pkMode==='st'){$('pkC').textContent='Filter';$('pkT').textContent='Status peraturan';$('pkR').hidden=true;
-  $('pkO').innerHTML=[['berlaku','Hanya berlaku','Berlaku, Berlaku (diubah), Berlaku sebagian'],['semua','Semua status','Termasuk yang Dicabut dan Belum berlaku']].map(o=>`<button role="radio" aria-checked="${S.st===o[0]}" data-v="${o[0]}"><span><b>${o[1]}</b><small>${o[2]}</small></span><i class="rad"></i></button>`).join('')}
+  $('pkO').innerHTML=[['berlaku','Hanya berlaku','Berlaku, Berlaku (diubah), Berlaku sebagian'],['semua','Semua status','Termasuk yang Tidak berlaku dan Belum berlaku']].map(o=>`<button role="radio" aria-checked="${S.st===o[0]}" data-v="${o[0]}"><span><b>${o[1]}</b><small>${o[2]}</small></span><i class="rad"></i></button>`).join('')}
  else{$('pkC').textContent='Filter · boleh lebih dari satu';$('pkT').textContent='Jenis peraturan';$('pkR').hidden=false;
   const used=new Set(DB.peraturan.map(p=>p._j.kode));
   $('pkO').innerHTML=DB.jenis_peraturan.filter(j=>used.has(j.kode)).map(j=>`<button role="checkbox" aria-checked="${S.jn.includes(j.kode)}" data-v="${j.kode}"><span><b>${j.kode}</b><small>${esc(j.nama)} · ${DB.peraturan.filter(p=>p._j.kode===j.kode).length} peraturan</small></span><i class="rad chk"></i></button>`).join('')}
@@ -2491,9 +2491,9 @@ const TPREM={PPh:['setor','lapor','op','badan'],'PPN & PPnBM':['ppn'],KUP:['op',
 const tglS=t=>{if(!t)return'';const d=new Date(t+'T00:00');return isNaN(d)?'':`${d.getDate()} ${BLN[d.getMonth()].slice(0,3)} ${d.getFullYear()}`};
 function tpHero(){const r=IX.top[S.topSel]||ROOTS()[0];if(!r)return;const kids=IX.kids[r.id]||[],ids=new Set([r.id,...kids.map(k=>k.id)]);
  const regs=DB.peraturan.filter(p=>(IX.ptop[p.id]||[]).some(t=>ids.has(t))||(p._root||[]).includes(r.id));
- const nB=regs.filter(p=>p.status==='Berlaku').length,nU=regs.filter(p=>p.status==='Berlaku (diubah)').length,nC=regs.filter(p=>p.status==='Dicabut').length,nT=regs.length;
+ const nB=regs.filter(p=>p.status==='Berlaku').length,nU=regs.filter(p=>p.status==='Berlaku (diubah)').length,nC=regs.filter(p=>p.status==='Tidak berlaku').length,nT=regs.length;
  const seg=(n,c)=>n?`<i class="${c}" style="flex:${n}"></i>`:'';
- const stat=[nB&&`<i class="tdt b"></i>${nB} berlaku`,nU&&`<i class="tdt u"></i>${nU} diubah`,nC&&`<i class="tdt c"></i>${nC} dicabut`].filter(Boolean).join(' ');
+ const stat=[nB&&`<i class="tdt b"></i>${nB} berlaku`,nU&&`<i class="tdt u"></i>${nU} diubah`,nC&&`<i class="tdt c"></i>${nC} tidak berlaku`].filter(Boolean).join(' ');
  $('tpBig').innerHTML=`${esc(r.nama)}<small class="nwj">${esc(TPN[r.nama]||r.nama)} · ${kids.length} subtopik</small>`+
   (nT?`<span class="tpst"><span class="tps">${nT} peraturan ${stat}</span></span>`:'');
  $('tpBig').onclick=()=>{const k=kids[0];if(k)openGuide(k.id,1)};
@@ -2502,7 +2502,7 @@ function tpHero(){const r=IX.top[S.topSel]||ROOTS()[0];if(!r)return;const kids=I
  $('tpM1v').textContent=nw?short(nw):'—';$('tpM1').onclick=nw?()=>openPasal(nw.id,null,1):null;
  const rl=remAll().filter(x=>(TPREM[r.nama]||[]).includes(x.id)),f=rl[0];
  const L=LAST&&LAST.g&&ids.has(LAST.g)?LAST:null;
- const uu=regs.filter(p=>p._j&&p._j.kode==='UU'&&p.status!=='Dicabut').sort((a,b)=>tglP(b).localeCompare(tglP(a)))[0];
+ const uu=regs.filter(p=>p._j&&p._j.kode==='UU'&&p.status!=='Tidak berlaku').sort((a,b)=>tglP(b).localeCompare(tglP(a)))[0];
  if(f){const RS={setor:'Setor PPh',lapor:'Lapor SPT Masa',ppn:'PPN Masa',op:'SPT Th. OP',badan:'SPT Th. Badan'};$('tpM2k').textContent=`Batas · ${sisa(f.hari).toLowerCase()}`;$('tpM2v').textContent=`${RS[f.id]||f.t} · ${f.d.getDate()} ${BLN[f.d.getMonth()].slice(0,3)}`;$('tpM2').onclick=()=>openRemList(rl,0)}
  else if(L){$('tpM2k').textContent='Terakhir dibaca';$('tpM2v').textContent=IX.top[L.g].nama;$('tpM2').onclick=()=>{openGuide(L.g,1);CF.pos=Math.min(L.pos||0,CF.a.length-1);cfLayout()}}
  else if(uu){$('tpM2k').textContent='Dasar undang-undang';$('tpM2v').textContent=short(uu);$('tpM2').onclick=()=>openPasal(uu.id,null,1)}
@@ -3457,7 +3457,7 @@ function cfLompat(d){const h=cfHits().a;if(!h.length){if(dQ)toast('Kata ini tida
 const bmP=(pid,ps)=>BM.some(b=>b.id===pid&&b.ps===ps);
 /* tahun pajak: dari data (tahun_pajak) atau diturunkan dari tanggal berlaku & peraturan pencabutnya */
 function tpOf(p){if(p.tahun_pajak)return p.tahun_pajak;if(TP[p.id])return TP[p.id];const y=d=>d?+String(d).slice(0,4):null;
- const a=y(p.tgl_berlaku)||y(p.tgl_ditetapkan)||p.tahun;let b=null;if(p.status==='Dicabut'){const r=(IX.rTo[p.id]||[]).find(r=>r.jenis_relasi==='MENCABUT'),q=r&&per(r.dari_id);if(q)b=y(q.tgl_berlaku)||y(q.tgl_ditetapkan)||q.tahun}return[a,b]}
+ const a=y(p.tgl_berlaku)||y(p.tgl_ditetapkan)||p.tahun;let b=null;if(p.status==='Tidak berlaku'){const r=(IX.rTo[p.id]||[]).find(r=>r.jenis_relasi==='MENCABUT'),q=r&&per(r.dari_id);if(q)b=y(q.tgl_berlaku)||y(q.tgl_ditetapkan)||q.tahun}return[a,b]}
 /* tanggal mulai berlaku saja yang ditampilkan; ditetapkan & diundangkan tetap disimpan dan dipakai untuk menghitungnya */
 function tglBerlaku(p){const k=(p.ket_berlaku||'').toLowerCase(),du=p.tgl_diundangkan,dt=p.tgl_ditetapkan;
  if(p.tgl_berlaku)return{t:p.tgl_berlaku};
@@ -3466,12 +3466,15 @@ function tglBerlaku(p){const k=(p.ket_berlaku||'').toLowerCase(),du=p.tgl_diunda
  if(/diundangkan/.test(k))return du?{t:du}:{n:'sejak diundangkan, tanggal belum tercatat'};
  if(/ditetapkan/.test(k)&&dt)return{t:dt};
  if(du)return{t:du};if(dt)return{t:dt,n:'perkiraan'};return{}}
-function tpLabel(p){const[a,b]=tpOf(p);if(!a)return'—';const st=p.status==='Belum berlaku';return st?`mulai ${a}`:`${a} – ${b?b:'sekarang'}`}
+function sebabTb(p){if(p.status!=='Tidak berlaku')return'';
+ const rs=(IX.rTo[p.id]||[]).filter(r=>r.jenis_relasi==='MENCABUT').map(r=>per(r.dari_id)).filter(Boolean);
+ if(rs.length)return'Dicabut oleh '+rs.map(q=>q.nomor_lengkap).join(', ');return p.ket_tb||'Tidak berlaku'}
+function tpLabel(p){const[a,b]=tpOf(p);if(!a)return'—';const st=p.status==='Belum berlaku';return st?`mulai ${a}`:`${a} – ${b?b:(p.status==='Tidak berlaku'?'tidak tercatat':'sekarang')}`}
 function cfSumCard(i){
  const p=per(CF.pid),r=IX.ring[p.id],tg=IX.tags[p.id]||[],inst=(DB.instansi.find(x=>x.id===p.instansi_id)||{}).nama||'—',ps=CF.a.slice(1),np=ps.length,on=BM.some(b=>b.id===p.id&&!b.ps);
  const adaTrf=ps.slice(-2).some(x=>{const t=x.isi||'';return /berupa tabel panjang/.test(t.slice(-160))||lampMulai(t)>=0});
  const rw=riwayat(p),tr=turunan(p),lp=(DB.lampiran||[]).filter(l=>l.peraturan_id===p.id),k=kalkFor(p),re=CF.re;
- const tb=tglBerlaku(p),info=[['Status',p.status],['Tahun pajak',tpLabel(p)],['Berlaku',(tb.t?fmtD(tb.t)+(tb.n?' ('+tb.n+')':''):tb.n||'—')+(rinciB(p).length?' · bertahap':'')]];
+ const tb=tglBerlaku(p),sb=sebabTb(p),info=[['Status',p.status],...(sb?[['Sebab',sb]]:[]),['Tahun pajak',tpLabel(p)],['Berlaku',(tb.t?fmtD(tb.t)+(tb.n?' ('+tb.n+')':''):tb.n||'—')+(rinciB(p).length?' · bertahap':'')]];
  const hits=re?ps.map((x,j)=>[j+1,countHits(x.isi,re)]).filter(h=>h[1]):[];
  const sec=(t,h)=>h?`<div class="sec">${t}</div>${h}`:'';
  const el=document.createElement('section');el.className='cf sum';el.dataset.i=i;el.setAttribute('aria-roledescription','slide');el.setAttribute('aria-label','Ringkasan '+p.nomor_lengkap);
@@ -3736,7 +3739,7 @@ const FMKO=['pbb','meterai','bc','keberatan','bayar','daftar','periksa'];
 function fmKat(x){const t=norm(x.judul+' '+(x.kelompok||''));for(const k of FMKO){const r=FMK.find(z=>z[0]===k);if(r[2].test(t))return k}return 'lain'}
 /* halaman daftar isi lampiran (judul berisi beberapa "contoh format") bukan formulir */
 /* formulir hanya dari peraturan yang masih berlaku: bila peraturannya dicabut, formulirnya tidak ditampilkan */
-function fmSemua(){return (DB.lampiran||[]).filter(l=>l.file&&l.jenis!=='naskah'&&(per(l.peraturan_id)||{}).status!=='Dicabut'&&!((String(l.judul||'').match(/(contoh\s+)?format\b/gi)||[]).length>1||/,\s*contoh\s+format\b/i.test(l.judul||'')))}
+function fmSemua(){return (DB.lampiran||[]).filter(l=>l.file&&l.jenis!=='naskah'&&(per(l.peraturan_id)||{}).status!=='Tidak berlaku'&&!((String(l.judul||'').match(/(contoh\s+)?format\b/gi)||[]).length>1||/,\s*contoh\s+format\b/i.test(l.judul||'')))}
 const FM={k:'semua'};
 function fmNo(p){const n=String(p.nomor_lengkap||'');const m=n.match(/^(\w+)\s+(\d+)\s+Tahun\s+(\d{4})$/i);return m?`${m[1]} ${m[2]}/${m[3]}`:n}
 function fmHal(x){const m=String(x.halaman||'').match(/(\d+)\s*[–-]\s*(\d+)/);if(m)return(+m[2]-+m[1]+1)+' halaman';const n=String(x.halaman||'').match(/(\d+)/);return n?'1 halaman':''}
@@ -3857,7 +3860,7 @@ const DISC_KEY='dbpp.disclaimer.v2';
 const DISC=[
  ['Bukan aplikasi pemerintah','Aplikasi ini dibuat secara independen dan tidak berafiliasi dengan, tidak mewakili, dan tidak didukung oleh Direktorat Jenderal Pajak, Kementerian Keuangan, atau instansi pemerintah lainnya. Peraturan dan berita bersumber dari situs resmi pemerintah: jdih.kemenkeu.go.id, peraturan.bpk.go.id, dan pajak.go.id.'],
  ['Bukan naskah resmi','Teks yang berkekuatan hukum adalah naskah yang diundangkan dan dimuat di JDIH Kemenkeu, JDIH BPK, pajak.go.id, atau JDIH Pemda. Selalu cocokkan dengan naskah resmi di situs tersebut sebelum mengutip atau mengambil keputusan.'],
- ['Status dihitung dari relasi','Status berlaku dihitung otomatis dari relasi mengubah, mencabut, dan melaksanakan yang sudah diinput. Bila ada peraturan baru yang belum masuk database, status bisa tertinggal.'],
+ ['Status dihitung dari relasi','Status berlaku dihitung otomatis dari relasi mengubah, mencabut, dan melaksanakan yang sudah diinput, ditambah status di JDIH Kemenkeu dan peraturan yang bersifat einmalig. Sebab tidak berlaku tertulis di kartu Ringkasan. Bila ada peraturan baru yang belum masuk database, status bisa tertinggal.'],
  ['Ringkasan bukan nasihat pajak','Ringkasan, tag, dan catatan adalah tafsiran pribadi, bukan pendapat resmi DJP dan bukan nasihat pajak. Untuk kasus yang rumit, konsultasikan dengan konsultan pajak atau DJP.'],
  ['Cakupan pajak pusat','Database ini memuat peraturan pajak pusat. Ketentuan PBB-P2 yang diatur Perda masing-masing kabupaten/kota belum dicakup.'],
  ['Kelengkapan data','Database diperbarui otomatis dari sumber resmi, tetapi bisa tertinggal atau belum lengkap: sebagian peraturan belum memiliki teks pasal, dan riwayat perubahan dapat belum mencakup semua relasi.'],
@@ -3868,7 +3871,8 @@ const GLOS=[
  ['Berlaku','Peraturan berlaku dan belum pernah diubah atau dicabut menurut data di aplikasi.'],
  ['Berlaku (diubah)','Peraturan masih berlaku, tetapi sebagian ketentuannya sudah diubah oleh peraturan lain. Baca bersama perubahannya di bagian Riwayat pada kartu Ringkasan.'],
  ['Berlaku sebagian','Sebagian pasal dicabut oleh peraturan lain; pasal lainnya masih berlaku.'],
- ['Dicabut','Peraturan dinyatakan tidak berlaku oleh peraturan lain, biasanya di ketentuan penutup ("dicabut dan dinyatakan tidak berlaku").'],
+ ['Tidak berlaku','Peraturan sudah tidak berlaku. Sebabnya tertulis di kotak status kartu Ringkasan: dicabut oleh peraturan lain (biasanya di ketentuan penutup, "dicabut dan dinyatakan tidak berlaku"), einmalig, atau sebab lain.'],
+ ['Einmalig','Berlaku satu kali saja: diterbitkan untuk satu peristiwa, proyek, atau jangka waktu tertentu, dan otomatis selesai setelah itu tanpa perlu dicabut.'],
  ['Belum berlaku','Peraturan sudah ditetapkan tetapi tanggal berlakunya masih di masa depan.'],
  ['Mengubah / Mencabut','Hubungan antar-peraturan yang mengubah status peraturan tujuan. Diisi dari ketentuan penutup peraturan baru.'],
  ['Melaksanakan','Peraturan A adalah aturan pelaksana dari B, misalnya PMK yang melaksanakan PP. Diisi dari bagian "Mengingat" dan pasal delegasi. Tampil di bagian Aturan pelaksana pada kartu Ringkasan.'],

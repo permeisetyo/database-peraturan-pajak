@@ -195,6 +195,36 @@ def terapkan_status_jdih(db):
         p['dicabut_oleh_jdih'] = x.get('dicabut_oleh') or []
     return n
 
+TIDAK_BERLAKU = os.path.join(ROOT, 'data', 'tidak_berlaku.json')
+
+def terapkan_tidak_berlaku(db):
+    """Peraturan yang tidak berlaku tanpa dicabut (einmalig, masa berlaku habis, dll.): data/tidak_berlaku.json."""
+    if not os.path.exists(TIDAK_BERLAKU): return 0
+    ss = {re.sub(r'[^a-z0-9]', '', x['nomor'].lower()): x for x in json.load(open(TIDAK_BERLAKU, encoding='utf8'))}
+    n = 0
+    for p in db['peraturan']:
+        x = ss.get(re.sub(r'[^a-z0-9]', '', (p.get('nomor_lengkap') or '').lower()))
+        if not x: continue
+        if p.get('status') != 'Dicabut': n += 1
+        p['status_jdih'] = 'Tidak berlaku'; p['ditinjau'] = False; p['status'] = None
+        p['_tb'] = x
+    return n
+
+def tandai_sebab(db):
+    """Sebab tidak berlaku untuk kartu peraturan. Status internal tetap 'Dicabut' (aplikasi lama), aplikasi menampilkannya
+    sebagai 'Tidak berlaku'. Yang punya relasi MENCABUT: sebab diturunkan aplikasi dari relasi (Dicabut oleh ...)."""
+    dicabut = {r['ke_id'] for r in db['relasi_peraturan'] if r['jenis_relasi'] == 'MENCABUT'}
+    for p in db['peraturan']:
+        tb = p.pop('_tb', None)
+        p.pop('sebab_tb', None); p.pop('ket_tb', None)
+        if p.get('status') != 'Dicabut' or p['id'] in dicabut: continue
+        if tb:
+            p['sebab_tb'], p['ket_tb'] = tb['sebab'], tb['ket']
+        elif p.get('dicabut_oleh_jdih'):
+            p['sebab_tb'], p['ket_tb'] = 'dicabut', 'Dicabut oleh ' + ', '.join(p['dicabut_oleh_jdih']) + ' (menurut JDIH Kemenkeu)'
+        else:
+            p['sebab_tb'], p['ket_tb'] = 'dicabut', 'Dicabut (peraturan pencabutnya belum tercatat di aplikasi)'
+
 def tetapkan_status(db):
     """Status peraturan yang belum ditinjau diturunkan dari relasi: dicabut > diubah > berlaku.
     Peraturan yang sudah ditinjau manual tidak disentuh."""
@@ -498,7 +528,10 @@ def main():
     if nk: print(f'Relasi/status dikoreksi: {nk} peraturan')
     nj = terapkan_status_jdih(db)
     if nj: print(f'Status dari JDIH (dicabut): {nj} peraturan')
+    ntb = terapkan_tidak_berlaku(db)
+    if ntb: print(f'Tidak berlaku tanpa dicabut (einmalig dll.): {ntb} peraturan')
     tetapkan_status(db)
+    tandai_sebab(db)
     n = rapikan_semua_pasal()
     grup = {}
     for x in db['pasal']: grup.setdefault(x['peraturan_id'], []).append(x)

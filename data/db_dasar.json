@@ -1,6 +1,6 @@
 {
  "info_db": {
-  "versi": "2026.12.28.0114",
+  "versi": "2026.12.28.0139",
   "diperbarui": "2026-12-28",
   "catatan": "Perbaikan data dan teks pasal"
  },
@@ -2930,7 +2930,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "155/PMK.04/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 85,
@@ -3041,7 +3042,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "155/PMK.04/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 89,
@@ -3152,7 +3154,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "133b/KMK.04/2000"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 93,
@@ -4138,7 +4141,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "133b/KMK.04/2000"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 129,
@@ -5511,7 +5515,8 @@
    "dicabut_oleh_jdih": [
     "18/PMK.010/2012",
     "448/KMK.017/2000"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 179,
@@ -5597,7 +5602,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "448/KMK.017/2000"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 182,
@@ -6745,7 +6751,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "323/KMK.03/2002"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 224,
@@ -6885,7 +6892,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "133/PMK.03/2021"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 229,
@@ -6915,7 +6923,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "4/PMK.03/2021"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 230,
@@ -6945,7 +6954,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "133/PMK.03/2021"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 231,
@@ -7194,7 +7204,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "176/PMK.011/2009"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 240,
@@ -7830,6 +7841,7 @@
    "dicabut_oleh_jdih": [
     "90/PMK.04/2012"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 90/PMK.04/2012 (menurut JDIH Kemenkeu)"
   },
@@ -10211,6 +10223,7 @@
    "dicabut_oleh_jdih": [
     "121/PMK.010/2012"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 121/PMK.010/2012 (menurut JDIH Kemenkeu)"
   },
@@ -10551,6 +10564,7 @@
    "dicabut_oleh_jdih": [
     "153/PMK.010/2010"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 153/PMK.010/2010 (menurut JDIH Kemenkeu)"
   },
@@ -10969,7 +10983,8 @@
    ],
    "dicabut_oleh_jdih": [
     "416/KMK.04/1996"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 377,
@@ -11849,7 +11864,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "83/KMK.03/2002"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 409,
@@ -12110,7 +12126,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "155/PMK.04/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 418,
@@ -13487,7 +13504,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "259/PMK.04/2010"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 468,
@@ -13572,7 +13590,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "259/PMK.04/2010"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 471,
@@ -14754,7 +14773,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "197/PMK.010/2018"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 514,
@@ -15417,7 +15437,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "93/PMK.02/2005"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 538,
@@ -15531,8 +15552,13 @@
    "dicabut_oleh_jdih": [
     "24/PMK.04/2011"
    ],
+   "rantai_jdih": [
+    "24/PMK.04/2011",
+    "111/PMK.04/2013",
+    "PMK 115 Tahun 2024"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 24/PMK.04/2011 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 24/PMK.04/2011 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 115 Tahun 2024 (24/PMK.04/2011 → 111/PMK.04/2013 → PMK 115 Tahun 2024)"
   },
   {
    "id": 542,
@@ -16030,7 +16056,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "155/PMK.04/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 560,
@@ -17409,7 +17436,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "PMK 81 Tahun 2024"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 610,
@@ -17521,6 +17549,7 @@
    "dicabut_oleh_jdih": [
     "123/PMK.01/2012"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 123/PMK.01/2012 (menurut JDIH Kemenkeu)"
   },
@@ -18345,6 +18374,7 @@
    "dicabut_oleh_jdih": [
     "12/PMK.02/2014"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 12/PMK.02/2014 (menurut JDIH Kemenkeu)"
   },
@@ -18487,6 +18517,7 @@
    "dicabut_oleh_jdih": [
     "225/PMK.05/2020"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 225/PMK.05/2020 (menurut JDIH Kemenkeu)"
   },
@@ -20763,7 +20794,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "93/PMK.02/2005"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 732,
@@ -21036,7 +21068,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "490/KMK.04/1995"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 742,
@@ -21176,7 +21209,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "197/PMK.010/2018"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 747,
@@ -21234,8 +21268,14 @@
    "dicabut_oleh_jdih": [
     "27/PMK.08/2007"
    ],
+   "rantai_jdih": [
+    "27/PMK.08/2007",
+    "209/PMK.08/2009",
+    "149/PMK.08/2018",
+    "PMK 114 Tahun 2023"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 27/PMK.08/2007 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 27/PMK.08/2007 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 114 Tahun 2023 (27/PMK.08/2007 → 209/PMK.08/2009 → 149/PMK.08/2018 → PMK 114 Tahun 2023)"
   },
   {
    "id": 749,
@@ -21267,6 +21307,7 @@
    "dicabut_oleh_jdih": [
     "23/PMK.010/2017"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 23/PMK.010/2017 (menurut JDIH Kemenkeu)"
   },
@@ -21491,7 +21532,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "155/PMK.04/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 758,
@@ -22120,7 +22162,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "53/PMK.011/2007"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 781,
@@ -22177,7 +22220,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "53/PMK.011/2007"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 783,
@@ -22511,6 +22555,7 @@
    "dicabut_oleh_jdih": [
     "PMK 92 Tahun 2025"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh PMK 92 Tahun 2025 (menurut JDIH Kemenkeu)"
   },
@@ -22624,7 +22669,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "213/PMK.03/2018"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 799,
@@ -23477,6 +23523,7 @@
    "dicabut_oleh_jdih": [
     "333/KMK.01/2000"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 333/KMK.01/2000 (menurut JDIH Kemenkeu)"
   },
@@ -23835,7 +23882,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "488/KMK.05/1996"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 843,
@@ -25213,7 +25261,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "176/PMK.011/2009"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 893,
@@ -25814,7 +25863,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "200/KMK.05/2000"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 915,
@@ -27599,8 +27649,12 @@
     "11/PMK.010/2011",
     "74/PMK.010/2007"
    ],
+   "rantai_jdih": [
+    "53/PMK.010/2012",
+    "197/PMK.010/2018"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 53/PMK.010/2012, 11/PMK.010/2011, 74/PMK.010/2007 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 53/PMK.010/2012, 11/PMK.010/2011, 74/PMK.010/2007 (menurut JDIH Kemenkeu); pengaturan terbaru: 197/PMK.010/2018 (53/PMK.010/2012 → 197/PMK.010/2018)"
   },
   {
    "id": 981,
@@ -27659,7 +27713,8 @@
     "197/PMK.010/2018",
     "137/PMK.01/2016",
     "152/PMK.010/2012"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 983,
@@ -27746,7 +27801,8 @@
    "dicabut_oleh_jdih": [
     "197/PMK.010/2018",
     "152/PMK.010/2012"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 986,
@@ -28319,7 +28375,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "PMK 81 Tahun 2024"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1007,
@@ -28731,7 +28788,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "611/KMK.04/1994"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1022,
@@ -28852,7 +28910,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "155/PMK.04/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1026,
@@ -29431,7 +29490,8 @@
    ],
    "dicabut_oleh_jdih": [
     "15/PMK.03/2012"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1047,
@@ -29877,7 +29937,8 @@
    ],
    "dicabut_oleh_jdih": [
     "176/PMK.011/2009"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1063,
@@ -29993,7 +30054,8 @@
    "dicabut_oleh_jdih": [
     "259/PMK.04/2010",
     "108a/KMK.01/1999"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1067,
@@ -30539,7 +30601,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "259/PMK.04/2010"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1087,
@@ -31223,8 +31286,12 @@
    "dicabut_oleh_jdih": [
     "96/PMK.06/2007"
    ],
+   "rantai_jdih": [
+    "96/PMK.06/2007",
+    "111/PMK.06/2016"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 96/PMK.06/2007 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 96/PMK.06/2007 (menurut JDIH Kemenkeu); pengaturan terbaru: 111/PMK.06/2016 (96/PMK.06/2007 → 111/PMK.06/2016)"
   },
   {
    "id": 1112,
@@ -31697,6 +31764,7 @@
    "dicabut_oleh_jdih": [
     "128/PMK.02/2016"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 128/PMK.02/2016 (menurut JDIH Kemenkeu)"
   },
@@ -32247,8 +32315,12 @@
    "dicabut_oleh_jdih": [
     "222/PMK.010/2008"
    ],
+   "rantai_jdih": [
+    "222/PMK.010/2008",
+    "23/PMK.010/2017"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 222/PMK.010/2008 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 222/PMK.010/2008 (menurut JDIH Kemenkeu); pengaturan terbaru: 23/PMK.010/2017 (222/PMK.010/2008 → 23/PMK.010/2017)"
   },
   {
    "id": 1149,
@@ -32606,7 +32678,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "600/KMK.04/1994"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1162,
@@ -33376,6 +33449,7 @@
    "dicabut_oleh_jdih": [
     "225/PMK.05/2020"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 225/PMK.05/2020 (menurut JDIH Kemenkeu)"
   },
@@ -34505,6 +34579,7 @@
    "dicabut_oleh_jdih": [
     "23/PMK.010/2017"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 23/PMK.010/2017 (menurut JDIH Kemenkeu)"
   },
@@ -35111,7 +35186,8 @@
    ],
    "dicabut_oleh_jdih": [
     "96/PMK.03/2009"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1253,
@@ -38638,7 +38714,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "243/PMK.03/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1382,
@@ -39080,6 +39157,7 @@
    "dicabut_oleh_jdih": [
     "243/PMK.04/2011"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 243/PMK.04/2011 (menurut JDIH Kemenkeu)"
   },
@@ -39331,8 +39409,12 @@
    "dicabut_oleh_jdih": [
     "382/KMK.04/1989"
    ],
+   "rantai_jdih": [
+    "382/KMK.04/1989",
+    "599/KMK.04/1994"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 382/KMK.04/1989 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 382/KMK.04/1989 (menurut JDIH Kemenkeu); pengaturan terbaru: 599/KMK.04/1994 (382/KMK.04/1989 → 599/KMK.04/1994)"
   },
   {
    "id": 1407,
@@ -40073,7 +40155,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "259/PMK.04/2010"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1434,
@@ -40218,7 +40301,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "200/KMK.05/2000"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1439,
@@ -41536,8 +41620,12 @@
    "dicabut_oleh_jdih": [
     "122/PMK.06/2007"
    ],
+   "rantai_jdih": [
+    "122/PMK.06/2007",
+    "102/PMK.06/2017"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 122/PMK.06/2007 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 122/PMK.06/2007 (menurut JDIH Kemenkeu); pengaturan terbaru: 102/PMK.06/2017 (122/PMK.06/2007 → 102/PMK.06/2017)"
   },
   {
    "id": 1487,
@@ -42113,7 +42201,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "PMK 81 Tahun 2024"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1508,
@@ -45706,7 +45795,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "213/PMK.03/2018"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1640,
@@ -47683,7 +47773,8 @@
    "n_pasal": 1,
    "dicabut_oleh_jdih": [
     "488/KMK.05/1996"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1712,
@@ -48292,7 +48383,8 @@
    ],
    "dicabut_oleh_jdih": [
     "174/KMK.03/2004"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1734,
@@ -49694,7 +49786,8 @@
    "dicabut_oleh_jdih": [
     "213/PMK.03/2018",
     "382/KMK.04/1989"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1785,
@@ -49806,7 +49899,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "200/KMK.05/2000"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 1789,
@@ -69304,8 +69398,14 @@
    "dicabut_oleh_jdih": [
     "42/PMK.08/2014"
    ],
+   "rantai_jdih": [
+    "42/PMK.08/2014",
+    "31/PMK.08/2018",
+    "27/PMK.08/2020",
+    "PMK 94 Tahun 2025"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 42/PMK.08/2014 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 42/PMK.08/2014 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 94 Tahun 2025 (42/PMK.08/2014 → 31/PMK.08/2018 → 27/PMK.08/2020 → PMK 94 Tahun 2025)"
   },
   {
    "id": 2572,
@@ -69636,7 +69736,8 @@
    ],
    "dicabut_oleh_jdih": [
     "184/PMK.01/2010"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 2584,
@@ -70306,6 +70407,7 @@
    "dicabut_oleh_jdih": [
     "205/PMK.09/2022"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 205/PMK.09/2022 (menurut JDIH Kemenkeu)"
   },
@@ -71030,8 +71132,12 @@
    "dicabut_oleh_jdih": [
     "157/PMK.04/2009"
    ],
+   "rantai_jdih": [
+    "157/PMK.04/2009",
+    "116/PMK.04/2012"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 157/PMK.04/2009 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 157/PMK.04/2009 (menurut JDIH Kemenkeu); pengaturan terbaru: 116/PMK.04/2012 (157/PMK.04/2009 → 116/PMK.04/2012)"
   },
   {
    "id": 2636,
@@ -71064,7 +71170,8 @@
    ],
    "dicabut_oleh_jdih": [
     "191/PMK.04/2016"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 2637,
@@ -71318,6 +71425,7 @@
    "dicabut_oleh_jdih": [
     "68/PMK.04/2018"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 68/PMK.04/2018 (menurut JDIH Kemenkeu)"
   },
@@ -71696,6 +71804,7 @@
    "dicabut_oleh_jdih": [
     "17/PMK.07/2016"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 17/PMK.07/2016 (menurut JDIH Kemenkeu)"
   },
@@ -72008,6 +72117,7 @@
    "dicabut_oleh_jdih": [
     "94/PMK.04/2018"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 94/PMK.04/2018 (menurut JDIH Kemenkeu)"
   },
@@ -72245,8 +72355,12 @@
    "dicabut_oleh_jdih": [
     "94/PMK.04/2016"
    ],
+   "rantai_jdih": [
+    "94/PMK.04/2016",
+    "161/PMK.04/2022"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 94/PMK.04/2016 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 94/PMK.04/2016 (menurut JDIH Kemenkeu); pengaturan terbaru: 161/PMK.04/2022 (94/PMK.04/2016 → 161/PMK.04/2022)"
   },
   {
    "id": 2681,
@@ -72317,7 +72431,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "PMK 81 Tahun 2024"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 2684,
@@ -72532,7 +72647,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "136/PMK.04/2007"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 2692,
@@ -72567,6 +72683,7 @@
    "dicabut_oleh_jdih": [
     "PMK 106 Tahun 2023"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh PMK 106 Tahun 2023 (menurut JDIH Kemenkeu)"
   },
@@ -73234,6 +73351,7 @@
    "dicabut_oleh_jdih": [
     "205/PMK.04/2020"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 205/PMK.04/2020 (menurut JDIH Kemenkeu)"
   },
@@ -73506,8 +73624,13 @@
    "dicabut_oleh_jdih": [
     "14/PMK.05/2013"
    ],
+   "rantai_jdih": [
+    "14/PMK.05/2013",
+    "188/PMK.05/2017",
+    "102/PMK.05/2020"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 14/PMK.05/2013 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 14/PMK.05/2013 (menurut JDIH Kemenkeu); pengaturan terbaru: 102/PMK.05/2020 (14/PMK.05/2013 → 188/PMK.05/2017 → 102/PMK.05/2020)"
   },
   {
    "id": 2730,
@@ -73989,6 +74112,7 @@
    "dicabut_oleh_jdih": [
     "199/PMK.08/2012"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 199/PMK.08/2012 (menurut JDIH Kemenkeu)"
   },
@@ -74763,8 +74887,13 @@
    "dicabut_oleh_jdih": [
     "94/PMK.02/2011"
    ],
+   "rantai_jdih": [
+    "94/PMK.02/2011",
+    "209/PMK.02/2013",
+    "68/PMK.02/2016"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 94/PMK.02/2011 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 94/PMK.02/2011 (menurut JDIH Kemenkeu); pengaturan terbaru: 68/PMK.02/2016 (94/PMK.02/2011 → 209/PMK.02/2013 → 68/PMK.02/2016)"
   },
   {
    "id": 2778,
@@ -75046,8 +75175,13 @@
    "dicabut_oleh_jdih": [
     "98/PMK.02/2009"
    ],
+   "rantai_jdih": [
+    "98/PMK.02/2009",
+    "155/PMK.02/2010",
+    "82/PMK.02/2016"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 98/PMK.02/2009 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 98/PMK.02/2009 (menurut JDIH Kemenkeu); pengaturan terbaru: 82/PMK.02/2016 (98/PMK.02/2009 → 155/PMK.02/2010 → 82/PMK.02/2016)"
   },
   {
    "id": 2788,
@@ -75239,7 +75373,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "111/PMK.04/2013"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 2795,
@@ -75671,6 +75806,7 @@
    "dicabut_oleh_jdih": [
     "53/PMK.06/2021"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 53/PMK.06/2021 (menurut JDIH Kemenkeu)"
   },
@@ -75945,8 +76081,14 @@
    "dicabut_oleh_jdih": [
     "150/PMK.02/2011"
    ],
+   "rantai_jdih": [
+    "150/PMK.02/2011",
+    "237/PMK.02/2012",
+    "94/PMK.02/2014",
+    "36/PMK.02/2015"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 150/PMK.02/2011 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 150/PMK.02/2011 (menurut JDIH Kemenkeu); pengaturan terbaru: 36/PMK.02/2015 (150/PMK.02/2011 → 237/PMK.02/2012 → 94/PMK.02/2014 → 36/PMK.02/2015)"
   },
   {
    "id": 2822,
@@ -76281,7 +76423,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "15/PMK.03/2012"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 2834,
@@ -76311,7 +76454,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "128/PMK.011/2010"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 2835,
@@ -76426,6 +76570,7 @@
    "dicabut_oleh_jdih": [
     "240/PMK.06/2016"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 240/PMK.06/2016 (menurut JDIH Kemenkeu)"
   },
@@ -76603,8 +76748,15 @@
    "dicabut_oleh_jdih": [
     "75/PMK.011/2012"
    ],
+   "rantai_jdih": [
+    "75/PMK.011/2012",
+    "140/PMK.010/2016",
+    "13/PMK.010/2017",
+    "39/PMK.010/2022",
+    "PMK 38 Tahun 2024"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 75/PMK.011/2012 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 75/PMK.011/2012 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 38 Tahun 2024 (75/PMK.011/2012 → 140/PMK.010/2016 → 13/PMK.010/2017 → 39/PMK.010/2022 → PMK 38 Tahun 2024)"
   },
   {
    "id": 2846,
@@ -76999,8 +77151,13 @@
    "dicabut_oleh_jdih": [
     "62/PMK.04/2011"
    ],
+   "rantai_jdih": [
+    "62/PMK.04/2011",
+    "178/PMK.04/2019",
+    "PMK 92 Tahun 2025"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 62/PMK.04/2011 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 62/PMK.04/2011 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 92 Tahun 2025 (62/PMK.04/2011 → 178/PMK.04/2019 → PMK 92 Tahun 2025)"
   },
   {
    "id": 2861,
@@ -77138,7 +77295,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "6/PMK.010/2017"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 2866,
@@ -77538,6 +77696,7 @@
    "dicabut_oleh_jdih": [
     "PMK 89 Tahun 2025"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh PMK 89 Tahun 2025 (menurut JDIH Kemenkeu)"
   },
@@ -77683,7 +77842,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "62/PMK.01/2009"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 2887,
@@ -77714,6 +77874,7 @@
    "dicabut_oleh_jdih": [
     "167/PMK.01/2016"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 167/PMK.01/2016 (menurut JDIH Kemenkeu)"
   },
@@ -77881,6 +78042,7 @@
    "dicabut_oleh_jdih": [
     "166/PMK.01/2016"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 166/PMK.01/2016 (menurut JDIH Kemenkeu)"
   },
@@ -78027,8 +78189,14 @@
    "dicabut_oleh_jdih": [
     "203/PMK.011/2008"
    ],
+   "rantai_jdih": [
+    "203/PMK.011/2008",
+    "181/PMK.011/2009",
+    "179/PMK.011/2012",
+    "146/PMK.010/2017"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 203/PMK.011/2008 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 203/PMK.011/2008 (menurut JDIH Kemenkeu); pengaturan terbaru: 146/PMK.010/2017 (203/PMK.011/2008 → 181/PMK.011/2009 → 179/PMK.011/2012 → 146/PMK.010/2017)"
   },
   {
    "id": 2899,
@@ -78086,8 +78254,13 @@
    "dicabut_oleh_jdih": [
     "87/PMK.01/2019"
    ],
+   "rantai_jdih": [
+    "87/PMK.01/2019",
+    "118/PMK.01/2021",
+    "PMK 124 Tahun 2024"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 87/PMK.01/2019 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 87/PMK.01/2019 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 124 Tahun 2024 (87/PMK.01/2019 → 118/PMK.01/2021 → PMK 124 Tahun 2024)"
   },
   {
    "id": 2901,
@@ -78260,8 +78433,12 @@
    "dicabut_oleh_jdih": [
     "53/PMK.010/2012"
    ],
+   "rantai_jdih": [
+    "53/PMK.010/2012",
+    "197/PMK.010/2018"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 53/PMK.010/2012 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 53/PMK.010/2012 (menurut JDIH Kemenkeu); pengaturan terbaru: 197/PMK.010/2018 (53/PMK.010/2012 → 197/PMK.010/2018)"
   },
   {
    "id": 2907,
@@ -78506,8 +78683,12 @@
    "dicabut_oleh_jdih": [
     "191/PMK.04/2009"
    ],
+   "rantai_jdih": [
+    "191/PMK.04/2009",
+    "52/PMK.04/2020"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 191/PMK.04/2009 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 191/PMK.04/2009 (menurut JDIH Kemenkeu); pengaturan terbaru: 52/PMK.04/2020 (191/PMK.04/2009 → 52/PMK.04/2020)"
   },
   {
    "id": 2916,
@@ -79040,8 +79221,12 @@
    "dicabut_oleh_jdih": [
     "131/PMK.01/2015"
    ],
+   "rantai_jdih": [
+    "131/PMK.01/2015",
+    "228/PMK.01/2021"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 131/PMK.01/2015 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 131/PMK.01/2015 (menurut JDIH Kemenkeu); pengaturan terbaru: 228/PMK.01/2021 (131/PMK.01/2015 → 228/PMK.01/2021)"
   },
   {
    "id": 2936,
@@ -79072,6 +79257,7 @@
    "dicabut_oleh_jdih": [
     "185/PMK.04/2022"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 185/PMK.04/2022 (menurut JDIH Kemenkeu)"
   },
@@ -80036,6 +80222,7 @@
    "dicabut_oleh_jdih": [
     "178/PMK.04/2017"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 178/PMK.04/2017 (menurut JDIH Kemenkeu)"
   },
@@ -80479,8 +80666,12 @@
    "dicabut_oleh_jdih": [
     "228/PMK.04/2015"
    ],
+   "rantai_jdih": [
+    "228/PMK.04/2015",
+    "190/PMK.04/2022"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 228/PMK.04/2015 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 228/PMK.04/2015 (menurut JDIH Kemenkeu); pengaturan terbaru: 190/PMK.04/2022 (228/PMK.04/2015 → 190/PMK.04/2022)"
   },
   {
    "id": 2988,
@@ -81069,7 +81260,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "47/PMK.04/2012"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3010,
@@ -81421,6 +81613,7 @@
    "dicabut_oleh_jdih": [
     "74/PMK.04/2021"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 74/PMK.04/2021 (menurut JDIH Kemenkeu)"
   },
@@ -81559,6 +81752,7 @@
    "dicabut_oleh_jdih": [
     "102/PMK.04/2019"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 102/PMK.04/2019 (menurut JDIH Kemenkeu)"
   },
@@ -81781,8 +81975,14 @@
    "dicabut_oleh_jdih": [
     "217/PMK.08/2008"
    ],
+   "rantai_jdih": [
+    "217/PMK.08/2008",
+    "77/PMK.08/2013",
+    "137/PMK.08/2013",
+    "215/PMK.08/2019"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 217/PMK.08/2008 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 217/PMK.08/2008 (menurut JDIH Kemenkeu); pengaturan terbaru: 215/PMK.08/2019 (217/PMK.08/2008 → 77/PMK.08/2013 → 137/PMK.08/2013 → 215/PMK.08/2019)"
   },
   {
    "id": 3036,
@@ -82355,7 +82555,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "15/PMK.03/2012"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3057,
@@ -82523,7 +82724,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "47/PMK.04/2012"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3063,
@@ -83309,8 +83511,12 @@
    "dicabut_oleh_jdih": [
     "53/PMK.010/2012"
    ],
+   "rantai_jdih": [
+    "53/PMK.010/2012",
+    "197/PMK.010/2018"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 53/PMK.010/2012 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 53/PMK.010/2012 (menurut JDIH Kemenkeu); pengaturan terbaru: 197/PMK.010/2018 (53/PMK.010/2012 → 197/PMK.010/2018)"
   },
   {
    "id": 3093,
@@ -83341,6 +83547,7 @@
    "dicabut_oleh_jdih": [
     "233/PMK.01/2022"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 233/PMK.01/2022 (menurut JDIH Kemenkeu)"
   },
@@ -83455,6 +83662,7 @@
    "dicabut_oleh_jdih": [
     "68/PMK.04/2018"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 68/PMK.04/2018 (menurut JDIH Kemenkeu)"
   },
@@ -84120,8 +84328,12 @@
    "dicabut_oleh_jdih": [
     "224/PMK.04/2015"
    ],
+   "rantai_jdih": [
+    "224/PMK.04/2015",
+    "141/PMK.04/2020"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 224/PMK.04/2015 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 224/PMK.04/2015 (menurut JDIH Kemenkeu); pengaturan terbaru: 141/PMK.04/2020 (224/PMK.04/2015 → 141/PMK.04/2020)"
   },
   {
    "id": 3122,
@@ -84239,6 +84451,7 @@
    "dicabut_oleh_jdih": [
     "171/PMK.04/2019"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 171/PMK.04/2019 (menurut JDIH Kemenkeu)"
   },
@@ -85265,8 +85478,12 @@
    "dicabut_oleh_jdih": [
     "154/PMK.01/2017"
    ],
+   "rantai_jdih": [
+    "154/PMK.01/2017",
+    "186/PMK.01/2021"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 154/PMK.01/2017 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 154/PMK.01/2017 (menurut JDIH Kemenkeu); pengaturan terbaru: 186/PMK.01/2021 (154/PMK.01/2017 → 186/PMK.01/2021)"
   },
   {
    "id": 3164,
@@ -85705,6 +85922,7 @@
    "dicabut_oleh_jdih": [
     "167/PMK.01/2016"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 167/PMK.01/2016 (menurut JDIH Kemenkeu)"
   },
@@ -85791,6 +86009,7 @@
    "dicabut_oleh_jdih": [
     "166/PMK.01/2016"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 166/PMK.01/2016 (menurut JDIH Kemenkeu)"
   },
@@ -85929,8 +86148,13 @@
    "dicabut_oleh_jdih": [
     "87/PMK.01/2019"
    ],
+   "rantai_jdih": [
+    "87/PMK.01/2019",
+    "118/PMK.01/2021",
+    "PMK 124 Tahun 2024"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 87/PMK.01/2019 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 87/PMK.01/2019 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 124 Tahun 2024 (87/PMK.01/2019 → 118/PMK.01/2021 → PMK 124 Tahun 2024)"
   },
   {
    "id": 3188,
@@ -86420,7 +86644,8 @@
    ],
    "dicabut_oleh_jdih": [
     "161/PMK.04/2018"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3206,
@@ -87196,8 +87421,15 @@
    "dicabut_oleh_jdih": [
     "206/PMK.01/2014"
    ],
+   "rantai_jdih": [
+    "206/PMK.01/2014",
+    "234/PMK.01/2015",
+    "217/PMK.01/2018",
+    "118/PMK.01/2021",
+    "PMK 124 Tahun 2024"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 206/PMK.01/2014 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 206/PMK.01/2014 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 124 Tahun 2024 (206/PMK.01/2014 → 234/PMK.01/2015 → 217/PMK.01/2018 → 118/PMK.01/2021 → PMK 124 Tahun 2024)"
   },
   {
    "id": 3235,
@@ -87719,6 +87951,7 @@
    "dicabut_oleh_jdih": [
     "80/PMK.04/2019"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 80/PMK.04/2019 (menurut JDIH Kemenkeu)"
   },
@@ -89260,6 +89493,7 @@
    "dicabut_oleh_jdih": [
     "217/PMK.04/2019"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 217/PMK.04/2019 (menurut JDIH Kemenkeu)"
   },
@@ -89402,6 +89636,7 @@
     "66/PMK.04/2018",
     "78/PMK.011/2013"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 66/PMK.04/2018, 78/PMK.011/2013 (menurut JDIH Kemenkeu)"
   },
@@ -89618,6 +89853,7 @@
    "dicabut_oleh_jdih": [
     "66/PMK.04/2018"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 66/PMK.04/2018 (menurut JDIH Kemenkeu)"
   },
@@ -89704,6 +89940,7 @@
    "dicabut_oleh_jdih": [
     "66/PMK.04/2018"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 66/PMK.04/2018 (menurut JDIH Kemenkeu)"
   },
@@ -90613,6 +90850,7 @@
    "dicabut_oleh_jdih": [
     "177/PMK.04/2010"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 177/PMK.04/2010 (menurut JDIH Kemenkeu)"
   },
@@ -90699,7 +90937,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "191/PMK.04/2016"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3368,
@@ -91760,8 +91999,12 @@
    "dicabut_oleh_jdih": [
     "116/PMK.02/2016"
    ],
+   "rantai_jdih": [
+    "116/PMK.02/2016",
+    "PMK 166 Tahun 2023"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 116/PMK.02/2016 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 116/PMK.02/2016 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 166 Tahun 2023 (116/PMK.02/2016 → PMK 166 Tahun 2023)"
   },
   {
    "id": 3409,
@@ -94319,7 +94562,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "47/PMK.04/2012"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3505,
@@ -94591,8 +94835,13 @@
    "dicabut_oleh_jdih": [
     "241/PMK.01/2015"
    ],
+   "rantai_jdih": [
+    "241/PMK.01/2015",
+    "176/PMK.01/2018",
+    "200/PMK.01/2022"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 241/PMK.01/2015 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 241/PMK.01/2015 (menurut JDIH Kemenkeu); pengaturan terbaru: 200/PMK.01/2022 (241/PMK.01/2015 → 176/PMK.01/2018 → 200/PMK.01/2022)"
   },
   {
    "id": 3515,
@@ -94663,7 +94912,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "128/PMK.011/2010"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3518,
@@ -94800,6 +95050,7 @@
    "dicabut_oleh_jdih": [
     "225/PMK.05/2020"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 225/PMK.05/2020 (menurut JDIH Kemenkeu)"
   },
@@ -95184,7 +95435,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "161/PMK.04/2018"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3537,
@@ -95241,7 +95493,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "48/PMK.03/2021"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3539,
@@ -95500,8 +95753,12 @@
    "dicabut_oleh_jdih": [
     "113/PMK.04/2008"
    ],
+   "rantai_jdih": [
+    "113/PMK.04/2008",
+    "PMK 113 Tahun 2025"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 113/PMK.04/2008 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 113/PMK.04/2008 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 113 Tahun 2025 (113/PMK.04/2008 → PMK 113 Tahun 2025)"
   },
   {
    "id": 3549,
@@ -96158,6 +96415,7 @@
    "dicabut_oleh_jdih": [
     "171/PMK.04/2019"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 171/PMK.04/2019 (menurut JDIH Kemenkeu)"
   },
@@ -96258,6 +96516,7 @@
    "dicabut_oleh_jdih": [
     "190/PMK.01/2018"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 190/PMK.01/2018 (menurut JDIH Kemenkeu)"
   },
@@ -96704,8 +96963,12 @@
    "dicabut_oleh_jdih": [
     "134/PMK.08/2013"
    ],
+   "rantai_jdih": [
+    "134/PMK.08/2013",
+    "168/PMK.08/2021"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 134/PMK.08/2013 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 134/PMK.08/2013 (menurut JDIH Kemenkeu); pengaturan terbaru: 168/PMK.08/2021 (134/PMK.08/2013 → 168/PMK.08/2021)"
   },
   {
    "id": 3595,
@@ -97144,6 +97407,7 @@
    "dicabut_oleh_jdih": [
     "4/PMK.07/2008"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 4/PMK.07/2008 (menurut JDIH Kemenkeu)"
   },
@@ -97230,6 +97494,7 @@
    "dicabut_oleh_jdih": [
     "225/PMK.05/2020"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 225/PMK.05/2020 (menurut JDIH Kemenkeu)"
   },
@@ -97619,6 +97884,7 @@
    "dicabut_oleh_jdih": [
     "4/PMK.07/2008"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 4/PMK.07/2008 (menurut JDIH Kemenkeu)"
   },
@@ -98240,6 +98506,7 @@
    "dicabut_oleh_jdih": [
     "16/PMK.010/2017"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 16/PMK.010/2017 (menurut JDIH Kemenkeu)"
   },
@@ -98405,6 +98672,7 @@
    "dicabut_oleh_jdih": [
     "225/PMK.05/2020"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 225/PMK.05/2020 (menurut JDIH Kemenkeu)"
   },
@@ -98437,6 +98705,7 @@
    "dicabut_oleh_jdih": [
     "15/PMK.010/2017"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 15/PMK.010/2017 (menurut JDIH Kemenkeu)"
   },
@@ -98496,6 +98765,7 @@
    "dicabut_oleh_jdih": [
     "204/PMK.04/2017"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 204/PMK.04/2017 (menurut JDIH Kemenkeu)"
   },
@@ -99211,8 +99481,14 @@
    "dicabut_oleh_jdih": [
     "93/PMK.06/2010"
    ],
+   "rantai_jdih": [
+    "93/PMK.06/2010",
+    "27/PMK.06/2016",
+    "213/PMK.06/2020",
+    "PMK 122 Tahun 2023"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 93/PMK.06/2010 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 93/PMK.06/2010 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 122 Tahun 2023 (93/PMK.06/2010 → 27/PMK.06/2016 → 213/PMK.06/2020 → PMK 122 Tahun 2023)"
   },
   {
    "id": 3690,
@@ -99665,8 +99941,13 @@
    "dicabut_oleh_jdih": [
     "233/PMK.01/2012"
    ],
+   "rantai_jdih": [
+    "233/PMK.01/2012",
+    "111/PMK.01/2018",
+    "223/PMK.01/2021"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 233/PMK.01/2012 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 233/PMK.01/2012 (menurut JDIH Kemenkeu); pengaturan terbaru: 223/PMK.01/2021 (233/PMK.01/2012 → 111/PMK.01/2018 → 223/PMK.01/2021)"
   },
   {
    "id": 3707,
@@ -99851,8 +100132,14 @@
    "dicabut_oleh_jdih": [
     "203/PMK.011/2008"
    ],
+   "rantai_jdih": [
+    "203/PMK.011/2008",
+    "181/PMK.011/2009",
+    "179/PMK.011/2012",
+    "146/PMK.010/2017"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 203/PMK.011/2008 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 203/PMK.011/2008 (menurut JDIH Kemenkeu); pengaturan terbaru: 146/PMK.010/2017 (203/PMK.011/2008 → 181/PMK.011/2009 → 179/PMK.011/2012 → 146/PMK.010/2017)"
   },
   {
    "id": 3714,
@@ -100074,6 +100361,7 @@
    "dicabut_oleh_jdih": [
     "133/PMK.01/2017"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 133/PMK.01/2017 (menurut JDIH Kemenkeu)"
   },
@@ -100252,6 +100540,7 @@
    "dicabut_oleh_jdih": [
     "113/PMK.05/2012"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 113/PMK.05/2012 (menurut JDIH Kemenkeu)"
   },
@@ -100587,6 +100876,7 @@
    "dicabut_oleh_jdih": [
     "6/PMK.02/2009"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 6/PMK.02/2009 (menurut JDIH Kemenkeu)"
   },
@@ -100604,12 +100894,9 @@
    "sumber_id": 1,
    "status": "Dicabut",
    "ditinjau": false,
-   "status_jdih": "Dicabut",
-   "dicabut_oleh_jdih": [
-    "46/PMK.02/2008"
-   ],
-   "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 46/PMK.02/2008 (menurut JDIH Kemenkeu)"
+   "status_jdih": "Tidak berlaku",
+   "sebab_tb": "einmalig",
+   "ket_tb": "Einmalig: petunjuk penyusunan RKAKL dan DIPA Tahun Anggaran 2008; tahun anggarannya sudah lewat. (Lampiran II Bab IV huruf C dicabut 46/PMK.02/2008.)"
   },
   {
    "id": 3741,
@@ -100876,7 +101163,8 @@
    ],
    "dicabut_oleh_jdih": [
     "109/PMK.04/2010"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3751,
@@ -100920,7 +101208,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "47/PMK.04/2012"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3753,
@@ -101164,7 +101453,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "155/PMK.04/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3762,
@@ -101467,8 +101757,13 @@
    "dicabut_oleh_jdih": [
     "123/PMK.02/2009"
    ],
+   "rantai_jdih": [
+    "123/PMK.02/2009",
+    "157/PMK.02/2010",
+    "173/PMK.02/2013"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 123/PMK.02/2009 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 123/PMK.02/2009 (menurut JDIH Kemenkeu); pengaturan terbaru: 173/PMK.02/2013 (123/PMK.02/2009 → 157/PMK.02/2010 → 173/PMK.02/2013)"
   },
   {
    "id": 3774,
@@ -101882,8 +102177,12 @@
    "dicabut_oleh_jdih": [
     "43/PMK.08/2013"
    ],
+   "rantai_jdih": [
+    "43/PMK.08/2013",
+    "168/PMK.08/2019"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 43/PMK.08/2013 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 43/PMK.08/2013 (menurut JDIH Kemenkeu); pengaturan terbaru: 168/PMK.08/2019 (43/PMK.08/2013 → 168/PMK.08/2019)"
   },
   {
    "id": 3790,
@@ -102104,7 +102403,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "200/PMK.04/2019"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3798,
@@ -102457,8 +102757,13 @@
    "dicabut_oleh_jdih": [
     "62/PMK.04/2011"
    ],
+   "rantai_jdih": [
+    "62/PMK.04/2011",
+    "178/PMK.04/2019",
+    "PMK 92 Tahun 2025"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 62/PMK.04/2011 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 62/PMK.04/2011 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 92 Tahun 2025 (62/PMK.04/2011 → 178/PMK.04/2019 → PMK 92 Tahun 2025)"
   },
   {
    "id": 3811,
@@ -103657,6 +103962,7 @@
    "dicabut_oleh_jdih": [
     "13/PMK.02/2013"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 13/PMK.02/2013 (menurut JDIH Kemenkeu)"
   },
@@ -104399,8 +104705,14 @@
    "dicabut_oleh_jdih": [
     "134/PMK.06/2005"
    ],
+   "rantai_jdih": [
+    "134/PMK.06/2005",
+    "190/PMK.05/2012",
+    "210/PMK.05/2022",
+    "PMK 62 Tahun 2023"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 134/PMK.06/2005 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 134/PMK.06/2005 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 62 Tahun 2023 (134/PMK.06/2005 → 190/PMK.05/2012 → 210/PMK.05/2022 → PMK 62 Tahun 2023)"
   },
   {
    "id": 3884,
@@ -104513,8 +104825,14 @@
    "dicabut_oleh_jdih": [
     "93/PMK.06/2010"
    ],
+   "rantai_jdih": [
+    "93/PMK.06/2010",
+    "27/PMK.06/2016",
+    "213/PMK.06/2020",
+    "PMK 122 Tahun 2023"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 93/PMK.06/2010 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 93/PMK.06/2010 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 122 Tahun 2023 (93/PMK.06/2010 → 27/PMK.06/2016 → 213/PMK.06/2020 → PMK 122 Tahun 2023)"
   },
   {
    "id": 3889,
@@ -104784,6 +105102,7 @@
    "dicabut_oleh_jdih": [
     "113/PMK.05/2012"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 113/PMK.05/2012 (menurut JDIH Kemenkeu)"
   },
@@ -105037,7 +105356,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "155/PMK.04/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3908,
@@ -105148,7 +105468,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "176/PMK.011/2009"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3912,
@@ -106006,8 +106327,15 @@
    "dicabut_oleh_jdih": [
     "75/PMK.011/2012"
    ],
+   "rantai_jdih": [
+    "75/PMK.011/2012",
+    "140/PMK.010/2016",
+    "13/PMK.010/2017",
+    "39/PMK.010/2022",
+    "PMK 38 Tahun 2024"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 75/PMK.011/2012 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 75/PMK.011/2012 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 38 Tahun 2024 (75/PMK.011/2012 → 140/PMK.010/2016 → 13/PMK.010/2017 → 39/PMK.010/2022 → PMK 38 Tahun 2024)"
   },
   {
    "id": 3944,
@@ -106451,6 +106779,7 @@
    "dicabut_oleh_jdih": [
     "100/PMK.02/2010"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 100/PMK.02/2010 (menurut JDIH Kemenkeu)"
   },
@@ -106483,8 +106812,12 @@
    "dicabut_oleh_jdih": [
     "57/PMK.04/2017"
    ],
+   "rantai_jdih": [
+    "57/PMK.04/2017",
+    "74/PMK.04/2022"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 57/PMK.04/2017 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 57/PMK.04/2017 (menurut JDIH Kemenkeu); pengaturan terbaru: 74/PMK.04/2022 (57/PMK.04/2017 → 74/PMK.04/2022)"
   },
   {
    "id": 3962,
@@ -106826,7 +107159,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "154/PMK.011/2008"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 3975,
@@ -106871,6 +107205,7 @@
    "dicabut_oleh_jdih": [
     "58/PMK.04/2017"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 58/PMK.04/2017 (menurut JDIH Kemenkeu)"
   },
@@ -107131,6 +107466,7 @@
    "dicabut_oleh_jdih": [
     "190/PMK.01/2018"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 190/PMK.01/2018 (menurut JDIH Kemenkeu)"
   },
@@ -107352,6 +107688,7 @@
    "dicabut_oleh_jdih": [
     "190/PMK.01/2018"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 190/PMK.01/2018 (menurut JDIH Kemenkeu)"
   },
@@ -107507,8 +107844,12 @@
    "dicabut_oleh_jdih": [
     "176/PMK.05/2017"
    ],
+   "rantai_jdih": [
+    "176/PMK.05/2017",
+    "129/PMK.05/2020"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 176/PMK.05/2017 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 176/PMK.05/2017 (menurut JDIH Kemenkeu); pengaturan terbaru: 129/PMK.05/2020 (176/PMK.05/2017 → 129/PMK.05/2020)"
   },
   {
    "id": 4001,
@@ -107539,6 +107880,7 @@
    "dicabut_oleh_jdih": [
     "162/PMK.05/2013"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 162/PMK.05/2013 (menurut JDIH Kemenkeu)"
   },
@@ -107570,7 +107912,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "184/PMK.01/2010"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 4003,
@@ -107812,15 +108155,10 @@
    "sumber_naskah": null,
    "halaman": null,
    "ditinjau": false,
-   "status_jdih": "Dicabut",
+   "status_jdih": null,
    "n_pasal": 20,
-   "status": "Dicabut",
-   "berlaku_rinci": null,
-   "dicabut_oleh_jdih": [
-    "PMK 74 Tahun 2024"
-   ],
-   "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh PMK 74 Tahun 2024 (menurut JDIH Kemenkeu)"
+   "status": "Berlaku (diubah)",
+   "berlaku_rinci": null
   },
   {
    "id": 4013,
@@ -107919,8 +108257,12 @@
    "dicabut_oleh_jdih": [
     "220/PMK.05/2016"
    ],
+   "rantai_jdih": [
+    "220/PMK.05/2016",
+    "PMK 128 Tahun 2024"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 220/PMK.05/2016 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 220/PMK.05/2016 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 128 Tahun 2024 (220/PMK.05/2016 → PMK 128 Tahun 2024)"
   },
   {
    "id": 4017,
@@ -108056,7 +108398,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "218/PMK.04/2019"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 4022,
@@ -108940,8 +109283,13 @@
    "dicabut_oleh_jdih": [
     "233/PMK.01/2012"
    ],
+   "rantai_jdih": [
+    "233/PMK.01/2012",
+    "111/PMK.01/2018",
+    "223/PMK.01/2021"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 233/PMK.01/2012 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 233/PMK.01/2012 (menurut JDIH Kemenkeu); pengaturan terbaru: 223/PMK.01/2021 (233/PMK.01/2012 → 111/PMK.01/2018 → 223/PMK.01/2021)"
   },
   {
    "id": 4054,
@@ -109273,6 +109621,7 @@
    "dicabut_oleh_jdih": [
     "167/PMK.01/2016"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 167/PMK.01/2016 (menurut JDIH Kemenkeu)"
   },
@@ -109305,8 +109654,17 @@
    "dicabut_oleh_jdih": [
     "28/PMK.07/2016"
    ],
+   "rantai_jdih": [
+    "28/PMK.07/2016",
+    "222/PMK.07/2017",
+    "7/PMK.07/2020",
+    "206/PMK.07/2020",
+    "215/PMK.07/2021",
+    "PMK 72 Tahun 2024",
+    "PMK 22 Tahun 2026"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 28/PMK.07/2016 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 28/PMK.07/2016 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 22 Tahun 2026 (28/PMK.07/2016 → 222/PMK.07/2017 → 7/PMK.07/2020 → 206/PMK.07/2020 → 215/PMK.07/2021 → PMK 72 Tahun 2024 → PMK 22 Tahun 2026)"
   },
   {
    "id": 4067,
@@ -109599,8 +109957,13 @@
    "dicabut_oleh_jdih": [
     "218/PMK.05/2013"
    ],
+   "rantai_jdih": [
+    "218/PMK.05/2013",
+    "181/PMK.05/2015",
+    "160/PMK.05/2017"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 218/PMK.05/2013 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 218/PMK.05/2013 (menurut JDIH Kemenkeu); pengaturan terbaru: 160/PMK.05/2017 (218/PMK.05/2013 → 181/PMK.05/2015 → 160/PMK.05/2017)"
   },
   {
    "id": 4078,
@@ -109910,6 +110273,7 @@
    "dicabut_oleh_jdih": [
     "108/PMK.04/2020"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 108/PMK.04/2020 (menurut JDIH Kemenkeu)"
   },
@@ -110322,8 +110686,12 @@
    "dicabut_oleh_jdih": [
     "216/PMK.04/2019"
    ],
+   "rantai_jdih": [
+    "216/PMK.04/2019",
+    "PMK 51 Tahun 2026"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 216/PMK.04/2019 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 216/PMK.04/2019 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 51 Tahun 2026 (216/PMK.04/2019 → PMK 51 Tahun 2026)"
   },
   {
    "id": 4104,
@@ -110513,7 +110881,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "197/PMK.010/2018"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 4111,
@@ -110994,6 +111363,7 @@
    "dicabut_oleh_jdih": [
     "225/PMK.05/2020"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 225/PMK.05/2020 (menurut JDIH Kemenkeu)"
   },
@@ -111272,8 +111642,13 @@
    "dicabut_oleh_jdih": [
     "31/PMK.010/2017"
    ],
+   "rantai_jdih": [
+    "31/PMK.010/2017",
+    "51/PMK.010/2022",
+    "PMK 61 Tahun 2026"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 31/PMK.010/2017 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 31/PMK.010/2017 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 61 Tahun 2026 (31/PMK.010/2017 → 51/PMK.010/2022 → PMK 61 Tahun 2026)"
   },
   {
    "id": 4139,
@@ -111304,8 +111679,12 @@
    "dicabut_oleh_jdih": [
     "57/PMK.04/2017"
    ],
+   "rantai_jdih": [
+    "57/PMK.04/2017",
+    "74/PMK.04/2022"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 57/PMK.04/2017 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 57/PMK.04/2017 (menurut JDIH Kemenkeu); pengaturan terbaru: 74/PMK.04/2022 (57/PMK.04/2017 → 74/PMK.04/2022)"
   },
   {
    "id": 4140,
@@ -111547,7 +111926,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "127/PMK.05/2009"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 4149,
@@ -111632,6 +112012,7 @@
    "dicabut_oleh_jdih": [
     "225/PMK.05/2020"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh 225/PMK.05/2020 (menurut JDIH Kemenkeu)"
   },
@@ -111855,7 +112236,8 @@
    ],
    "dicabut_oleh_jdih": [
     "PP 44 Tahun 2022"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 4160,
@@ -112045,6 +112427,7 @@
    "dicabut_oleh_jdih": [
     "PP 41 Tahun 2021"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh PP 41 Tahun 2021 (menurut JDIH Kemenkeu)"
   },
@@ -113499,7 +113882,8 @@
    "berlaku_rinci": null,
    "dicabut_oleh_jdih": [
     "PP 55 Tahun 2022"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 4221,
@@ -113879,6 +114263,7 @@
    "dicabut_oleh_jdih": [
     "PP 33 Tahun 2014"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh PP 33 Tahun 2014 (menurut JDIH Kemenkeu)"
   },
@@ -114401,6 +114786,7 @@
    "dicabut_oleh_jdih": [
     "PP 49 Tahun 2009"
    ],
+   "rantai_jdih": [],
    "sebab_tb": "dicabut",
    "ket_tb": "Dicabut oleh PP 49 Tahun 2009 (menurut JDIH Kemenkeu)"
   },
@@ -116315,8 +116701,12 @@
    "dicabut_oleh_jdih": [
     "PP 45 Tahun 2014"
    ],
+   "rantai_jdih": [
+    "PP 45 Tahun 2014",
+    "PP 28 Tahun 2019"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh PP 45 Tahun 2014 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh PP 45 Tahun 2014 (menurut JDIH Kemenkeu); pengaturan terbaru: PP 28 Tahun 2019 (PP 45 Tahun 2014 → PP 28 Tahun 2019)"
   },
   {
    "id": 4324,
@@ -120454,8 +120844,13 @@
    "dicabut_oleh_jdih": [
     "PP 76 Tahun 2013"
    ],
+   "rantai_jdih": [
+    "PP 76 Tahun 2013",
+    "PP 81 Tahun 2021",
+    "PP 17 Tahun 2026"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh PP 76 Tahun 2013 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh PP 76 Tahun 2013 (menurut JDIH Kemenkeu); pengaturan terbaru: PP 17 Tahun 2026 (PP 76 Tahun 2013 → PP 81 Tahun 2021 → PP 17 Tahun 2026)"
   },
   {
    "id": 4482,
@@ -120935,7 +121330,8 @@
    "n_pasal": 37,
    "dicabut_oleh_jdih": [
     "PP 74 Tahun 2011"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 4501,
@@ -129987,7 +130383,8 @@
    "status_jdih": "Dicabut",
    "dicabut_oleh_jdih": [
     "1/PMK.01/2014"
-   ]
+   ],
+   "rantai_jdih": []
   },
   {
    "id": 4861,
@@ -133515,8 +133912,13 @@
    "dicabut_oleh_jdih": [
     "31/PMK.010/2017"
    ],
+   "rantai_jdih": [
+    "31/PMK.010/2017",
+    "51/PMK.010/2022",
+    "PMK 61 Tahun 2026"
+   ],
    "sebab_tb": "dicabut",
-   "ket_tb": "Dicabut oleh 31/PMK.010/2017 (menurut JDIH Kemenkeu)"
+   "ket_tb": "Dicabut oleh 31/PMK.010/2017 (menurut JDIH Kemenkeu); pengaturan terbaru: PMK 61 Tahun 2026 (31/PMK.010/2017 → 51/PMK.010/2022 → PMK 61 Tahun 2026)"
   },
   {
    "id": 5018,
@@ -147470,7 +147872,7 @@
    "catatan": null
   },
   {
-   "id": 26021,
+   "id": 26769,
    "dari_id": 3734,
    "ke_id": 2751,
    "jenis_relasi": "MENCABUT",
@@ -147478,7 +147880,7 @@
    "catatan": null
   },
   {
-   "id": 26022,
+   "id": 26770,
    "dari_id": 3981,
    "ke_id": 2819,
    "jenis_relasi": "MENCABUT",
@@ -147486,7 +147888,7 @@
    "catatan": null
   },
   {
-   "id": 26023,
+   "id": 26771,
    "dari_id": 3769,
    "ke_id": 3221,
    "jenis_relasi": "MENCABUT",
@@ -147494,7 +147896,7 @@
    "catatan": null
   },
   {
-   "id": 26024,
+   "id": 26772,
    "dari_id": 4167,
    "ke_id": 4450,
    "jenis_relasi": "MENCABUT",
@@ -147502,7 +147904,7 @@
    "catatan": null
   },
   {
-   "id": 26025,
+   "id": 26773,
    "dari_id": 2329,
    "ke_id": 4577,
    "jenis_relasi": "MENCABUT",
@@ -147510,7 +147912,7 @@
    "catatan": null
   },
   {
-   "id": 26026,
+   "id": 26774,
    "dari_id": 819,
    "ke_id": 65,
    "jenis_relasi": "MENCABUT",
@@ -147518,7 +147920,7 @@
    "catatan": null
   },
   {
-   "id": 26027,
+   "id": 26775,
    "dari_id": 2198,
    "ke_id": 4580,
    "jenis_relasi": "MENCABUT",
@@ -147526,7 +147928,7 @@
    "catatan": null
   },
   {
-   "id": 26028,
+   "id": 26776,
    "dari_id": 548,
    "ke_id": 79,
    "jenis_relasi": "MENCABUT",
@@ -147534,7 +147936,7 @@
    "catatan": null
   },
   {
-   "id": 26029,
+   "id": 26777,
    "dari_id": 1668,
    "ke_id": 83,
    "jenis_relasi": "MENCABUT",
@@ -147542,7 +147944,7 @@
    "catatan": null
   },
   {
-   "id": 26030,
+   "id": 26778,
    "dari_id": 1382,
    "ke_id": 98,
    "jenis_relasi": "MENCABUT",
@@ -147550,7 +147952,7 @@
    "catatan": null
   },
   {
-   "id": 26031,
+   "id": 26779,
    "dari_id": 1493,
    "ke_id": 100,
    "jenis_relasi": "MENCABUT",
@@ -147558,7 +147960,7 @@
    "catatan": null
   },
   {
-   "id": 26032,
+   "id": 26780,
    "dari_id": 1491,
    "ke_id": 105,
    "jenis_relasi": "MENCABUT",
@@ -147566,7 +147968,7 @@
    "catatan": null
   },
   {
-   "id": 26033,
+   "id": 26781,
    "dari_id": 65,
    "ke_id": 106,
    "jenis_relasi": "MENCABUT",
@@ -147574,7 +147976,7 @@
    "catatan": null
   },
   {
-   "id": 26034,
+   "id": 26782,
    "dari_id": 518,
    "ke_id": 134,
    "jenis_relasi": "MENCABUT",
@@ -147582,7 +147984,7 @@
    "catatan": null
   },
   {
-   "id": 26035,
+   "id": 26783,
    "dari_id": 2984,
    "ke_id": 2597,
    "jenis_relasi": "MENCABUT",
@@ -147590,7 +147992,7 @@
    "catatan": null
   },
   {
-   "id": 26036,
+   "id": 26784,
    "dari_id": 1821,
    "ke_id": 4587,
    "jenis_relasi": "MENCABUT",
@@ -147598,7 +148000,7 @@
    "catatan": null
   },
   {
-   "id": 26037,
+   "id": 26785,
    "dari_id": 1484,
    "ke_id": 143,
    "jenis_relasi": "MENCABUT",
@@ -147606,7 +148008,7 @@
    "catatan": null
   },
   {
-   "id": 26038,
+   "id": 26786,
    "dari_id": 1022,
    "ke_id": 144,
    "jenis_relasi": "MENCABUT",
@@ -147614,7 +148016,7 @@
    "catatan": null
   },
   {
-   "id": 26039,
+   "id": 26787,
    "dari_id": 1290,
    "ke_id": 149,
    "jenis_relasi": "MENCABUT",
@@ -147622,7 +148024,7 @@
    "catatan": null
   },
   {
-   "id": 26040,
+   "id": 26788,
    "dari_id": 1255,
    "ke_id": 157,
    "jenis_relasi": "MENCABUT",
@@ -147630,7 +148032,7 @@
    "catatan": null
   },
   {
-   "id": 26041,
+   "id": 26789,
    "dari_id": 1106,
    "ke_id": 163,
    "jenis_relasi": "MENCABUT",
@@ -147638,7 +148040,7 @@
    "catatan": null
   },
   {
-   "id": 26042,
+   "id": 26790,
    "dari_id": 2391,
    "ke_id": 4589,
    "jenis_relasi": "MENCABUT",
@@ -147646,7 +148048,7 @@
    "catatan": null
   },
   {
-   "id": 26043,
+   "id": 26791,
    "dari_id": 4133,
    "ke_id": 2807,
    "jenis_relasi": "MENCABUT",
@@ -147654,7 +148056,7 @@
    "catatan": null
   },
   {
-   "id": 26044,
+   "id": 26792,
    "dari_id": 457,
    "ke_id": 175,
    "jenis_relasi": "MENCABUT",
@@ -147662,7 +148064,7 @@
    "catatan": null
   },
   {
-   "id": 26045,
+   "id": 26793,
    "dari_id": 1554,
    "ke_id": 189,
    "jenis_relasi": "MENCABUT",
@@ -147670,7 +148072,7 @@
    "catatan": null
   },
   {
-   "id": 26046,
+   "id": 26794,
    "dari_id": 1549,
    "ke_id": 190,
    "jenis_relasi": "MENCABUT",
@@ -147678,7 +148080,7 @@
    "catatan": null
   },
   {
-   "id": 26047,
+   "id": 26795,
    "dari_id": 1327,
    "ke_id": 192,
    "jenis_relasi": "MENCABUT",
@@ -147686,7 +148088,7 @@
    "catatan": null
   },
   {
-   "id": 26048,
+   "id": 26796,
    "dari_id": 1336,
    "ke_id": 194,
    "jenis_relasi": "MENCABUT",
@@ -147694,7 +148096,7 @@
    "catatan": null
   },
   {
-   "id": 26049,
+   "id": 26797,
    "dari_id": 1556,
    "ke_id": 195,
    "jenis_relasi": "MENCABUT",
@@ -147702,7 +148104,7 @@
    "catatan": null
   },
   {
-   "id": 26050,
+   "id": 26798,
    "dari_id": 1330,
    "ke_id": 196,
    "jenis_relasi": "MENCABUT",
@@ -147710,7 +148112,7 @@
    "catatan": null
   },
   {
-   "id": 26051,
+   "id": 26799,
    "dari_id": 708,
    "ke_id": 198,
    "jenis_relasi": "MENCABUT",
@@ -147718,7 +148120,7 @@
    "catatan": null
   },
   {
-   "id": 26052,
+   "id": 26800,
    "dari_id": 1426,
    "ke_id": 201,
    "jenis_relasi": "MENCABUT",
@@ -147726,7 +148128,7 @@
    "catatan": null
   },
   {
-   "id": 26053,
+   "id": 26801,
    "dari_id": 448,
    "ke_id": 209,
    "jenis_relasi": "MENCABUT",
@@ -147734,7 +148136,7 @@
    "catatan": null
   },
   {
-   "id": 26054,
+   "id": 26802,
    "dari_id": 2637,
    "ke_id": 249,
    "jenis_relasi": "MENCABUT",
@@ -147742,7 +148144,7 @@
    "catatan": null
   },
   {
-   "id": 26055,
+   "id": 26803,
    "dari_id": 779,
    "ke_id": 261,
    "jenis_relasi": "MENCABUT",
@@ -147750,7 +148152,7 @@
    "catatan": null
   },
   {
-   "id": 26056,
+   "id": 26804,
    "dari_id": 1449,
    "ke_id": 273,
    "jenis_relasi": "MENCABUT",
@@ -147758,7 +148160,7 @@
    "catatan": null
   },
   {
-   "id": 26057,
+   "id": 26805,
    "dari_id": 1744,
    "ke_id": 280,
    "jenis_relasi": "MENCABUT",
@@ -147766,7 +148168,7 @@
    "catatan": null
   },
   {
-   "id": 26058,
+   "id": 26806,
    "dari_id": 2884,
    "ke_id": 4733,
    "jenis_relasi": "MENCABUT",
@@ -147774,7 +148176,7 @@
    "catatan": null
   },
   {
-   "id": 26059,
+   "id": 26807,
    "dari_id": 1368,
    "ke_id": 287,
    "jenis_relasi": "MENCABUT",
@@ -147782,7 +148184,7 @@
    "catatan": null
   },
   {
-   "id": 26060,
+   "id": 26808,
    "dari_id": 1371,
    "ke_id": 288,
    "jenis_relasi": "MENCABUT",
@@ -147790,7 +148192,7 @@
    "catatan": null
   },
   {
-   "id": 26061,
+   "id": 26809,
    "dari_id": 1367,
    "ke_id": 289,
    "jenis_relasi": "MENCABUT",
@@ -147798,7 +148200,7 @@
    "catatan": null
   },
   {
-   "id": 26062,
+   "id": 26810,
    "dari_id": 2278,
    "ke_id": 4602,
    "jenis_relasi": "MENCABUT",
@@ -147806,7 +148208,7 @@
    "catatan": null
   },
   {
-   "id": 26064,
+   "id": 26812,
    "dari_id": 3586,
    "ke_id": 310,
    "jenis_relasi": "MENCABUT",
@@ -147814,7 +148216,7 @@
    "catatan": null
   },
   {
-   "id": 26065,
+   "id": 26813,
    "dari_id": 1922,
    "ke_id": 4605,
    "jenis_relasi": "MENCABUT",
@@ -147822,7 +148224,7 @@
    "catatan": null
   },
   {
-   "id": 26066,
+   "id": 26814,
    "dari_id": 1821,
    "ke_id": 4607,
    "jenis_relasi": "MENCABUT",
@@ -147830,7 +148232,7 @@
    "catatan": null
   },
   {
-   "id": 26067,
+   "id": 26815,
    "dari_id": 1300,
    "ke_id": 327,
    "jenis_relasi": "MENCABUT",
@@ -147838,7 +148240,7 @@
    "catatan": null
   },
   {
-   "id": 26068,
+   "id": 26816,
    "dari_id": 2082,
    "ke_id": 4614,
    "jenis_relasi": "MENCABUT",
@@ -147846,7 +148248,7 @@
    "catatan": null
   },
   {
-   "id": 26069,
+   "id": 26817,
    "dari_id": 1821,
    "ke_id": 4615,
    "jenis_relasi": "MENCABUT",
@@ -147854,7 +148256,7 @@
    "catatan": null
   },
   {
-   "id": 26070,
+   "id": 26818,
    "dari_id": 1129,
    "ke_id": 354,
    "jenis_relasi": "MENCABUT",
@@ -147862,7 +148264,7 @@
    "catatan": null
   },
   {
-   "id": 26071,
+   "id": 26819,
    "dari_id": 2036,
    "ke_id": 4616,
    "jenis_relasi": "MENCABUT",
@@ -147870,7 +148272,7 @@
    "catatan": null
   },
   {
-   "id": 26072,
+   "id": 26820,
    "dari_id": 3161,
    "ke_id": 360,
    "jenis_relasi": "MENCABUT",
@@ -147878,7 +148280,7 @@
    "catatan": null
   },
   {
-   "id": 26073,
+   "id": 26821,
    "dari_id": 1339,
    "ke_id": 371,
    "jenis_relasi": "MENCABUT",
@@ -147886,7 +148288,7 @@
    "catatan": null
   },
   {
-   "id": 26074,
+   "id": 26822,
    "dari_id": 1240,
    "ke_id": 378,
    "jenis_relasi": "MENCABUT",
@@ -147894,7 +148296,7 @@
    "catatan": null
   },
   {
-   "id": 26075,
+   "id": 26823,
    "dari_id": 228,
    "ke_id": 381,
    "jenis_relasi": "MENCABUT",
@@ -147902,7 +148304,7 @@
    "catatan": null
   },
   {
-   "id": 26076,
+   "id": 26824,
    "dari_id": 1305,
    "ke_id": 395,
    "jenis_relasi": "MENCABUT",
@@ -147910,7 +148312,7 @@
    "catatan": null
   },
   {
-   "id": 26077,
+   "id": 26825,
    "dari_id": 3161,
    "ke_id": 406,
    "jenis_relasi": "MENCABUT",
@@ -147918,7 +148320,7 @@
    "catatan": null
   },
   {
-   "id": 26078,
+   "id": 26826,
    "dari_id": 24,
    "ke_id": 3259,
    "jenis_relasi": "MENCABUT",
@@ -147926,7 +148328,7 @@
    "catatan": null
   },
   {
-   "id": 26079,
+   "id": 26827,
    "dari_id": 3736,
    "ke_id": 3267,
    "jenis_relasi": "MENCABUT",
@@ -147934,7 +148336,7 @@
    "catatan": null
   },
   {
-   "id": 26080,
+   "id": 26828,
    "dari_id": 1429,
    "ke_id": 425,
    "jenis_relasi": "MENCABUT",
@@ -147942,7 +148344,7 @@
    "catatan": null
   },
   {
-   "id": 26081,
+   "id": 26829,
    "dari_id": 3496,
    "ke_id": 3290,
    "jenis_relasi": "MENCABUT",
@@ -147950,7 +148352,7 @@
    "catatan": null
   },
   {
-   "id": 26082,
+   "id": 26830,
    "dari_id": 3456,
    "ke_id": 450,
    "jenis_relasi": "MENCABUT",
@@ -147958,7 +148360,7 @@
    "catatan": null
   },
   {
-   "id": 26083,
+   "id": 26831,
    "dari_id": 448,
    "ke_id": 461,
    "jenis_relasi": "MENCABUT",
@@ -147966,7 +148368,7 @@
    "catatan": null
   },
   {
-   "id": 26084,
+   "id": 26832,
    "dari_id": 1308,
    "ke_id": 477,
    "jenis_relasi": "MENCABUT",
@@ -147974,7 +148376,7 @@
    "catatan": null
   },
   {
-   "id": 26085,
+   "id": 26833,
    "dari_id": 2916,
    "ke_id": 479,
    "jenis_relasi": "MENCABUT",
@@ -147982,7 +148384,7 @@
    "catatan": null
   },
   {
-   "id": 26086,
+   "id": 26834,
    "dari_id": 229,
    "ke_id": 482,
    "jenis_relasi": "MENCABUT",
@@ -147990,7 +148392,7 @@
    "catatan": null
   },
   {
-   "id": 26087,
+   "id": 26835,
    "dari_id": 964,
    "ke_id": 504,
    "jenis_relasi": "MENCABUT",
@@ -147998,7 +148400,7 @@
    "catatan": null
   },
   {
-   "id": 26088,
+   "id": 26836,
    "dari_id": 1747,
    "ke_id": 503,
    "jenis_relasi": "MENCABUT",
@@ -148006,7 +148408,7 @@
    "catatan": null
   },
   {
-   "id": 26089,
+   "id": 26837,
    "dari_id": 2886,
    "ke_id": 527,
    "jenis_relasi": "MENCABUT",
@@ -148014,7 +148416,7 @@
    "catatan": null
   },
   {
-   "id": 26090,
+   "id": 26838,
    "dari_id": 1322,
    "ke_id": 526,
    "jenis_relasi": "MENCABUT",
@@ -148022,7 +148424,7 @@
    "catatan": null
   },
   {
-   "id": 26091,
+   "id": 26839,
    "dari_id": 2916,
    "ke_id": 536,
    "jenis_relasi": "MENCABUT",
@@ -148030,7 +148432,7 @@
    "catatan": null
   },
   {
-   "id": 26092,
+   "id": 26840,
    "dari_id": 1053,
    "ke_id": 550,
    "jenis_relasi": "MENCABUT",
@@ -148038,7 +148440,7 @@
    "catatan": null
   },
   {
-   "id": 26093,
+   "id": 26841,
    "dari_id": 2003,
    "ke_id": 4628,
    "jenis_relasi": "MENCABUT",
@@ -148046,7 +148448,7 @@
    "catatan": null
   },
   {
-   "id": 26094,
+   "id": 26842,
    "dari_id": 1304,
    "ke_id": 558,
    "jenis_relasi": "MENCABUT",
@@ -148054,7 +148456,7 @@
    "catatan": null
   },
   {
-   "id": 26095,
+   "id": 26843,
    "dari_id": 65,
    "ke_id": 562,
    "jenis_relasi": "MENCABUT",
@@ -148062,7 +148464,7 @@
    "catatan": null
   },
   {
-   "id": 26096,
+   "id": 26844,
    "dari_id": 2063,
    "ke_id": 4636,
    "jenis_relasi": "MENCABUT",
@@ -148070,7 +148472,7 @@
    "catatan": null
   },
   {
-   "id": 26097,
+   "id": 26845,
    "dari_id": 1306,
    "ke_id": 579,
    "jenis_relasi": "MENCABUT",
@@ -148078,7 +148480,7 @@
    "catatan": null
   },
   {
-   "id": 26098,
+   "id": 26846,
    "dari_id": 148,
    "ke_id": 581,
    "jenis_relasi": "MENCABUT",
@@ -148086,7 +148488,7 @@
    "catatan": null
   },
   {
-   "id": 26099,
+   "id": 26847,
    "dari_id": 284,
    "ke_id": 583,
    "jenis_relasi": "MENCABUT",
@@ -148094,7 +148496,7 @@
    "catatan": null
   },
   {
-   "id": 26100,
+   "id": 26848,
    "dari_id": 760,
    "ke_id": 591,
    "jenis_relasi": "MENCABUT",
@@ -148102,7 +148504,7 @@
    "catatan": null
   },
   {
-   "id": 26101,
+   "id": 26849,
    "dari_id": 1399,
    "ke_id": 594,
    "jenis_relasi": "MENCABUT",
@@ -148110,7 +148512,7 @@
    "catatan": null
   },
   {
-   "id": 26102,
+   "id": 26850,
    "dari_id": 669,
    "ke_id": 597,
    "jenis_relasi": "MENCABUT",
@@ -148118,7 +148520,7 @@
    "catatan": null
   },
   {
-   "id": 26103,
+   "id": 26851,
    "dari_id": 1263,
    "ke_id": 623,
    "jenis_relasi": "MENCABUT",
@@ -148126,7 +148528,7 @@
    "catatan": null
   },
   {
-   "id": 26104,
+   "id": 26852,
    "dari_id": 1383,
    "ke_id": 631,
    "jenis_relasi": "MENCABUT",
@@ -148134,7 +148536,7 @@
    "catatan": null
   },
   {
-   "id": 26105,
+   "id": 26853,
    "dari_id": 1147,
    "ke_id": 638,
    "jenis_relasi": "MENCABUT",
@@ -148142,7 +148544,7 @@
    "catatan": null
   },
   {
-   "id": 26106,
+   "id": 26854,
    "dari_id": 1548,
    "ke_id": 645,
    "jenis_relasi": "MENCABUT",
@@ -148150,7 +148552,7 @@
    "catatan": null
   },
   {
-   "id": 26107,
+   "id": 26855,
    "dari_id": 195,
    "ke_id": 672,
    "jenis_relasi": "MENCABUT",
@@ -148158,7 +148560,7 @@
    "catatan": null
   },
   {
-   "id": 26108,
+   "id": 26856,
    "dari_id": 1423,
    "ke_id": 676,
    "jenis_relasi": "MENCABUT",
@@ -148166,7 +148568,7 @@
    "catatan": null
   },
   {
-   "id": 26109,
+   "id": 26857,
    "dari_id": 1685,
    "ke_id": 684,
    "jenis_relasi": "MENCABUT",
@@ -148174,7 +148576,7 @@
    "catatan": null
   },
   {
-   "id": 26110,
+   "id": 26858,
    "dari_id": 1216,
    "ke_id": 695,
    "jenis_relasi": "MENCABUT",
@@ -148182,7 +148584,7 @@
    "catatan": null
   },
   {
-   "id": 26111,
+   "id": 26859,
    "dari_id": 1288,
    "ke_id": 708,
    "jenis_relasi": "MENCABUT",
@@ -148190,7 +148592,7 @@
    "catatan": null
   },
   {
-   "id": 26112,
+   "id": 26860,
    "dari_id": 65,
    "ke_id": 721,
    "jenis_relasi": "MENCABUT",
@@ -148198,7 +148600,7 @@
    "catatan": null
   },
   {
-   "id": 26113,
+   "id": 26861,
    "dari_id": 1276,
    "ke_id": 724,
    "jenis_relasi": "MENCABUT",
@@ -148206,7 +148608,7 @@
    "catatan": null
   },
   {
-   "id": 26114,
+   "id": 26862,
    "dari_id": 661,
    "ke_id": 729,
    "jenis_relasi": "MENCABUT",
@@ -148214,7 +148616,7 @@
    "catatan": null
   },
   {
-   "id": 26115,
+   "id": 26863,
    "dari_id": 1376,
    "ke_id": 730,
    "jenis_relasi": "MENCABUT",
@@ -148222,7 +148624,7 @@
    "catatan": null
   },
   {
-   "id": 26116,
+   "id": 26864,
    "dari_id": 3176,
    "ke_id": 734,
    "jenis_relasi": "MENCABUT",
@@ -148230,7 +148632,7 @@
    "catatan": null
   },
   {
-   "id": 26117,
+   "id": 26865,
    "dari_id": 3730,
    "ke_id": 753,
    "jenis_relasi": "MENCABUT",
@@ -148238,7 +148640,7 @@
    "catatan": null
   },
   {
-   "id": 26118,
+   "id": 26866,
    "dari_id": 1390,
    "ke_id": 760,
    "jenis_relasi": "MENCABUT",
@@ -148246,7 +148648,7 @@
    "catatan": null
   },
   {
-   "id": 26119,
+   "id": 26867,
    "dari_id": 448,
    "ke_id": 764,
    "jenis_relasi": "MENCABUT",
@@ -148254,7 +148656,7 @@
    "catatan": null
   },
   {
-   "id": 26120,
+   "id": 26868,
    "dari_id": 3163,
    "ke_id": 789,
    "jenis_relasi": "MENCABUT",
@@ -148262,7 +148664,7 @@
    "catatan": null
   },
   {
-   "id": 26121,
+   "id": 26869,
    "dari_id": 448,
    "ke_id": 793,
    "jenis_relasi": "MENCABUT",
@@ -148270,7 +148672,7 @@
    "catatan": null
   },
   {
-   "id": 26122,
+   "id": 26870,
    "dari_id": 861,
    "ke_id": 796,
    "jenis_relasi": "MENCABUT",
@@ -148278,7 +148680,7 @@
    "catatan": null
   },
   {
-   "id": 26123,
+   "id": 26871,
    "dari_id": 448,
    "ke_id": 815,
    "jenis_relasi": "MENCABUT",
@@ -148286,7 +148688,7 @@
    "catatan": null
   },
   {
-   "id": 26124,
+   "id": 26872,
    "dari_id": 703,
    "ke_id": 823,
    "jenis_relasi": "MENCABUT",
@@ -148294,7 +148696,7 @@
    "catatan": null
   },
   {
-   "id": 26125,
+   "id": 26873,
    "dari_id": 448,
    "ke_id": 838,
    "jenis_relasi": "MENCABUT",
@@ -148302,7 +148704,7 @@
    "catatan": null
   },
   {
-   "id": 26126,
+   "id": 26874,
    "dari_id": 1486,
    "ke_id": 843,
    "jenis_relasi": "MENCABUT",
@@ -148310,7 +148712,7 @@
    "catatan": null
   },
   {
-   "id": 26127,
+   "id": 26875,
    "dari_id": 1151,
    "ke_id": 853,
    "jenis_relasi": "MENCABUT",
@@ -148318,7 +148720,7 @@
    "catatan": null
   },
   {
-   "id": 26128,
+   "id": 26876,
    "dari_id": 1449,
    "ke_id": 854,
    "jenis_relasi": "MENCABUT",
@@ -148326,7 +148728,7 @@
    "catatan": null
   },
   {
-   "id": 26129,
+   "id": 26877,
    "dari_id": 1577,
    "ke_id": 861,
    "jenis_relasi": "MENCABUT",
@@ -148334,7 +148736,7 @@
    "catatan": null
   },
   {
-   "id": 26130,
+   "id": 26878,
    "dari_id": 448,
    "ke_id": 869,
    "jenis_relasi": "MENCABUT",
@@ -148342,7 +148744,7 @@
    "catatan": null
   },
   {
-   "id": 26131,
+   "id": 26879,
    "dari_id": 1381,
    "ke_id": 888,
    "jenis_relasi": "MENCABUT",
@@ -148350,7 +148752,7 @@
    "catatan": null
   },
   {
-   "id": 26132,
+   "id": 26880,
    "dari_id": 65,
    "ke_id": 897,
    "jenis_relasi": "MENCABUT",
@@ -148358,7 +148760,7 @@
    "catatan": null
   },
   {
-   "id": 26133,
+   "id": 26881,
    "dari_id": 65,
    "ke_id": 899,
    "jenis_relasi": "MENCABUT",
@@ -148366,7 +148768,7 @@
    "catatan": null
   },
   {
-   "id": 26134,
+   "id": 26882,
    "dari_id": 1512,
    "ke_id": 904,
    "jenis_relasi": "MENCABUT",
@@ -148374,7 +148776,7 @@
    "catatan": null
   },
   {
-   "id": 26135,
+   "id": 26883,
    "dari_id": 1511,
    "ke_id": 906,
    "jenis_relasi": "MENCABUT",
@@ -148382,7 +148784,7 @@
    "catatan": null
   },
   {
-   "id": 26136,
+   "id": 26884,
    "dari_id": 1500,
    "ke_id": 928,
    "jenis_relasi": "MENCABUT",
@@ -148390,7 +148792,7 @@
    "catatan": null
   },
   {
-   "id": 26137,
+   "id": 26885,
    "dari_id": 1019,
    "ke_id": 935,
    "jenis_relasi": "MENCABUT",
@@ -148398,7 +148800,7 @@
    "catatan": null
   },
   {
-   "id": 26138,
+   "id": 26886,
    "dari_id": 448,
    "ke_id": 936,
    "jenis_relasi": "MENCABUT",
@@ -148406,7 +148808,7 @@
    "catatan": null
   },
   {
-   "id": 26139,
+   "id": 26887,
    "dari_id": 2086,
    "ke_id": 4658,
    "jenis_relasi": "MENCABUT",
@@ -148414,7 +148816,7 @@
    "catatan": null
   },
   {
-   "id": 26140,
+   "id": 26888,
    "dari_id": 65,
    "ke_id": 944,
    "jenis_relasi": "MENCABUT",
@@ -148422,7 +148824,7 @@
    "catatan": null
   },
   {
-   "id": 26141,
+   "id": 26889,
    "dari_id": 1612,
    "ke_id": 964,
    "jenis_relasi": "MENCABUT",
@@ -148430,7 +148832,7 @@
    "catatan": null
   },
   {
-   "id": 26142,
+   "id": 26890,
    "dari_id": 448,
    "ke_id": 962,
    "jenis_relasi": "MENCABUT",
@@ -148438,7 +148840,7 @@
    "catatan": null
   },
   {
-   "id": 26143,
+   "id": 26891,
    "dari_id": 3715,
    "ke_id": 973,
    "jenis_relasi": "MENCABUT",
@@ -148446,7 +148848,7 @@
    "catatan": null
   },
   {
-   "id": 26144,
+   "id": 26892,
    "dari_id": 324,
    "ke_id": 978,
    "jenis_relasi": "MENCABUT",
@@ -148454,7 +148856,7 @@
    "catatan": null
   },
   {
-   "id": 26145,
+   "id": 26893,
    "dari_id": 3163,
    "ke_id": 976,
    "jenis_relasi": "MENCABUT",
@@ -148462,7 +148864,7 @@
    "catatan": null
   },
   {
-   "id": 26146,
+   "id": 26894,
    "dari_id": 448,
    "ke_id": 996,
    "jenis_relasi": "MENCABUT",
@@ -148470,7 +148872,7 @@
    "catatan": null
   },
   {
-   "id": 26147,
+   "id": 26895,
    "dari_id": 120,
    "ke_id": 1001,
    "jenis_relasi": "MENCABUT",
@@ -148478,7 +148880,7 @@
    "catatan": null
   },
   {
-   "id": 26148,
+   "id": 26896,
    "dari_id": 448,
    "ke_id": 1014,
    "jenis_relasi": "MENCABUT",
@@ -148486,7 +148888,7 @@
    "catatan": null
   },
   {
-   "id": 26149,
+   "id": 26897,
    "dari_id": 1782,
    "ke_id": 1016,
    "jenis_relasi": "MENCABUT",
@@ -148494,7 +148896,7 @@
    "catatan": null
   },
   {
-   "id": 26150,
+   "id": 26898,
    "dari_id": 1245,
    "ke_id": 1017,
    "jenis_relasi": "MENCABUT",
@@ -148502,7 +148904,7 @@
    "catatan": null
   },
   {
-   "id": 26151,
+   "id": 26899,
    "dari_id": 567,
    "ke_id": 1020,
    "jenis_relasi": "MENCABUT",
@@ -148510,7 +148912,7 @@
    "catatan": null
   },
   {
-   "id": 26152,
+   "id": 26900,
    "dari_id": 1448,
    "ke_id": 1030,
    "jenis_relasi": "MENCABUT",
@@ -148518,7 +148920,7 @@
    "catatan": null
   },
   {
-   "id": 26153,
+   "id": 26901,
    "dari_id": 1286,
    "ke_id": 1032,
    "jenis_relasi": "MENCABUT",
@@ -148526,7 +148928,7 @@
    "catatan": null
   },
   {
-   "id": 26154,
+   "id": 26902,
    "dari_id": 448,
    "ke_id": 1035,
    "jenis_relasi": "MENCABUT",
@@ -148534,7 +148936,7 @@
    "catatan": null
   },
   {
-   "id": 26155,
+   "id": 26903,
    "dari_id": 567,
    "ke_id": 1041,
    "jenis_relasi": "MENCABUT",
@@ -148542,7 +148944,7 @@
    "catatan": null
   },
   {
-   "id": 26156,
+   "id": 26904,
    "dari_id": 1252,
    "ke_id": 1043,
    "jenis_relasi": "MENCABUT",
@@ -148550,7 +148952,7 @@
    "catatan": null
   },
   {
-   "id": 26157,
+   "id": 26905,
    "dari_id": 1449,
    "ke_id": 1052,
    "jenis_relasi": "MENCABUT",
@@ -148558,7 +148960,7 @@
    "catatan": null
   },
   {
-   "id": 26158,
+   "id": 26906,
    "dari_id": 1255,
    "ke_id": 1064,
    "jenis_relasi": "MENCABUT",
@@ -148566,7 +148968,7 @@
    "catatan": null
   },
   {
-   "id": 26159,
+   "id": 26907,
    "dari_id": 448,
    "ke_id": 1079,
    "jenis_relasi": "MENCABUT",
@@ -148574,7 +148976,7 @@
    "catatan": null
   },
   {
-   "id": 26160,
+   "id": 26908,
    "dari_id": 122,
    "ke_id": 1088,
    "jenis_relasi": "MENCABUT",
@@ -148582,7 +148984,7 @@
    "catatan": null
   },
   {
-   "id": 26161,
+   "id": 26909,
    "dari_id": 3146,
    "ke_id": 1095,
    "jenis_relasi": "MENCABUT",
@@ -148590,7 +148992,7 @@
    "catatan": null
   },
   {
-   "id": 26162,
+   "id": 26910,
    "dari_id": 1743,
    "ke_id": 1097,
    "jenis_relasi": "MENCABUT",
@@ -148598,7 +149000,7 @@
    "catatan": null
   },
   {
-   "id": 26163,
+   "id": 26911,
    "dari_id": 425,
    "ke_id": 1107,
    "jenis_relasi": "MENCABUT",
@@ -148606,7 +149008,7 @@
    "catatan": null
   },
   {
-   "id": 26164,
+   "id": 26912,
    "dari_id": 448,
    "ke_id": 1108,
    "jenis_relasi": "MENCABUT",
@@ -148614,7 +149016,7 @@
    "catatan": null
   },
   {
-   "id": 26165,
+   "id": 26913,
    "dari_id": 1420,
    "ke_id": 1116,
    "jenis_relasi": "MENCABUT",
@@ -148622,7 +149024,7 @@
    "catatan": null
   },
   {
-   "id": 26166,
+   "id": 26914,
    "dari_id": 65,
    "ke_id": 1126,
    "jenis_relasi": "MENCABUT",
@@ -148630,7 +149032,7 @@
    "catatan": null
   },
   {
-   "id": 26167,
+   "id": 26915,
    "dari_id": 1275,
    "ke_id": 1129,
    "jenis_relasi": "MENCABUT",
@@ -148638,7 +149040,7 @@
    "catatan": null
   },
   {
-   "id": 26168,
+   "id": 26916,
    "dari_id": 1722,
    "ke_id": 1130,
    "jenis_relasi": "MENCABUT",
@@ -148646,7 +149048,7 @@
    "catatan": null
   },
   {
-   "id": 26169,
+   "id": 26917,
    "dari_id": 140,
    "ke_id": 1133,
    "jenis_relasi": "MENCABUT",
@@ -148654,7 +149056,7 @@
    "catatan": null
   },
   {
-   "id": 26170,
+   "id": 26918,
    "dari_id": 1300,
    "ke_id": 1137,
    "jenis_relasi": "MENCABUT",
@@ -148662,7 +149064,7 @@
    "catatan": null
   },
   {
-   "id": 26171,
+   "id": 26919,
    "dari_id": 980,
    "ke_id": 1138,
    "jenis_relasi": "MENCABUT",
@@ -148670,7 +149072,7 @@
    "catatan": null
   },
   {
-   "id": 26172,
+   "id": 26920,
    "dari_id": 1344,
    "ke_id": 1144,
    "jenis_relasi": "MENCABUT",
@@ -148678,7 +149080,7 @@
    "catatan": null
   },
   {
-   "id": 26173,
+   "id": 26921,
    "dari_id": 2427,
    "ke_id": 4670,
    "jenis_relasi": "MENCABUT",
@@ -148686,7 +149088,7 @@
    "catatan": null
   },
   {
-   "id": 26174,
+   "id": 26922,
    "dari_id": 1678,
    "ke_id": 1165,
    "jenis_relasi": "MENCABUT",
@@ -148694,7 +149096,7 @@
    "catatan": null
   },
   {
-   "id": 26175,
+   "id": 26923,
    "dari_id": 434,
    "ke_id": 1188,
    "jenis_relasi": "MENCABUT",
@@ -148702,7 +149104,7 @@
    "catatan": null
   },
   {
-   "id": 26176,
+   "id": 26924,
    "dari_id": 2220,
    "ke_id": 4671,
    "jenis_relasi": "MENCABUT",
@@ -148710,7 +149112,7 @@
    "catatan": null
   },
   {
-   "id": 26177,
+   "id": 26925,
    "dari_id": 853,
    "ke_id": 1211,
    "jenis_relasi": "MENCABUT",
@@ -148718,7 +149120,7 @@
    "catatan": null
   },
   {
-   "id": 26178,
+   "id": 26926,
    "dari_id": 674,
    "ke_id": 1215,
    "jenis_relasi": "MENCABUT",
@@ -148726,7 +149128,7 @@
    "catatan": null
   },
   {
-   "id": 26179,
+   "id": 26927,
    "dari_id": 3893,
    "ke_id": 3801,
    "jenis_relasi": "MENCABUT",
@@ -148734,7 +149136,7 @@
    "catatan": null
   },
   {
-   "id": 26180,
+   "id": 26928,
    "dari_id": 1713,
    "ke_id": 1240,
    "jenis_relasi": "MENCABUT",
@@ -148742,7 +149144,7 @@
    "catatan": null
   },
   {
-   "id": 26181,
+   "id": 26929,
    "dari_id": 336,
    "ke_id": 1245,
    "jenis_relasi": "MENCABUT",
@@ -148750,7 +149152,7 @@
    "catatan": null
   },
   {
-   "id": 26182,
+   "id": 26930,
    "dari_id": 4792,
    "ke_id": 4880,
    "jenis_relasi": "MENCABUT",
@@ -148758,7 +149160,7 @@
    "catatan": null
   },
   {
-   "id": 26183,
+   "id": 26931,
    "dari_id": 3713,
    "ke_id": 1286,
    "jenis_relasi": "MENCABUT",
@@ -148766,7 +149168,7 @@
    "catatan": null
   },
   {
-   "id": 26184,
+   "id": 26932,
    "dari_id": 1157,
    "ke_id": 4892,
    "jenis_relasi": "MENCABUT",
@@ -148774,7 +149176,7 @@
    "catatan": null
   },
   {
-   "id": 26185,
+   "id": 26933,
    "dari_id": 1157,
    "ke_id": 1302,
    "jenis_relasi": "MENCABUT",
@@ -148782,7 +149184,7 @@
    "catatan": null
   },
   {
-   "id": 26186,
+   "id": 26934,
    "dari_id": 1595,
    "ke_id": 1300,
    "jenis_relasi": "MENCABUT",
@@ -148790,7 +149192,7 @@
    "catatan": null
   },
   {
-   "id": 26187,
+   "id": 26935,
    "dari_id": 1370,
    "ke_id": 1322,
    "jenis_relasi": "MENCABUT",
@@ -148798,7 +149200,7 @@
    "catatan": null
   },
   {
-   "id": 26188,
+   "id": 26936,
    "dari_id": 1429,
    "ke_id": 1325,
    "jenis_relasi": "MENCABUT",
@@ -148806,7 +149208,7 @@
    "catatan": null
   },
   {
-   "id": 26189,
+   "id": 26937,
    "dari_id": 1370,
    "ke_id": 1327,
    "jenis_relasi": "MENCABUT",
@@ -148814,7 +149216,7 @@
    "catatan": null
   },
   {
-   "id": 26190,
+   "id": 26938,
    "dari_id": 1370,
    "ke_id": 1330,
    "jenis_relasi": "MENCABUT",
@@ -148822,7 +149224,7 @@
    "catatan": null
   },
   {
-   "id": 26191,
+   "id": 26939,
    "dari_id": 1370,
    "ke_id": 1336,
    "jenis_relasi": "MENCABUT",
@@ -148830,7 +149232,7 @@
    "catatan": null
   },
   {
-   "id": 26192,
+   "id": 26940,
    "dari_id": 162,
    "ke_id": 1355,
    "jenis_relasi": "MENCABUT",
@@ -148838,7 +149240,7 @@
    "catatan": null
   },
   {
-   "id": 26193,
+   "id": 26941,
    "dari_id": 223,
    "ke_id": 1361,
    "jenis_relasi": "MENCABUT",
@@ -148846,7 +149248,7 @@
    "catatan": null
   },
   {
-   "id": 26194,
+   "id": 26942,
    "dari_id": 3424,
    "ke_id": 1382,
    "jenis_relasi": "MENCABUT",
@@ -148854,7 +149256,7 @@
    "catatan": null
   },
   {
-   "id": 26195,
+   "id": 26943,
    "dari_id": 779,
    "ke_id": 1390,
    "jenis_relasi": "MENCABUT",
@@ -148862,7 +149264,7 @@
    "catatan": null
   },
   {
-   "id": 26196,
+   "id": 26944,
    "dari_id": 2955,
    "ke_id": 1408,
    "jenis_relasi": "MENCABUT",
@@ -148870,7 +149272,7 @@
    "catatan": null
   },
   {
-   "id": 26197,
+   "id": 26945,
    "dari_id": 3413,
    "ke_id": 1414,
    "jenis_relasi": "MENCABUT",
@@ -148878,7 +149280,7 @@
    "catatan": null
   },
   {
-   "id": 26198,
+   "id": 26946,
    "dari_id": 527,
    "ke_id": 1420,
    "jenis_relasi": "MENCABUT",
@@ -148886,7 +149288,7 @@
    "catatan": null
   },
   {
-   "id": 26199,
+   "id": 26947,
    "dari_id": 1710,
    "ke_id": 1425,
    "jenis_relasi": "MENCABUT",
@@ -148894,7 +149296,7 @@
    "catatan": null
   },
   {
-   "id": 26200,
+   "id": 26948,
    "dari_id": 1710,
    "ke_id": 1427,
    "jenis_relasi": "MENCABUT",
@@ -148902,7 +149304,7 @@
    "catatan": null
   },
   {
-   "id": 26201,
+   "id": 26949,
    "dari_id": 1355,
    "ke_id": 1436,
    "jenis_relasi": "MENCABUT",
@@ -148910,7 +149312,7 @@
    "catatan": null
   },
   {
-   "id": 26202,
+   "id": 26950,
    "dari_id": 4605,
    "ke_id": 4683,
    "jenis_relasi": "MENCABUT",
@@ -148918,7 +149320,7 @@
    "catatan": null
   },
   {
-   "id": 26203,
+   "id": 26951,
    "dari_id": 1342,
    "ke_id": 1440,
    "jenis_relasi": "MENCABUT",
@@ -148926,7 +149328,7 @@
    "catatan": null
   },
   {
-   "id": 26204,
+   "id": 26952,
    "dari_id": 1346,
    "ke_id": 1443,
    "jenis_relasi": "MENCABUT",
@@ -148934,7 +149336,7 @@
    "catatan": null
   },
   {
-   "id": 26205,
+   "id": 26953,
    "dari_id": 1386,
    "ke_id": 1447,
    "jenis_relasi": "MENCABUT",
@@ -148942,7 +149344,7 @@
    "catatan": null
   },
   {
-   "id": 26206,
+   "id": 26954,
    "dari_id": 1032,
    "ke_id": 1449,
    "jenis_relasi": "MENCABUT",
@@ -148950,7 +149352,7 @@
    "catatan": null
   },
   {
-   "id": 26207,
+   "id": 26955,
    "dari_id": 2577,
    "ke_id": 2868,
    "jenis_relasi": "MENCABUT",
@@ -148958,7 +149360,7 @@
    "catatan": null
   },
   {
-   "id": 26208,
+   "id": 26956,
    "dari_id": 1157,
    "ke_id": 4918,
    "jenis_relasi": "MENCABUT",
@@ -148966,7 +149368,7 @@
    "catatan": null
   },
   {
-   "id": 26209,
+   "id": 26957,
    "dari_id": 1254,
    "ke_id": 1465,
    "jenis_relasi": "MENCABUT",
@@ -148974,7 +149376,7 @@
    "catatan": null
   },
   {
-   "id": 26210,
+   "id": 26958,
    "dari_id": 126,
    "ke_id": 1471,
    "jenis_relasi": "MENCABUT",
@@ -148982,7 +149384,7 @@
    "catatan": null
   },
   {
-   "id": 26211,
+   "id": 26959,
    "dari_id": 1259,
    "ke_id": 1474,
    "jenis_relasi": "MENCABUT",
@@ -148990,7 +149392,7 @@
    "catatan": null
   },
   {
-   "id": 26212,
+   "id": 26960,
    "dari_id": 928,
    "ke_id": 1478,
    "jenis_relasi": "MENCABUT",
@@ -148998,7 +149400,7 @@
    "catatan": null
   },
   {
-   "id": 26213,
+   "id": 26961,
    "dari_id": 1304,
    "ke_id": 1481,
    "jenis_relasi": "MENCABUT",
@@ -149006,7 +149408,7 @@
    "catatan": null
   },
   {
-   "id": 26214,
+   "id": 26962,
    "dari_id": 1409,
    "ke_id": 1488,
    "jenis_relasi": "MENCABUT",
@@ -149014,7 +149416,7 @@
    "catatan": null
   },
   {
-   "id": 26215,
+   "id": 26963,
    "dari_id": 201,
    "ke_id": 1492,
    "jenis_relasi": "MENCABUT",
@@ -149022,7 +149424,7 @@
    "catatan": null
   },
   {
-   "id": 26216,
+   "id": 26964,
    "dari_id": 3730,
    "ke_id": 1493,
    "jenis_relasi": "MENCABUT",
@@ -149030,7 +149432,7 @@
    "catatan": null
   },
   {
-   "id": 26217,
+   "id": 26965,
    "dari_id": 1317,
    "ke_id": 1506,
    "jenis_relasi": "MENCABUT",
@@ -149038,7 +149440,7 @@
    "catatan": null
   },
   {
-   "id": 26218,
+   "id": 26966,
    "dari_id": 1313,
    "ke_id": 1508,
    "jenis_relasi": "MENCABUT",
@@ -149046,7 +149448,7 @@
    "catatan": null
   },
   {
-   "id": 26220,
+   "id": 26968,
    "dari_id": 819,
    "ke_id": 1515,
    "jenis_relasi": "MENCABUT",
@@ -149054,7 +149456,7 @@
    "catatan": null
   },
   {
-   "id": 26221,
+   "id": 26969,
    "dari_id": 1238,
    "ke_id": 1518,
    "jenis_relasi": "MENCABUT",
@@ -149062,7 +149464,7 @@
    "catatan": null
   },
   {
-   "id": 26222,
+   "id": 26970,
    "dari_id": 3592,
    "ke_id": 1524,
    "jenis_relasi": "MENCABUT",
@@ -149070,7 +149472,7 @@
    "catatan": null
   },
   {
-   "id": 26223,
+   "id": 26971,
    "dari_id": 1244,
    "ke_id": 1527,
    "jenis_relasi": "MENCABUT",
@@ -149078,7 +149480,7 @@
    "catatan": null
   },
   {
-   "id": 26224,
+   "id": 26972,
    "dari_id": 1244,
    "ke_id": 1530,
    "jenis_relasi": "MENCABUT",
@@ -149086,7 +149488,7 @@
    "catatan": null
   },
   {
-   "id": 26225,
+   "id": 26973,
    "dari_id": 1233,
    "ke_id": 1534,
    "jenis_relasi": "MENCABUT",
@@ -149094,7 +149496,7 @@
    "catatan": null
   },
   {
-   "id": 26226,
+   "id": 26974,
    "dari_id": 1234,
    "ke_id": 1537,
    "jenis_relasi": "MENCABUT",
@@ -149102,7 +149504,7 @@
    "catatan": null
   },
   {
-   "id": 26227,
+   "id": 26975,
    "dari_id": 332,
    "ke_id": 1544,
    "jenis_relasi": "MENCABUT",
@@ -149110,7 +149512,7 @@
    "catatan": null
   },
   {
-   "id": 26228,
+   "id": 26976,
    "dari_id": 591,
    "ke_id": 1545,
    "jenis_relasi": "MENCABUT",
@@ -149118,7 +149520,7 @@
    "catatan": null
   },
   {
-   "id": 26229,
+   "id": 26977,
    "dari_id": 1383,
    "ke_id": 1547,
    "jenis_relasi": "MENCABUT",
@@ -149126,7 +149528,7 @@
    "catatan": null
   },
   {
-   "id": 26230,
+   "id": 26978,
    "dari_id": 1411,
    "ke_id": 1548,
    "jenis_relasi": "MENCABUT",
@@ -149134,7 +149536,7 @@
    "catatan": null
   },
   {
-   "id": 26231,
+   "id": 26979,
    "dari_id": 1399,
    "ke_id": 1549,
    "jenis_relasi": "MENCABUT",
@@ -149142,7 +149544,7 @@
    "catatan": null
   },
   {
-   "id": 26232,
+   "id": 26980,
    "dari_id": 1097,
    "ke_id": 1555,
    "jenis_relasi": "MENCABUT",
@@ -149150,7 +149552,7 @@
    "catatan": null
   },
   {
-   "id": 26233,
+   "id": 26981,
    "dari_id": 1545,
    "ke_id": 1554,
    "jenis_relasi": "MENCABUT",
@@ -149158,7 +149560,7 @@
    "catatan": null
   },
   {
-   "id": 26234,
+   "id": 26982,
    "dari_id": 1340,
    "ke_id": 1556,
    "jenis_relasi": "MENCABUT",
@@ -149166,7 +149568,7 @@
    "catatan": null
   },
   {
-   "id": 26235,
+   "id": 26983,
    "dari_id": 1437,
    "ke_id": 1559,
    "jenis_relasi": "MENCABUT",
@@ -149174,7 +149576,7 @@
    "catatan": null
   },
   {
-   "id": 26236,
+   "id": 26984,
    "dari_id": 1220,
    "ke_id": 1565,
    "jenis_relasi": "MENCABUT",
@@ -149182,7 +149584,7 @@
    "catatan": null
   },
   {
-   "id": 26237,
+   "id": 26985,
    "dari_id": 1218,
    "ke_id": 1574,
    "jenis_relasi": "MENCABUT",
@@ -149190,7 +149592,7 @@
    "catatan": null
   },
   {
-   "id": 26238,
+   "id": 26986,
    "dari_id": 3424,
    "ke_id": 1577,
    "jenis_relasi": "MENCABUT",
@@ -149198,7 +149600,7 @@
    "catatan": null
   },
   {
-   "id": 26239,
+   "id": 26987,
    "dari_id": 666,
    "ke_id": 1581,
    "jenis_relasi": "MENCABUT",
@@ -149206,7 +149608,7 @@
    "catatan": null
   },
   {
-   "id": 26240,
+   "id": 26988,
    "dari_id": 1871,
    "ke_id": 4698,
    "jenis_relasi": "MENCABUT",
@@ -149214,7 +149616,7 @@
    "catatan": null
   },
   {
-   "id": 26241,
+   "id": 26989,
    "dari_id": 3537,
    "ke_id": 1591,
    "jenis_relasi": "MENCABUT",
@@ -149222,7 +149624,7 @@
    "catatan": null
   },
   {
-   "id": 26242,
+   "id": 26990,
    "dari_id": 3434,
    "ke_id": 1595,
    "jenis_relasi": "MENCABUT",
@@ -149230,7 +149632,7 @@
    "catatan": null
   },
   {
-   "id": 26243,
+   "id": 26991,
    "dari_id": 2294,
    "ke_id": 4699,
    "jenis_relasi": "MENCABUT",
@@ -149238,7 +149640,7 @@
    "catatan": null
   },
   {
-   "id": 26244,
+   "id": 26992,
    "dari_id": 1358,
    "ke_id": 1617,
    "jenis_relasi": "MENCABUT",
@@ -149246,7 +149648,7 @@
    "catatan": null
   },
   {
-   "id": 26245,
+   "id": 26993,
    "dari_id": 647,
    "ke_id": 1643,
    "jenis_relasi": "MENCABUT",
@@ -149254,7 +149656,7 @@
    "catatan": null
   },
   {
-   "id": 26246,
+   "id": 26994,
    "dari_id": 1419,
    "ke_id": 1658,
    "jenis_relasi": "MENCABUT",
@@ -149262,7 +149664,7 @@
    "catatan": null
   },
   {
-   "id": 26247,
+   "id": 26995,
    "dari_id": 124,
    "ke_id": 1671,
    "jenis_relasi": "MENCABUT",
@@ -149270,7 +149672,7 @@
    "catatan": null
   },
   {
-   "id": 26248,
+   "id": 26996,
    "dari_id": 1263,
    "ke_id": 1685,
    "jenis_relasi": "MENCABUT",
@@ -149278,7 +149680,7 @@
    "catatan": null
   },
   {
-   "id": 26249,
+   "id": 26997,
    "dari_id": 24,
    "ke_id": 1699,
    "jenis_relasi": "MENCABUT",
@@ -149286,7 +149688,7 @@
    "catatan": null
   },
   {
-   "id": 26250,
+   "id": 26998,
    "dari_id": 1529,
    "ke_id": 1697,
    "jenis_relasi": "MENCABUT",
@@ -149294,7 +149696,7 @@
    "catatan": null
   },
   {
-   "id": 26251,
+   "id": 26999,
    "dari_id": 305,
    "ke_id": 1706,
    "jenis_relasi": "MENCABUT_SEBAGIAN",
@@ -149302,7 +149704,7 @@
    "catatan": null
   },
   {
-   "id": 26252,
+   "id": 27000,
    "dari_id": 1366,
    "ke_id": 1713,
    "jenis_relasi": "MENCABUT",
@@ -149310,7 +149712,7 @@
    "catatan": null
   },
   {
-   "id": 26253,
+   "id": 27001,
    "dari_id": 1449,
    "ke_id": 1723,
    "jenis_relasi": "MENCABUT",
@@ -149318,7 +149720,7 @@
    "catatan": null
   },
   {
-   "id": 26254,
+   "id": 27002,
    "dari_id": 1482,
    "ke_id": 1730,
    "jenis_relasi": "MENCABUT",
@@ -149326,7 +149728,7 @@
    "catatan": null
   },
   {
-   "id": 26255,
+   "id": 27003,
    "dari_id": 361,
    "ke_id": 1743,
    "jenis_relasi": "MENCABUT",
@@ -149334,7 +149736,7 @@
    "catatan": null
   },
   {
-   "id": 26256,
+   "id": 27004,
    "dari_id": 144,
    "ke_id": 1747,
    "jenis_relasi": "MENCABUT",
@@ -149342,7 +149744,7 @@
    "catatan": null
   },
   {
-   "id": 26257,
+   "id": 27005,
    "dari_id": 3736,
    "ke_id": 4116,
    "jenis_relasi": "MENCABUT",
@@ -149350,7 +149752,7 @@
    "catatan": null
   },
   {
-   "id": 26258,
+   "id": 27006,
    "dari_id": 647,
    "ke_id": 1761,
    "jenis_relasi": "MENCABUT",
@@ -149358,7 +149760,7 @@
    "catatan": null
   },
   {
-   "id": 26259,
+   "id": 27007,
    "dari_id": 1417,
    "ke_id": 1762,
    "jenis_relasi": "MENCABUT",
@@ -149366,7 +149768,7 @@
    "catatan": null
   },
   {
-   "id": 26260,
+   "id": 27008,
    "dari_id": 1481,
    "ke_id": 1772,
    "jenis_relasi": "MENCABUT",
@@ -149374,7 +149776,7 @@
    "catatan": null
   },
   {
-   "id": 26261,
+   "id": 27009,
    "dari_id": 3631,
    "ke_id": 1777,
    "jenis_relasi": "MENCABUT",
@@ -149382,7 +149784,7 @@
    "catatan": null
   },
   {
-   "id": 26262,
+   "id": 27010,
    "dari_id": 730,
    "ke_id": 1778,
    "jenis_relasi": "MENCABUT",
@@ -149390,7 +149792,7 @@
    "catatan": null
   },
   {
-   "id": 26263,
+   "id": 27011,
    "dari_id": 1324,
    "ke_id": 1782,
    "jenis_relasi": "MENCABUT",
@@ -149398,7 +149800,7 @@
    "catatan": null
   },
   {
-   "id": 26264,
+   "id": 27012,
    "dari_id": 1252,
    "ke_id": 1783,
    "jenis_relasi": "MENCABUT",
@@ -149406,7 +149808,7 @@
    "catatan": null
   },
   {
-   "id": 26265,
+   "id": 27013,
    "dari_id": 3631,
    "ke_id": 1789,
    "jenis_relasi": "MENCABUT",
@@ -149414,7 +149816,7 @@
    "catatan": null
   },
   {
-   "id": 26266,
+   "id": 27014,
    "dari_id": 1922,
    "ke_id": 4708,
    "jenis_relasi": "MENCABUT",
@@ -149422,7 +149824,7 @@
    "catatan": null
   },
   {
-   "id": 26267,
+   "id": 27015,
    "dari_id": 1446,
    "ke_id": 1797,
    "jenis_relasi": "MENCABUT",
@@ -149430,7 +149832,7 @@
    "catatan": null
   },
   {
-   "id": 26268,
+   "id": 27016,
    "dari_id": 4661,
    "ke_id": 44,
    "jenis_relasi": "MENCABUT",
@@ -149438,7 +149840,7 @@
    "catatan": null
   },
   {
-   "id": 26269,
+   "id": 27017,
    "dari_id": 2392,
    "ke_id": 1806,
    "jenis_relasi": "MENCABUT",
@@ -149446,7 +149848,7 @@
    "catatan": null
   },
   {
-   "id": 26270,
+   "id": 27018,
    "dari_id": 2252,
    "ke_id": 1920,
    "jenis_relasi": "MENCABUT",
@@ -149454,7 +149856,7 @@
    "catatan": null
   },
   {
-   "id": 26271,
+   "id": 27019,
    "dari_id": 2214,
    "ke_id": 1952,
    "jenis_relasi": "MENCABUT",
@@ -149462,7 +149864,7 @@
    "catatan": null
   },
   {
-   "id": 26272,
+   "id": 27020,
    "dari_id": 2355,
    "ke_id": 1973,
    "jenis_relasi": "MENCABUT",
@@ -149470,7 +149872,7 @@
    "catatan": null
   },
   {
-   "id": 26273,
+   "id": 27021,
    "dari_id": 2247,
    "ke_id": 2018,
    "jenis_relasi": "MENCABUT",
@@ -149478,7 +149880,7 @@
    "catatan": null
   },
   {
-   "id": 26274,
+   "id": 27022,
    "dari_id": 2176,
    "ke_id": 2037,
    "jenis_relasi": "MENCABUT",
@@ -149486,7 +149888,7 @@
    "catatan": null
   },
   {
-   "id": 26275,
+   "id": 27023,
    "dari_id": 1873,
    "ke_id": 2076,
    "jenis_relasi": "MENCABUT",
@@ -149494,7 +149896,7 @@
    "catatan": null
   },
   {
-   "id": 26276,
+   "id": 27024,
    "dari_id": 2005,
    "ke_id": 2083,
    "jenis_relasi": "MENCABUT",
@@ -149502,7 +149904,7 @@
    "catatan": null
   },
   {
-   "id": 26277,
+   "id": 27025,
    "dari_id": 1858,
    "ke_id": 2197,
    "jenis_relasi": "MENCABUT",
@@ -149510,7 +149912,7 @@
    "catatan": null
   },
   {
-   "id": 26278,
+   "id": 27026,
    "dari_id": 1858,
    "ke_id": 2345,
    "jenis_relasi": "MENCABUT",
@@ -149518,7 +149920,7 @@
    "catatan": null
   },
   {
-   "id": 26279,
+   "id": 27027,
    "dari_id": 1899,
    "ke_id": 2390,
    "jenis_relasi": "MENCABUT",
@@ -149526,7 +149928,7 @@
    "catatan": null
   },
   {
-   "id": 26280,
+   "id": 27028,
    "dari_id": 2176,
    "ke_id": 2394,
    "jenis_relasi": "MENCABUT",
@@ -149534,7 +149936,7 @@
    "catatan": null
   },
   {
-   "id": 26281,
+   "id": 27029,
    "dari_id": 2198,
    "ke_id": 2398,
    "jenis_relasi": "MENCABUT",
@@ -149542,7 +149944,7 @@
    "catatan": null
   },
   {
-   "id": 26282,
+   "id": 27030,
    "dari_id": 2214,
    "ke_id": 2409,
    "jenis_relasi": "MENCABUT",
@@ -149550,7 +149952,7 @@
    "catatan": null
   },
   {
-   "id": 26283,
+   "id": 27031,
    "dari_id": 1880,
    "ke_id": 2468,
    "jenis_relasi": "MENCABUT",
@@ -149558,7 +149960,7 @@
    "catatan": null
   },
   {
-   "id": 26284,
+   "id": 27032,
    "dari_id": 2406,
    "ke_id": 2500,
    "jenis_relasi": "MENCABUT",
@@ -149566,7 +149968,7 @@
    "catatan": null
   },
   {
-   "id": 26285,
+   "id": 27033,
    "dari_id": 3136,
    "ke_id": 2638,
    "jenis_relasi": "MENCABUT",
@@ -149574,7 +149976,7 @@
    "catatan": null
   },
   {
-   "id": 26286,
+   "id": 27034,
    "dari_id": 2984,
    "ke_id": 2598,
    "jenis_relasi": "MENCABUT",
@@ -149582,7 +149984,7 @@
    "catatan": null
   },
   {
-   "id": 26287,
+   "id": 27035,
    "dari_id": 20,
    "ke_id": 2663,
    "jenis_relasi": "MENCABUT",
@@ -149590,7 +149992,7 @@
    "catatan": null
   },
   {
-   "id": 26288,
+   "id": 27036,
    "dari_id": 2804,
    "ke_id": 2730,
    "jenis_relasi": "MENCABUT",
@@ -149598,7 +150000,7 @@
    "catatan": null
   },
   {
-   "id": 26289,
+   "id": 27037,
    "dari_id": 3281,
    "ke_id": 2762,
    "jenis_relasi": "MENCABUT",
@@ -149606,7 +150008,7 @@
    "catatan": null
   },
   {
-   "id": 26290,
+   "id": 27038,
    "dari_id": 20,
    "ke_id": 2782,
    "jenis_relasi": "MENCABUT",
@@ -149614,7 +150016,7 @@
    "catatan": null
   },
   {
-   "id": 26291,
+   "id": 27039,
    "dari_id": 3726,
    "ke_id": 2855,
    "jenis_relasi": "MENCABUT",
@@ -149622,7 +150024,7 @@
    "catatan": null
   },
   {
-   "id": 26292,
+   "id": 27040,
    "dari_id": 3887,
    "ke_id": 2871,
    "jenis_relasi": "MENCABUT",
@@ -149630,7 +150032,7 @@
    "catatan": null
   },
   {
-   "id": 26293,
+   "id": 27041,
    "dari_id": 2971,
    "ke_id": 2954,
    "jenis_relasi": "MENCABUT",
@@ -149638,7 +150040,7 @@
    "catatan": null
   },
   {
-   "id": 26294,
+   "id": 27042,
    "dari_id": 20,
    "ke_id": 3017,
    "jenis_relasi": "MENCABUT",
@@ -149646,7 +150048,7 @@
    "catatan": null
   },
   {
-   "id": 26295,
+   "id": 27043,
    "dari_id": 20,
    "ke_id": 3069,
    "jenis_relasi": "MENCABUT",
@@ -149654,7 +150056,7 @@
    "catatan": null
   },
   {
-   "id": 26296,
+   "id": 27044,
    "dari_id": 20,
    "ke_id": 3109,
    "jenis_relasi": "MENCABUT",
@@ -149662,7 +150064,7 @@
    "catatan": null
   },
   {
-   "id": 26297,
+   "id": 27045,
    "dari_id": 2884,
    "ke_id": 3129,
    "jenis_relasi": "MENCABUT",
@@ -149670,7 +150072,7 @@
    "catatan": null
   },
   {
-   "id": 26298,
+   "id": 27046,
    "dari_id": 20,
    "ke_id": 3141,
    "jenis_relasi": "MENCABUT",
@@ -149678,7 +150080,7 @@
    "catatan": null
   },
   {
-   "id": 26299,
+   "id": 27047,
    "dari_id": 20,
    "ke_id": 3165,
    "jenis_relasi": "MENCABUT",
@@ -149686,7 +150088,7 @@
    "catatan": null
   },
   {
-   "id": 26300,
+   "id": 27048,
    "dari_id": 20,
    "ke_id": 3049,
    "jenis_relasi": "MENCABUT",
@@ -149694,7 +150096,7 @@
    "catatan": null
   },
   {
-   "id": 26301,
+   "id": 27049,
    "dari_id": 20,
    "ke_id": 3251,
    "jenis_relasi": "MENCABUT",
@@ -149702,7 +150104,7 @@
    "catatan": null
   },
   {
-   "id": 26302,
+   "id": 27050,
    "dari_id": 2837,
    "ke_id": 3257,
    "jenis_relasi": "MENCABUT",
@@ -149710,7 +150112,7 @@
    "catatan": null
   },
   {
-   "id": 26303,
+   "id": 27051,
    "dari_id": 3606,
    "ke_id": 3363,
    "jenis_relasi": "MENCABUT",
@@ -149718,7 +150120,7 @@
    "catatan": null
   },
   {
-   "id": 26304,
+   "id": 27052,
    "dari_id": 20,
    "ke_id": 3399,
    "jenis_relasi": "MENCABUT",
@@ -149726,7 +150128,7 @@
    "catatan": null
   },
   {
-   "id": 26305,
+   "id": 27053,
    "dari_id": 24,
    "ke_id": 3453,
    "jenis_relasi": "MENCABUT",
@@ -149734,7 +150136,7 @@
    "catatan": null
   },
   {
-   "id": 26306,
+   "id": 27054,
    "dari_id": 2647,
    "ke_id": 3474,
    "jenis_relasi": "MENCABUT",
@@ -149742,7 +150144,7 @@
    "catatan": null
   },
   {
-   "id": 26307,
+   "id": 27055,
    "dari_id": 20,
    "ke_id": 3505,
    "jenis_relasi": "MENCABUT",
@@ -149750,7 +150152,7 @@
    "catatan": null
   },
   {
-   "id": 26308,
+   "id": 27056,
    "dari_id": 20,
    "ke_id": 3509,
    "jenis_relasi": "MENCABUT",
@@ -149758,7 +150160,7 @@
    "catatan": null
   },
   {
-   "id": 26309,
+   "id": 27057,
    "dari_id": 20,
    "ke_id": 3511,
    "jenis_relasi": "MENCABUT",
@@ -149766,7 +150168,7 @@
    "catatan": null
   },
   {
-   "id": 26310,
+   "id": 27058,
    "dari_id": 20,
    "ke_id": 3543,
    "jenis_relasi": "MENCABUT",
@@ -149774,7 +150176,7 @@
    "catatan": null
   },
   {
-   "id": 26311,
+   "id": 27059,
    "dari_id": 20,
    "ke_id": 3560,
    "jenis_relasi": "MENCABUT",
@@ -149782,7 +150184,7 @@
    "catatan": null
   },
   {
-   "id": 26312,
+   "id": 27060,
    "dari_id": 3796,
    "ke_id": 3593,
    "jenis_relasi": "MENCABUT",
@@ -149790,7 +150192,7 @@
    "catatan": null
   },
   {
-   "id": 26313,
+   "id": 27061,
    "dari_id": 3563,
    "ke_id": 3602,
    "jenis_relasi": "MENCABUT",
@@ -149798,7 +150200,7 @@
    "catatan": null
   },
   {
-   "id": 26314,
+   "id": 27062,
    "dari_id": 20,
    "ke_id": 3615,
    "jenis_relasi": "MENCABUT",
@@ -149806,7 +150208,7 @@
    "catatan": null
   },
   {
-   "id": 26315,
+   "id": 27063,
    "dari_id": 20,
    "ke_id": 3665,
    "jenis_relasi": "MENCABUT",
@@ -149814,7 +150216,7 @@
    "catatan": null
   },
   {
-   "id": 26316,
+   "id": 27064,
    "dari_id": 20,
    "ke_id": 3700,
    "jenis_relasi": "MENCABUT",
@@ -149822,7 +150224,7 @@
    "catatan": null
   },
   {
-   "id": 26317,
+   "id": 27065,
    "dari_id": 2646,
    "ke_id": 3760,
    "jenis_relasi": "MENCABUT",
@@ -149830,7 +150232,7 @@
    "catatan": null
   },
   {
-   "id": 26318,
+   "id": 27066,
    "dari_id": 20,
    "ke_id": 3768,
    "jenis_relasi": "MENCABUT",
@@ -149838,7 +150240,7 @@
    "catatan": null
   },
   {
-   "id": 26319,
+   "id": 27067,
    "dari_id": 20,
    "ke_id": 3806,
    "jenis_relasi": "MENCABUT",
@@ -149846,7 +150248,7 @@
    "catatan": null
   },
   {
-   "id": 26320,
+   "id": 27068,
    "dari_id": 2583,
    "ke_id": 3816,
    "jenis_relasi": "MENCABUT",
@@ -149854,7 +150256,7 @@
    "catatan": null
   },
   {
-   "id": 26321,
+   "id": 27069,
    "dari_id": 20,
    "ke_id": 3820,
    "jenis_relasi": "MENCABUT",
@@ -149862,7 +150264,7 @@
    "catatan": null
   },
   {
-   "id": 26322,
+   "id": 27070,
    "dari_id": 2884,
    "ke_id": 3859,
    "jenis_relasi": "MENCABUT",
@@ -149870,7 +150272,7 @@
    "catatan": null
   },
   {
-   "id": 26323,
+   "id": 27071,
    "dari_id": 2884,
    "ke_id": 3864,
    "jenis_relasi": "MENCABUT",
@@ -149878,7 +150280,7 @@
    "catatan": null
   },
   {
-   "id": 26324,
+   "id": 27072,
    "dari_id": 20,
    "ke_id": 3877,
    "jenis_relasi": "MENCABUT",
@@ -149886,7 +150288,7 @@
    "catatan": null
   },
   {
-   "id": 26325,
+   "id": 27073,
    "dari_id": 20,
    "ke_id": 3891,
    "jenis_relasi": "MENCABUT",
@@ -149894,7 +150296,7 @@
    "catatan": null
   },
   {
-   "id": 26326,
+   "id": 27074,
    "dari_id": 20,
    "ke_id": 3917,
    "jenis_relasi": "MENCABUT",
@@ -149902,7 +150304,7 @@
    "catatan": null
   },
   {
-   "id": 26327,
+   "id": 27075,
    "dari_id": 20,
    "ke_id": 3929,
    "jenis_relasi": "MENCABUT",
@@ -149910,7 +150312,7 @@
    "catatan": null
   },
   {
-   "id": 26328,
+   "id": 27076,
    "dari_id": 3306,
    "ke_id": 3942,
    "jenis_relasi": "MENCABUT",
@@ -149918,7 +150320,7 @@
    "catatan": null
   },
   {
-   "id": 26329,
+   "id": 27077,
    "dari_id": 20,
    "ke_id": 3947,
    "jenis_relasi": "MENCABUT",
@@ -149926,7 +150328,7 @@
    "catatan": null
   },
   {
-   "id": 26330,
+   "id": 27078,
    "dari_id": 20,
    "ke_id": 3957,
    "jenis_relasi": "MENCABUT",
@@ -149934,7 +150336,7 @@
    "catatan": null
   },
   {
-   "id": 26331,
+   "id": 27079,
    "dari_id": 20,
    "ke_id": 4003,
    "jenis_relasi": "MENCABUT",
@@ -149942,7 +150344,7 @@
    "catatan": null
   },
   {
-   "id": 26332,
+   "id": 27080,
    "dari_id": 3715,
    "ke_id": 4013,
    "jenis_relasi": "MENCABUT",
@@ -149950,7 +150352,7 @@
    "catatan": null
   },
   {
-   "id": 26333,
+   "id": 27081,
    "dari_id": 20,
    "ke_id": 4030,
    "jenis_relasi": "MENCABUT",
@@ -149958,7 +150360,7 @@
    "catatan": null
   },
   {
-   "id": 26334,
+   "id": 27082,
    "dari_id": 20,
    "ke_id": 4036,
    "jenis_relasi": "MENCABUT",
@@ -149966,7 +150368,7 @@
    "catatan": null
   },
   {
-   "id": 26335,
+   "id": 27083,
    "dari_id": 3259,
    "ke_id": 4070,
    "jenis_relasi": "MENCABUT",
@@ -149974,7 +150376,7 @@
    "catatan": null
   },
   {
-   "id": 26336,
+   "id": 27084,
    "dari_id": 2647,
    "ke_id": 4085,
    "jenis_relasi": "MENCABUT",
@@ -149982,7 +150384,7 @@
    "catatan": null
   },
   {
-   "id": 26337,
+   "id": 27085,
    "dari_id": 3413,
    "ke_id": 4144,
    "jenis_relasi": "MENCABUT",
@@ -149990,7 +150392,7 @@
    "catatan": null
   },
   {
-   "id": 26338,
+   "id": 27086,
    "dari_id": 4221,
    "ke_id": 4157,
    "jenis_relasi": "MENCABUT",
@@ -149998,7 +150400,7 @@
    "catatan": null
   },
   {
-   "id": 26339,
+   "id": 27087,
    "dari_id": 4390,
    "ke_id": 4177,
    "jenis_relasi": "MENCABUT",
@@ -150006,7 +150408,7 @@
    "catatan": null
   },
   {
-   "id": 26340,
+   "id": 27088,
    "dari_id": 4470,
    "ke_id": 4178,
    "jenis_relasi": "MENCABUT",
@@ -150014,7 +150416,7 @@
    "catatan": null
   },
   {
-   "id": 26341,
+   "id": 27089,
    "dari_id": 4244,
    "ke_id": 4188,
    "jenis_relasi": "MENCABUT",
@@ -150022,7 +150424,7 @@
    "catatan": null
   },
   {
-   "id": 26342,
+   "id": 27090,
    "dari_id": 4461,
    "ke_id": 4189,
    "jenis_relasi": "MENCABUT",
@@ -150030,7 +150432,7 @@
    "catatan": null
   },
   {
-   "id": 26343,
+   "id": 27091,
    "dari_id": 4499,
    "ke_id": 5036,
    "jenis_relasi": "MENCABUT",
@@ -150038,7 +150440,7 @@
    "catatan": null
   },
   {
-   "id": 26344,
+   "id": 27092,
    "dari_id": 4499,
    "ke_id": 5028,
    "jenis_relasi": "MENCABUT",
@@ -150046,7 +150448,7 @@
    "catatan": null
   },
   {
-   "id": 26345,
+   "id": 27093,
    "dari_id": 4416,
    "ke_id": 4203,
    "jenis_relasi": "MENCABUT",
@@ -150054,7 +150456,7 @@
    "catatan": null
   },
   {
-   "id": 26346,
+   "id": 27094,
    "dari_id": 4263,
    "ke_id": 4212,
    "jenis_relasi": "MENCABUT",
@@ -150062,7 +150464,7 @@
    "catatan": null
   },
   {
-   "id": 26347,
+   "id": 27095,
    "dari_id": 4455,
    "ke_id": 4225,
    "jenis_relasi": "MENCABUT",
@@ -150070,7 +150472,7 @@
    "catatan": null
   },
   {
-   "id": 26348,
+   "id": 27096,
    "dari_id": 4166,
    "ke_id": 4235,
    "jenis_relasi": "MENCABUT",
@@ -150078,7 +150480,7 @@
    "catatan": null
   },
   {
-   "id": 26349,
+   "id": 27097,
    "dari_id": 4456,
    "ke_id": 4241,
    "jenis_relasi": "MENCABUT",
@@ -150086,7 +150488,7 @@
    "catatan": null
   },
   {
-   "id": 26350,
+   "id": 27098,
    "dari_id": 4479,
    "ke_id": 4244,
    "jenis_relasi": "MENCABUT",
@@ -150094,7 +150496,7 @@
    "catatan": null
   },
   {
-   "id": 26351,
+   "id": 27099,
    "dari_id": 4455,
    "ke_id": 4246,
    "jenis_relasi": "MENCABUT",
@@ -150102,7 +150504,7 @@
    "catatan": null
   },
   {
-   "id": 26352,
+   "id": 27100,
    "dari_id": 4407,
    "ke_id": 4247,
    "jenis_relasi": "MENCABUT",
@@ -150110,7 +150512,7 @@
    "catatan": null
   },
   {
-   "id": 26353,
+   "id": 27101,
    "dari_id": 4400,
    "ke_id": 4259,
    "jenis_relasi": "MENCABUT",
@@ -150118,7 +150520,7 @@
    "catatan": null
   },
   {
-   "id": 26354,
+   "id": 27102,
    "dari_id": 4407,
    "ke_id": 4274,
    "jenis_relasi": "MENCABUT",
@@ -150126,7 +150528,7 @@
    "catatan": null
   },
   {
-   "id": 26355,
+   "id": 27103,
    "dari_id": 2486,
    "ke_id": 4285,
    "jenis_relasi": "MENCABUT",
@@ -150134,7 +150536,7 @@
    "catatan": null
   },
   {
-   "id": 26356,
+   "id": 27104,
    "dari_id": 4195,
    "ke_id": 4287,
    "jenis_relasi": "MENCABUT",
@@ -150142,7 +150544,7 @@
    "catatan": null
   },
   {
-   "id": 26357,
+   "id": 27105,
    "dari_id": 4158,
    "ke_id": 4303,
    "jenis_relasi": "MENCABUT",
@@ -150150,7 +150552,7 @@
    "catatan": null
   },
   {
-   "id": 26358,
+   "id": 27106,
    "dari_id": 4172,
    "ke_id": 4311,
    "jenis_relasi": "MENCABUT",
@@ -150158,7 +150560,7 @@
    "catatan": null
   },
   {
-   "id": 26359,
+   "id": 27107,
    "dari_id": 4352,
    "ke_id": 4314,
    "jenis_relasi": "MENCABUT",
@@ -150166,7 +150568,7 @@
    "catatan": null
   },
   {
-   "id": 26360,
+   "id": 27108,
    "dari_id": 4407,
    "ke_id": 4315,
    "jenis_relasi": "MENCABUT",
@@ -150174,7 +150576,7 @@
    "catatan": null
   },
   {
-   "id": 26361,
+   "id": 27109,
    "dari_id": 4173,
    "ke_id": 4317,
    "jenis_relasi": "MENCABUT",
@@ -150182,7 +150584,7 @@
    "catatan": null
   },
   {
-   "id": 26362,
+   "id": 27110,
    "dari_id": 4188,
    "ke_id": 4319,
    "jenis_relasi": "MENCABUT",
@@ -150190,7 +150592,7 @@
    "catatan": null
   },
   {
-   "id": 26363,
+   "id": 27111,
    "dari_id": 4383,
    "ke_id": 4327,
    "jenis_relasi": "MENCABUT",
@@ -150198,7 +150600,7 @@
    "catatan": null
   },
   {
-   "id": 26364,
+   "id": 27112,
    "dari_id": 4237,
    "ke_id": 4328,
    "jenis_relasi": "MENCABUT",
@@ -150206,7 +150608,7 @@
    "catatan": null
   },
   {
-   "id": 26365,
+   "id": 27113,
    "dari_id": 4196,
    "ke_id": 4331,
    "jenis_relasi": "MENCABUT",
@@ -150214,7 +150616,7 @@
    "catatan": null
   },
   {
-   "id": 26366,
+   "id": 27114,
    "dari_id": 4383,
    "ke_id": 4352,
    "jenis_relasi": "MENCABUT",
@@ -150222,7 +150624,7 @@
    "catatan": null
   },
   {
-   "id": 26367,
+   "id": 27115,
    "dari_id": 4193,
    "ke_id": 4353,
    "jenis_relasi": "MENCABUT",
@@ -150230,7 +150632,7 @@
    "catatan": null
   },
   {
-   "id": 26368,
+   "id": 27116,
    "dari_id": 4177,
    "ke_id": 4376,
    "jenis_relasi": "MENCABUT",
@@ -150238,7 +150640,7 @@
    "catatan": null
   },
   {
-   "id": 26369,
+   "id": 27117,
    "dari_id": 4355,
    "ke_id": 4377,
    "jenis_relasi": "MENCABUT",
@@ -150246,7 +150648,7 @@
    "catatan": null
   },
   {
-   "id": 26370,
+   "id": 27118,
    "dari_id": 4261,
    "ke_id": 4379,
    "jenis_relasi": "MENCABUT",
@@ -150254,7 +150656,7 @@
    "catatan": null
   },
   {
-   "id": 26371,
+   "id": 27119,
    "dari_id": 4213,
    "ke_id": 4382,
    "jenis_relasi": "MENCABUT",
@@ -150262,7 +150664,7 @@
    "catatan": null
   },
   {
-   "id": 26372,
+   "id": 27120,
    "dari_id": 4198,
    "ke_id": 4383,
    "jenis_relasi": "MENCABUT",
@@ -150270,7 +150672,7 @@
    "catatan": null
   },
   {
-   "id": 26373,
+   "id": 27121,
    "dari_id": 4480,
    "ke_id": 4390,
    "jenis_relasi": "MENCABUT",
@@ -150278,7 +150680,7 @@
    "catatan": null
   },
   {
-   "id": 26374,
+   "id": 27122,
    "dari_id": 4471,
    "ke_id": 4400,
    "jenis_relasi": "MENCABUT",
@@ -150286,7 +150688,7 @@
    "catatan": null
   },
   {
-   "id": 26375,
+   "id": 27123,
    "dari_id": 4197,
    "ke_id": 4401,
    "jenis_relasi": "MENCABUT",
@@ -150294,7 +150696,7 @@
    "catatan": null
   },
   {
-   "id": 26376,
+   "id": 27124,
    "dari_id": 4309,
    "ke_id": 4402,
    "jenis_relasi": "MENCABUT",
@@ -150302,7 +150704,7 @@
    "catatan": null
   },
   {
-   "id": 26377,
+   "id": 27125,
    "dari_id": 4384,
    "ke_id": 4403,
    "jenis_relasi": "MENCABUT",
@@ -150310,7 +150712,7 @@
    "catatan": null
   },
   {
-   "id": 26378,
+   "id": 27126,
    "dari_id": 4160,
    "ke_id": 4407,
    "jenis_relasi": "MENCABUT",
@@ -150318,7 +150720,7 @@
    "catatan": null
   },
   {
-   "id": 26379,
+   "id": 27127,
    "dari_id": 4192,
    "ke_id": 4414,
    "jenis_relasi": "MENCABUT",
@@ -150326,7 +150728,7 @@
    "catatan": null
   },
   {
-   "id": 26380,
+   "id": 27128,
    "dari_id": 4479,
    "ke_id": 4419,
    "jenis_relasi": "MENCABUT",
@@ -150334,7 +150736,7 @@
    "catatan": null
   },
   {
-   "id": 26381,
+   "id": 27129,
    "dari_id": 4160,
    "ke_id": 4433,
    "jenis_relasi": "MENCABUT",
@@ -150342,7 +150744,7 @@
    "catatan": null
   },
   {
-   "id": 26382,
+   "id": 27130,
    "dari_id": 4214,
    "ke_id": 4434,
    "jenis_relasi": "MENCABUT",
@@ -150350,7 +150752,7 @@
    "catatan": null
   },
   {
-   "id": 26383,
+   "id": 27131,
    "dari_id": 4211,
    "ke_id": 4484,
    "jenis_relasi": "MENCABUT",
@@ -150358,7 +150760,7 @@
    "catatan": null
   },
   {
-   "id": 26384,
+   "id": 27132,
    "dari_id": 4383,
    "ke_id": 4439,
    "jenis_relasi": "MENCABUT",
@@ -150366,7 +150768,7 @@
    "catatan": null
   },
   {
-   "id": 26385,
+   "id": 27133,
    "dari_id": 4383,
    "ke_id": 4441,
    "jenis_relasi": "MENCABUT",
@@ -150374,7 +150776,7 @@
    "catatan": null
   },
   {
-   "id": 26386,
+   "id": 27134,
    "dari_id": 4383,
    "ke_id": 4444,
    "jenis_relasi": "MENCABUT",
@@ -150382,7 +150784,7 @@
    "catatan": null
   },
   {
-   "id": 26387,
+   "id": 27135,
    "dari_id": 4455,
    "ke_id": 4448,
    "jenis_relasi": "MENCABUT",
@@ -150390,7 +150792,7 @@
    "catatan": null
   },
   {
-   "id": 26388,
+   "id": 27136,
    "dari_id": 4257,
    "ke_id": 4461,
    "jenis_relasi": "MENCABUT",
@@ -150398,7 +150800,7 @@
    "catatan": null
   },
   {
-   "id": 26389,
+   "id": 27137,
    "dari_id": 4403,
    "ke_id": 4470,
    "jenis_relasi": "MENCABUT",
@@ -150406,7 +150808,7 @@
    "catatan": null
   },
   {
-   "id": 26390,
+   "id": 27138,
    "dari_id": 4203,
    "ke_id": 4472,
    "jenis_relasi": "MENCABUT",
@@ -150414,7 +150816,7 @@
    "catatan": null
   },
   {
-   "id": 26391,
+   "id": 27139,
    "dari_id": 4414,
    "ke_id": 4479,
    "jenis_relasi": "MENCABUT",
@@ -150422,7 +150824,7 @@
    "catatan": null
   },
   {
-   "id": 26392,
+   "id": 27140,
    "dari_id": 4379,
    "ke_id": 4480,
    "jenis_relasi": "MENCABUT",
@@ -150430,7 +150832,7 @@
    "catatan": null
   },
   {
-   "id": 26393,
+   "id": 27141,
    "dari_id": 4355,
    "ke_id": 4495,
    "jenis_relasi": "MENCABUT",
@@ -150438,7 +150840,7 @@
    "catatan": null
   },
   {
-   "id": 26394,
+   "id": 27142,
    "dari_id": 4198,
    "ke_id": 4504,
    "jenis_relasi": "MENCABUT",
@@ -150446,7 +150848,7 @@
    "catatan": null
   },
   {
-   "id": 26395,
+   "id": 27143,
    "dari_id": 4496,
    "ke_id": 4510,
    "jenis_relasi": "MENCABUT",
@@ -150454,7 +150856,7 @@
    "catatan": null
   },
   {
-   "id": 26396,
+   "id": 27144,
    "dari_id": 3900,
    "ke_id": 2789,
    "jenis_relasi": "MENCABUT_SEBAGIAN",
@@ -150462,7 +150864,7 @@
    "catatan": null
   },
   {
-   "id": 26397,
+   "id": 27145,
    "dari_id": 3631,
    "ke_id": 66,
    "jenis_relasi": "MENCABUT",
@@ -150470,7 +150872,7 @@
    "catatan": null
   },
   {
-   "id": 26398,
+   "id": 27146,
    "dari_id": 1324,
    "ke_id": 131,
    "jenis_relasi": "MENCABUT",
@@ -150478,7 +150880,7 @@
    "catatan": null
   },
   {
-   "id": 26399,
+   "id": 27147,
    "dari_id": 853,
    "ke_id": 365,
    "jenis_relasi": "MENCABUT",
@@ -150486,7 +150888,7 @@
    "catatan": null
   },
   {
-   "id": 26400,
+   "id": 27148,
    "dari_id": 980,
    "ke_id": 424,
    "jenis_relasi": "MENCABUT",
@@ -150494,7 +150896,7 @@
    "catatan": null
   },
   {
-   "id": 26401,
+   "id": 27149,
    "dari_id": 4012,
    "ke_id": 459,
    "jenis_relasi": "MENCABUT",
@@ -150502,7 +150904,7 @@
    "catatan": null
   },
   {
-   "id": 26402,
+   "id": 27150,
    "dari_id": 3715,
    "ke_id": 478,
    "jenis_relasi": "MENCABUT",
@@ -150510,7 +150912,7 @@
    "catatan": null
   },
   {
-   "id": 26403,
+   "id": 27151,
    "dari_id": 1409,
    "ke_id": 505,
    "jenis_relasi": "MENCABUT",
@@ -150518,7 +150920,7 @@
    "catatan": null
   },
   {
-   "id": 26404,
+   "id": 27152,
    "dari_id": 3396,
    "ke_id": 510,
    "jenis_relasi": "MENCABUT",
@@ -150526,7 +150928,7 @@
    "catatan": null
   },
   {
-   "id": 26405,
+   "id": 27153,
    "dari_id": 4012,
    "ke_id": 520,
    "jenis_relasi": "MENCABUT",
@@ -150534,7 +150936,7 @@
    "catatan": null
   },
   {
-   "id": 26406,
+   "id": 27154,
    "dari_id": 3072,
    "ke_id": 524,
    "jenis_relasi": "MENCABUT",
@@ -150542,7 +150944,7 @@
    "catatan": null
   },
   {
-   "id": 26407,
+   "id": 27155,
    "dari_id": 3396,
    "ke_id": 540,
    "jenis_relasi": "MENCABUT",
@@ -150550,7 +150952,7 @@
    "catatan": null
   },
   {
-   "id": 26408,
+   "id": 27156,
    "dari_id": 1324,
    "ke_id": 545,
    "jenis_relasi": "MENCABUT",
@@ -150558,7 +150960,7 @@
    "catatan": null
   },
   {
-   "id": 26409,
+   "id": 27157,
    "dari_id": 2766,
    "ke_id": 605,
    "jenis_relasi": "MENCABUT",
@@ -150566,7 +150968,7 @@
    "catatan": null
   },
   {
-   "id": 26410,
+   "id": 27158,
    "dari_id": 2878,
    "ke_id": 632,
    "jenis_relasi": "MENCABUT",
@@ -150574,7 +150976,7 @@
    "catatan": null
   },
   {
-   "id": 26411,
+   "id": 27159,
    "dari_id": 980,
    "ke_id": 673,
    "jenis_relasi": "MENCABUT",
@@ -150582,7 +150984,7 @@
    "catatan": null
   },
   {
-   "id": 26412,
+   "id": 27160,
    "dari_id": 1409,
    "ke_id": 690,
    "jenis_relasi": "MENCABUT",
@@ -150590,7 +150992,7 @@
    "catatan": null
   },
   {
-   "id": 26413,
+   "id": 27161,
    "dari_id": 1399,
    "ke_id": 704,
    "jenis_relasi": "MENCABUT",
@@ -150598,7 +151000,7 @@
    "catatan": null
   },
   {
-   "id": 26414,
+   "id": 27162,
    "dari_id": 2721,
    "ke_id": 807,
    "jenis_relasi": "MENCABUT",
@@ -150606,7 +151008,7 @@
    "catatan": null
   },
   {
-   "id": 26415,
+   "id": 27163,
    "dari_id": 2878,
    "ke_id": 816,
    "jenis_relasi": "MENCABUT",
@@ -150614,7 +151016,7 @@
    "catatan": null
   },
   {
-   "id": 26416,
+   "id": 27164,
    "dari_id": 2721,
    "ke_id": 824,
    "jenis_relasi": "MENCABUT",
@@ -150622,7 +151024,7 @@
    "catatan": null
   },
   {
-   "id": 26417,
+   "id": 27165,
    "dari_id": 1449,
    "ke_id": 833,
    "jenis_relasi": "MENCABUT",
@@ -150630,7 +151032,7 @@
    "catatan": null
   },
   {
-   "id": 26418,
+   "id": 27166,
    "dari_id": 3560,
    "ke_id": 882,
    "jenis_relasi": "MENCABUT",
@@ -150638,7 +151040,7 @@
    "catatan": null
   },
   {
-   "id": 26419,
+   "id": 27167,
    "dari_id": 3072,
    "ke_id": 885,
    "jenis_relasi": "MENCABUT",
@@ -150646,7 +151048,7 @@
    "catatan": null
   },
   {
-   "id": 26420,
+   "id": 27168,
    "dari_id": 3400,
    "ke_id": 893,
    "jenis_relasi": "MENCABUT",
@@ -150654,7 +151056,7 @@
    "catatan": null
   },
   {
-   "id": 26421,
+   "id": 27169,
    "dari_id": 1409,
    "ke_id": 1009,
    "jenis_relasi": "MENCABUT",
@@ -150662,7 +151064,7 @@
    "catatan": null
   },
   {
-   "id": 26422,
+   "id": 27170,
    "dari_id": 1449,
    "ke_id": 1056,
    "jenis_relasi": "MENCABUT",
@@ -150670,7 +151072,7 @@
    "catatan": null
   },
   {
-   "id": 26423,
+   "id": 27171,
    "dari_id": 779,
    "ke_id": 1084,
    "jenis_relasi": "MENCABUT",
@@ -150678,7 +151080,7 @@
    "catatan": null
   },
   {
-   "id": 26424,
+   "id": 27172,
    "dari_id": 4045,
    "ke_id": 1090,
    "jenis_relasi": "MENCABUT",
@@ -150686,7 +151088,7 @@
    "catatan": null
   },
   {
-   "id": 26425,
+   "id": 27173,
    "dari_id": 1324,
    "ke_id": 1093,
    "jenis_relasi": "MENCABUT",
@@ -150694,7 +151096,7 @@
    "catatan": null
   },
   {
-   "id": 26426,
+   "id": 27174,
    "dari_id": 3715,
    "ke_id": 1105,
    "jenis_relasi": "MENCABUT",
@@ -150702,7 +151104,7 @@
    "catatan": null
   },
   {
-   "id": 26427,
+   "id": 27175,
    "dari_id": 3798,
    "ke_id": 1142,
    "jenis_relasi": "MENCABUT",
@@ -150710,7 +151112,7 @@
    "catatan": null
   },
   {
-   "id": 26428,
+   "id": 27176,
    "dari_id": 3330,
    "ke_id": 1289,
    "jenis_relasi": "MENCABUT",
@@ -150718,7 +151120,7 @@
    "catatan": null
   },
   {
-   "id": 26429,
+   "id": 27177,
    "dari_id": 1409,
    "ke_id": 1293,
    "jenis_relasi": "MENCABUT",
@@ -150726,7 +151128,7 @@
    "catatan": null
   },
   {
-   "id": 26430,
+   "id": 27178,
    "dari_id": 567,
    "ke_id": 1329,
    "jenis_relasi": "MENCABUT",
@@ -150734,7 +151136,7 @@
    "catatan": null
   },
   {
-   "id": 26431,
+   "id": 27179,
    "dari_id": 3628,
    "ke_id": 1341,
    "jenis_relasi": "MENCABUT",
@@ -150742,7 +151144,7 @@
    "catatan": null
   },
   {
-   "id": 26432,
+   "id": 27180,
    "dari_id": 3396,
    "ke_id": 1469,
    "jenis_relasi": "MENCABUT",
@@ -150750,7 +151152,7 @@
    "catatan": null
   },
   {
-   "id": 26433,
+   "id": 27181,
    "dari_id": 4919,
    "ke_id": 1470,
    "jenis_relasi": "MENCABUT",
@@ -150758,7 +151160,7 @@
    "catatan": null
   },
   {
-   "id": 26434,
+   "id": 27182,
    "dari_id": 4012,
    "ke_id": 1589,
    "jenis_relasi": "MENCABUT",
@@ -150766,7 +151168,7 @@
    "catatan": null
   },
   {
-   "id": 26435,
+   "id": 27183,
    "dari_id": 3396,
    "ke_id": 1599,
    "jenis_relasi": "MENCABUT",
@@ -150774,7 +151176,7 @@
    "catatan": null
   },
   {
-   "id": 26436,
+   "id": 27184,
    "dari_id": 2766,
    "ke_id": 1627,
    "jenis_relasi": "MENCABUT",
@@ -150782,7 +151184,7 @@
    "catatan": null
   },
   {
-   "id": 26437,
+   "id": 27185,
    "dari_id": 3161,
    "ke_id": 1695,
    "jenis_relasi": "MENCABUT",
@@ -150790,7 +151192,7 @@
    "catatan": null
   },
   {
-   "id": 26438,
+   "id": 27186,
    "dari_id": 2176,
    "ke_id": 1807,
    "jenis_relasi": "MENCABUT",
@@ -150798,7 +151200,7 @@
    "catatan": null
   },
   {
-   "id": 26439,
+   "id": 27187,
    "dari_id": 1858,
    "ke_id": 1925,
    "jenis_relasi": "MENCABUT",
@@ -150806,7 +151208,7 @@
    "catatan": null
   },
   {
-   "id": 26440,
+   "id": 27188,
    "dari_id": 1858,
    "ke_id": 1966,
    "jenis_relasi": "MENCABUT",
@@ -150814,7 +151216,7 @@
    "catatan": null
   },
   {
-   "id": 26441,
+   "id": 27189,
    "dari_id": 2230,
    "ke_id": 1999,
    "jenis_relasi": "MENCABUT",
@@ -150822,7 +151224,7 @@
    "catatan": null
   },
   {
-   "id": 26442,
+   "id": 27190,
    "dari_id": 1948,
    "ke_id": 2044,
    "jenis_relasi": "MENCABUT",
@@ -150830,7 +151232,7 @@
    "catatan": null
   },
   {
-   "id": 26443,
+   "id": 27191,
    "dari_id": 2073,
    "ke_id": 2106,
    "jenis_relasi": "MENCABUT",
@@ -150838,7 +151240,7 @@
    "catatan": null
   },
   {
-   "id": 26444,
+   "id": 27192,
    "dari_id": 1948,
    "ke_id": 2137,
    "jenis_relasi": "MENCABUT",
@@ -150846,7 +151248,7 @@
    "catatan": null
   },
   {
-   "id": 26445,
+   "id": 27193,
    "dari_id": 1889,
    "ke_id": 2181,
    "jenis_relasi": "MENCABUT",
@@ -150854,7 +151256,7 @@
    "catatan": null
   },
   {
-   "id": 26446,
+   "id": 27194,
    "dari_id": 2482,
    "ke_id": 2182,
    "jenis_relasi": "MENCABUT",
@@ -150862,7 +151264,7 @@
    "catatan": null
   },
   {
-   "id": 26447,
+   "id": 27195,
    "dari_id": 1931,
    "ke_id": 2306,
    "jenis_relasi": "MENCABUT",
@@ -150870,7 +151272,7 @@
    "catatan": null
   },
   {
-   "id": 26448,
+   "id": 27196,
    "dari_id": 1948,
    "ke_id": 2307,
    "jenis_relasi": "MENCABUT",
@@ -150878,7 +151280,7 @@
    "catatan": null
   },
   {
-   "id": 26449,
+   "id": 27197,
    "dari_id": 2230,
    "ke_id": 2477,
    "jenis_relasi": "MENCABUT",
@@ -150886,7 +151288,7 @@
    "catatan": null
   },
   {
-   "id": 26450,
+   "id": 27198,
    "dari_id": 3487,
    "ke_id": 2613,
    "jenis_relasi": "MENCABUT",
@@ -150894,7 +151296,7 @@
    "catatan": null
   },
   {
-   "id": 26451,
+   "id": 27199,
    "dari_id": 32,
    "ke_id": 2639,
    "jenis_relasi": "MENCABUT",
@@ -150902,7 +151304,7 @@
    "catatan": null
   },
   {
-   "id": 26452,
+   "id": 27200,
    "dari_id": 2881,
    "ke_id": 2652,
    "jenis_relasi": "MENCABUT",
@@ -150910,7 +151312,7 @@
    "catatan": null
   },
   {
-   "id": 26453,
+   "id": 27201,
    "dari_id": 2721,
    "ke_id": 2658,
    "jenis_relasi": "MENCABUT",
@@ -150918,7 +151320,7 @@
    "catatan": null
   },
   {
-   "id": 26454,
+   "id": 27202,
    "dari_id": 2881,
    "ke_id": 2662,
    "jenis_relasi": "MENCABUT",
@@ -150926,7 +151328,7 @@
    "catatan": null
   },
   {
-   "id": 26455,
+   "id": 27203,
    "dari_id": 3536,
    "ke_id": 2679,
    "jenis_relasi": "MENCABUT",
@@ -150934,7 +151336,7 @@
    "catatan": null
   },
   {
-   "id": 26456,
+   "id": 27204,
    "dari_id": 3300,
    "ke_id": 2728,
    "jenis_relasi": "MENCABUT",
@@ -150942,7 +151344,7 @@
    "catatan": null
   },
   {
-   "id": 26457,
+   "id": 27205,
    "dari_id": 3576,
    "ke_id": 2780,
    "jenis_relasi": "MENCABUT",
@@ -150950,7 +151352,7 @@
    "catatan": null
   },
   {
-   "id": 26458,
+   "id": 27206,
    "dari_id": 2963,
    "ke_id": 2812,
    "jenis_relasi": "MENCABUT",
@@ -150958,7 +151360,7 @@
    "catatan": null
   },
   {
-   "id": 26459,
+   "id": 27207,
    "dari_id": 3879,
    "ke_id": 2822,
    "jenis_relasi": "MENCABUT",
@@ -150966,7 +151368,7 @@
    "catatan": null
   },
   {
-   "id": 26460,
+   "id": 27208,
    "dari_id": 2577,
    "ke_id": 2869,
    "jenis_relasi": "MENCABUT",
@@ -150974,7 +151376,7 @@
    "catatan": null
   },
   {
-   "id": 26461,
+   "id": 27209,
    "dari_id": 3476,
    "ke_id": 2875,
    "jenis_relasi": "MENCABUT",
@@ -150982,7 +151384,7 @@
    "catatan": null
   },
   {
-   "id": 26462,
+   "id": 27210,
    "dari_id": 2631,
    "ke_id": 2926,
    "jenis_relasi": "MENCABUT",
@@ -150990,7 +151392,7 @@
    "catatan": null
   },
   {
-   "id": 26463,
+   "id": 27211,
    "dari_id": 3295,
    "ke_id": 2928,
    "jenis_relasi": "MENCABUT",
@@ -150998,7 +151400,7 @@
    "catatan": null
   },
   {
-   "id": 26464,
+   "id": 27212,
    "dari_id": 3487,
    "ke_id": 2943,
    "jenis_relasi": "MENCABUT",
@@ -151006,7 +151408,7 @@
    "catatan": null
   },
   {
-   "id": 26465,
+   "id": 27213,
    "dari_id": 3295,
    "ke_id": 2973,
    "jenis_relasi": "MENCABUT",
@@ -151014,7 +151416,7 @@
    "catatan": null
   },
   {
-   "id": 26466,
+   "id": 27214,
    "dari_id": 32,
    "ke_id": 3011,
    "jenis_relasi": "MENCABUT",
@@ -151022,7 +151424,7 @@
    "catatan": null
   },
   {
-   "id": 26467,
+   "id": 27215,
    "dari_id": 2830,
    "ke_id": 3031,
    "jenis_relasi": "MENCABUT",
@@ -151030,7 +151432,7 @@
    "catatan": null
   },
   {
-   "id": 26468,
+   "id": 27216,
    "dari_id": 2777,
    "ke_id": 3051,
    "jenis_relasi": "MENCABUT",
@@ -151038,7 +151440,7 @@
    "catatan": null
   },
   {
-   "id": 26469,
+   "id": 27217,
    "dari_id": 3072,
    "ke_id": 3070,
    "jenis_relasi": "MENCABUT",
@@ -151046,7 +151448,7 @@
    "catatan": null
   },
   {
-   "id": 26470,
+   "id": 27218,
    "dari_id": 3072,
    "ke_id": 3073,
    "jenis_relasi": "MENCABUT",
@@ -151054,7 +151456,7 @@
    "catatan": null
   },
   {
-   "id": 26471,
+   "id": 27219,
    "dari_id": 32,
    "ke_id": 3108,
    "jenis_relasi": "MENCABUT",
@@ -151062,7 +151464,7 @@
    "catatan": null
   },
   {
-   "id": 26472,
+   "id": 27220,
    "dari_id": 3736,
    "ke_id": 3131,
    "jenis_relasi": "MENCABUT",
@@ -151070,7 +151472,7 @@
    "catatan": null
   },
   {
-   "id": 26473,
+   "id": 27221,
    "dari_id": 2830,
    "ke_id": 3132,
    "jenis_relasi": "MENCABUT",
@@ -151078,7 +151480,7 @@
    "catatan": null
   },
   {
-   "id": 26474,
+   "id": 27222,
    "dari_id": 2577,
    "ke_id": 3170,
    "jenis_relasi": "MENCABUT",
@@ -151086,7 +151488,7 @@
    "catatan": null
   },
   {
-   "id": 26475,
+   "id": 27223,
    "dari_id": 32,
    "ke_id": 3198,
    "jenis_relasi": "MENCABUT",
@@ -151094,7 +151496,7 @@
    "catatan": null
   },
   {
-   "id": 26476,
+   "id": 27224,
    "dari_id": 2782,
    "ke_id": 3217,
    "jenis_relasi": "MENCABUT",
@@ -151102,7 +151504,7 @@
    "catatan": null
   },
   {
-   "id": 26477,
+   "id": 27225,
    "dari_id": 3049,
    "ke_id": 3243,
    "jenis_relasi": "MENCABUT",
@@ -151110,7 +151512,7 @@
    "catatan": null
   },
   {
-   "id": 26478,
+   "id": 27226,
    "dari_id": 3295,
    "ke_id": 3286,
    "jenis_relasi": "MENCABUT",
@@ -151118,7 +151520,7 @@
    "catatan": null
   },
   {
-   "id": 26479,
+   "id": 27227,
    "dari_id": 3330,
    "ke_id": 3299,
    "jenis_relasi": "MENCABUT",
@@ -151126,7 +151528,7 @@
    "catatan": null
   },
   {
-   "id": 26480,
+   "id": 27228,
    "dari_id": 20,
    "ke_id": 3337,
    "jenis_relasi": "MENCABUT",
@@ -151134,7 +151536,7 @@
    "catatan": null
   },
   {
-   "id": 26481,
+   "id": 27229,
    "dari_id": 3246,
    "ke_id": 3359,
    "jenis_relasi": "MENCABUT",
@@ -151142,7 +151544,7 @@
    "catatan": null
   },
   {
-   "id": 26482,
+   "id": 27230,
    "dari_id": 3212,
    "ke_id": 3393,
    "jenis_relasi": "MENCABUT",
@@ -151150,7 +151552,7 @@
    "catatan": null
   },
   {
-   "id": 26483,
+   "id": 27231,
    "dari_id": 32,
    "ke_id": 3428,
    "jenis_relasi": "MENCABUT",
@@ -151158,7 +151560,7 @@
    "catatan": null
   },
   {
-   "id": 26484,
+   "id": 27232,
    "dari_id": 3560,
    "ke_id": 3508,
    "jenis_relasi": "MENCABUT",
@@ -151166,7 +151568,7 @@
    "catatan": null
   },
   {
-   "id": 26485,
+   "id": 27233,
    "dari_id": 3866,
    "ke_id": 3520,
    "jenis_relasi": "MENCABUT",
@@ -151174,7 +151576,7 @@
    "catatan": null
   },
   {
-   "id": 26486,
+   "id": 27234,
    "dari_id": 3244,
    "ke_id": 3557,
    "jenis_relasi": "MENCABUT",
@@ -151182,7 +151584,7 @@
    "catatan": null
   },
   {
-   "id": 26487,
+   "id": 27235,
    "dari_id": 3295,
    "ke_id": 3567,
    "jenis_relasi": "MENCABUT",
@@ -151190,7 +151592,7 @@
    "catatan": null
   },
   {
-   "id": 26488,
+   "id": 27236,
    "dari_id": 3305,
    "ke_id": 3581,
    "jenis_relasi": "MENCABUT",
@@ -151198,7 +151600,7 @@
    "catatan": null
   },
   {
-   "id": 26489,
+   "id": 27237,
    "dari_id": 3879,
    "ke_id": 3604,
    "jenis_relasi": "MENCABUT",
@@ -151206,7 +151608,7 @@
    "catatan": null
   },
   {
-   "id": 26490,
+   "id": 27238,
    "dari_id": 3487,
    "ke_id": 3623,
    "jenis_relasi": "MENCABUT",
@@ -151214,7 +151616,7 @@
    "catatan": null
   },
   {
-   "id": 26491,
+   "id": 27239,
    "dari_id": 2631,
    "ke_id": 3641,
    "jenis_relasi": "MENCABUT",
@@ -151222,7 +151624,7 @@
    "catatan": null
   },
   {
-   "id": 26492,
+   "id": 27240,
    "dari_id": 3536,
    "ke_id": 3652,
    "jenis_relasi": "MENCABUT",
@@ -151230,7 +151632,7 @@
    "catatan": null
   },
   {
-   "id": 26493,
+   "id": 27241,
    "dari_id": 3576,
    "ke_id": 3724,
    "jenis_relasi": "MENCABUT",
@@ -151238,7 +151640,7 @@
    "catatan": null
   },
   {
-   "id": 26494,
+   "id": 27242,
    "dari_id": 20,
    "ke_id": 3844,
    "jenis_relasi": "MENCABUT",
@@ -151246,7 +151648,7 @@
    "catatan": null
   },
   {
-   "id": 26495,
+   "id": 27243,
    "dari_id": 2878,
    "ke_id": 3862,
    "jenis_relasi": "MENCABUT",
@@ -151254,7 +151656,7 @@
    "catatan": null
   },
   {
-   "id": 26496,
+   "id": 27244,
    "dari_id": 3423,
    "ke_id": 3887,
    "jenis_relasi": "MENCABUT",
@@ -151262,7 +151664,7 @@
    "catatan": null
   },
   {
-   "id": 26497,
+   "id": 27245,
    "dari_id": 3295,
    "ke_id": 3895,
    "jenis_relasi": "MENCABUT",
@@ -151270,7 +151672,7 @@
    "catatan": null
   },
   {
-   "id": 26498,
+   "id": 27246,
    "dari_id": 20,
    "ke_id": 3980,
    "jenis_relasi": "MENCABUT",
@@ -151278,7 +151680,7 @@
    "catatan": null
   },
   {
-   "id": 26499,
+   "id": 27247,
    "dari_id": 3423,
    "ke_id": 3996,
    "jenis_relasi": "MENCABUT",
@@ -151286,7 +151688,7 @@
    "catatan": null
   },
   {
-   "id": 26500,
+   "id": 27248,
    "dari_id": 2646,
    "ke_id": 4005,
    "jenis_relasi": "MENCABUT",
@@ -151294,7 +151696,7 @@
    "catatan": null
   },
   {
-   "id": 26501,
+   "id": 27249,
    "dari_id": 3786,
    "ke_id": 4019,
    "jenis_relasi": "MENCABUT",
@@ -151302,7 +151704,7 @@
    "catatan": null
   },
   {
-   "id": 26502,
+   "id": 27250,
    "dari_id": 3072,
    "ke_id": 4034,
    "jenis_relasi": "MENCABUT",
@@ -151310,7 +151712,7 @@
    "catatan": null
   },
   {
-   "id": 26503,
+   "id": 27251,
    "dari_id": 3879,
    "ke_id": 4041,
    "jenis_relasi": "MENCABUT",
@@ -151318,7 +151720,7 @@
    "catatan": null
   },
   {
-   "id": 26504,
+   "id": 27252,
    "dari_id": 3646,
    "ke_id": 4050,
    "jenis_relasi": "MENCABUT",
@@ -151326,7 +151728,7 @@
    "catatan": null
   },
   {
-   "id": 26505,
+   "id": 27253,
    "dari_id": 3589,
    "ke_id": 4057,
    "jenis_relasi": "MENCABUT",
@@ -151334,7 +151736,7 @@
    "catatan": null
   },
   {
-   "id": 26506,
+   "id": 27254,
    "dari_id": 3423,
    "ke_id": 4059,
    "jenis_relasi": "MENCABUT",
@@ -151342,7 +151744,7 @@
    "catatan": null
   },
   {
-   "id": 26507,
+   "id": 27255,
    "dari_id": 2830,
    "ke_id": 4062,
    "jenis_relasi": "MENCABUT",
@@ -151350,7 +151752,7 @@
    "catatan": null
   },
   {
-   "id": 26508,
+   "id": 27256,
    "dari_id": 3487,
    "ke_id": 4076,
    "jenis_relasi": "MENCABUT",
@@ -151358,7 +151760,7 @@
    "catatan": null
   },
   {
-   "id": 26509,
+   "id": 27257,
    "dari_id": 3423,
    "ke_id": 4087,
    "jenis_relasi": "MENCABUT",
@@ -151366,7 +151768,7 @@
    "catatan": null
   },
   {
-   "id": 26510,
+   "id": 27258,
    "dari_id": 20,
    "ke_id": 4100,
    "jenis_relasi": "MENCABUT",
@@ -151374,7 +151776,7 @@
    "catatan": null
   },
   {
-   "id": 26511,
+   "id": 27259,
    "dari_id": 3487,
    "ke_id": 4111,
    "jenis_relasi": "MENCABUT",
@@ -151382,7 +151784,7 @@
    "catatan": null
   },
   {
-   "id": 26512,
+   "id": 27260,
    "dari_id": 2830,
    "ke_id": 4120,
    "jenis_relasi": "MENCABUT",
@@ -151390,7 +151792,7 @@
    "catatan": null
   },
   {
-   "id": 26513,
+   "id": 27261,
    "dari_id": 3423,
    "ke_id": 4129,
    "jenis_relasi": "MENCABUT",
@@ -151398,7 +151800,7 @@
    "catatan": null
   },
   {
-   "id": 26514,
+   "id": 27262,
    "dari_id": 20,
    "ke_id": 4142,
    "jenis_relasi": "MENCABUT",
@@ -151406,7 +151808,7 @@
    "catatan": null
   },
   {
-   "id": 26515,
+   "id": 27263,
    "dari_id": 1830,
    "ke_id": 4584,
    "jenis_relasi": "MENCABUT",
@@ -151414,7 +151816,7 @@
    "catatan": null
   },
   {
-   "id": 26516,
+   "id": 27264,
    "dari_id": 2073,
    "ke_id": 1877,
    "jenis_relasi": "MENCABUT",
@@ -151422,7 +151824,7 @@
    "catatan": null
   },
   {
-   "id": 26517,
+   "id": 27265,
    "dari_id": 1853,
    "ke_id": 4633,
    "jenis_relasi": "MENCABUT",
@@ -151430,7 +151832,7 @@
    "catatan": null
   },
   {
-   "id": 26518,
+   "id": 27266,
    "dari_id": 2246,
    "ke_id": 4659,
    "jenis_relasi": "MENCABUT",
@@ -151438,7 +151840,7 @@
    "catatan": null
   },
   {
-   "id": 26519,
+   "id": 27267,
    "dari_id": 1897,
    "ke_id": 4695,
    "jenis_relasi": "MENCABUT",
@@ -151446,7 +151848,7 @@
    "catatan": null
   },
   {
-   "id": 26520,
+   "id": 27268,
    "dari_id": 1945,
    "ke_id": 2290,
    "jenis_relasi": "MENCABUT",
@@ -151454,7 +151856,7 @@
    "catatan": null
   },
   {
-   "id": 26521,
+   "id": 27269,
    "dari_id": 4792,
    "ke_id": 4721,
    "jenis_relasi": "MENCABUT",
@@ -151462,7 +151864,7 @@
    "catatan": null
   },
   {
-   "id": 26522,
+   "id": 27270,
    "dari_id": 2149,
    "ke_id": 1922,
    "jenis_relasi": "MENCABUT",
@@ -151470,7 +151872,7 @@
    "catatan": null
   },
   {
-   "id": 26523,
+   "id": 27271,
    "dari_id": 1882,
    "ke_id": 1936,
    "jenis_relasi": "MENCABUT",
@@ -151478,7 +151880,7 @@
    "catatan": null
   },
   {
-   "id": 26524,
+   "id": 27272,
    "dari_id": 2309,
    "ke_id": 2036,
    "jenis_relasi": "MENCABUT",
@@ -151486,7 +151888,7 @@
    "catatan": null
   },
   {
-   "id": 26526,
+   "id": 27274,
    "dari_id": 2003,
    "ke_id": 2410,
    "jenis_relasi": "MENCABUT",
@@ -151494,7 +151896,7 @@
    "catatan": null
   },
   {
-   "id": 26527,
+   "id": 27275,
    "dari_id": 2036,
    "ke_id": 1918,
    "jenis_relasi": "MENCABUT",
@@ -151502,7 +151904,7 @@
    "catatan": null
   },
   {
-   "id": 26528,
+   "id": 27276,
    "dari_id": 2309,
    "ke_id": 2082,
    "jenis_relasi": "MENCABUT",
@@ -151510,7 +151912,7 @@
    "catatan": null
   },
   {
-   "id": 26529,
+   "id": 27277,
    "dari_id": 2086,
    "ke_id": 2370,
    "jenis_relasi": "MENCABUT",
@@ -151518,7 +151920,7 @@
    "catatan": null
   },
   {
-   "id": 26530,
+   "id": 27278,
    "dari_id": 986,
    "ke_id": 4728,
    "jenis_relasi": "MENCABUT",
@@ -151526,7 +151928,7 @@
    "catatan": null
   },
   {
-   "id": 26531,
+   "id": 27279,
    "dari_id": 986,
    "ke_id": 4846,
    "jenis_relasi": "MENCABUT",
@@ -151534,7 +151936,7 @@
    "catatan": null
   },
   {
-   "id": 26532,
+   "id": 27280,
    "dari_id": 239,
    "ke_id": 649,
    "jenis_relasi": "MENCABUT",
@@ -151542,7 +151944,7 @@
    "catatan": null
   },
   {
-   "id": 26533,
+   "id": 27281,
    "dari_id": 239,
    "ke_id": 1312,
    "jenis_relasi": "MENCABUT",
@@ -151550,7 +151952,7 @@
    "catatan": null
   },
   {
-   "id": 26534,
+   "id": 27282,
    "dari_id": 239,
    "ke_id": 1316,
    "jenis_relasi": "MENCABUT",
@@ -151558,7 +151960,7 @@
    "catatan": null
   },
   {
-   "id": 26535,
+   "id": 27283,
    "dari_id": 1651,
    "ke_id": 1779,
    "jenis_relasi": "MENCABUT",
@@ -151566,7 +151968,7 @@
    "catatan": null
   },
   {
-   "id": 26536,
+   "id": 27284,
    "dari_id": 2789,
    "ke_id": 1399,
    "jenis_relasi": "MENCABUT",
@@ -151574,7 +151976,7 @@
    "catatan": null
   },
   {
-   "id": 26537,
+   "id": 27285,
    "dari_id": 2789,
    "ke_id": 870,
    "jenis_relasi": "MENCABUT",
@@ -151582,7 +151984,7 @@
    "catatan": null
   },
   {
-   "id": 26538,
+   "id": 27286,
    "dari_id": 1789,
    "ke_id": 752,
    "jenis_relasi": "MENCABUT",
@@ -151590,7 +151992,7 @@
    "catatan": null
   },
   {
-   "id": 26539,
+   "id": 27287,
    "dari_id": 875,
    "ke_id": 1535,
    "jenis_relasi": "MENCABUT",
@@ -151598,7 +152000,7 @@
    "catatan": null
   },
   {
-   "id": 26540,
+   "id": 27288,
    "dari_id": 875,
    "ke_id": 660,
    "jenis_relasi": "MENCABUT",
@@ -151606,7 +152008,7 @@
    "catatan": null
   },
   {
-   "id": 26541,
+   "id": 27289,
    "dari_id": 875,
    "ke_id": 883,
    "jenis_relasi": "MENCABUT",
@@ -151614,7 +152016,7 @@
    "catatan": null
   },
   {
-   "id": 26542,
+   "id": 27290,
    "dari_id": 192,
    "ke_id": 1374,
    "jenis_relasi": "MENCABUT",
@@ -151622,7 +152024,7 @@
    "catatan": null
   },
   {
-   "id": 26543,
+   "id": 27291,
    "dari_id": 4082,
    "ke_id": 1798,
    "jenis_relasi": "MENCABUT",
@@ -151630,7 +152032,7 @@
    "catatan": null
   },
   {
-   "id": 26544,
+   "id": 27292,
    "dari_id": 378,
    "ke_id": 1522,
    "jenis_relasi": "MENCABUT",
@@ -151638,7 +152040,7 @@
    "catatan": null
   },
   {
-   "id": 26545,
+   "id": 27293,
    "dari_id": 840,
    "ke_id": 1071,
    "jenis_relasi": "MENCABUT",
@@ -151646,7 +152048,7 @@
    "catatan": null
   },
   {
-   "id": 26546,
+   "id": 27294,
    "dari_id": 622,
    "ke_id": 204,
    "jenis_relasi": "MENCABUT",
@@ -151654,7 +152056,7 @@
    "catatan": null
   },
   {
-   "id": 26547,
+   "id": 27295,
    "dari_id": 1940,
    "ke_id": 4662,
    "jenis_relasi": "MENCABUT",
@@ -151662,7 +152064,7 @@
    "catatan": null
   },
   {
-   "id": 26548,
+   "id": 27296,
    "dari_id": 1258,
    "ke_id": 1479,
    "jenis_relasi": "MENCABUT",
@@ -151670,7 +152072,7 @@
    "catatan": null
   },
   {
-   "id": 26549,
+   "id": 27297,
    "dari_id": 1566,
    "ke_id": 1766,
    "jenis_relasi": "MENCABUT",
@@ -151678,7 +152080,7 @@
    "catatan": null
   },
   {
-   "id": 26550,
+   "id": 27298,
    "dari_id": 1708,
    "ke_id": 1633,
    "jenis_relasi": "MENCABUT",
@@ -151686,7 +152088,7 @@
    "catatan": null
   },
   {
-   "id": 26551,
+   "id": 27299,
    "dari_id": 802,
    "ke_id": 314,
    "jenis_relasi": "MENCABUT",
@@ -151694,7 +152096,7 @@
    "catatan": null
   },
   {
-   "id": 26552,
+   "id": 27300,
    "dari_id": 1415,
    "ke_id": 1673,
    "jenis_relasi": "MENCABUT",
@@ -151702,7 +152104,7 @@
    "catatan": null
   },
   {
-   "id": 26553,
+   "id": 27301,
    "dari_id": 1707,
    "ke_id": 1632,
    "jenis_relasi": "MENCABUT",
@@ -151710,7 +152112,7 @@
    "catatan": null
   },
   {
-   "id": 26554,
+   "id": 27302,
    "dari_id": 1760,
    "ke_id": 1637,
    "jenis_relasi": "MENCABUT",
@@ -151718,7 +152120,7 @@
    "catatan": null
   },
   {
-   "id": 26555,
+   "id": 27303,
    "dari_id": 149,
    "ke_id": 292,
    "jenis_relasi": "MENCABUT",
@@ -151726,7 +152128,7 @@
    "catatan": null
   },
   {
-   "id": 26556,
+   "id": 27304,
    "dari_id": 405,
    "ke_id": 661,
    "jenis_relasi": "MENCABUT",
@@ -151734,7 +152136,7 @@
    "catatan": null
   },
   {
-   "id": 26557,
+   "id": 27305,
    "dari_id": 443,
    "ke_id": 1708,
    "jenis_relasi": "MENCABUT",
@@ -151742,7 +152144,7 @@
    "catatan": null
   },
   {
-   "id": 26558,
+   "id": 27306,
    "dari_id": 1798,
    "ke_id": 774,
    "jenis_relasi": "MENCABUT",
@@ -151750,7 +152152,7 @@
    "catatan": null
   },
   {
-   "id": 26559,
+   "id": 27307,
    "dari_id": 350,
    "ke_id": 133,
    "jenis_relasi": "MENCABUT",
@@ -151758,7 +152160,7 @@
    "catatan": null
   },
   {
-   "id": 26560,
+   "id": 27308,
    "dari_id": 1250,
    "ke_id": 1468,
    "jenis_relasi": "MENCABUT",
@@ -151766,7 +152168,7 @@
    "catatan": null
   },
   {
-   "id": 26561,
+   "id": 27309,
    "dari_id": 1095,
    "ke_id": 1523,
    "jenis_relasi": "MENCABUT",
@@ -151774,7 +152176,7 @@
    "catatan": null
   },
   {
-   "id": 26562,
+   "id": 27310,
    "dari_id": 879,
    "ke_id": 918,
    "jenis_relasi": "MENCABUT",
@@ -151782,7 +152184,7 @@
    "catatan": null
   },
   {
-   "id": 26563,
+   "id": 27311,
    "dari_id": 73,
    "ke_id": 754,
    "jenis_relasi": "MENCABUT",
@@ -151790,7 +152192,7 @@
    "catatan": null
   },
   {
-   "id": 26564,
+   "id": 27312,
    "dari_id": 796,
    "ke_id": 405,
    "jenis_relasi": "MENCABUT",
@@ -151798,7 +152200,7 @@
    "catatan": null
   },
   {
-   "id": 26565,
+   "id": 27313,
    "dari_id": 1563,
    "ke_id": 1379,
    "jenis_relasi": "MENCABUT",
@@ -151806,7 +152208,7 @@
    "catatan": null
   },
   {
-   "id": 26566,
+   "id": 27314,
    "dari_id": 1792,
    "ke_id": 1576,
    "jenis_relasi": "MENCABUT",
@@ -151814,7 +152216,7 @@
    "catatan": null
   },
   {
-   "id": 26567,
+   "id": 27315,
    "dari_id": 1723,
    "ke_id": 172,
    "jenis_relasi": "MENCABUT",
@@ -151822,7 +152224,7 @@
    "catatan": null
   },
   {
-   "id": 26568,
+   "id": 27316,
    "dari_id": 579,
    "ke_id": 1018,
    "jenis_relasi": "MENCABUT",
@@ -151830,7 +152232,7 @@
    "catatan": null
   },
   {
-   "id": 26569,
+   "id": 27317,
    "dari_id": 107,
    "ke_id": 1067,
    "jenis_relasi": "MENCABUT",
@@ -151838,7 +152240,7 @@
    "catatan": null
   },
   {
-   "id": 26570,
+   "id": 27318,
    "dari_id": 583,
    "ke_id": 80,
    "jenis_relasi": "MENCABUT",
@@ -151846,7 +152248,7 @@
    "catatan": null
   },
   {
-   "id": 26571,
+   "id": 27319,
    "dari_id": 1733,
    "ke_id": 525,
    "jenis_relasi": "MENCABUT",
@@ -151854,7 +152256,7 @@
    "catatan": null
   },
   {
-   "id": 26572,
+   "id": 27320,
    "dari_id": 1733,
    "ke_id": 981,
    "jenis_relasi": "MENCABUT",
@@ -151862,7 +152264,7 @@
    "catatan": null
   },
   {
-   "id": 26573,
+   "id": 27321,
    "dari_id": 1733,
    "ke_id": 1428,
    "jenis_relasi": "MENCABUT",
@@ -151870,7 +152272,7 @@
    "catatan": null
   },
   {
-   "id": 26574,
+   "id": 27322,
    "dari_id": 4609,
    "ke_id": 1919,
    "jenis_relasi": "MENCABUT",
@@ -151878,7 +152280,7 @@
    "catatan": null
   },
   {
-   "id": 26575,
+   "id": 27323,
    "dari_id": 1293,
    "ke_id": 4868,
    "jenis_relasi": "MENCABUT",
@@ -151886,7 +152288,7 @@
    "catatan": null
   },
   {
-   "id": 26576,
+   "id": 27324,
    "dari_id": 556,
    "ke_id": 499,
    "jenis_relasi": "MENCABUT",
@@ -151894,7 +152296,7 @@
    "catatan": null
   },
   {
-   "id": 26577,
+   "id": 27325,
    "dari_id": 1468,
    "ke_id": 622,
    "jenis_relasi": "MENCABUT",
@@ -151902,7 +152304,7 @@
    "catatan": null
   },
   {
-   "id": 26578,
+   "id": 27326,
    "dari_id": 1664,
    "ke_id": 275,
    "jenis_relasi": "MENCABUT",
@@ -151910,7 +152312,7 @@
    "catatan": null
   },
   {
-   "id": 26579,
+   "id": 27327,
    "dari_id": 1260,
    "ke_id": 350,
    "jenis_relasi": "MENCABUT",
@@ -151918,7 +152320,7 @@
    "catatan": null
   },
   {
-   "id": 26580,
+   "id": 27328,
    "dari_id": 401,
    "ke_id": 530,
    "jenis_relasi": "MENCABUT",
@@ -151926,7 +152328,7 @@
    "catatan": null
   },
   {
-   "id": 26581,
+   "id": 27329,
    "dari_id": 306,
    "ke_id": 1566,
    "jenis_relasi": "MENCABUT",
@@ -151934,7 +152336,7 @@
    "catatan": null
   },
   {
-   "id": 26582,
+   "id": 27330,
    "dari_id": 1200,
    "ke_id": 641,
    "jenis_relasi": "MENCABUT",
@@ -151942,7 +152344,7 @@
    "catatan": null
   },
   {
-   "id": 26583,
+   "id": 27331,
    "dari_id": 290,
    "ke_id": 507,
    "jenis_relasi": "MENCABUT",
@@ -151950,7 +152352,7 @@
    "catatan": null
   },
   {
-   "id": 26584,
+   "id": 27332,
    "dari_id": 395,
    "ke_id": 1482,
    "jenis_relasi": "MENCABUT",
@@ -151958,7 +152360,7 @@
    "catatan": null
   },
   {
-   "id": 26585,
+   "id": 27333,
    "dari_id": 4593,
    "ke_id": 2035,
    "jenis_relasi": "MENCABUT",
@@ -151966,7 +152368,7 @@
    "catatan": null
   },
   {
-   "id": 26586,
+   "id": 27334,
    "dari_id": 723,
    "ke_id": 881,
    "jenis_relasi": "MENCABUT",
@@ -151974,7 +152376,7 @@
    "catatan": null
   },
   {
-   "id": 26587,
+   "id": 27335,
    "dari_id": 1535,
    "ke_id": 1760,
    "jenis_relasi": "MENCABUT",
@@ -151982,7 +152384,7 @@
    "catatan": null
   },
   {
-   "id": 26588,
+   "id": 27336,
    "dari_id": 2259,
    "ke_id": 4697,
    "jenis_relasi": "MENCABUT",
@@ -151990,7 +152392,7 @@
    "catatan": null
   },
   {
-   "id": 26589,
+   "id": 27337,
    "dari_id": 1214,
    "ke_id": 1641,
    "jenis_relasi": "MENCABUT",
@@ -151998,7 +152400,7 @@
    "catatan": null
   },
   {
-   "id": 26590,
+   "id": 27338,
    "dari_id": 512,
    "ke_id": 218,
    "jenis_relasi": "MENCABUT",
@@ -152006,7 +152408,7 @@
    "catatan": null
   },
   {
-   "id": 26591,
+   "id": 27339,
    "dari_id": 724,
    "ke_id": 1514,
    "jenis_relasi": "MENCABUT",
@@ -152014,7 +152416,7 @@
    "catatan": null
   },
   {
-   "id": 26592,
+   "id": 27340,
    "dari_id": 918,
    "ke_id": 1509,
    "jenis_relasi": "MENCABUT",
@@ -152022,7 +152424,7 @@
    "catatan": null
   },
   {
-   "id": 26593,
+   "id": 27341,
    "dari_id": 284,
    "ke_id": 1483,
    "jenis_relasi": "MENCABUT",
@@ -152030,7 +152432,7 @@
    "catatan": null
   },
   {
-   "id": 26594,
+   "id": 27342,
    "dari_id": 284,
    "ke_id": 582,
    "jenis_relasi": "MENCABUT",
@@ -152038,7 +152440,7 @@
    "catatan": null
   },
   {
-   "id": 26595,
+   "id": 27343,
    "dari_id": 864,
    "ke_id": 306,
    "jenis_relasi": "MENCABUT",
@@ -152046,7 +152448,7 @@
    "catatan": null
   },
   {
-   "id": 26596,
+   "id": 27344,
    "dari_id": 1003,
    "ke_id": 1511,
    "jenis_relasi": "MENCABUT",
@@ -152054,7 +152456,7 @@
    "catatan": null
   },
   {
-   "id": 26597,
+   "id": 27345,
    "dari_id": 173,
    "ke_id": 610,
    "jenis_relasi": "MENCABUT",
@@ -152062,7 +152464,7 @@
    "catatan": null
   },
   {
-   "id": 26598,
+   "id": 27346,
    "dari_id": 404,
    "ke_id": 390,
    "jenis_relasi": "MENCABUT",
@@ -152070,7 +152472,7 @@
    "catatan": null
   },
   {
-   "id": 26599,
+   "id": 27347,
    "dari_id": 415,
    "ke_id": 183,
    "jenis_relasi": "MENCABUT",
@@ -152078,7 +152480,7 @@
    "catatan": null
   },
   {
-   "id": 26600,
+   "id": 27348,
    "dari_id": 420,
    "ke_id": 1214,
    "jenis_relasi": "MENCABUT",
@@ -152086,7 +152488,7 @@
    "catatan": null
   },
   {
-   "id": 26601,
+   "id": 27349,
    "dari_id": 606,
    "ke_id": 224,
    "jenis_relasi": "MENCABUT",
@@ -152094,7 +152496,7 @@
    "catatan": null
   },
   {
-   "id": 26602,
+   "id": 27350,
    "dari_id": 692,
    "ke_id": 1720,
    "jenis_relasi": "MENCABUT",
@@ -152102,7 +152504,7 @@
    "catatan": null
   },
   {
-   "id": 26603,
+   "id": 27351,
    "dari_id": 699,
    "ke_id": 1745,
    "jenis_relasi": "MENCABUT",
@@ -152110,7 +152512,7 @@
    "catatan": null
   },
   {
-   "id": 26604,
+   "id": 27352,
    "dari_id": 849,
    "ke_id": 338,
    "jenis_relasi": "MENCABUT",
@@ -152118,7 +152520,7 @@
    "catatan": null
   },
   {
-   "id": 26605,
+   "id": 27353,
    "dari_id": 915,
    "ke_id": 1445,
    "jenis_relasi": "MENCABUT",
@@ -152126,7 +152528,7 @@
    "catatan": null
   },
   {
-   "id": 26606,
+   "id": 27354,
    "dari_id": 915,
    "ke_id": 1613,
    "jenis_relasi": "MENCABUT",
@@ -152134,7 +152536,7 @@
    "catatan": null
   },
   {
-   "id": 26607,
+   "id": 27355,
    "dari_id": 1196,
    "ke_id": 1326,
    "jenis_relasi": "MENCABUT",
@@ -152142,7 +152544,7 @@
    "catatan": null
   },
   {
-   "id": 26608,
+   "id": 27356,
    "dari_id": 1780,
    "ke_id": 427,
    "jenis_relasi": "MENCABUT",
@@ -152150,7 +152552,7 @@
    "catatan": null
   },
   {
-   "id": 26609,
+   "id": 27357,
    "dari_id": 1780,
    "ke_id": 4807,
    "jenis_relasi": "MENCABUT",
@@ -152158,7 +152560,7 @@
    "catatan": null
   },
   {
-   "id": 26610,
+   "id": 27358,
    "dari_id": 1781,
    "ke_id": 480,
    "jenis_relasi": "MENCABUT",
@@ -152166,7 +152568,7 @@
    "catatan": null
   },
   {
-   "id": 26611,
+   "id": 27359,
    "dari_id": 1781,
    "ke_id": 825,
    "jenis_relasi": "MENCABUT",
@@ -152174,7 +152576,7 @@
    "catatan": null
   },
   {
-   "id": 26612,
+   "id": 27360,
    "dari_id": 1791,
    "ke_id": 1288,
    "jenis_relasi": "MENCABUT",
@@ -152182,7 +152584,7 @@
    "catatan": null
   },
   {
-   "id": 26613,
+   "id": 27361,
    "dari_id": 4399,
    "ke_id": 4339,
    "jenis_relasi": "MENCABUT",
@@ -152190,7 +152592,7 @@
    "catatan": null
   },
   {
-   "id": 26614,
+   "id": 27362,
    "dari_id": 4399,
    "ke_id": 4397,
    "jenis_relasi": "MENCABUT",
@@ -152198,7 +152600,7 @@
    "catatan": null
   },
   {
-   "id": 26615,
+   "id": 27363,
    "dari_id": 4399,
    "ke_id": 4412,
    "jenis_relasi": "MENCABUT",
@@ -152206,7 +152608,7 @@
    "catatan": null
   },
   {
-   "id": 26616,
+   "id": 27364,
    "dari_id": 4399,
    "ke_id": 4431,
    "jenis_relasi": "MENCABUT",
@@ -152214,7 +152616,7 @@
    "catatan": null
   },
   {
-   "id": 26617,
+   "id": 27365,
    "dari_id": 4399,
    "ke_id": 4503,
    "jenis_relasi": "MENCABUT",
@@ -152222,7 +152624,7 @@
    "catatan": null
   },
   {
-   "id": 26618,
+   "id": 27366,
    "dari_id": 3742,
    "ke_id": 84,
    "jenis_relasi": "MENCABUT",
@@ -152230,7 +152632,7 @@
    "catatan": null
   },
   {
-   "id": 26619,
+   "id": 27367,
    "dari_id": 3742,
    "ke_id": 88,
    "jenis_relasi": "MENCABUT",
@@ -152238,7 +152640,7 @@
    "catatan": null
   },
   {
-   "id": 26620,
+   "id": 27368,
    "dari_id": 229,
    "ke_id": 92,
    "jenis_relasi": "MENCABUT",
@@ -152246,7 +152648,7 @@
    "catatan": null
   },
   {
-   "id": 26621,
+   "id": 27369,
    "dari_id": 229,
    "ke_id": 128,
    "jenis_relasi": "MENCABUT",
@@ -152254,7 +152656,7 @@
    "catatan": null
   },
   {
-   "id": 26622,
+   "id": 27370,
    "dari_id": 1029,
    "ke_id": 178,
    "jenis_relasi": "MENCABUT",
@@ -152262,7 +152664,7 @@
    "catatan": null
   },
   {
-   "id": 26623,
+   "id": 27371,
    "dari_id": 1029,
    "ke_id": 181,
    "jenis_relasi": "MENCABUT",
@@ -152270,7 +152672,7 @@
    "catatan": null
   },
   {
-   "id": 26624,
+   "id": 27372,
    "dari_id": 711,
    "ke_id": 223,
    "jenis_relasi": "MENCABUT",
@@ -152278,7 +152680,7 @@
    "catatan": null
   },
   {
-   "id": 26625,
+   "id": 27373,
    "dari_id": 2895,
    "ke_id": 228,
    "jenis_relasi": "MENCABUT",
@@ -152286,7 +152688,7 @@
    "catatan": null
   },
   {
-   "id": 26626,
+   "id": 27374,
    "dari_id": 2905,
    "ke_id": 229,
    "jenis_relasi": "MENCABUT",
@@ -152294,7 +152696,7 @@
    "catatan": null
   },
   {
-   "id": 26627,
+   "id": 27375,
    "dari_id": 2895,
    "ke_id": 230,
    "jenis_relasi": "MENCABUT",
@@ -152302,7 +152704,7 @@
    "catatan": null
   },
   {
-   "id": 26628,
+   "id": 27376,
    "dari_id": 3256,
    "ke_id": 239,
    "jenis_relasi": "MENCABUT",
@@ -152310,7 +152712,7 @@
    "catatan": null
   },
   {
-   "id": 26629,
+   "id": 27377,
    "dari_id": 951,
    "ke_id": 376,
    "jenis_relasi": "MENCABUT",
@@ -152318,7 +152720,7 @@
    "catatan": null
   },
   {
-   "id": 26630,
+   "id": 27378,
    "dari_id": 1679,
    "ke_id": 408,
    "jenis_relasi": "MENCABUT",
@@ -152326,7 +152728,7 @@
    "catatan": null
   },
   {
-   "id": 26631,
+   "id": 27379,
    "dari_id": 3742,
    "ke_id": 417,
    "jenis_relasi": "MENCABUT",
@@ -152334,7 +152736,7 @@
    "catatan": null
   },
   {
-   "id": 26632,
+   "id": 27380,
    "dari_id": 3151,
    "ke_id": 467,
    "jenis_relasi": "MENCABUT",
@@ -152342,7 +152744,7 @@
    "catatan": null
   },
   {
-   "id": 26633,
+   "id": 27381,
    "dari_id": 3151,
    "ke_id": 470,
    "jenis_relasi": "MENCABUT",
@@ -152350,7 +152752,7 @@
    "catatan": null
   },
   {
-   "id": 26634,
+   "id": 27382,
    "dari_id": 5020,
    "ke_id": 513,
    "jenis_relasi": "MENCABUT",
@@ -152358,7 +152760,7 @@
    "catatan": null
   },
   {
-   "id": 26635,
+   "id": 27383,
    "dari_id": 3372,
    "ke_id": 537,
    "jenis_relasi": "MENCABUT",
@@ -152366,7 +152768,7 @@
    "catatan": null
   },
   {
-   "id": 26636,
+   "id": 27384,
    "dari_id": 3742,
    "ke_id": 559,
    "jenis_relasi": "MENCABUT",
@@ -152374,7 +152776,7 @@
    "catatan": null
   },
   {
-   "id": 26637,
+   "id": 27385,
    "dari_id": 20,
    "ke_id": 609,
    "jenis_relasi": "MENCABUT",
@@ -152382,7 +152784,7 @@
    "catatan": null
   },
   {
-   "id": 26638,
+   "id": 27386,
    "dari_id": 3372,
    "ke_id": 731,
    "jenis_relasi": "MENCABUT",
@@ -152390,7 +152792,7 @@
    "catatan": null
   },
   {
-   "id": 26639,
+   "id": 27387,
    "dari_id": 1165,
    "ke_id": 741,
    "jenis_relasi": "MENCABUT",
@@ -152398,7 +152800,7 @@
    "catatan": null
   },
   {
-   "id": 26640,
+   "id": 27388,
    "dari_id": 5020,
    "ke_id": 746,
    "jenis_relasi": "MENCABUT",
@@ -152406,7 +152808,7 @@
    "catatan": null
   },
   {
-   "id": 26641,
+   "id": 27389,
    "dari_id": 3742,
    "ke_id": 757,
    "jenis_relasi": "MENCABUT",
@@ -152414,7 +152816,7 @@
    "catatan": null
   },
   {
-   "id": 26642,
+   "id": 27390,
    "dari_id": 3472,
    "ke_id": 780,
    "jenis_relasi": "MENCABUT",
@@ -152422,7 +152824,7 @@
    "catatan": null
   },
   {
-   "id": 26643,
+   "id": 27391,
    "dari_id": 3472,
    "ke_id": 782,
    "jenis_relasi": "MENCABUT",
@@ -152430,7 +152832,7 @@
    "catatan": null
   },
   {
-   "id": 26644,
+   "id": 27392,
    "dari_id": 3385,
    "ke_id": 798,
    "jenis_relasi": "MENCABUT",
@@ -152438,7 +152840,7 @@
    "catatan": null
   },
   {
-   "id": 26645,
+   "id": 27393,
    "dari_id": 1155,
    "ke_id": 842,
    "jenis_relasi": "MENCABUT",
@@ -152446,7 +152848,7 @@
    "catatan": null
   },
   {
-   "id": 26646,
+   "id": 27394,
    "dari_id": 3256,
    "ke_id": 892,
    "jenis_relasi": "MENCABUT",
@@ -152454,7 +152856,7 @@
    "catatan": null
   },
   {
-   "id": 26647,
+   "id": 27395,
    "dari_id": 448,
    "ke_id": 914,
    "jenis_relasi": "MENCABUT",
@@ -152462,7 +152864,7 @@
    "catatan": null
   },
   {
-   "id": 26648,
+   "id": 27396,
    "dari_id": 5020,
    "ke_id": 982,
    "jenis_relasi": "MENCABUT",
@@ -152470,7 +152872,7 @@
    "catatan": null
   },
   {
-   "id": 26649,
+   "id": 27397,
    "dari_id": 5020,
    "ke_id": 985,
    "jenis_relasi": "MENCABUT",
@@ -152478,7 +152880,7 @@
    "catatan": null
   },
   {
-   "id": 26650,
+   "id": 27398,
    "dari_id": 20,
    "ke_id": 1006,
    "jenis_relasi": "MENCABUT",
@@ -152486,7 +152888,7 @@
    "catatan": null
   },
   {
-   "id": 26651,
+   "id": 27399,
    "dari_id": 1488,
    "ke_id": 1021,
    "jenis_relasi": "MENCABUT",
@@ -152494,7 +152896,7 @@
    "catatan": null
   },
   {
-   "id": 26652,
+   "id": 27400,
    "dari_id": 3742,
    "ke_id": 1025,
    "jenis_relasi": "MENCABUT",
@@ -152502,7 +152904,7 @@
    "catatan": null
   },
   {
-   "id": 26653,
+   "id": 27401,
    "dari_id": 3039,
    "ke_id": 1046,
    "jenis_relasi": "MENCABUT",
@@ -152510,7 +152912,7 @@
    "catatan": null
   },
   {
-   "id": 26654,
+   "id": 27402,
    "dari_id": 3256,
    "ke_id": 1062,
    "jenis_relasi": "MENCABUT",
@@ -152518,7 +152920,7 @@
    "catatan": null
   },
   {
-   "id": 26655,
+   "id": 27403,
    "dari_id": 3151,
    "ke_id": 1066,
    "jenis_relasi": "MENCABUT",
@@ -152526,7 +152928,7 @@
    "catatan": null
   },
   {
-   "id": 26656,
+   "id": 27404,
    "dari_id": 107,
    "ke_id": 1066,
    "jenis_relasi": "MENCABUT",
@@ -152534,7 +152936,7 @@
    "catatan": null
   },
   {
-   "id": 26657,
+   "id": 27405,
    "dari_id": 3151,
    "ke_id": 1086,
    "jenis_relasi": "MENCABUT",
@@ -152542,7 +152944,7 @@
    "catatan": null
   },
   {
-   "id": 26658,
+   "id": 27406,
    "dari_id": 1465,
    "ke_id": 1161,
    "jenis_relasi": "MENCABUT",
@@ -152550,7 +152952,7 @@
    "catatan": null
   },
   {
-   "id": 26659,
+   "id": 27407,
    "dari_id": 3999,
    "ke_id": 1252,
    "jenis_relasi": "MENCABUT",
@@ -152558,7 +152960,7 @@
    "catatan": null
   },
   {
-   "id": 26660,
+   "id": 27408,
    "dari_id": 3508,
    "ke_id": 1381,
    "jenis_relasi": "MENCABUT",
@@ -152566,7 +152968,7 @@
    "catatan": null
   },
   {
-   "id": 26661,
+   "id": 27409,
    "dari_id": 3151,
    "ke_id": 1433,
    "jenis_relasi": "MENCABUT",
@@ -152574,7 +152976,7 @@
    "catatan": null
   },
   {
-   "id": 26662,
+   "id": 27410,
    "dari_id": 448,
    "ke_id": 1438,
    "jenis_relasi": "MENCABUT",
@@ -152582,7 +152984,7 @@
    "catatan": null
   },
   {
-   "id": 26663,
+   "id": 27411,
    "dari_id": 20,
    "ke_id": 1507,
    "jenis_relasi": "MENCABUT",
@@ -152590,7 +152992,7 @@
    "catatan": null
   },
   {
-   "id": 26664,
+   "id": 27412,
    "dari_id": 3385,
    "ke_id": 1639,
    "jenis_relasi": "MENCABUT",
@@ -152598,7 +153000,7 @@
    "catatan": null
   },
   {
-   "id": 26665,
+   "id": 27413,
    "dari_id": 1155,
    "ke_id": 1711,
    "jenis_relasi": "MENCABUT",
@@ -152606,7 +153008,7 @@
    "catatan": null
   },
   {
-   "id": 26666,
+   "id": 27414,
    "dari_id": 351,
    "ke_id": 1733,
    "jenis_relasi": "MENCABUT",
@@ -152614,7 +153016,7 @@
    "catatan": null
   },
   {
-   "id": 26667,
+   "id": 27415,
    "dari_id": 3385,
    "ke_id": 1784,
    "jenis_relasi": "MENCABUT",
@@ -152622,7 +153024,7 @@
    "catatan": null
   },
   {
-   "id": 26668,
+   "id": 27416,
    "dari_id": 448,
    "ke_id": 1788,
    "jenis_relasi": "MENCABUT",
@@ -152630,7 +153032,7 @@
    "catatan": null
   },
   {
-   "id": 26669,
+   "id": 27417,
    "dari_id": 3234,
    "ke_id": 2583,
    "jenis_relasi": "MENCABUT",
@@ -152638,7 +153040,7 @@
    "catatan": null
   },
   {
-   "id": 26670,
+   "id": 27418,
    "dari_id": 3267,
    "ke_id": 2636,
    "jenis_relasi": "MENCABUT",
@@ -152646,7 +153048,7 @@
    "catatan": null
   },
   {
-   "id": 26671,
+   "id": 27419,
    "dari_id": 20,
    "ke_id": 2683,
    "jenis_relasi": "MENCABUT",
@@ -152654,7 +153056,7 @@
    "catatan": null
   },
   {
-   "id": 26672,
+   "id": 27420,
    "dari_id": 2915,
    "ke_id": 2691,
    "jenis_relasi": "MENCABUT",
@@ -152662,7 +153064,7 @@
    "catatan": null
   },
   {
-   "id": 26673,
+   "id": 27421,
    "dari_id": 2723,
    "ke_id": 2794,
    "jenis_relasi": "MENCABUT",
@@ -152670,7 +153072,7 @@
    "catatan": null
   },
   {
-   "id": 26674,
+   "id": 27422,
    "dari_id": 3039,
    "ke_id": 2833,
    "jenis_relasi": "MENCABUT",
@@ -152678,7 +153080,7 @@
    "catatan": null
   },
   {
-   "id": 26675,
+   "id": 27423,
    "dari_id": 2841,
    "ke_id": 2834,
    "jenis_relasi": "MENCABUT",
@@ -152686,7 +153088,7 @@
    "catatan": null
   },
   {
-   "id": 26676,
+   "id": 27424,
    "dari_id": 2868,
    "ke_id": 2865,
    "jenis_relasi": "MENCABUT",
@@ -152694,7 +153096,7 @@
    "catatan": null
   },
   {
-   "id": 26677,
+   "id": 27425,
    "dari_id": 3306,
    "ke_id": 2886,
    "jenis_relasi": "MENCABUT",
@@ -152702,7 +153104,7 @@
    "catatan": null
   },
   {
-   "id": 26678,
+   "id": 27426,
    "dari_id": 3710,
    "ke_id": 3009,
    "jenis_relasi": "MENCABUT",
@@ -152710,7 +153112,7 @@
    "catatan": null
   },
   {
-   "id": 26679,
+   "id": 27427,
    "dari_id": 3039,
    "ke_id": 3056,
    "jenis_relasi": "MENCABUT",
@@ -152718,7 +153120,7 @@
    "catatan": null
   },
   {
-   "id": 26680,
+   "id": 27428,
    "dari_id": 3710,
    "ke_id": 3062,
    "jenis_relasi": "MENCABUT",
@@ -152726,7 +153128,7 @@
    "catatan": null
   },
   {
-   "id": 26681,
+   "id": 27429,
    "dari_id": 3005,
    "ke_id": 3205,
    "jenis_relasi": "MENCABUT",
@@ -152734,7 +153136,7 @@
    "catatan": null
   },
   {
-   "id": 26682,
+   "id": 27430,
    "dari_id": 3267,
    "ke_id": 3367,
    "jenis_relasi": "MENCABUT",
@@ -152742,7 +153144,7 @@
    "catatan": null
   },
   {
-   "id": 26683,
+   "id": 27431,
    "dari_id": 3710,
    "ke_id": 3504,
    "jenis_relasi": "MENCABUT",
@@ -152750,7 +153152,7 @@
    "catatan": null
   },
   {
-   "id": 26684,
+   "id": 27432,
    "dari_id": 2841,
    "ke_id": 3517,
    "jenis_relasi": "MENCABUT",
@@ -152758,7 +153160,7 @@
    "catatan": null
   },
   {
-   "id": 26685,
+   "id": 27433,
    "dari_id": 3005,
    "ke_id": 3536,
    "jenis_relasi": "MENCABUT",
@@ -152766,7 +153168,7 @@
    "catatan": null
   },
   {
-   "id": 26686,
+   "id": 27434,
    "dari_id": 3768,
    "ke_id": 3538,
    "jenis_relasi": "MENCABUT",
@@ -152774,7 +153176,7 @@
    "catatan": null
   },
   {
-   "id": 26687,
+   "id": 27435,
    "dari_id": 3739,
    "ke_id": 3740,
    "jenis_relasi": "MENCABUT_SEBAGIAN",
@@ -152782,7 +153184,7 @@
    "catatan": null
   },
   {
-   "id": 26688,
+   "id": 27436,
    "dari_id": 3298,
    "ke_id": 3750,
    "jenis_relasi": "MENCABUT",
@@ -152790,7 +153192,7 @@
    "catatan": null
   },
   {
-   "id": 26689,
+   "id": 27437,
    "dari_id": 3710,
    "ke_id": 3752,
    "jenis_relasi": "MENCABUT",
@@ -152798,7 +153200,7 @@
    "catatan": null
   },
   {
-   "id": 26690,
+   "id": 27438,
    "dari_id": 3742,
    "ke_id": 3761,
    "jenis_relasi": "MENCABUT",
@@ -152806,7 +153208,7 @@
    "catatan": null
   },
   {
-   "id": 26691,
+   "id": 27439,
    "dari_id": 3324,
    "ke_id": 3797,
    "jenis_relasi": "MENCABUT",
@@ -152814,7 +153216,7 @@
    "catatan": null
   },
   {
-   "id": 26692,
+   "id": 27440,
    "dari_id": 3742,
    "ke_id": 3907,
    "jenis_relasi": "MENCABUT",
@@ -152822,7 +153224,7 @@
    "catatan": null
   },
   {
-   "id": 26693,
+   "id": 27441,
    "dari_id": 3256,
    "ke_id": 3911,
    "jenis_relasi": "MENCABUT",
@@ -152830,7 +153232,7 @@
    "catatan": null
   },
   {
-   "id": 26694,
+   "id": 27442,
    "dari_id": 3075,
    "ke_id": 3974,
    "jenis_relasi": "MENCABUT",
@@ -152838,7 +153240,7 @@
    "catatan": null
   },
   {
-   "id": 26695,
+   "id": 27443,
    "dari_id": 3234,
    "ke_id": 4002,
    "jenis_relasi": "MENCABUT",
@@ -152846,7 +153248,7 @@
    "catatan": null
   },
   {
-   "id": 26696,
+   "id": 27444,
    "dari_id": 4011,
    "ke_id": 4012,
    "jenis_relasi": "MENCABUT_SEBAGIAN",
@@ -152854,7 +153256,7 @@
    "catatan": null
   },
   {
-   "id": 26697,
+   "id": 27445,
    "dari_id": 3185,
    "ke_id": 4021,
    "jenis_relasi": "MENCABUT",
@@ -152862,7 +153264,7 @@
    "catatan": null
   },
   {
-   "id": 26698,
+   "id": 27446,
    "dari_id": 5020,
    "ke_id": 4110,
    "jenis_relasi": "MENCABUT",
@@ -152870,7 +153272,7 @@
    "catatan": null
   },
   {
-   "id": 26699,
+   "id": 27447,
    "dari_id": 5013,
    "ke_id": 4148,
    "jenis_relasi": "MENCABUT",
@@ -152878,7 +153280,7 @@
    "catatan": null
   },
   {
-   "id": 26700,
+   "id": 27448,
    "dari_id": 18,
    "ke_id": 4159,
    "jenis_relasi": "MENCABUT",
@@ -152886,7 +153288,7 @@
    "catatan": null
   },
   {
-   "id": 26701,
+   "id": 27449,
    "dari_id": 16,
    "ke_id": 4220,
    "jenis_relasi": "MENCABUT",
@@ -152894,7 +153296,7 @@
    "catatan": null
   },
   {
-   "id": 26702,
+   "id": 27450,
    "dari_id": 4482,
    "ke_id": 4500,
    "jenis_relasi": "MENCABUT",
@@ -152902,7 +153304,7 @@
    "catatan": null
   },
   {
-   "id": 26703,
+   "id": 27451,
    "dari_id": 2567,
    "ke_id": 4860,
    "jenis_relasi": "MENCABUT",
@@ -152910,7 +153312,7 @@
    "catatan": null
   },
   {
-   "id": 26704,
+   "id": 27452,
    "dari_id": 1011,
    "ke_id": 171,
    "jenis_relasi": "MENCABUT",
@@ -152918,7 +153320,7 @@
    "catatan": null
   },
   {
-   "id": 26705,
+   "id": 27453,
    "dari_id": 1565,
    "ke_id": 193,
    "jenis_relasi": "MENCABUT",
@@ -152926,7 +153328,7 @@
    "catatan": null
   },
   {
-   "id": 26706,
+   "id": 27454,
    "dari_id": 133,
    "ke_id": 221,
    "jenis_relasi": "MENCABUT",
@@ -152934,7 +153336,7 @@
    "catatan": null
   },
   {
-   "id": 26707,
+   "id": 27455,
    "dari_id": 645,
    "ke_id": 276,
    "jenis_relasi": "MENCABUT",
@@ -152942,7 +153344,7 @@
    "catatan": null
   },
   {
-   "id": 26708,
+   "id": 27456,
    "dari_id": 194,
    "ke_id": 330,
    "jenis_relasi": "MENCABUT",
@@ -152950,7 +153352,7 @@
    "catatan": null
   },
   {
-   "id": 26709,
+   "id": 27457,
    "dari_id": 1364,
    "ke_id": 472,
    "jenis_relasi": "MENCABUT",
@@ -152958,7 +153360,7 @@
    "catatan": null
   },
   {
-   "id": 26710,
+   "id": 27458,
    "dari_id": 1492,
    "ke_id": 709,
    "jenis_relasi": "MENCABUT",
@@ -152966,7 +153368,7 @@
    "catatan": null
   },
   {
-   "id": 26711,
+   "id": 27459,
    "dari_id": 752,
    "ke_id": 813,
    "jenis_relasi": "MENCABUT",
@@ -152974,7 +153376,7 @@
    "catatan": null
   },
   {
-   "id": 26712,
+   "id": 27460,
    "dari_id": 1449,
    "ke_id": 851,
    "jenis_relasi": "MENCABUT",
@@ -152982,7 +153384,7 @@
    "catatan": null
   },
   {
-   "id": 26713,
+   "id": 27461,
    "dari_id": 672,
    "ke_id": 998,
    "jenis_relasi": "MENCABUT",
@@ -152990,7 +153392,7 @@
    "catatan": null
   },
   {
-   "id": 26714,
+   "id": 27462,
    "dari_id": 562,
    "ke_id": 1353,
    "jenis_relasi": "MENCABUT",
@@ -152998,7 +153400,7 @@
    "catatan": null
   },
   {
-   "id": 26715,
+   "id": 27463,
    "dari_id": 562,
    "ke_id": 1357,
    "jenis_relasi": "MENCABUT",
@@ -153006,7 +153408,7 @@
    "catatan": null
   },
   {
-   "id": 26716,
+   "id": 27464,
    "dari_id": 1088,
    "ke_id": 1466,
    "jenis_relasi": "MENCABUT",
@@ -153014,7 +153416,7 @@
    "catatan": null
   },
   {
-   "id": 26717,
+   "id": 27465,
    "dari_id": 1195,
    "ke_id": 1690,
    "jenis_relasi": "MENCABUT",
@@ -153022,7 +153424,7 @@
    "catatan": null
   },
   {
-   "id": 26718,
+   "id": 27466,
    "dari_id": 4175,
    "ke_id": 4300,
    "jenis_relasi": "MENCABUT",
@@ -153030,7 +153432,7 @@
    "catatan": null
   },
   {
-   "id": 26719,
+   "id": 27467,
    "dari_id": 221,
    "ke_id": 77,
    "jenis_relasi": "MENCABUT",
@@ -153038,7 +153440,7 @@
    "catatan": null
   },
   {
-   "id": 26720,
+   "id": 27468,
    "dari_id": 550,
    "ke_id": 101,
    "jenis_relasi": "MENCABUT",
@@ -153046,7 +153448,7 @@
    "catatan": null
   },
   {
-   "id": 26721,
+   "id": 27469,
    "dari_id": 1549,
    "ke_id": 147,
    "jenis_relasi": "MENCABUT",
@@ -153054,7 +153456,7 @@
    "catatan": null
   },
   {
-   "id": 26722,
+   "id": 27470,
    "dari_id": 1161,
    "ke_id": 253,
    "jenis_relasi": "MENCABUT",
@@ -153062,7 +153464,7 @@
    "catatan": null
   },
   {
-   "id": 26723,
+   "id": 27471,
    "dari_id": 1353,
    "ke_id": 370,
    "jenis_relasi": "MENCABUT",
@@ -153070,7 +153472,7 @@
    "catatan": null
   },
   {
-   "id": 26724,
+   "id": 27472,
    "dari_id": 1189,
    "ke_id": 710,
    "jenis_relasi": "MENCABUT",
@@ -153078,7 +153480,7 @@
    "catatan": null
   },
   {
-   "id": 26725,
+   "id": 27473,
    "dari_id": 1293,
    "ke_id": 723,
    "jenis_relasi": "MENCABUT",
@@ -153086,7 +153488,7 @@
    "catatan": null
   },
   {
-   "id": 26726,
+   "id": 27474,
    "dari_id": 408,
    "ke_id": 1729,
    "jenis_relasi": "MENCABUT",
@@ -153094,7 +153496,7 @@
    "catatan": null
   },
   {
-   "id": 26727,
+   "id": 27475,
    "dari_id": 253,
    "ke_id": 1794,
    "jenis_relasi": "MENCABUT",
@@ -153102,7 +153504,7 @@
    "catatan": null
   },
   {
-   "id": 26728,
+   "id": 27476,
    "dari_id": 4027,
    "ke_id": 4273,
    "jenis_relasi": "MENCABUT",
@@ -153110,7 +153512,7 @@
    "catatan": null
   },
   {
-   "id": 26729,
+   "id": 27477,
    "dari_id": 1352,
    "ke_id": 1153,
    "jenis_relasi": "MENCABUT",
@@ -153118,7 +153520,7 @@
    "catatan": null
   },
   {
-   "id": 26730,
+   "id": 27478,
    "dari_id": 562,
    "ke_id": 1415,
    "jenis_relasi": "MENCABUT",
@@ -153126,7 +153528,7 @@
    "catatan": null
   },
   {
-   "id": 26731,
+   "id": 27479,
    "dari_id": 4407,
    "ke_id": 4487,
    "jenis_relasi": "MENCABUT",
@@ -153134,7 +153536,7 @@
    "catatan": null
   },
   {
-   "id": 26732,
+   "id": 27480,
    "dari_id": 4798,
    "ke_id": 4792,
    "jenis_relasi": "MENCABUT_SEBAGIAN",
@@ -153142,7 +153544,7 @@
    "catatan": null
   },
   {
-   "id": 26733,
+   "id": 27481,
    "dari_id": 2987,
    "ke_id": 1053,
    "jenis_relasi": "MENCABUT_SEBAGIAN",
@@ -153150,7 +153552,7 @@
    "catatan": null
   },
   {
-   "id": 26734,
+   "id": 27482,
    "dari_id": 3797,
    "ke_id": 270,
    "jenis_relasi": "MENGUBAH",
@@ -153158,7 +153560,7 @@
    "catatan": null
   },
   {
-   "id": 26735,
+   "id": 27483,
    "dari_id": 696,
    "ke_id": 324,
    "jenis_relasi": "MENGUBAH",
@@ -153166,7 +153568,7 @@
    "catatan": null
   },
   {
-   "id": 26736,
+   "id": 27484,
    "dari_id": 248,
    "ke_id": 324,
    "jenis_relasi": "MENGUBAH",
@@ -153174,7 +153576,7 @@
    "catatan": null
   },
   {
-   "id": 26737,
+   "id": 27485,
    "dari_id": 1773,
    "ke_id": 407,
    "jenis_relasi": "MENGUBAH",
@@ -153182,7 +153584,7 @@
    "catatan": null
   },
   {
-   "id": 26738,
+   "id": 27486,
    "dari_id": 895,
    "ke_id": 516,
    "jenis_relasi": "MENGUBAH",
@@ -153190,7 +153592,7 @@
    "catatan": null
   },
   {
-   "id": 26739,
+   "id": 27487,
    "dari_id": 923,
    "ke_id": 564,
    "jenis_relasi": "MENGUBAH",
@@ -153198,7 +153600,7 @@
    "catatan": null
   },
   {
-   "id": 26740,
+   "id": 27488,
    "dari_id": 336,
    "ke_id": 568,
    "jenis_relasi": "MENGUBAH",
@@ -153206,7 +153608,7 @@
    "catatan": null
   },
   {
-   "id": 26741,
+   "id": 27489,
    "dari_id": 927,
    "ke_id": 585,
    "jenis_relasi": "MENGUBAH",
@@ -153214,7 +153616,7 @@
    "catatan": null
   },
   {
-   "id": 26742,
+   "id": 27490,
    "dari_id": 1036,
    "ke_id": 647,
    "jenis_relasi": "MENGUBAH",
@@ -153222,7 +153624,7 @@
    "catatan": null
   },
   {
-   "id": 26743,
+   "id": 27491,
    "dari_id": 248,
    "ke_id": 696,
    "jenis_relasi": "MENGUBAH",
@@ -153230,7 +153632,7 @@
    "catatan": null
   },
   {
-   "id": 26744,
+   "id": 27492,
    "dari_id": 103,
    "ke_id": 1179,
    "jenis_relasi": "MENGUBAH",
@@ -153238,7 +153640,7 @@
    "catatan": null
   },
   {
-   "id": 26745,
+   "id": 27493,
    "dari_id": 925,
    "ke_id": 1213,
    "jenis_relasi": "MENGUBAH",
@@ -153246,7 +153648,7 @@
    "catatan": null
   },
   {
-   "id": 26746,
+   "id": 27494,
    "dari_id": 2698,
    "ke_id": 1222,
    "jenis_relasi": "MENGUBAH",
@@ -153254,7 +153656,7 @@
    "catatan": null
   },
   {
-   "id": 26747,
+   "id": 27495,
    "dari_id": 433,
    "ke_id": 1263,
    "jenis_relasi": "MENGUBAH",
@@ -153262,7 +153664,7 @@
    "catatan": null
   },
   {
-   "id": 26748,
+   "id": 27496,
    "dari_id": 410,
    "ke_id": 1432,
    "jenis_relasi": "MENGUBAH",
@@ -153270,7 +153672,7 @@
    "catatan": null
   },
   {
-   "id": 26749,
+   "id": 27497,
    "dari_id": 4200,
    "ke_id": 4342,
    "jenis_relasi": "MENGUBAH",
@@ -153278,7 +153680,7 @@
    "catatan": null
   },
   {
-   "id": 26750,
+   "id": 27498,
    "dari_id": 2703,
    "ke_id": 118,
    "jenis_relasi": "MENGUBAH",
@@ -153286,7 +153688,7 @@
    "catatan": null
   },
   {
-   "id": 26751,
+   "id": 27499,
    "dari_id": 1331,
    "ke_id": 1057,
    "jenis_relasi": "MENGUBAH",
@@ -153294,7 +153696,7 @@
    "catatan": null
   },
   {
-   "id": 26752,
+   "id": 27500,
    "dari_id": 1492,
    "ke_id": 1344,
    "jenis_relasi": "MENCABUT",
@@ -153302,7 +153704,7 @@
    "catatan": null
   },
   {
-   "id": 26753,
+   "id": 27501,
    "dari_id": 1492,
    "ke_id": 1707,
    "jenis_relasi": "MENCABUT",
@@ -153310,7 +153712,7 @@
    "catatan": null
   },
   {
-   "id": 26754,
+   "id": 27502,
    "dari_id": 562,
    "ke_id": 717,
    "jenis_relasi": "MENCABUT",
@@ -153318,7 +153720,7 @@
    "catatan": null
   },
   {
-   "id": 26755,
+   "id": 27503,
    "dari_id": 1531,
    "ke_id": 1195,
    "jenis_relasi": "MENCABUT",
@@ -153326,7 +153728,7 @@
    "catatan": null
   },
   {
-   "id": 26756,
+   "id": 27504,
    "dari_id": 2886,
    "ke_id": 1437,
    "jenis_relasi": "MENCABUT",
@@ -153334,7 +153736,7 @@
    "catatan": null
   },
   {
-   "id": 26757,
+   "id": 27505,
    "dari_id": 2886,
    "ke_id": 568,
    "jenis_relasi": "MENCABUT",
@@ -153342,7 +153744,7 @@
    "catatan": null
   },
   {
-   "id": 26758,
+   "id": 27506,
    "dari_id": 2886,
    "ke_id": 336,
    "jenis_relasi": "MENCABUT",
@@ -153350,7 +153752,7 @@
    "catatan": null
   },
   {
-   "id": 26759,
+   "id": 27507,
    "dari_id": 1439,
    "ke_id": 628,
    "jenis_relasi": "MENGUBAH",
@@ -153358,7 +153760,7 @@
    "catatan": null
   },
   {
-   "id": 26760,
+   "id": 27508,
    "dari_id": 675,
    "ke_id": 169,
    "jenis_relasi": "MENGUBAH",
@@ -153366,7 +153768,7 @@
    "catatan": null
   },
   {
-   "id": 26761,
+   "id": 27509,
    "dari_id": 810,
    "ke_id": 675,
    "jenis_relasi": "MENGUBAH",
@@ -153374,7 +153776,7 @@
    "catatan": null
   },
   {
-   "id": 26762,
+   "id": 27510,
    "dari_id": 1267,
    "ke_id": 877,
    "jenis_relasi": "MENGUBAH",
@@ -153382,7 +153784,7 @@
    "catatan": null
   },
   {
-   "id": 26763,
+   "id": 27511,
    "dari_id": 1711,
    "ke_id": 87,
    "jenis_relasi": "MENGUBAH",
@@ -153390,7 +153792,7 @@
    "catatan": null
   },
   {
-   "id": 26764,
+   "id": 27512,
    "dari_id": 158,
    "ke_id": 124,
    "jenis_relasi": "MENGUBAH",
@@ -153398,7 +153800,7 @@
    "catatan": null
   },
   {
-   "id": 26765,
+   "id": 27513,
    "dari_id": 111,
    "ke_id": 448,
    "jenis_relasi": "MENGUBAH",
@@ -153406,7 +153808,7 @@
    "catatan": null
   },
   {
-   "id": 26766,
+   "id": 27514,
    "dari_id": 329,
    "ke_id": 611,
    "jenis_relasi": "MENGUBAH",
@@ -153414,7 +153816,7 @@
    "catatan": null
   },
   {
-   "id": 26767,
+   "id": 27515,
    "dari_id": 1049,
    "ke_id": 674,
    "jenis_relasi": "MENGUBAH",
@@ -153422,7 +153824,7 @@
    "catatan": null
   },
   {
-   "id": 26768,
+   "id": 27516,
    "dari_id": 2891,
    "ke_id": 1315,
    "jenis_relasi": "MENGUBAH",

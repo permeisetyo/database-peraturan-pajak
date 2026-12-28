@@ -510,9 +510,15 @@ DIKECUALIKAN = os.path.join(ROOT, 'data', 'dikecualikan.json')
 def saring_publik(db):
     """Salinan db untuk aplikasi tanpa peraturan di data/dikecualikan.json (bukan aturan pajak/cukai/pabean).
     db_dasar.json tetap menyimpannya; menghapus nomor dari daftar itu mengembalikannya ke aplikasi."""
-    if not os.path.exists(DIKECUALIKAN): return db, set()
-    nn = {re.sub(r'[^a-z0-9]', '', x['nomor'].lower()) for x in json.load(open(DIKECUALIKAN, encoding='utf8'))}
+    nn = {re.sub(r'[^a-z0-9]', '', x['nomor'].lower()) for x in json.load(open(DIKECUALIKAN, encoding='utf8'))} if os.path.exists(DIKECUALIKAN) else set()
     buang = {p['id'] for p in db['peraturan'] if re.sub(r'[^a-z0-9]', '', (p.get('nomor_lengkap') or '').lower()) in nn}
+    # Peraturan yang masih berlaku tetapi naskahnya belum ada (menunggu diunduh) belum ditayangkan: kartunya kosong.
+    # Peraturan yang sudah tidak berlaku tetap tampil walau tanpa naskah (status & penggantinya tetap berguna).
+    ada_isi = {x.get('peraturan_id') for t in ('pasal', 'lampiran', 'ringkasan') for x in db.get(t) or [] if isinstance(x, dict)}
+    belum = {p['id'] for p in db['peraturan'] if p.get('status') != 'Dicabut' and p['id'] not in buang and p['id'] not in ada_isi
+             and not os.path.exists(os.path.join(PASAL, f"{p['id']}.json"))}
+    if belum: print(f'Belum ditayangkan (masih berlaku, naskah belum ada): {len(belum)}')
+    buang |= belum
     if not buang: return db, set()
     pub = dict(db)
     pub['peraturan'] = [p for p in db['peraturan'] if p['id'] not in buang]

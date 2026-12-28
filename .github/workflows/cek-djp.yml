@@ -1,0 +1,17 @@
+name: Cek jangkauan pajak.go.id
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Coba sambung ke pajak.go.id dari server GitHub
+        run: |
+          curl -sS -4 ifconfig.me && echo " (IP server ini)" || true
+          for u in https://pajak.go.id/robots.txt https://www.pajak.go.id/ https://pajak.go.id/id/peraturan; do
+            echo "== $u"
+            curl -sS -o /dev/null --connect-timeout 20 --max-time 40 -w "HTTP %{http_code}, sambung %{time_connect}s, total %{time_total}s\n" "$u" || echo "GAGAL"
+          done
+          echo "== DNS"; getent hosts pajak.go.id || true

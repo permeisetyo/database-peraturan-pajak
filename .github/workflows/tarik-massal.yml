@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # simpan bertahap memicu tayang.yml
   pages: write
   id-token: write
 
@@ -49,7 +50,13 @@ jobs:
         run: pip install -q -r requirements.txt
       - name: Sisir JDIH
         if: steps.cek.outputs.selesai != '1'
-        run: python scripts/tarik_massal.py --menit "${{ inputs.menit || '330' }}" --sisir-ulang "${{ inputs.sisir_ulang || '' }}"
+        env:
+          SIMPAN_BERTAHAP: '1'   # tiap 30 menit: gabungkan, simpan ke repositori, perbarui situs
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/tarik_massal.py --menit "${{ inputs.menit || '330' }}" --sisir-ulang "${{ inputs.sisir_ulang || '' }}"
       - name: Masukkan ke database
         if: steps.cek.outputs.selesai != '1'
         run: python scripts/terbitkan.py

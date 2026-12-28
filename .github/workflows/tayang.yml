@@ -1,0 +1,40 @@
+name: Perbarui situs (tanpa mengubah data)
+
+# Dipicu oleh simpan bertahap tarik-massal: membangun paket aplikasi dari data terbaru di main lalu memasang ke
+# GitHub Pages. Tidak menyimpan apa pun ke repositori, jadi tidak perlu antre di grup data-peraturan.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tayang
+  cancel-in-progress: true
+
+jobs:
+  tayang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bangun paket
+        run: python scripts/terbitkan.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+          name: github-pages-tayang-${{ github.run_attempt }}
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-tayang-${{ github.run_attempt }}

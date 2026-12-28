@@ -171,6 +171,32 @@ def tarik_djp(db, st, habis, hasil):
         simpan(STATUS, st)
         if habis(): return
 
+SELANG_SIMPAN = 30 * 60   # detik antara dua simpanan bertahap
+
+def simpan_bertahap(db):
+    """Di tengah jalan yang panjang (sampai 5,5 jam): gabungkan hasil ke database (terbitkan.py), simpan ke repositori,
+    lalu minta situs diperbarui (workflow tayang.yml). Hasil tidak hilang bila jalan dihentikan, dan aplikasi tidak
+    perlu menunggu jalan selesai. Hanya di GitHub Actions (SIMPAN_BERTAHAP=1)."""
+    import subprocess
+    def git(*a, cek=True): return subprocess.run(['git', *a], cwd=ROOT, check=cek, capture_output=True, text=True)
+    try:
+        print('— simpan bertahap —', flush=True)
+        subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'terbitkan.py')], cwd=ROOT, check=True)
+        git('add', 'data', 'inbox', 'arsip')
+        if git('diff', '--cached', '--quiet', cek=False).returncode == 0: return print('  tidak ada perubahan', flush=True)
+        git('commit', '-q', '-m', f'Tarik massal JDIH (bertahap) {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M}')
+        for i in range(5):
+            if git('pull', '--rebase', '--autostash', '-X', 'theirs', '-q', 'origin', 'main', cek=False).returncode == 0 and \
+               git('push', '-q', 'origin', 'HEAD:main', cek=False).returncode == 0: break
+            time.sleep(10 * (i + 1))
+        else: return print('  ! gagal mendorong, dicoba lagi di simpanan berikutnya', flush=True)
+        baru = muat(DB, None)   # database hasil gabungan (id peraturan baru) dipakai untuk sisa jalan
+        if baru: db.clear(); db.update(baru)
+        if subprocess.run(['gh', 'workflow', 'run', 'tayang.yml', '--ref', 'main'], cwd=ROOT, capture_output=True).returncode == 0:
+            print('  disimpan; situs diperbarui lewat tayang.yml', flush=True)
+        else: print('  disimpan; situs diperbarui di akhir jalan', flush=True)
+    except Exception as e: print('  ! simpan bertahap gagal:', e, flush=True)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--menit', type=float, default=300); ap.add_argument('--jenis', default='')
@@ -181,7 +207,12 @@ def main():
     batas = time.time() + a.menit * 60
     db = muat(DB, None); st = muat(STATUS, {'jumlah': 0})
     hasil = []
-    def habis(): return time.time() > batas or (a.maks and len(hasil) >= a.maks)
+    terakhir = [time.time()]
+    def habis():
+        if os.environ.get('SIMPAN_BERTAHAP') == '1' and time.time() - terakhir[0] > SELANG_SIMPAN and time.time() < batas - 600:
+            simpan_status(); simpan_bertahap(db); terakhir[0] = time.time()
+        return time.time() > batas or (a.maks and len(hasil) >= a.maks)
+    def simpan_status(): simpan(STATUS, st)
     if st.get('tahap') == 'pantau' and st.get('djp_pembaca', 1) >= djp.PEMBACA and not a.jenis:
         pantau(db, st, habis, hasil, a.halaman)
         # sisir ulang tahun-tahun lalu: menangkap peraturan yang diunggah ke JDIH setelah penyisiran awal selesai

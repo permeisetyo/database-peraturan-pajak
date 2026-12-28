@@ -263,6 +263,9 @@ def usulan_pencabutan(db):
     P = {p['id']: p for p in db['peraturan']}
     kunci = {(jk.get(p['jenis_id']), str(p.get('nomor')), p.get('tahun')): p['id'] for p in db['peraturan']}
     ada = {(r['dari_id'], r['ke_id']) for r in db['relasi_peraturan'] if r['jenis_relasi'] in ('MENCABUT', 'MENCABUT_SEBAGIAN')}
+    # usulan yang sudah ditinjau dan ditolak (mis. ternyata perubahan, bukan pencabutan) tidak diusulkan lagi
+    f_tolak = os.path.join(ROOT, 'data', 'usulan_ditolak.json')
+    tolak = {(x['dari'], x['ke']) for x in json.load(open(f_tolak, encoding='utf8'))} if os.path.exists(f_tolak) else set()
     out = []
     for q, p in P.items():
         f = os.path.join(PASAL, f'{q}.json')
@@ -274,6 +277,7 @@ def usulan_pencabutan(db):
                 pid = kunci.get((kd[0], str(kd[1]), kd[2]))
                 if not pid or pid == q or (q, pid) in ada: continue
                 b = P[pid]
+                if (p['nomor_lengkap'], b['nomor_lengkap']) in tolak: continue
                 if b.get('status') == 'Dicabut' or (b.get('tahun') or 0) > (p.get('tahun') or 0): continue
                 if KODE.TINGKAT.get(jk.get(b['jenis_id']), 9) < KODE.TINGKAT.get(jk.get(p['jenis_id']), 9): continue
                 out.append({'dari': p['nomor_lengkap'], 'ke': b['nomor_lengkap'], 'jenis': 'MENCABUT_SEBAGIAN' if sebagian else 'MENCABUT',

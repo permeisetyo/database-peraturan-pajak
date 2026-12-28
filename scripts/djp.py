@@ -229,13 +229,14 @@ def berlaku_rinci(pasal):
     return teks.berlaku_rinci(pasal)
 
 def pencabutan_dari_teks(pasal):
-    """Rujukan yang 'dicabut dan dinyatakan tidak berlaku' di pasal penutup, bila riwayat situs kosong."""
+    """Rujukan yang dicabut di pasal penutup, bila riwayat situs kosong. Rujukan di dalam judul peraturan yang dicabut
+    tidak dihitung; pencabutan pasal/lampiran tertentu menjadi MENCABUT_SEBAGIAN (lihat kode.dicabut_dari_kalimat)."""
     out = []
     for p in pasal[-4:]:
-        if re.search(r'dicabut dan dinyatakan tidak berlaku', p['isi'], re.I):
-            teks = re.split(r'sebagaimana telah', p['isi'])
-            for k in kode.semua(p['isi']):
-                out.append({'jenis_relasi': 'MENCABUT', 'arah': 'keluar', 'kode': k[3], 'judul': '', 'dari_teks': True})
+        for kal in kode.kalimat_cabut(p['isi']):
+            for k, sebagian in kode.dicabut_dari_kalimat(kal):
+                if any(o['kode'] == k[3] for o in out): continue
+                out.append({'jenis_relasi': 'MENCABUT_SEBAGIAN' if sebagian else 'MENCABUT', 'arah': 'keluar', 'kode': k[3], 'judul': '', 'dari_teks': True})
     return out
 
 def baca(href):

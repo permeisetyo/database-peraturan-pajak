@@ -131,39 +131,31 @@ def koreksi_relasi(db, jkode):
     kunci = {}
     for p in db['peraturan']:
         kunci[(jkode.get(p['jenis_id']), str(p.get('nomor')), p.get('tahun'))] = p['id']
+    manual = set()
+    for a, b, _ in tamb:
+        for pa in by.get(norm(a), []):
+            for pb in by.get(norm(b), []): manual.add((pa['id'], pb['id']))
     cache = {}
-    def kalimat(pid):
+    def dicabut(pid):
+        """{id peraturan yang dicabut: sebagian?} dari kalimat pencabutan di naskah pid (lihat kode.dicabut_dari_kalimat).
+        Satu kalimat pencabutan utuh sudah cukup untuk MENCABUT."""
         if pid not in cache:
             try: t = ' '.join((x.get('isi') or '') for x in json.load(open(os.path.join(PASAL, f'{pid}.json'), encoding='utf8')))
             except Exception: t = ''
-            cache[pid] = [k for k in re.split(r'(?<=[.;])\s+', t) if re.search(r'dicabut', k, re.I)]
+            hasil = {}
+            for kal in KODE.kalimat_cabut(t):
+                for kd, sebagian in KODE.dicabut_dari_kalimat(kal):
+                    q = kunci.get((kd[0], str(kd[1]), kd[2]))
+                    if q: hasil[q] = hasil.get(q, True) and sebagian
+            cache[pid] = hasil
         return cache[pid]
-    # "Pajak Penghasilan Pasal 22" dsb. adalah bagian judul peraturan, bukan tanda pencabutan sebagian
-    JUDUL_PASAL = re.compile(r'(Penghasilan|Final|Penerapan|Pelaksanaan|Undang-Undang[^.;]{0,80}?)\s+Pasal\s+\d+[A-Z]?(\s+ayat\s+\(\d+\))?', re.I)
-    # judul pasal penutup ("KETENTUAN PENUTUP Pasal 28 Pada saat ...") juga bukan tanda pencabutan sebagian
-    KEPALA_PASAL = re.compile(r'\bPasal\s+\d+[A-Z]?\s*(\n|(?=Pada saat|Dengan berlaku|Dengan ditetapkan))')
-    SEBAGIAN = re.compile(r'\b(Pasal\s+\d|Lampiran\b|huruf\s+[a-zA-Z]\b|angka\s+\d|ayat\s+\()', re.I)
-    # Nilai ulang MENCABUT dan MENCABUT_SEBAGIAN dari kalimat pencabutan di peraturan pencabut.
-    # Hanya diubah bila kalimatnya ditemukan; tanpa bukti, jenis relasi dibiarkan.
+    # Nilai ulang MENCABUT dan MENCABUT_SEBAGIAN dari kalimat pencabutan di peraturan pencabut. Hanya diubah bila
+    # kalimatnya ditemukan; tanpa bukti, atau bila relasinya ditetapkan manual (relasi_tambahan.json), dibiarkan.
     for r in db['relasi_peraturan']:
-        if r['jenis_relasi'] not in ('MENCABUT', 'MENCABUT_SEBAGIAN'): continue
-        ketemu = penuh = False
-        for k in kalimat(r['dari_id']):
-            pos = []
-            for kd in KODE.semua(k):
-                i = k.find(kd[3])
-                if i >= 0: pos.append((i, i + len(kd[3]), kunci.get((kd[0], str(kd[1]), kd[2]))))
-            pos.sort()
-            for n, (i, e, pid) in enumerate(pos):
-                if pid != r['ke_id']: continue
-                ketemu = True
-                awal = pos[n - 1][1] if n else 0
-                m = None
-                for m in re.finditer(r'Pada saat|Dengan berlakunya|Dengan ditetapkannya', k[:i]): pass
-                if m and m.start() > awal: awal = m.start()
-                if not SEBAGIAN.search(JUDUL_PASAL.sub(' ', KEPALA_PASAL.sub(' ', k[awal:i]))): penuh = True
-        if not ketemu: continue
-        j = 'MENCABUT' if penuh else 'MENCABUT_SEBAGIAN'   # satu kalimat pencabutan utuh sudah cukup
+        if r['jenis_relasi'] not in ('MENCABUT', 'MENCABUT_SEBAGIAN') or (r['dari_id'], r['ke_id']) in manual: continue
+        h = dicabut(r['dari_id'])
+        if r['ke_id'] not in h: continue
+        j = 'MENCABUT_SEBAGIAN' if h[r['ke_id']] else 'MENCABUT'
         if j != r['jenis_relasi']:
             r['jenis_relasi'] = j; ulang.add(r['ke_id'])
     # Peraturan yang lebih rendah tidak dapat mencabut peraturan yang lebih tinggi (mis. "PER-16/PJ/2016 mencabut
@@ -244,6 +236,35 @@ def tandai_sebab(db):
             p['sebab_tb'], p['ket_tb'] = 'dicabut', k
         else:
             p['sebab_tb'], p['ket_tb'] = 'dicabut', 'Dicabut (peraturan pencabutnya belum tercatat di aplikasi)'
+
+USULAN = os.path.join(ROOT, 'data', 'usulan_pencabutan.json')
+
+def usulan_pencabutan(db):
+    """Kalimat pencabutan di naskah yang belum menjadi relasi (peraturan yang dicabut masih tampil berlaku).
+    Tidak diterapkan otomatis -- pembaca kalimat masih bisa salah -- tapi ditulis ke data/usulan_pencabutan.json
+    untuk ditinjau; yang disetujui dipindah ke data/relasi_tambahan.json."""
+    jk = {j['id']: j['kode'] for j in db['jenis_peraturan']}
+    P = {p['id']: p for p in db['peraturan']}
+    kunci = {(jk.get(p['jenis_id']), str(p.get('nomor')), p.get('tahun')): p['id'] for p in db['peraturan']}
+    ada = {(r['dari_id'], r['ke_id']) for r in db['relasi_peraturan'] if r['jenis_relasi'] in ('MENCABUT', 'MENCABUT_SEBAGIAN')}
+    out = []
+    for q, p in P.items():
+        f = os.path.join(PASAL, f'{q}.json')
+        if not os.path.exists(f): continue
+        try: t = ' '.join((x.get('isi') or '') for x in json.load(open(f, encoding='utf8')))
+        except Exception: continue
+        for kal in KODE.kalimat_cabut(t):
+            for kd, sebagian in KODE.dicabut_dari_kalimat(kal):
+                pid = kunci.get((kd[0], str(kd[1]), kd[2]))
+                if not pid or pid == q or (q, pid) in ada: continue
+                b = P[pid]
+                if b.get('status') == 'Dicabut' or (b.get('tahun') or 0) > (p.get('tahun') or 0): continue
+                if KODE.TINGKAT.get(jk.get(b['jenis_id']), 9) < KODE.TINGKAT.get(jk.get(p['jenis_id']), 9): continue
+                out.append({'dari': p['nomor_lengkap'], 'ke': b['nomor_lengkap'], 'jenis': 'MENCABUT_SEBAGIAN' if sebagian else 'MENCABUT',
+                            'bukti': kal[:600]})
+                ada.add((q, pid))
+    json.dump(out, open(USULAN, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    return len(out)
 
 def tetapkan_status(db):
     """Status peraturan yang belum ditinjau diturunkan dari relasi: dicabut > diubah > berlaku.
@@ -552,6 +573,8 @@ def main():
     if ntb: print(f'Tidak berlaku tanpa dicabut (einmalig dll.): {ntb} peraturan')
     tetapkan_status(db)
     tandai_sebab(db)
+    nu = usulan_pencabutan(db)
+    if nu: print(f'Usulan pencabutan untuk ditinjau (data/usulan_pencabutan.json): {nu}')
     n = rapikan_semua_pasal()
     grup = {}
     for x in db['pasal']: grup.setdefault(x['peraturan_id'], []).append(x)

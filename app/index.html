@@ -2266,16 +2266,18 @@ const IDB=(()=>{let db=null;const open=()=>db||(db=new Promise((ok,no)=>{try{con
 function dbSimpan(j){IDB.put('dbpp.db',j).catch(()=>{});try{localStorage.removeItem('dbpp.db')}catch(_){}lsSet('dbpp.dbsrc','1')}
 /* teks pasal peraturan hasil pengambilan massal tidak ikut di db.json: diunduh saat dibuka, lalu disimpan di perangkat */
 function pasangPasal(pid,arr){const a=arr.map(x=>Object.assign({},x,{peraturan_id:pid,isi:buangJudul(x.isi),_n:norm(buangJudul(x.isi))})).sort((a,b)=>a.urutan-b.urutan);DB.pasal=DB.pasal.filter(x=>x.peraturan_id!==pid).concat(a);IX.pas[pid]=a}
-async function muatPasal(pid){if(IX.pas[pid])return true;const k='pasal/'+pid;
- try{const c=await IDB.get(k);if(Array.isArray(c)){pasangPasal(pid,c);PSV.add(pid);return true}}catch(_){}
+async function muatPasal(pid){if(IX.pas[pid])return true;const k='pasal/'+pid,pv=pvDari(pid);
+ // teks tersimpan dipakai hanya bila versinya sama dengan versi di database (teks bisa diperbaiki atau id bergeser)
+ try{const c=await IDB.get(k);const a=Array.isArray(c)?(pv?null:c):(c&&c.v===pv&&Array.isArray(c.a)?c.a:null);if(a){pasangPasal(pid,a);PSV.add(pid);return true}}catch(_){}
  if(typeof UPD_BASE==='undefined'||!UPD_BASE)return false;
- try{const r=await fetch(UPD_BASE+k+'.json');if(!r.ok)return false;const a=await r.json();if(!Array.isArray(a))return false;pasangPasal(pid,a);IDB.put(k,a).then(()=>{PSV.add(pid);savePSV()}).catch(()=>{});return true}catch(_){return false}}
-const PSV=new Set(lsJ('dbpp.psv',[]));let psvT;const savePSV=()=>{clearTimeout(psvT);psvT=setTimeout(()=>lsSet('dbpp.psv',JSON.stringify([...PSV])),400)};
+ try{const r=await fetch(UPD_BASE+k+'.json'+(pv?'?v='+pv:''));if(!r.ok)return false;const a=await r.json();if(!Array.isArray(a))return false;pasangPasal(pid,a);IDB.put(k,pv?{v:pv,a}:a).then(()=>{PSV.add(pid);savePSV()}).catch(()=>{});return true}catch(_){return false}}
+let PVM=null,PVD=null;function pvDari(pid){if(PVD!==DB){PVM=new Map(DB.peraturan.map(p=>[p.id,p.pv||'']));PVD=DB}return PVM.get(pid)||''}
+const PSV0=new Set(lsJ('dbpp.psv',[]));const PSV={has:id=>PSV0.has(id+':'+pvDari(id)),add:id=>PSV0.add(id+':'+pvDari(id)),get size(){return DB.peraturan.filter(p=>p.n_pasal&&PSV.has(p.id)).length}};let psvT;const savePSV=()=>{clearTimeout(psvT);psvT=setTimeout(()=>lsSet('dbpp.psv',JSON.stringify([...PSV0])),400)};
 let OFF=null;
 async function simpanSemua(){if(OFF)return;if(typeof UPD_BASE==='undefined'||!UPD_BASE){toast('Sumber pembaruan belum diatur');return}
  const ids=DB.peraturan.filter(p=>p.n_pasal&&!PSV.has(p.id)).map(p=>p.id);if(!ids.length){toast('Semua teks pasal sudah tersimpan di perangkat');return}
  OFF={n:0,t:ids.length,gagal:0};const upd=()=>{if(window.offTick)offTick();const e=document.getElementById('offSt');if(e)e.textContent=OFF?`Menyimpan ${OFF.n} dari ${OFF.t}…`:`${PSV.size} dari ${DB.peraturan.filter(p=>p.n_pasal).length} peraturan`};
- let i=0;const kerja=async()=>{while(i<ids.length&&OFF){const pid=ids[i++];try{const r=await fetch(UPD_BASE+'pasal/'+pid+'.json');if(r.ok){const a=await r.json();await IDB.put('pasal/'+pid,a);PSV.add(pid)}else OFF.gagal++}catch(_){OFF.gagal++}OFF.n++;if(OFF.n%25===0){savePSV();upd()}}};
+ let i=0;const kerja=async()=>{while(i<ids.length&&OFF){const pid=ids[i++];try{const pv=pvDari(pid);const r=await fetch(UPD_BASE+'pasal/'+pid+'.json'+(pv?'?v='+pv:''));if(r.ok){const a=await r.json();await IDB.put('pasal/'+pid,pv?{v:pv,a}:a);PSV.add(pid)}else OFF.gagal++}catch(_){OFF.gagal++}OFF.n++;if(OFF.n%25===0){savePSV();upd()}}};
  upd();await Promise.all([kerja(),kerja(),kerja(),kerja()]);const g=OFF?OFF.gagal:0;OFF=null;savePSV();upd();toast(g?`Selesai, ${g} gagal · coba lagi saat sinyal bagus`:'Semua teks pasal tersimpan untuk offline')}
 /* diktum keputusan (KESATU, KEDUA, …) bukan pasal */
 const psLab=n=>String(n)==='NASKAH'?'Naskah':/^(KE[A-Z]|PERTAMA$)/.test(String(n))?'Diktum '+n:'Pasal '+n;

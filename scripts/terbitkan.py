@@ -599,6 +599,13 @@ def main():
         if x[1] not in ada: shutil.rmtree(os.path.join(INBOX, x[0]), ignore_errors=True)
     masuk = [x for x in masuk if x[1] in ada]   # entri keliru yang terbaca ulang tidak dihitung sebagai peraturan baru
     terapkan_tambahan(db)
+    # jumlah pasal untuk setiap berkas data/pasal/<id>.json, juga yang tidak tercatat di teks_tambahan.json
+    # (tanpa n_pasal aplikasi menganggap teks belum ada dan kartunya kosong, mis. PMK 80 Tahun 2026)
+    for p in db['peraturan']:
+        f = os.path.join(PASAL, f"{p['id']}.json")
+        if not p.get('n_pasal') and os.path.exists(f):
+            try: p['n_pasal'] = len(json.load(open(f, encoding='utf8'))) or None
+            except Exception: pass
     nt = terapkan_topik_tambahan(db)
     nr = terapkan_ringkasan_tulis(db)
     # Ringkasan hanya yang ditulis dan ditinjau manusia (data/ringkasan_tulis.json); ringkasan otomatis/ekstraktif tidak dipakai.
@@ -643,6 +650,11 @@ def main():
             shutil.move(os.path.join(INBOX, s), tujuan)
     os.makedirs(DIST, exist_ok=True)
     pub, dikec = saring_publik(db)
+    # versi teks pasal per peraturan: aplikasi mengunduh ulang teks yang tersimpan di perangkat bila isinya berubah
+    pub = dict(pub); pub['peraturan'] = [dict(p) for p in pub['peraturan']]
+    for p in pub['peraturan']:
+        f = os.path.join(PASAL, f"{p['id']}.json")
+        if os.path.exists(f): p['pv'] = hashlib.sha1(open(f, 'rb').read()).hexdigest()[:8]
     if dikec: print(f'Dikecualikan dari aplikasi (data/dikecualikan.json): {len(dikec)}')
     data = json.dumps(pub, ensure_ascii=False, separators=(',', ':')).encode('utf8')
     open(os.path.join(DIST, 'db.json'), 'wb').write(data)

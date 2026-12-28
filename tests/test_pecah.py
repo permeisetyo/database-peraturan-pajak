@@ -46,3 +46,18 @@ def test_catatan_tte_dibuang():
     # istilah "Sertifikat Elektronik" di isi pasal tidak disentuh
     s = 'Sertifikat Elektronik adalah sertifikat yang memuat Tanda Tangan Elektronik.'
     assert T.hapus_tte(s) == s
+
+
+def test_lampiran_sesudah_penutup_dipotong():
+    import teks as T
+    ps = [{'nomor_pasal': '7', 'isi': 'Isi pasal tujuh.'},
+          {'nomor_pasal': '8', 'isi': 'Peraturan Menteri ini mulai berlaku pada tanggal diundangkan. Agar setiap orang '
+           'mengetahuinya, memerintahkan pengundangan. Ditetapkan di Jakarta pada tanggal 7 Desember 2026 MENTERI '
+           'KEUANGAN REPUBLIK INDONESIA, ttd. SUAHASIL NAZARA BERITA NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 5 '
+           'LAMPIRAN PERATURAN MENTERI KEUANGAN NOMOR 88 TAHUN 2026 daftar produk Naraga Plus MRE dan lain-lain'},
+          {'nomor_pasal': '1', 'isi': 'formulir yang terbaca sebagai pasal'}]
+    h = T.potong_penutup([dict(x) for x in ps], 'PMK')
+    assert len(h) == 2 and h[1]['isi'].endswith(T.CATATAN_LAMPIRAN.strip()) and 'Naraga' not in h[1]['isi']
+    assert 'SUAHASIL NAZARA' in h[1]['isi']
+    # PP: sesudah penutup ada Penjelasan, tidak disentuh
+    assert T.potong_penutup([dict(x) for x in ps], 'PP') == ps

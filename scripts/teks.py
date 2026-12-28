@@ -141,6 +141,30 @@ def hapus_tte(teks):
     t = re.sub(r'(?<=\S)[ \t]{2,}', ' ', _TTE.sub(' ', teks))
     return re.sub(r'[ \t]+$', '', re.sub(r'[ \t]+\n', '\n', t), flags=re.M).strip()
 
+CATATAN_LAMPIRAN = '\n\n[Lampiran tidak ditampilkan di sini. Lihat naskah resmi.]'
+_AGAR = re.compile(r'agar\s+setiap\s+orang\s+mengetahui', re.I)
+_SESUDAH_TTD = re.compile(r'\bLAMPIRAN\b|\bTembusan\s*(?:Yth\.?)?\s*:|Salinan\s+sesuai\s+dengan\s+aslinya')
+
+def potong_penutup(ps, jenis):
+    """Peraturan tanpa Penjelasan (PMK, KMK, PER, KEP, SE, ...): teks sesudah bagian penutup ("Agar setiap orang
+    mengetahuinya ... Ditetapkan di ... ttd. NAMA ... BERITA NEGARA ... NOMOR ...") adalah lampiran, bukan isi pasal.
+    Lampiran itu dipotong dari pasal penutup, dan unit sesudah pasal penutup (lampiran yang terbaca sebagai pasal) dibuang.
+    UU, PERPPU dan PP dibiarkan: sesudah penutupnya ada Penjelasan."""
+    if jenis in ('UU', 'PERPPU', 'PP') or not ps: return ps
+    for i, x in enumerate(ps):
+        t = x.get('isi') or ''
+        a = _AGAR.search(t)
+        if not a: continue
+        # tanda di tempat tanda tangan/cap yang terbaca sebagai huruf Kiril (Д, Ж, Ѽ) bukan teks
+        t = t[:a.start()] + re.sub(r' ?(?<!\S)[\u0400-\u04FF](?!\S)', '', t[a.start():])
+        d = re.compile(r'Ditetapkan\s+di\b', re.I).search(t, a.end())
+        if d:
+            m = _SESUDAH_TTD.search(t, d.end())
+            if m and len(t) - m.start() > 40: t = t[:m.start()].rstrip() + CATATAN_LAMPIRAN
+        x['isi'] = t
+        return ps[:i + 1]
+    return ps
+
 def potong_lampiran(teks, batas=150000):
     """Lampiran (mis. tabel tarif bea masuk hasil OCR) yang ikut masuk ke teks pasal penutup dipotong:
     setelah keterangan pengundangan "BERITA/LEMBARAN NEGARA ... TAHUN ... NOMOR ...", atau di judul LAMPIRAN

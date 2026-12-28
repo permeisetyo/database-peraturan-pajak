@@ -51,14 +51,17 @@ def bersih_judul(ps):
             if nb.startswith('BAB') and '·' not in nb: ps[i + 1]['bab'] = nb + ' · ' + judul
     return ps
 
-def rapikan_semua_pasal():
+def rapikan_semua_pasal(db=None):
     """Sekali jalan atas semua data/pasal/*.json; hanya berkas yang berubah ditulis ulang."""
     if not os.path.isdir(PASAL): return 0
+    jk = {j['id']: j['kode'] for j in (db or {}).get('jenis_peraturan', [])}
+    jenis = {f"{p['id']}.json": jk.get(p.get('jenis_id')) for p in (db or {}).get('peraturan', [])}
     n = 0
     for fn in os.listdir(PASAL):
         fp = os.path.join(PASAL, fn); a = json.load(open(fp, encoding='utf8'))
         lama = json.dumps(a, ensure_ascii=False); bersih_judul(a)
         for x in a: x['isi'] = TEKS.potong_lampiran(TEKS.hapus_tte(TEKS.bersih_ocr(x.get('isi') or '')))
+        if jenis.get(fn): a = TEKS.potong_penutup(a, jenis[fn])
         if json.dumps(a, ensure_ascii=False) != lama:
             json.dump(a, open(fp, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':')); n += 1
     return n
@@ -630,7 +633,12 @@ def main():
     tandai_sebab(db)
     nu = usulan_pencabutan(db)
     if nu: print(f'Usulan pencabutan untuk ditinjau (data/usulan_pencabutan.json): {nu}')
-    n = rapikan_semua_pasal()
+    n = rapikan_semua_pasal(db)
+    for p in db['peraturan']:   # jumlah pasal bisa berkurang (lampiran yang terbaca sebagai pasal dibuang)
+        f = os.path.join(PASAL, f"{p['id']}.json")
+        if p.get('n_pasal') and os.path.exists(f):
+            try: p['n_pasal'] = len(json.load(open(f, encoding='utf8'))) or p['n_pasal']
+            except Exception: pass
     grup = {}
     for x in db['pasal']: grup.setdefault(x['peraturan_id'], []).append(x)
     for g in grup.values(): bersih_judul(sorted(g, key=lambda x: x.get('urutan', 0)))

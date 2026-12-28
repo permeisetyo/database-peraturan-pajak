@@ -13,6 +13,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-ind
       - run: pip install -q -r requirements.txt
       - run: python scripts/tambah_jdih.py
+      - run: python scripts/lengkapi_inbox.py
       - if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

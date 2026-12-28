@@ -20,7 +20,7 @@ LAPORAN = os.path.join(ROOT, 'data', 'laporan_lengkapi.json')
 ALAMAT = json.load(open(os.path.join(ROOT, 'data', 'alamat_djp.json'), encoding='utf8')) if os.path.exists(os.path.join(ROOT, 'data', 'alamat_djp.json')) else {}
 MAKS_HAL = 80          # halaman OCR per naskah (lampiran tabel panjang tidak perlu)
 MAKS_COBA = 2          # percobaan per peraturan sebelum dilewati
-VERSI = 4              # naikkan bila cara melengkapi berubah: hitungan percobaan lama diulang dari nol
+VERSI = 5              # naikkan bila cara melengkapi berubah: hitungan percobaan lama diulang dari nol
 URUT_JENIS = {'UU': 0, 'PERPPU': 0, 'PP': 1, 'PERPRES': 2, 'KEPPRES': 2, 'PMK': 3, 'PER': 4, 'KMK': 5, 'KEP': 6, 'SE': 7}
 
 def muat(f, d):

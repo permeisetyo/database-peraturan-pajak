@@ -92,12 +92,13 @@ def daftar_tahun(tahun, halaman):
 def naskah_url(html):
     """Alamat naskah di halaman dokumen JDIH. Urutan: PDF ber-UUID, lalu fulltext PDF, lalu fulltext HTM
     (peraturan lama). Berkas 'abtrak' (abstrak) tidak dipakai."""
-    u = re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/[0-9a-fA-F-]{36}/[^"\'\s<>]+\.pdf', html, re.I)
-    u += re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/fulltext/\d{4}/[^"\'\s<>]+?\.pdf', html, re.I)
+    u = re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/[0-9a-fA-F-]{36}/[^"\'<>]+?\.pdf(?=["\'])', html, re.I)
+    u += re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/fulltext/\d{4}/[^"\'<>]+?\.pdf(?=["\'])', html, re.I)
     u += re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/fulltext/\d{4}/[^"\'\s<>]+?\.html?', html, re.I)
     u = [x for x in u if '/abtrak/' not in x.lower()]
     if not u: return None
-    return BASE + u[0] if u[0].startswith('/') else u[0]
+    u = u[0].replace(' ', '%20')   # nama berkas bisa berspasi ("SE 13 BC 2023.pdf")
+    return BASE + u if u.startswith('/') else u
 
 def baca_slug(slug):
     """Seperti baca(), tapi dari alamat /dok/<slug> hasil daftar_tahun (format nomor apa pun)."""

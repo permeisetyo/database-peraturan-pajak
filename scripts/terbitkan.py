@@ -186,13 +186,30 @@ def terapkan_status_jdih(db):
     peraturan yang di JDIH tertulis dicabut ikut berstatus Dicabut, walau pencabutnya belum ada di database."""
     if not os.path.exists(STATUS_JDIH): return 0
     ss = {re.sub(r'[^a-z0-9]', '', x['nomor'].lower()): x for x in json.load(open(STATUS_JDIH, encoding='utf8'))}
+    def kk(x):
+        k = KODE.normalisasi(x or '')
+        return (k[0], str(k[1]).split('/')[0].lower(), k[2]) if k else None
+    nb = {}
+    for q in db['peraturan']:
+        nb[re.sub(r'[^a-z0-9]', '', (q.get('nomor_lengkap') or '').lower())] = q['id']
+        if kk(q.get('nomor_lengkap')): nb.setdefault(kk(q.get('nomor_lengkap')), q['id'])
     n = 0
     for p in db['peraturan']:
         x = ss.get(re.sub(r'[^a-z0-9]', '', (p.get('nomor_lengkap') or '').lower()))
         if not x or x.get('status') != 'Dicabut': continue
+        # naskah pencabut lebih kuat dari label JDIH: bila pencabut yang disebut JDIH ternyata hanya mencabut sebagian
+        # (relasi MENCABUT_SEBAGIAN hasil baca kalimat pencabutan), status JDIH tidak dipakai
+        pen = {nb.get(re.sub(r'[^a-z0-9]', '', k.lower())) or nb.get(kk(k)) for k in x.get('dicabut_oleh') or []} - {None}
+        if pen and all(any(r['dari_id'] == q and r['ke_id'] == p['id'] and r['jenis_relasi'] == 'MENCABUT_SEBAGIAN'
+                           for r in db['relasi_peraturan']) for q in pen):
+            if p.get('status_jdih') == 'Dicabut':   # sisa terbitan sebelumnya
+                p['status_jdih'] = None; p['ditinjau'] = False; p['status'] = None
+            p.pop('dicabut_oleh_jdih', None); p.pop('rantai_jdih', None)
+            continue
         if p.get('status') != 'Dicabut': n += 1
         p['status_jdih'] = 'Dicabut'; p['ditinjau'] = False; p['status'] = None
         p['dicabut_oleh_jdih'] = x.get('dicabut_oleh') or []
+        p['rantai_jdih'] = x.get('rantai') or []
     return n
 
 TIDAK_BERLAKU = os.path.join(ROOT, 'data', 'tidak_berlaku.json')
@@ -221,7 +238,10 @@ def tandai_sebab(db):
         if tb:
             p['sebab_tb'], p['ket_tb'] = tb['sebab'], tb['ket']
         elif p.get('dicabut_oleh_jdih'):
-            p['sebab_tb'], p['ket_tb'] = 'dicabut', 'Dicabut oleh ' + ', '.join(p['dicabut_oleh_jdih']) + ' (menurut JDIH Kemenkeu)'
+            k = 'Dicabut oleh ' + ', '.join(p['dicabut_oleh_jdih']) + ' (menurut JDIH Kemenkeu)'
+            if len(p.get('rantai_jdih') or []) > 1:
+                k += '; pengaturan terbaru: ' + p['rantai_jdih'][-1] + ' (' + ' → '.join(p['rantai_jdih']) + ')'
+            p['sebab_tb'], p['ket_tb'] = 'dicabut', k
         else:
             p['sebab_tb'], p['ket_tb'] = 'dicabut', 'Dicabut (peraturan pencabutnya belum tercatat di aplikasi)'
 

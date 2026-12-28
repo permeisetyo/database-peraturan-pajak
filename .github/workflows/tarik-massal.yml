@@ -30,6 +30,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # jalan yang antre harus memakai data terbaru, bukan komit saat dipicu
       - name: Sudah selesai?
         id: cek
         run: |

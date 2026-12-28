@@ -52,10 +52,8 @@ def baca(kode, nomor, tahun):
                 meta.setdefault(lab, baris[i + 1])
             elif b.startswith(lab + ':'):
                 meta.setdefault(lab, b[len(lab) + 1:].strip())
-    pdf = [a['href'] for a in soup.find_all('a', href=True) if '/api/download/' in a['href'] and a['href'].lower().endswith('.pdf')]
-    if not pdf:
-        pdf = re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/[0-9a-f-]{36}/[^"\'\s<>]+\.pdf', r.text)
-    meta['pdf'] = (BASE + pdf[0] if pdf and pdf[0].startswith('/') else (pdf[0] if pdf else None))
+    pdf = [a['href'] for a in soup.find_all('a', href=True) if '/api/download/' in a['href'] and a['href'].lower().endswith('.pdf') and '/abtrak/' not in a['href'].lower()]
+    meta['pdf'] = (BASE + pdf[0] if pdf[0].startswith('/') else pdf[0]) if pdf else naskah_url(r.text)
     datar = re.sub(r'\s+', ' ', teks)
     relasi = []
     for pola, jenis, arah in REL:
@@ -91,6 +89,16 @@ def daftar_tahun(tahun, halaman):
     berikut = bool(soup.select_one(f'a[href*="page={halaman + 1}"]'))
     return out, berikut
 
+def naskah_url(html):
+    """Alamat naskah di halaman dokumen JDIH. Urutan: PDF ber-UUID, lalu fulltext PDF, lalu fulltext HTM
+    (peraturan lama). Berkas 'abtrak' (abstrak) tidak dipakai."""
+    u = re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/[0-9a-fA-F-]{36}/[^"\'\s<>]+\.pdf', html, re.I)
+    u += re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/fulltext/\d{4}/[^"\'\s<>]+?\.pdf', html, re.I)
+    u += re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/fulltext/\d{4}/[^"\'\s<>]+?\.html?', html, re.I)
+    u = [x for x in u if '/abtrak/' not in x.lower()]
+    if not u: return None
+    return BASE + u[0] if u[0].startswith('/') else u[0]
+
 def baca_slug(slug):
     """Seperti baca(), tapi dari alamat /dok/<slug> hasil daftar_tahun (format nomor apa pun)."""
     url = f'{BASE}/dok/{slug}'
@@ -109,8 +117,7 @@ def baca_slug(slug):
     k = KD.normalisasi(meta.get('Kode', '')) or KD.normalisasi(slug.replace('-', ' '))
     if not k: return None
     meta.update({'kode': k[3], 'jenis_kode': k[0], 'nomor': k[1], 'tahun': k[2], 'nomor_lengkap': k[3]})
-    pdf = re.findall(r'(?:https://jdih\.kemenkeu\.go\.id)?/api/download/[0-9a-f-]{36}/[^"\'\s<>]+\.pdf', r.text)
-    meta['pdf'] = (BASE + pdf[0] if pdf and pdf[0].startswith('/') else (pdf[0] if pdf else None))
+    meta['pdf'] = naskah_url(r.text)
     datar = re.sub(r'\s+', ' ', teks)
     relasi = []
     for pola, jenis, arah in REL:

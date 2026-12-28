@@ -96,7 +96,8 @@ def pantau(db, st, habis, hasil):
     """Setelah penyisiran selesai: tiap jalan cukup periksa halaman terbaru tiap jenis di pajak.go.id
     dan dua halaman pertama JDIH tahun berjalan, untuk peraturan yang baru terbit."""
     print('Mode pantau: memeriksa peraturan terbaru', flush=True)
-    for tipe in djp.TIPE:
+    import lengkapi as LK
+    for tipe in (djp.TIPE if LK.djp_hidup() else []):
         if habis(): return
         try: items, _ = djp.daftar(tipe)
         except Exception as e: print('  ! daftar gagal', tipe, e); continue

@@ -17,9 +17,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PASAL = os.path.join(ROOT, 'data', 'pasal')
 TAMBAHAN = os.path.join(ROOT, 'data', 'teks_tambahan.json')
 LAPORAN = os.path.join(ROOT, 'data', 'laporan_lengkapi.json')
+ALAMAT = json.load(open(os.path.join(ROOT, 'data', 'alamat_djp.json'), encoding='utf8')) if os.path.exists(os.path.join(ROOT, 'data', 'alamat_djp.json')) else {}
 MAKS_HAL = 80          # halaman OCR per naskah (lampiran tabel panjang tidak perlu)
 MAKS_COBA = 2          # percobaan per peraturan sebelum dilewati
-VERSI = 3              # naikkan bila cara melengkapi berubah: hitungan percobaan lama diulang dari nol
+VERSI = 4              # naikkan bila cara melengkapi berubah: hitungan percobaan lama diulang dari nol
 URUT_JENIS = {'UU': 0, 'PERPPU': 0, 'PP': 1, 'PERPRES': 2, 'KEPPRES': 2, 'PMK': 3, 'PER': 4, 'KMK': 5, 'KEP': 6, 'SE': 7}
 
 def muat(f, d):
@@ -67,25 +68,55 @@ def pecah_teks(txt):
         ps = teks.naskah_utuh(txt)   # SE / naskah tanpa pasal & diktum: tampil utuh
     return ps
 
+def slug_calon(p):
+    """Alamat /dok/<slug> JDIH yang mungkin untuk peraturan ini, apa pun alamat yang tersimpan di url_sumber.
+    Dulu JDIH hanya dicoba bila url_sumber sudah alamat JDIH, sehingga mis. UU 1/2022 (tersimpan beralamat BPK) tak pernah dicari."""
+    import cek_status as CS
+    s = []
+    u = p.get('url_sumber') or ''
+    if 'jdih.kemenkeu.go.id/dok/' in u:
+        s.append(u.rstrip('/').split('/dok/')[-1].split('?')[0].replace('/summary', ''))
+    if p.get('_kode') in ('PER', 'KEP', 'SE'):
+        sl, kt = CS.slug_dirjen(p)
+        if kt:
+            try: s += CS.cari_dirjen(p, kt)
+            except Exception: pass
+        s += sl
+    else:
+        s += CS.slug_jdih(p)
+    return list(dict.fromkeys(x for x in s if x))[:6]
+
 def url_pdf(p):
     if p.get('file_pdf'): return p['file_pdf']
-    u = p.get('url_sumber') or ''
-    try:
-        if 'jdih.kemenkeu.go.id' in u:
-            slug = u.rstrip('/').split('/')[-1]
-            m = jdih.baca_slug(slug) if slug and slug != 'jdih.kemenkeu.go.id' and '-' in slug else None
-            if not m or not m.get('pdf'):
-                jk = p.get('_kode')
-                m = jdih.baca(jk, p['nomor'], p['tahun']) if jk else None
-            return (m or {}).get('pdf')
-    except Exception as e:
-        print('  ! cari PDF gagal', p.get('nomor_lengkap'), e)
+    import cek_status as CS
+    kt = CS.kunci(p.get('nomor_lengkap'))
+    for sl in slug_calon(p):
+        try: m = jdih.baca_slug(sl)
+        except Exception as e:
+            print('  ! JDIH gagal', sl, e); continue
+        # JDIH membalas 200 untuk alamat apa pun: nomor di halaman harus sama dengan peraturan yang dicari
+        if not m or not m.get('Kode') or not m.get('pdf'): continue
+        if kt and CS.kunci(m.get('Kode')) not in (kt, None) and CS.kunci(m.get('nomor_lengkap')) != kt: continue
+        return m['pdf']
     return None
+
+_DJP = [None]
+def djp_hidup():
+    """pajak.go.id kadang menolak koneksi dari server luar negeri (mis. GitHub Actions): dicek sekali per jalan,
+    supaya tiap peraturan tidak menunggu batas waktu sambungan."""
+    if _DJP[0] is None:
+        try: _DJP[0] = djp.SES.get(djp.BASE + '/robots.txt', timeout=20).status_code < 500
+        except Exception: _DJP[0] = False
+        print('pajak.go.id', 'dapat dijangkau' if _DJP[0] else 'tidak dapat dijangkau: dilewati pada jalan ini', flush=True)
+    return _DJP[0]
 
 def satu(p):
     """(pasal, info) untuk satu peraturan; pasal kosong bila tidak berhasil."""
     u = p.get('url_sumber') or ''
-    if '/peraturan/' in u and 'pajak.go.id' in u:
+    if not ('pajak.go.id' in u and '/peraturan/' in u) and ALAMAT.get(p.get('nomor_lengkap')):
+        u = ALAMAT[p['nomor_lengkap']]   # alamat hasil scripts/cari_alamat.py
+        if not u.startswith('http'): u = djp.BASE + u
+    if 'pajak.go.id' in u and ('/peraturan/' in u or '/node/' in u) and djp_hidup():
         try:
             m = djp.baca(u)
             if m and not m.get('gagal'):
@@ -98,6 +129,17 @@ def satu(p):
             print('  ! pajak.go.id gagal', p.get('nomor_lengkap'), e)
     pdf = url_pdf(p)
     isi = None
+    if pdf and re.search(r'\.html?$', pdf, re.I):
+        # naskah lama di JDIH berupa HTM: teksnya langsung dipakai, tanpa OCR
+        try:
+            from bs4 import BeautifulSoup
+            r = jdih.ambil(pdf); r.raise_for_status()
+            txt = BeautifulSoup(r.content, 'html.parser').get_text('\n')
+            if len(txt.strip()) >= 200:
+                ps = pecah_teks(txt)
+                if ps: return ps, {'sumber': 'htm', 'berlaku_rinci': teks.berlaku_rinci(ps), 'pdf': pdf}
+        except Exception as e: print('  ! HTM gagal', pdf, e)
+        pdf = None
     if pdf:
         try: isi = unduh(pdf)
         except Exception as e: print('  ! unduh gagal', pdf, e)

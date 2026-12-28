@@ -79,7 +79,7 @@ def test_main_normal(monkeypatch, tmp_path):
     h = jalan(monkeypatch, tmp_path, lambda u: R(200, hal('527-kmk-03-2003') if '527' in u else hal('999-kmk-09-2099')))
     assert h['10']['kondisi'] == 'ok' and h['10']['dicabut_oleh'] == ['80/PMK.03/2012']
     assert h['11']['kondisi'] == 'tidak_ada'
-    assert h['12']['kondisi'] == 'tidak_dicek'
+    assert h['12']['kondisi'] == 'tidak_ada'          # peraturan Dirjen kini ikut dicek; JDIH tiruan tidak memuatnya
 
 def test_galat_jaringan_dicoba_ulang(monkeypatch, tmp_path):
     h = jalan(monkeypatch, tmp_path, lambda u: TimeoutError())

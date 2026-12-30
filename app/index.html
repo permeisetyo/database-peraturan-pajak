@@ -3988,7 +3988,8 @@ addEventListener('resize',()=>setTimeout(heroEq,160));
  /* tinggi aplikasi hanya bertambah (agar keyboard menimpa). Iklan layar penuh dan aplikasi lain bisa menyembunyikan bilah
     navigasi sesaat, sehingga tinggi sempat membesar lalu tertahan: tombol bawah (Unduh/Bagikan) terpotong. Sesudahnya
     tinggi diukur ulang dari awal, kecuali saat sedang mengetik (keyboard terbuka). */
- window.ukurUlangTinggi=()=>{const a=document.activeElement;if(a&&/^(INPUT|TEXTAREA)$/.test(a.tagName))return;UW=0;setU()};
+ window.ukurUlangTinggi=()=>{const a=document.activeElement;if(a&&/^(INPUT|TEXTAREA)$/.test(a.tagName))return;const lama=UH;UW=0;setU();
+  if(UH!==lama)dispatchEvent(new Event('resize'))};   // layar baca, kartu, judul dsb. menghitung ulang ukurannya
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)[120,600].forEach(t=>setTimeout(()=>window.ukurUlangTinggi(),t))})})();
 /* batas bawah yang terlihat (di atas keyboard). expect=true: pakai tinggi keyboard yang diingat sebelum keyboard naik */
 function visBottom(expect){const nat=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform()),base=window.BASEH||innerHeight,vv=window.visualViewport;

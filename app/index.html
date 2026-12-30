@@ -2310,7 +2310,7 @@ async function cached(url){const c=await IDB.get(url).catch(()=>null);if(c)retur
 let FV_ORG=null;
 /* interstitial saat membuka formulir: 2 formulir gratis, berikutnya iklan; hitungan baru mulai setelah iklan benar-benar tampil */
 function openForm(file,lewat){if(!lewat&&IK.cfg.interstitialForm&&IK.ad&&ikBoleh()){
- if(IK.fbebas>=Math.max(1,IK.cfg.formGratis)){ikInter().then(v=>{if(v)IK.fbebas=0;openFormAsli(file)});return}IK.fbebas++}openFormAsli(file)}
+ if(IK.fbebas>=Math.max(1,IK.cfg.formGratis)){openFormAsli(file);ikInter().then(v=>{if(v)IK.fbebas=0});return}IK.fbebas++}openFormAsli(file)}
 function openFormAsli(file){try{ikTutupi(true)}catch(_){}$('fv').querySelector('.fvs').dataset.p=$('ps').classList.contains('on')?$('cfs').dataset.p:S.slide;const l=findLamp(file)||Object.assign({file},FILES[file]||{});if(!l)return;const p=per(l.peraturan_id||l.pid);FV={file,l};
  $('fvC').textContent=p?p.nomor_lengkap:'';
  $('fvT').textContent=judulLp(l.judul)||'Formulir';fvState();
@@ -3610,7 +3610,7 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
   ps.classList.add('kbup');try{IK.feed&&IK.feed.pause()}catch(_){}}   /* hanya bergeser naik secukupnya, ukuran kartu tetap */
  window.__cfKbd=cfKbd;
 
- addEventListener('resize',()=>{if(!$('ps').classList.contains('on'))return;
+ addEventListener('resize',()=>{if(window.__penuh||!$('ps').classList.contains('on'))return;
   if(cfTxt(document.activeElement)&&innerWidth===CF.kw){cfKbd(220);return}
   CF.kw=innerWidth;if($('ps').classList.contains('kbup')){try{IK.feed&&IK.baca&&IK.feed.resume()}catch(_){}}$('ps').classList.remove('kbup','kbsh');cfSize();cfLayout()});
  document.addEventListener('focusin',e=>{if(cfTxt(e.target)){window.KBTUTUP=false;cfKbd(300)}});
@@ -3619,15 +3619,9 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
 })();
 
 /* ============ pop-up umum ============ */
-/* iklan layar penuh saat membuka peraturan ditayangkan LEBIH DULU, layar baca baru dibuka sesudah iklan ditutup dan
-   tinggi layar diukur ulang: kartu pasal digambar sekali dengan ukuran yang benar, tidak bergeser saat iklan hilang */
-const ikInterSiap=()=>ikBoleh()&&IK.inter&&Date.now()-IK.akhir>=IK.cfg.jedaDetik*1000;
-function openKp(id){const k=$(id);if(id==='ps'&&!k.classList.contains('on')){
- if(!openKp.tunda){if(openKp.antre)return;IK.buka++;
-  if(IK.cfg.interstitialBuka&&IK.buka%Math.max(2,IK.cfg.bukaSetiap)===0&&ikInterSiap()){openKp.antre=true;
-   ikInter().then(()=>setTimeout(()=>{openKp.antre=false;try{window.ukurUlangTinggi&&window.ukurUlangTinggi()}catch(_){}
-    openKp.tunda=true;try{openKp(id);cfSize();cfLayout()}catch(_){}finally{openKp.tunda=false}},200));return}}
- ikBaca(true)}if(id==='sc')scMax();k.classList.add('on');lockBase();if(id==='ps'){CFA.sp=0;CFA.ap=0;cancelAnimationFrame(CFA.raf);requestAnimationFrame(cfIntro)}}
+/* iklan layar penuh saat membuka peraturan: layar baca dibuka langsung di belakang iklan, jadi begitu iklan ditutup
+   kartu pasal sudah tampil. Selama iklan tampil ukuran layar dibekukan (lihat __penuh) agar kartu tidak bergeser. */
+function openKp(id){const k=$(id);if(id==='ps'&&!k.classList.contains('on')){IK.buka++;ikBaca(true);if(IK.cfg.interstitialBuka&&IK.buka%Math.max(2,IK.cfg.bukaSetiap)===0)ikInter()}if(id==='sc')scMax();k.classList.add('on');lockBase();if(id==='ps'){CFA.sp=0;CFA.ap=0;cancelAnimationFrame(CFA.raf);requestAnimationFrame(cfIntro)}}
 function closeKp(id,now){if(id==='sc')scUndo();if(id==='ps'&&!now&&$('ps').classList.contains('on')){cfOutro(()=>closeKp('ps',true));return}if(id==='fv'){$('fv').classList.remove('on');closeForm();return}if(id==='ps'&&CF.noting!=null)closeNote();$(id).classList.remove('on');lockBase();if(id==='ps'){ikBaca(false);CFS=[];setTimeout(()=>{if(S.slide===3)renderSimpan();bzRender();tpHero()},480)}}
 document.querySelectorAll('.kp:not(.cfx)').forEach(k=>k.addEventListener('click',e=>{if(e.target!==k)return;if(k.id==='ag'){const x=document.activeElement;if(x&&/^(INPUT|TEXTAREA|SELECT)$/.test(x.tagName))x.blur();return}closeKp(k.id)}));
 document.querySelectorAll('[data-close]').forEach(b=>{if(b.classList.contains('x'))b.innerHTML=ic('x',16);b.addEventListener('click',()=>closeKp(b.dataset.close))});
@@ -3989,7 +3983,8 @@ addEventListener('resize',()=>setTimeout(heroEq,160));
  document.documentElement.classList.toggle('rot',land&&Math.min(screen.width,screen.height)<=520)};
  cek();addEventListener('orientationchange',()=>setTimeout(cek,120));screen.orientation&&screen.orientation.addEventListener&&screen.orientation.addEventListener('change',cek)})();
 /* --u mengikuti tinggi layar terbesar untuk lebar ini: keyboard yang muncul tidak mengecilkan seluruh tampilan */
-(()=>{let UW=0,UH=0;const setU=()=>{const w=innerWidth,h=innerHeight;if(Math.abs(w-UW)>2){UW=w;UH=h}else UH=Math.max(UH,h);
+(()=>{let UW=0,UH=0;const setU=()=>{if(window.__penuh)return;   // iklan layar penuh sedang tampil: ukuran dibekukan
+ const w=innerWidth,h=innerHeight;if(Math.abs(w-UW)>2){UW=w;UH=h}else UH=Math.max(UH,h);
  document.documentElement.style.setProperty('--u',Math.min(UH/880,w/369,1.12).toFixed(4)+'px');
  document.documentElement.style.setProperty('--apph',UH+'px');window.BASEH=UH};   /* tinggi aplikasi tetap: keyboard menimpa, bukan mengecilkan */
  setU();addEventListener('resize',setU);
@@ -4044,15 +4039,28 @@ const IKLAN_AWAL={aktif:true,uji:true,
 const IK={fbebas:0,cfg:Object.assign({},IKLAN_AWAL),siap:false,ad:null,nat:null,inter:false,akhir:0,buka:0,baca:false,bnh:0};
 try{const c=JSON.parse(localStorage.getItem('dbpp.iklan')||'null');if(c)Object.assign(IK.cfg,c)}catch(_){}
 const ikPremium=()=>{try{return localStorage.getItem('dbpp.premium')==='1'}catch(_){return false}};
+/* satu pintu untuk premium (dipanggil oleh pembayaran Google Play nanti): aturPremium(true) mematikan SEMUA iklan saat itu
+   juga dan mengembalikan tata letak seperti tanpa iklan — banner, native atas & daftar, tempat iklan di daftar, ruang
+   cadangan banner, pembekuan ukuran layar. aturPremium(false) menyalakannya lagi lewat ikMulai(). */
+function ikMatikanSemua(){window.__penuh=false;IK.inter=false;IK.baca=false;
+ try{IK.ad&&IK.ad.removeBanner&&IK.ad.removeBanner().catch(()=>{})}catch(_){}
+ try{IKD.feed&&IKD.pasang.forEach(el=>{try{IKD.feed.detach(el)}catch(_){}})}catch(_){}IKD.pasang.clear();
+ for(const f of [IK.feed,IKD.feed])try{f&&(f.destroy?f.destroy():f.release&&f.release())}catch(_){}
+ IK.feed=null;IKD.feed=null;
+ document.querySelectorAll('.ikrow').forEach(el=>el.remove());
+ const n=document.getElementById('ikNat');if(n){n.classList.remove('on');n.style.visibility=''}
+ const ps=$('ps');if(ps){ps.classList.remove('ikn');IK.bnh=0;ps.style.setProperty('--bnh','0px');if(ps.classList.contains('on')){try{cfSize();cfLayout()}catch(_){}}}
+ IK.siap=false}
+function aturPremium(on){try{localStorage.setItem('dbpp.premium',on?'1':'0')}catch(_){}if(on)ikMatikanSemua();else ikMulai()}
 const ikBoleh=()=>IK.siap&&IK.cfg.aktif&&!ikPremium()&&KAM_PLAY!==false&&!document.getElementById('kamX');
 function ikMuatInter(){if(!ikBoleh()||!IK.cfg.interstitial)return;IK.inter=false;
  IK.ad.prepareInterstitial({adId:IK.cfg.interstitial,isTesting:!!IK.cfg.uji}).then(()=>{IK.inter=true}).catch(()=>{IK.inter=false})}
 /* tampilkan interstitial bila sudah dimuat & jeda terpenuhi; selalu selesai (tidak pernah menahan pengguna) */
 function ikInter(){return new Promise(res=>{if(!ikBoleh()||!IK.inter||Date.now()-IK.akhir<IK.cfg.jedaDetik*1000)return res(false);
- let selesai=false;const beres=v=>{if(selesai)return;selesai=true;[150,500,1200].forEach(t=>setTimeout(()=>{try{window.ukurUlangTinggi&&window.ukurUlangTinggi()}catch(_){}},t));try{h1&&h1.remove();h2&&h2.remove()}catch(_){}IK.akhir=Date.now();setTimeout(ikMuatInter,800);res(v)};
+ let selesai=false;const beres=v=>{if(selesai)return;selesai=true;setTimeout(()=>{window.__penuh=false;try{window.ukurUlangTinggi&&window.ukurUlangTinggi()}catch(_){}},700);try{h1&&h1.remove();h2&&h2.remove()}catch(_){}IK.akhir=Date.now();setTimeout(ikMuatInter,800);res(v)};
  let h1,h2;Promise.resolve(IK.ad.addListener('interstitialAdDismissed',()=>beres(true))).then(x=>h1=x);
  Promise.resolve(IK.ad.addListener('interstitialAdFailedToShow',()=>beres(false))).then(x=>h2=x);
- IK.inter=false;IK.ad.showInterstitial().catch(()=>beres(false));setTimeout(()=>beres(false),90000)})}
+ IK.inter=false;window.__penuh=true;IK.ad.showInterstitial().catch(()=>beres(false));setTimeout(()=>beres(false),90000)})}
 /* iklan native (template Small dari plugin, min 120 px) di area atas layar baca; slot baru tiap kali dibuka */
 function ikSlot(){let el=document.getElementById('ikNat');if(!el){el=document.createElement('div');el.id='ikNat';el.setAttribute('aria-hidden','true');document.body.appendChild(el)}return el}
 function ikLetakNat(){const el=ikSlot(),ps=$('ps'),w=Math.min(innerWidth*.84,440),atas=parseFloat(getComputedStyle(ps).paddingTop)||0;

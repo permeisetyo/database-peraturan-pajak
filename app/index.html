@@ -4107,10 +4107,12 @@ function ikdLepas(el){if(!IKD.pasang.has(el))return;IKD.pasang.delete(el);try{IK
 function ikdUlangLetak(){try{IKD.feed&&IKD.feed.invalidateLayout&&IKD.feed.invalidateLayout()}catch(_){}}
 const ikdAktif=el=>{const sl=el.closest('.slide');return !sl||+sl.dataset.p===S.slide};
 function ikdLihat(ents){const f=IKD.feed;if(!f)return;for(const en of ents){const el=en.target;
-  if(en.isIntersecting&&!IKD.jeda&&!el.dataset.gagal&&el.isConnected&&ikdAktif(el)){if(!IKD.pasang.has(el)&&IKD.pasang.size<3){IKD.pasang.add(el);try{f.attach(el.dataset.ik,el)}catch(_){IKD.pasang.delete(el)}}}
+  // dipasang baru saat ≥60% terlihat: iklan yang dipasang di luar layar tampil sebagai potongan sangat kecil, dan
+  // validator AdMob menilainya "Resolution less than 32x32dp". Dilepas lagi saat sudah keluar seluruhnya.
+  if(en.isIntersecting&&en.intersectionRatio>=.6&&!IKD.jeda&&!el.dataset.gagal&&el.isConnected&&ikdAktif(el)){if(!IKD.pasang.has(el)&&IKD.pasang.size<3){IKD.pasang.add(el);try{f.attach(el.dataset.ik,el)}catch(_){IKD.pasang.delete(el)}}}
   else if(!en.isIntersecting)ikdLepas(el)}}
 /* sisipkan tempat iklan sesudah kartu/baris ke-awal, lalu tiap N; dipanggil setelah daftar digambar ulang atau ditambah */
-const ikdIO=el=>{const sc=el.closest('.scr');if(!sc)return null;if(!sc._ikio)sc._ikio=new IntersectionObserver(ikdLihat,{root:sc,rootMargin:'400px 0px'});return sc._ikio};
+const ikdIO=el=>{const sc=el.closest('.scr');if(!sc)return null;if(!sc._ikio)sc._ikio=new IntersectionObserver(ikdLihat,{root:sc,threshold:[0,.6]});return sc._ikio};
 function ikDaftar(){clearTimeout(IKD.t);IKD.t=setTimeout(ikDaftar0,160)}
 async function ikDaftar0(){if(!ikBoleh()||!IK.cfg.nativeDaftar)return;const f=await ikFeedDaftar();if(!f)return;
  for(const el of [...IKD.pasang])if(!el.isConnected)ikdLepas(el);

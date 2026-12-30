@@ -951,7 +951,7 @@ html[data-theme=dark] .fvb{background:#0b0d12}
 .cnp textarea{display:block;width:100%;height:calc(var(--nh) - 62px);border:1px solid var(--line);border-radius:14px;background:var(--tile);color:var(--ink);padding:9px 12px;font:400 16px/1.45 var(--body);box-sizing:border-box;resize:none;outline:0;user-select:text;-webkit-user-select:text}
 .cnp textarea:focus{border-color:#0a6cff}
 .cfcap{flex:none;text-align:center;color:#fff;padding:4px 18px 0;min-height:64px}
-#ps{--bnh:0px}#ps.ikn .cfv{margin-top:136px}#ikNat{position:fixed;z-index:2147483000;height:124px;display:none;pointer-events:none}#ikNat.on{display:block}#ps.cfx{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 6px + var(--bnh))}
+#ps{--bnh:0px}#ps.ikn .cfv{margin-top:136px}#ikNat{position:fixed;z-index:2147483000;height:124px;display:none;pointer-events:none}#ikNat.on{display:block}.ikrow{height:320px;margin:14px 0;border-radius:20px;background:color-mix(in srgb,var(--ink) 5%,transparent);position:relative;overflow:hidden}.ikrow::before{content:'Iklan';position:absolute;left:14px;top:10px;font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--mute)}.ikrow.gagal{display:none}#fmL .ikrow{margin:8px 0}#ps.cfx{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 6px + var(--bnh))}
 .cfcap b{display:block;font:800 calc(var(--u)*19)/1.2 var(--head);letter-spacing:-.02em}
 .cfcap small{display:block;font-size:calc(var(--u)*12.5);opacity:.7;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cfd{display:flex;justify-content:center;gap:5px;margin-top:8px}.cfd i{width:6px;height:6px;border-radius:50%;background:rgb(255 255 255/.28);transition:background .2s,transform .2s}.cfd i.on{background:#fff;transform:scale(1.25)}
@@ -3177,7 +3177,7 @@ view.addEventListener('scroll',()=>{if(view.scrollLeft||view.scrollTop){view.scr
 function applyFx(){track.style.transition=S.fx==='slide'?'':'none'}
 function go(i,silent){
  i=Math.max(0,Math.min(N-1,i));const prev=S.slide;S.slide=i;$('card').dataset.p=i;
- track.style.transform=`translateX(${-i*100/N}%)`;
+ track.style.transform=`translateX(${-i*100/N}%)`;try{ikdGeser()}catch(_){}
  if(S.fx==='fade'&&prev!==i&&!silent){const s=track.querySelectorAll(":scope>.slide")[i];s&&s.animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'})}
  for(let j=0;j<N;j++){$('tab'+j).setAttribute('aria-selected',j===i);const sl=track.querySelectorAll(":scope>.slide")[j];if(sl)sl.inert=j!==i}
  $('thumb').style.transform=`translateX(${i*100}%)`;
@@ -3623,7 +3623,7 @@ function openKp(id){const k=$(id);if(id==='ps'&&!k.classList.contains('on')){IK.
 function closeKp(id,now){if(id==='sc')scUndo();if(id==='ps'&&!now&&$('ps').classList.contains('on')){cfOutro(()=>closeKp('ps',true));return}if(id==='fv'){$('fv').classList.remove('on');closeForm();return}if(id==='ps'&&CF.noting!=null)closeNote();$(id).classList.remove('on');lockBase();if(id==='ps'){ikBaca(false);CFS=[];setTimeout(()=>{if(S.slide===3)renderSimpan();bzRender();tpHero()},480)}}
 document.querySelectorAll('.kp:not(.cfx)').forEach(k=>k.addEventListener('click',e=>{if(e.target!==k)return;if(k.id==='ag'){const x=document.activeElement;if(x&&/^(INPUT|TEXTAREA|SELECT)$/.test(x.tagName))x.blur();return}closeKp(k.id)}));
 document.querySelectorAll('[data-close]').forEach(b=>{if(b.classList.contains('x'))b.innerHTML=ic('x',16);b.addEventListener('click',()=>closeKp(b.dataset.close))});
-function lockBase(){const on=document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on,.kxo.on,.skex.on,.offo.on');['.top','.tabs','#view'].forEach(s=>{const e=document.querySelector(s);if(on)e.setAttribute('inert','');else e.removeAttribute('inert')})}
+function lockBase(){const on=document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on,.kxo.on,.skex.on,.offo.on');try{ikdJeda(!!on||!!document.querySelector('#fv.on'))}catch(_){}['.top','.tabs','#view'].forEach(s=>{const e=document.querySelector(s);if(on)e.setAttribute('inert','');else e.removeAttribute('inert')})}
 
 /* klik global: buka peraturan, aksi */
 document.addEventListener('click',e=>{
@@ -4026,7 +4026,7 @@ try{cekKeamanan()}catch(_){}
    dan sesekali saat membuka peraturan. Semua angka bisa diatur dari iklan.json di GitHub Pages. */
 const IKLAN_AWAL={aktif:true,uji:true,
  banner:'ca-app-pub-3940256099942544/9214589741',interstitial:'ca-app-pub-3940256099942544/1033173712',native:'ca-app-pub-3940256099942544/2247696110',
- jedaDetik:60,bukaSetiap:3,interstitialBuka:true,interstitialUnduh:true,interstitialForm:true,formGratis:2,bannerBaca:true,nativeBaca:true};
+ jedaDetik:60,bukaSetiap:3,interstitialBuka:true,interstitialUnduh:true,interstitialForm:true,formGratis:2,bannerBaca:true,nativeBaca:true,nativeDaftar:true,daftarSetiap:8,daftarAwal:5};
 const IK={fbebas:0,cfg:Object.assign({},IKLAN_AWAL),siap:false,ad:null,nat:null,inter:false,akhir:0,buka:0,baca:false,bnh:0};
 try{const c=JSON.parse(localStorage.getItem('dbpp.iklan')||'null');if(c)Object.assign(IK.cfg,c)}catch(_){}
 const ikPremium=()=>{try{return localStorage.getItem('dbpp.premium')==='1'}catch(_){return false}};
@@ -4053,6 +4053,42 @@ async function ikBaca(on){IK.baca=on;if(!ikBoleh()){return}
      const el=ikLetakNat();el.classList.add('on');IK.slot='baca-'+Date.now();setTimeout(()=>{if(IK.baca)try{f.attach(IK.slot,el)}catch(_){}},450)}}
   }else{IK.ad.removeBanner().catch(()=>{});ikTinggiBanner(0);const el=document.getElementById('ikNat');$('ps').classList.remove('ikn');
    if(el){el.classList.remove('on');if(IK.feed){try{IK.feed.detach(el);IK.slot&&IK.feed.release(IK.slot)}catch(_){}}}}}catch(_){}}
+/* iklan native (template Medium, 320 px: jauh lebih tinggi dari kartu peraturan agar jelas berbeda) di sela daftar
+   peraturan (#res, tiap N kartu) dan daftar formulir (#fmL, tiap N baris).
+   Plugin hanya memuat 3 iklan per feed sekaligus (termasuk yang di luar layar), jadi slot dipasang hanya saat dekat layar
+   (IntersectionObserver) dan dilepas saat jauh. Iklan native melayang di atas WebView: dijeda saat lembar/menu menutupi
+   daftar dan saat tab berganti (track digeser dengan transform), lalu posisinya dihitung ulang. */
+const IKD={feed:null,io:null,pasang:new Set(),gen:{per:0,fm:0},jeda:false,t:0};
+async function ikFeedDaftar(){if(IKD.feed||!IK.lib||!IK.lib.NativeAdFeed)return IKD.feed;try{const o={feedId:'daftar',template:'medium',isTesting:!!IK.cfg.uji,
+  style:{backgroundColor:'#1F1F24F2',cornerRadius:18,headlineColor:'#FFFFFF',bodyColor:'#FFFFFFB3',callToActionBackgroundColor:'#FFFFFF',callToActionTextColor:'#111111'}};
+  if(!IK.cfg.uji&&IK.cfg.native)o.adId=IK.cfg.native;IKD.feed=await IK.lib.NativeAdFeed.create(o);
+  try{IKD.feed.addListener('nativeAdFailedToLoad',ikdGagal)}catch(_){}try{IK.lib.NativeAdPluginEvents&&IKD.feed.addListener(IK.lib.NativeAdPluginEvents.FailedToLoad,ikdGagal)}catch(_){}
+ }catch(_){IKD.feed=null}return IKD.feed}
+function ikdGagal(e){const k=e&&e.slotKey;if(!k)return;const el=document.querySelector(`.ikrow[data-ik="${k}"]`);if(!el)return;el.dataset.gagal='1';ikdLepas(el);el.classList.add('gagal');ikdUlangLetak()}
+function ikdLepas(el){if(!IKD.pasang.has(el))return;IKD.pasang.delete(el);try{IKD.feed&&IKD.feed.detach(el)}catch(_){}}
+function ikdUlangLetak(){try{IKD.feed&&IKD.feed.invalidateLayout&&IKD.feed.invalidateLayout()}catch(_){}}
+const ikdAktif=el=>{const sl=el.closest('.slide');return !sl||+sl.dataset.p===S.slide};
+function ikdLihat(ents){const f=IKD.feed;if(!f)return;for(const en of ents){const el=en.target;
+  if(en.isIntersecting&&!IKD.jeda&&!el.dataset.gagal&&el.isConnected&&ikdAktif(el)){if(!IKD.pasang.has(el)&&IKD.pasang.size<3){IKD.pasang.add(el);try{f.attach(el.dataset.ik,el)}catch(_){IKD.pasang.delete(el)}}}
+  else if(!en.isIntersecting)ikdLepas(el)}}
+/* sisipkan tempat iklan sesudah kartu/baris ke-awal, lalu tiap N; dipanggil setelah daftar digambar ulang atau ditambah */
+const ikdIO=el=>{const sc=el.closest('.scr');if(!sc)return null;if(!sc._ikio)sc._ikio=new IntersectionObserver(ikdLihat,{root:sc,rootMargin:'400px 0px'});return sc._ikio};
+function ikDaftar(){clearTimeout(IKD.t);IKD.t=setTimeout(ikDaftar0,160)}
+async function ikDaftar0(){if(!ikBoleh()||!IK.cfg.nativeDaftar)return;const f=await ikFeedDaftar();if(!f)return;
+ for(const el of [...IKD.pasang])if(!el.isConnected)ikdLepas(el);
+ const N=Math.max(4,+IK.cfg.daftarSetiap||8),A=Math.max(2,+IK.cfg.daftarAwal||5);
+ for(const[box,sel,k] of [[$('res'),':scope>.itm','per'],[$('fmL'),'.fml>.fmr','fm']]){if(!box)continue;
+  if(!box.querySelector('.ikrow'))IKD.gen[k]++;   // daftar digambar ulang: kunci slot baru
+  const it=[...box.querySelectorAll(sel)];let n=0;
+  it.forEach((x,i)=>{const urut=i+1;if(urut<A||(urut-A)%N)return;n++;const nx=x.nextElementSibling;if(nx&&nx.classList.contains('ikrow'))return;
+   const d=document.createElement('div');d.className='ikrow';d.setAttribute('aria-hidden','true');d.dataset.g=IKD.gen[k];d.dataset.ik=`${k}-${IKD.gen[k]}-${n}`;x.after(d);const o=ikdIO(d);o&&o.observe(d)})}}
+/* jeda saat lembar/menu terbuka atau tab bergeser; lanjutkan & hitung ulang posisi sesudahnya */
+function ikdJeda(on){if(!IKD.feed||IKD.jeda===on)return;IKD.jeda=on;try{on?IKD.feed.pause&&IKD.feed.pause():IKD.feed.resume&&IKD.feed.resume()}catch(_){}
+ if(!on){for(const el of [...IKD.pasang])if(!ikdAktif(el))ikdLepas(el);ikdUlangLetak();
+  document.querySelectorAll('.ikrow').forEach(el=>{const o=ikdIO(el);if(o){o.unobserve(el);o.observe(el)}})}}
+function ikdGeser(){if(!IKD.feed)return;ikdJeda(true);clearTimeout(ikdGeser.t);ikdGeser.t=setTimeout(()=>{if(!document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on,.kxo.on,.skex.on,.offo.on,#fv.on'))ikdJeda(false)},480)}
+try{const mo=new MutationObserver(m=>{if(m.some(r=>[...r.addedNodes].some(n=>n.nodeType===1&&!n.classList.contains('ikrow'))))ikDaftar()});
+ setTimeout(()=>{['res','fmL'].forEach(id=>{const b=$(id);if(b)mo.observe(b,{childList:true,subtree:true})});ikDaftar()},2500)}catch(_){}
 function ikTinggiBanner(h){IK.bnh=h||0;const ps=$('ps');if(!ps)return;ps.style.setProperty('--bnh',IK.bnh+'px');if(ps.classList.contains('on')){try{cfSize();cfLayout()}catch(_){}}}
 async function ikMulai(){const C=window.Capacitor;if(!(C&&C.isNativePlatform&&C.isNativePlatform()))return;
  const P=(C.Plugins&&C.Plugins.AdMob)||null;if(!P||!P.initialize)return;IK.ad=P;IK.lib=window.capacitorStripe||null;
@@ -4061,7 +4097,7 @@ async function ikMulai(){const C=window.Capacitor;if(!(C&&C.isNativePlatform&&C.
  try{await P.initialize({initializeForTesting:!!IK.cfg.uji});
   try{const ci=await P.requestConsentInfo();if(ci&&ci.isConsentFormAvailable&&ci.status==='REQUIRED')await P.showConsentForm()}catch(_){}
   P.addListener('bannerAdSizeChanged',x=>ikTinggiBanner(x&&x.height||0));
-  IK.siap=true;ikMuatInter()}catch(_){}}
+  IK.siap=true;ikMuatInter();ikDaftar()}catch(_){}}
 setTimeout(()=>{try{ikMulai()}catch(_){}},1500);
 function cekUpdate(manual,onProg){if(UPD_BUSY&&UPD_BUSY_P)return UPD_BUSY_P;return UPD_BUSY_P=cekUpdate0(manual,onProg)}
 async function cekUpdate0(manual,onProg){if(UPD_BUSY)return;if(!KAM_PLAY){if(manual)toast('Pembaruan data hanya untuk aplikasi resmi dari Google Play');return}if(!UPD_BASE){if(manual)toast('Sumber pembaruan belum diatur');return}

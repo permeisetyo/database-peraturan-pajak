@@ -1,5 +1,5 @@
 {
-  "keterangan": "Pengaturan iklan AdMob untuk APK. 'uji': true memakai iklan uji Google; sebelum rilis ganti ID unit dengan milik akun AdMob Anda dan set 'uji' ke false. jedaDetik = jarak minimal antar-interstitial; bukaSetiap = interstitial tiap N kali membuka peraturan.",
+  "keterangan": "Pengaturan iklan AdMob untuk APK. 'uji': true memakai iklan uji Google; sebelum rilis ganti ID unit dengan milik akun AdMob Anda dan set 'uji' ke false. jedaDetik = jarak minimal antar-interstitial; bukaSetiap = interstitial tiap N kali membuka peraturan. nativeDaftar = iklan native (tinggi 320 px) di sela daftar peraturan & formulir; daftarAwal = sesudah kartu ke berapa iklan pertama; daftarSetiap = jarak antar-iklan (kartu).",
   "aktif": true,
   "uji": true,
   "banner": "ca-app-pub-3940256099942544/9214589741",
@@ -12,5 +12,8 @@
   "bannerBaca": true,
   "nativeBaca": true,
   "interstitialForm": true,
-  "formGratis": 2
+  "formGratis": 2,
+  "nativeDaftar": true,
+  "daftarAwal": 5,
+  "daftarSetiap": 8
 }

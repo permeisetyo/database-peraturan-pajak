@@ -531,6 +531,31 @@ def saring_publik(db):
     pub['relasi_peraturan'] = [r for r in db['relasi_peraturan'] if r['dari_id'] not in buang and r['ke_id'] not in buang]
     return pub, buang
 
+def buat_widget(pub, n=8):
+    """dist/widget.json: peraturan terbaru (urutan sama dengan kartu "Peraturan terbaru" di aplikasi) beserta ringkasan
+    pendeknya, untuk widget layar utama Android. Kecil (±5 KB) agar widget cepat diperbarui walau sinyal lemah."""
+    jk = {j['id']: j['kode'] for j in pub.get('jenis_peraturan', [])}
+    rk = {r['peraturan_id']: r for r in pub.get('ringkasan') or []}
+    tgl = lambda p: p.get('tgl_diundangkan') or p.get('tgl_ditetapkan') or p.get('tgl_berlaku') or (f"{p['tahun']}-01-01" if p.get('tahun') else '')
+    def pendek(t, m=170):
+        t = ' '.join((t or '').split())
+        if len(t) <= m: return t
+        k = t[:m]; i = max(k.rfind('. '), k.rfind('; '))
+        return (k[:i + 1] if i > 80 else k[:k.rfind(' ')] + '…')
+    def singkat(p):
+        k = jk.get(p.get('jenis_id'), '')
+        if p.get('singkatan') and k == 'UU': return f"UU {p['singkatan']}"
+        return f"{k} {p.get('nomor') or ''}/{p.get('tahun') or ''}".strip().rstrip('/')
+    ps = sorted(pub['peraturan'], key=lambda p: (tgl(p), p['id']), reverse=True)[:n]
+    out = []
+    for p in ps:
+        r = rk.get(p['id']) or {}
+        judul = re.sub(r'\s+', ' ', p.get('judul') or '').strip()
+        out.append({'id': p['id'], 'kode': singkat(p), 'nomor': p.get('nomor_lengkap'), 'tgl': tgl(p), 'status': p.get('status'),
+                    'judul': judul, 'ringkas': pendek(r.get('isi')) or pendek(judul, 140)})
+    json.dump({'diperbarui': pub['info_db'].get('diperbarui'), 'peraturan': out},
+              open(os.path.join(DIST, 'widget.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+
 def main():
     db = json.load(open(DB, encoding='utf8'))
     jenis = {j['kode']: j['id'] for j in db['jenis_peraturan']}; jkode = {v: k for k, v in jenis.items()}
@@ -695,6 +720,7 @@ def main():
     snk = os.path.join(ROOT, 'data', 'sanksi.json')
     if os.path.exists(snk):
         shutil.copyfile(snk, os.path.join(DIST, 'sanksi.json'))
+    buat_widget(pub)
     for nm in ('iklan.json',):   # pengaturan iklan AdMob (frekuensi, ID unit) — bisa diubah tanpa rilis ulang aplikasi
         sp = os.path.join(ROOT, 'data', nm)
         if os.path.exists(sp):

@@ -3619,6 +3619,14 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
 })();
 
 /* ============ pop-up umum ============ */
+/* dari widget layar utama Android: peraturanpajak://peraturan/<id> membuka peraturan itu (aplikasi baru dibuka
+   maupun yang sudah berjalan); menunggu database siap bila aplikasi baru saja dibuka */
+(()=>{const C=window.Capacitor,A=C&&C.Plugins&&C.Plugins.App;if(!A)return;
+ const buka=u=>{const m=/^peraturanpajak:\/\/peraturan\/(\d+)/.exec(u||'');if(!m)return;const id=+m[1];let n=0;
+  const coba=()=>{if(typeof DB!=='undefined'&&DB&&DB.peraturan&&DB.peraturan.length){if(per(id))openPasal(id,null);else toast('Peraturan belum ada di database perangkat. Perbarui database lalu coba lagi.')}
+   else if(n++<60)setTimeout(coba,250)};coba()};
+ try{A.addListener('appUrlOpen',e=>buka(e&&e.url))}catch(_){}
+ try{A.getLaunchUrl&&A.getLaunchUrl().then(r=>r&&buka(r.url)).catch(()=>{})}catch(_){}})();
 /* iklan layar penuh saat membuka peraturan: layar baca dibuka langsung di belakang iklan, jadi begitu iklan ditutup
    kartu pasal sudah tampil. Selama iklan tampil ukuran layar dibekukan (lihat __penuh) agar kartu tidak bergeser. */
 function openKp(id){const k=$(id);if(id==='ps'&&!k.classList.contains('on')){IK.buka++;ikBaca(true);if(IK.cfg.interstitialBuka&&IK.buka%Math.max(2,IK.cfg.bukaSetiap)===0)ikInter()}if(id==='sc')scMax();k.classList.add('on');lockBase();if(id==='ps'){CFA.sp=0;CFA.ap=0;cancelAnimationFrame(CFA.raf);requestAnimationFrame(cfIntro)}}

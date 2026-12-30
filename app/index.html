@@ -3619,7 +3619,15 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
 })();
 
 /* ============ pop-up umum ============ */
-function openKp(id){const k=$(id);if(id==='ps'&&!k.classList.contains('on')){IK.buka++;ikBaca(true);if(IK.cfg.interstitialBuka&&IK.buka%Math.max(2,IK.cfg.bukaSetiap)===0)ikInter()}if(id==='sc')scMax();k.classList.add('on');lockBase();if(id==='ps'){CFA.sp=0;CFA.ap=0;cancelAnimationFrame(CFA.raf);requestAnimationFrame(cfIntro)}}
+/* iklan layar penuh saat membuka peraturan ditayangkan LEBIH DULU, layar baca baru dibuka sesudah iklan ditutup dan
+   tinggi layar diukur ulang: kartu pasal digambar sekali dengan ukuran yang benar, tidak bergeser saat iklan hilang */
+const ikInterSiap=()=>ikBoleh()&&IK.inter&&Date.now()-IK.akhir>=IK.cfg.jedaDetik*1000;
+function openKp(id){const k=$(id);if(id==='ps'&&!k.classList.contains('on')){
+ if(!openKp.tunda){if(openKp.antre)return;IK.buka++;
+  if(IK.cfg.interstitialBuka&&IK.buka%Math.max(2,IK.cfg.bukaSetiap)===0&&ikInterSiap()){openKp.antre=true;
+   ikInter().then(()=>setTimeout(()=>{openKp.antre=false;try{window.ukurUlangTinggi&&window.ukurUlangTinggi()}catch(_){}
+    openKp.tunda=true;try{openKp(id);cfSize();cfLayout()}catch(_){}finally{openKp.tunda=false}},200));return}}
+ ikBaca(true)}if(id==='sc')scMax();k.classList.add('on');lockBase();if(id==='ps'){CFA.sp=0;CFA.ap=0;cancelAnimationFrame(CFA.raf);requestAnimationFrame(cfIntro)}}
 function closeKp(id,now){if(id==='sc')scUndo();if(id==='ps'&&!now&&$('ps').classList.contains('on')){cfOutro(()=>closeKp('ps',true));return}if(id==='fv'){$('fv').classList.remove('on');closeForm();return}if(id==='ps'&&CF.noting!=null)closeNote();$(id).classList.remove('on');lockBase();if(id==='ps'){ikBaca(false);CFS=[];setTimeout(()=>{if(S.slide===3)renderSimpan();bzRender();tpHero()},480)}}
 document.querySelectorAll('.kp:not(.cfx)').forEach(k=>k.addEventListener('click',e=>{if(e.target!==k)return;if(k.id==='ag'){const x=document.activeElement;if(x&&/^(INPUT|TEXTAREA|SELECT)$/.test(x.tagName))x.blur();return}closeKp(k.id)}));
 document.querySelectorAll('[data-close]').forEach(b=>{if(b.classList.contains('x'))b.innerHTML=ic('x',16);b.addEventListener('click',()=>closeKp(b.dataset.close))});

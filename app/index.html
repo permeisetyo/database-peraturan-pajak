@@ -3984,7 +3984,12 @@ addEventListener('resize',()=>setTimeout(heroEq,160));
 (()=>{let UW=0,UH=0;const setU=()=>{const w=innerWidth,h=innerHeight;if(Math.abs(w-UW)>2){UW=w;UH=h}else UH=Math.max(UH,h);
  document.documentElement.style.setProperty('--u',Math.min(UH/880,w/369,1.12).toFixed(4)+'px');
  document.documentElement.style.setProperty('--apph',UH+'px');window.BASEH=UH};   /* tinggi aplikasi tetap: keyboard menimpa, bukan mengecilkan */
- setU();addEventListener('resize',setU)})();
+ setU();addEventListener('resize',setU);
+ /* tinggi aplikasi hanya bertambah (agar keyboard menimpa). Iklan layar penuh dan aplikasi lain bisa menyembunyikan bilah
+    navigasi sesaat, sehingga tinggi sempat membesar lalu tertahan: tombol bawah (Unduh/Bagikan) terpotong. Sesudahnya
+    tinggi diukur ulang dari awal, kecuali saat sedang mengetik (keyboard terbuka). */
+ window.ukurUlangTinggi=()=>{const a=document.activeElement;if(a&&/^(INPUT|TEXTAREA)$/.test(a.tagName))return;UW=0;setU()};
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)[120,600].forEach(t=>setTimeout(()=>window.ukurUlangTinggi(),t))})})();
 /* batas bawah yang terlihat (di atas keyboard). expect=true: pakai tinggi keyboard yang diingat sebelum keyboard naik */
 function visBottom(expect){const nat=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform()),base=window.BASEH||innerHeight,vv=window.visualViewport;
  let b=Math.min(innerHeight,vv?vv.offsetTop+vv.height:innerHeight);const kb=window.KBH||(expect&&nat&&!window.KBTUTUP?window.KBM:0);if(kb)b=Math.min(b,base-kb);return b}
@@ -4035,7 +4040,7 @@ function ikMuatInter(){if(!ikBoleh()||!IK.cfg.interstitial)return;IK.inter=false
  IK.ad.prepareInterstitial({adId:IK.cfg.interstitial,isTesting:!!IK.cfg.uji}).then(()=>{IK.inter=true}).catch(()=>{IK.inter=false})}
 /* tampilkan interstitial bila sudah dimuat & jeda terpenuhi; selalu selesai (tidak pernah menahan pengguna) */
 function ikInter(){return new Promise(res=>{if(!ikBoleh()||!IK.inter||Date.now()-IK.akhir<IK.cfg.jedaDetik*1000)return res(false);
- let selesai=false;const beres=v=>{if(selesai)return;selesai=true;try{h1&&h1.remove();h2&&h2.remove()}catch(_){}IK.akhir=Date.now();setTimeout(ikMuatInter,800);res(v)};
+ let selesai=false;const beres=v=>{if(selesai)return;selesai=true;[150,500,1200].forEach(t=>setTimeout(()=>{try{window.ukurUlangTinggi&&window.ukurUlangTinggi()}catch(_){}},t));try{h1&&h1.remove();h2&&h2.remove()}catch(_){}IK.akhir=Date.now();setTimeout(ikMuatInter,800);res(v)};
  let h1,h2;Promise.resolve(IK.ad.addListener('interstitialAdDismissed',()=>beres(true))).then(x=>h1=x);
  Promise.resolve(IK.ad.addListener('interstitialAdFailedToShow',()=>beres(false))).then(x=>h2=x);
  IK.inter=false;IK.ad.showInterstitial().catch(()=>beres(false));setTimeout(()=>beres(false),90000)})}

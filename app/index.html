@@ -898,7 +898,7 @@ html[data-theme=dark] .kp.cfx{background:radial-gradient(120% 70% at 50% 40%,rgb
 .fvs{width:100%;max-width:560px;display:flex;flex-direction:column;min-height:0;background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgb(0 0 0/.4);transform:translateY(30px) scale(.96);opacity:0;transition:transform .38s var(--ease),opacity .25s}
 .kp.fvx.on .fvs{transform:none;opacity:1}
 /* buka/tutup formulir: tumbuh dari baris yang diketuk, tanpa blur latar (blur di atas daftar panjang membuat animasi patah) */
-.kp.fvx{background:rgb(8 10 14/.62);-webkit-backdrop-filter:none;backdrop-filter:none;transition:opacity .32s cubic-bezier(.2,.8,.2,1)}
+.kp.fvx{background:rgb(8 10 14/.42);-webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);transition:opacity .32s cubic-bezier(.2,.8,.2,1)}
 .fvs{transform:scale(.88);opacity:0;will-change:transform,opacity;transition:transform .44s cubic-bezier(.2,.85,.25,1),opacity .26s ease}
 .kp.fvx:not(.on) .fvs{transition:transform .26s cubic-bezier(.4,0,.8,.4),opacity .22s ease}
 .fvp{aspect-ratio:210/297}.fvp.ok{aspect-ratio:auto}.fvp::before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(#fff 0 0) 9% 7%/52% 2.2% no-repeat,linear-gradient(#cfd5de 0 0) 9% 13%/82% 1.4% no-repeat,linear-gradient(#cfd5de 0 0) 9% 17%/74% 1.4% no-repeat,linear-gradient(#cfd5de 0 0) 9% 21%/80% 1.4% no-repeat,repeating-linear-gradient(#fff 0 3.2%,#d9dee6 3.2% 3.9%,#fff 3.9% 6.5%) 9% 30%/82% 52% no-repeat,linear-gradient(#cfd5de 0 0) 60% 88%/30% 1.4% no-repeat,#f3f5f8;filter:blur(7px);transform:scale(1.04);opacity:1;transition:opacity .45s ease;animation:fvpls 1.6s ease-in-out infinite alternate}.fvp.ok::before{opacity:0;animation:none}@keyframes fvpls{from{opacity:.75}to{opacity:1}}.fvp img{position:relative;opacity:0;filter:blur(14px);transform:scale(1.025);transition:opacity .45s ease,filter .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}.fvp img.ld{filter:none;transform:none}.fvp img.ld{opacity:1}
@@ -2311,7 +2311,7 @@ let FV_ORG=null;
 /* interstitial saat membuka formulir: 2 formulir gratis, berikutnya iklan; hitungan baru mulai setelah iklan benar-benar tampil */
 function openForm(file,lewat){if(!lewat&&IK.cfg.interstitialForm&&IK.ad&&ikBoleh()){
  if(IK.fbebas>=Math.max(1,IK.cfg.formGratis)){ikInter().then(v=>{if(v)IK.fbebas=0;openFormAsli(file)});return}IK.fbebas++}openFormAsli(file)}
-function openFormAsli(file){$('fv').querySelector('.fvs').dataset.p=$('ps').classList.contains('on')?$('cfs').dataset.p:S.slide;const l=findLamp(file)||Object.assign({file},FILES[file]||{});if(!l)return;const p=per(l.peraturan_id||l.pid);FV={file,l};
+function openFormAsli(file){try{ikTutupi(true)}catch(_){}$('fv').querySelector('.fvs').dataset.p=$('ps').classList.contains('on')?$('cfs').dataset.p:S.slide;const l=findLamp(file)||Object.assign({file},FILES[file]||{});if(!l)return;const p=per(l.peraturan_id||l.pid);FV={file,l};
  $('fvC').textContent=p?p.nomor_lengkap:'';
  $('fvT').textContent=judulLp(l.judul)||'Formulir';fvState();
  const n=l.gambar||0,base=file.replace(/\.pdf$/,'');
@@ -2337,7 +2337,7 @@ function fmBmTog(){if(!FV)return;const f=FV.file,l=FV.l,on=!fmBmOn(f);FMBM=FMBM.
  lsSet('dbpp.fmbm',JSON.stringify(FMBM));fvBmUi();haptic('medium');toast(on?'Formulir disimpan · lihat di tab Simpan':'Formulir dihapus dari bookmark')}
 function fvBmUi(){const b=$('fvBm');if(!b||!FV)return;const on=fmBmOn(FV.file);b.setAttribute('aria-pressed',on);b.innerHTML=ic('bm',17,on)}
 function fvState(){fvBmUi();const sv=!!FILES[FV.file];$('fvD').innerHTML=sv?`${ic('x',16)}Hapus unduhan`:`<span style="font-size:17px;line-height:0">⤓</span>Unduh`;$('fvD').classList.toggle('pri',!sv);$('fvOk').hidden=!sv}
-function closeForm(){const f=FV&&FV.file;if(FV&&FV.io){FV.io.disconnect();FV.io=null}$('fv').classList.remove('on');lockBase();FV=null;
+function closeForm(){const f=FV&&FV.file;try{ikTutupi(false)}catch(_){}if(FV&&FV.io){FV.io.disconnect();FV.io=null}$('fv').classList.remove('on');lockBase();FV=null;
  /* bersih-bersih & segarkan daftar sesudah animasi tutup selesai, supaya tidak tersendat */
  setTimeout(()=>{if(FV)return;$('fvB').querySelectorAll('img[src^="blob:"]').forEach(i=>URL.revokeObjectURL(i.src));$('fvB').innerHTML='';
   if(S.slide===3)renderSimpan();
@@ -4093,6 +4093,14 @@ async function ikDaftar0(){if(!ikBoleh()||!IK.cfg.nativeDaftar)return;const f=aw
 function ikdJeda(on){if(!IKD.feed||IKD.jeda===on)return;IKD.jeda=on;try{on?IKD.feed.pause&&IKD.feed.pause():IKD.feed.resume&&IKD.feed.resume()}catch(_){}
  if(!on){for(const el of [...IKD.pasang])if(!ikdAktif(el))ikdLepas(el);ikdUlangLetak();
   document.querySelectorAll('.ikrow').forEach(el=>{const o=ikdIO(el);if(o){o.unobserve(el);o.observe(el)}})}}
+/* formulir dibuka di atas layar lain: iklan native & banner melayang di atas WebView, jadi tidak tertutup oleh
+   penampil formulir. Disembunyikan sejak formulir mulai dibuka (sebelum animasi), dan dikembalikan saat ditutup.
+   Iklan yang tertutup elemen lain dilaporkan validator AdMob sebagai masalah penerapan. */
+function ikTutupi(on){if(!IK.siap)return;
+ try{IK.feed&&(on?IK.feed.pause&&IK.feed.pause():IK.feed.resume&&IK.feed.resume())}catch(_){}
+ const n=document.getElementById('ikNat');if(n)n.style.visibility=on?'hidden':'';
+ try{if(on)IK.ad.hideBanner&&IK.ad.hideBanner().catch(()=>{});else if(IK.baca)IK.ad.resumeBanner&&IK.ad.resumeBanner().catch(()=>{})}catch(_){}
+ if(on)ikdJeda(true);else setTimeout(()=>{if(!document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on,.kxo.on,.skex.on,.offo.on'))ikdJeda(false)},350)}
 function ikdGeser(){if(!IKD.feed)return;ikdJeda(true);clearTimeout(ikdGeser.t);ikdGeser.t=setTimeout(()=>{if(!document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on,.kxo.on,.skex.on,.offo.on,#fv.on'))ikdJeda(false)},480)}
 try{const mo=new MutationObserver(m=>{if(m.some(r=>[...r.addedNodes].some(n=>n.nodeType===1&&!n.classList.contains('ikrow'))))ikDaftar()});
  setTimeout(()=>{['res','fmL'].forEach(id=>{const b=$(id);if(b)mo.observe(b,{childList:true,subtree:true})});ikDaftar()},2500)}catch(_){}

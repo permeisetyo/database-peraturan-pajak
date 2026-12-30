@@ -4048,8 +4048,15 @@ async function ikFeed(){if(IK.feed||!IK.lib||!IK.lib.NativeAdFeed)return IK.feed
   if(!IK.cfg.uji&&IK.cfg.native)o.adId=IK.cfg.native;IK.feed=await IK.lib.NativeAdFeed.create(o)}catch(_){IK.feed=null}return IK.feed}
 async function ikBaca(on){IK.baca=on;if(!ikBoleh()){return}
  try{if(on){
-   if(IK.cfg.bannerBaca&&IK.cfg.banner)IK.ad.showBanner({adId:IK.cfg.banner,adSize:'ADAPTIVE_BANNER',position:'BOTTOM_CENTER',margin:0,isTesting:!!IK.cfg.uji}).catch(()=>{});
-   if(IK.cfg.nativeBaca){const f=await ikFeed();if(f&&IK.baca){$('ps').classList.add('ikn');try{cfSize();cfLayout()}catch(_){}
+   // ruang iklan disiapkan lebih dulu, sebelum layar baca tampil (tinggi banner terakhir di perangkat ini, atau batas atas
+   // perkiraan banner adaptif),
+   // supaya kartu pasal tidak bergeser saat banner atau iklan native muncul
+   const nat=!!(IK.cfg.nativeBaca&&IK.lib&&IK.lib.NativeAdFeed);
+   if(nat)$('ps').classList.add('ikn');
+   if(IK.cfg.bannerBaca&&IK.cfg.banner){ikTinggiBanner(ikBnhKira());IK.ad.showBanner({adId:IK.cfg.banner,adSize:'ADAPTIVE_BANNER',position:'BOTTOM_CENTER',margin:0,isTesting:!!IK.cfg.uji}).catch(()=>{})}
+   else if(nat){try{cfSize();cfLayout()}catch(_){}}
+   if(nat){const f=await ikFeed();if(!f){$('ps').classList.remove('ikn');try{cfSize();cfLayout()}catch(_){}}
+    if(f&&IK.baca){
      const el=ikLetakNat();el.classList.add('on');IK.slot='baca-'+Date.now();setTimeout(()=>{if(IK.baca)try{f.attach(IK.slot,el)}catch(_){}},450)}}
   }else{IK.ad.removeBanner().catch(()=>{});ikTinggiBanner(0);const el=document.getElementById('ikNat');$('ps').classList.remove('ikn');
    if(el){el.classList.remove('on');if(IK.feed){try{IK.feed.detach(el);IK.slot&&IK.feed.release(IK.slot)}catch(_){}}}}}catch(_){}}
@@ -4089,14 +4096,19 @@ function ikdJeda(on){if(!IKD.feed||IKD.jeda===on)return;IKD.jeda=on;try{on?IKD.f
 function ikdGeser(){if(!IKD.feed)return;ikdJeda(true);clearTimeout(ikdGeser.t);ikdGeser.t=setTimeout(()=>{if(!document.querySelector('.pn.on,.set.on,.kp.on,.dsc.on,.kxo.on,.skex.on,.offo.on,#fv.on'))ikdJeda(false)},480)}
 try{const mo=new MutationObserver(m=>{if(m.some(r=>[...r.addedNodes].some(n=>n.nodeType===1&&!n.classList.contains('ikrow'))))ikDaftar()});
  setTimeout(()=>{['res','fmL'].forEach(id=>{const b=$(id);if(b)mo.observe(b,{childList:true,subtree:true})});ikDaftar()},2500)}catch(_){}
-function ikTinggiBanner(h){IK.bnh=h||0;const ps=$('ps');if(!ps)return;ps.style.setProperty('--bnh',IK.bnh+'px');if(ps.classList.contains('on')){try{cfSize();cfLayout()}catch(_){}}}
+function ikBnhKira(){const t=+lsGet('dbpp.bnh');if(t>0)return t;  // tinggi banner yang pernah tampil di perangkat ini
+ return 90}  // belum pernah: batas atas banner adaptif (50–90 dp), jadi banner pertama pun tidak menggeser kartu
+function ikTinggiBanner(h){h=Math.round(h||0);if(h===IK.bnh)return;IK.bnh=h;const ps=$('ps');if(!ps)return;ps.style.setProperty('--bnh',h+'px');if(ps.classList.contains('on')){try{cfSize();cfLayout()}catch(_){}}}
 async function ikMulai(){const C=window.Capacitor;if(!(C&&C.isNativePlatform&&C.isNativePlatform()))return;
  const P=(C.Plugins&&C.Plugins.AdMob)||null;if(!P||!P.initialize)return;IK.ad=P;IK.lib=window.capacitorStripe||null;
  if(UPD_BASE)try{const r=await fetch(UPD_BASE+'iklan.json?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&typeof j==='object'){Object.assign(IK.cfg,IKLAN_AWAL,j);try{localStorage.setItem('dbpp.iklan',JSON.stringify(j))}catch(_){}}}}catch(_){}
  if(!IK.cfg.aktif||ikPremium())return;
  try{await P.initialize({initializeForTesting:!!IK.cfg.uji});
   try{const ci=await P.requestConsentInfo();if(ci&&ci.isConsentFormAvailable&&ci.status==='REQUIRED')await P.showConsentForm()}catch(_){}
-  P.addListener('bannerAdSizeChanged',x=>ikTinggiBanner(x&&x.height||0));
+  P.addListener('bannerAdSizeChanged',x=>{const h=x&&x.height||0;if(h>0){try{localStorage.setItem('dbpp.bnh',String(Math.round(h)))}catch(_){}}
+   // selama layar baca terbuka ruang bawah hanya boleh membesar, tidak pernah menyusut: kartu pasal tidak bergeser
+   // walau banner lebih kecil dari perkiraan, terlambat muncul, atau gagal dimuat
+   if(IK.baca?h>IK.bnh:true)ikTinggiBanner(h)});
   IK.siap=true;ikMuatInter();ikDaftar()}catch(_){}}
 setTimeout(()=>{try{ikMulai()}catch(_){}},1500);
 function cekUpdate(manual,onProg){if(UPD_BUSY&&UPD_BUSY_P)return UPD_BUSY_P;return UPD_BUSY_P=cekUpdate0(manual,onProg)}

@@ -2936,7 +2936,18 @@ const AGB={sp2dk:{l:'Tanggal SP2DK terbit/dikirim/diterima (yang lebih dahulu)',
  banding:{l:'Tanggal keputusan keberatan diterima',add:d=>{d.setMonth(d.getMonth()+3);return d},n:'Banding diajukan paling lama 3 bulan sejak keputusan keberatan diterima (Pasal 27 ayat (3) UU KUP).'},
  lunas:{l:'Tanggal STP/SKP diterbitkan',add:d=>{d.setMonth(d.getMonth()+1);return d},n:'Jatuh tempo pelunasan 1 bulan sejak tanggal diterbitkan (Pasal 9 ayat (3) UU KUP).'}};
 let AG=[];try{AG=JSON.parse(localStorage.getItem('dbpp.agenda')||'[]')}catch(_){}
-const agSave=()=>{try{localStorage.setItem('dbpp.agenda',JSON.stringify(AG))}catch(_){}agNotify()};
+const agSave=()=>{try{localStorage.setItem('dbpp.agenda',JSON.stringify(AG))}catch(_){}agNotify();widgetPengingat()};
+/* widget Pengingat (Android): jatuh tempo pajak 5 bulan ke depan (sudah digeser dari hari libur) + agenda pribadi,
+   dikirim ke penyimpanan aplikasi; widget menghitung sendiri "n hari lagi" setiap hari */
+function widgetPengingat(){try{const C=window.Capacitor;if(!C||!C.isNativePlatform||!C.isNativePlatform())return;
+ const P=(C.Plugins&&C.Plugins.AppTheme)||(C.registerPlugin&&C.registerPlugin('AppTheme'));if(!P)return;
+ const now=d0(new Date()),out=[],seen=new Set();
+ for(let k=0;k<6;k++){const dt=new Date(now.getFullYear(),now.getMonth()+k,1);remMonth(dt.getFullYear(),dt.getMonth()).forEach(r=>{const key=r.id+ymd(r.d);
+  if(seen.has(key)||r.d<now)return;seen.add(key);out.push({t:r.t,d:ymd(r.d),sub:r.masa})})}
+ AG.forEach(a=>{if(a.done||!a.tgl)return;if(new Date(a.tgl+'T00:00')<now)return;out.push({t:a.judul||agJ(a.jenis),d:a.tgl,sub:agJ(a.jenis)+(a.jam?' · '+a.jam:''),pribadi:1})});
+ out.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);
+ const r=P.simpanPengingat({isi:JSON.stringify({dibuat:ymd(now),daftar:out.slice(0,40)})});if(r&&r.catch)r.catch(()=>{})}catch(_){}}
+setTimeout(widgetPengingat,3000);
 const agJ=k=>(AGJ.find(x=>x[0]===k)||AGJ.find(x=>x[0]==='lain'))[1];
 let KM=null,KSEL=null;
 function renderKal(){const now=d0(new Date());if(!KM)KM={y:now.getFullYear(),m:now.getMonth()};const{y,m}=KM;

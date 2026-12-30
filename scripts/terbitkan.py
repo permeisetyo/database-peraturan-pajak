@@ -1,6 +1,6 @@
 """Gabungkan peraturan di inbox yang berstatus "setuju" ke data/db_dasar.json,
 lalu buat paket untuk aplikasi: dist/db.json (format impor aplikasi) dan dist/versi.json."""
-import datetime as dt, hashlib, json, os, re, shutil, sys, unicodedata
+import collections, datetime as dt, hashlib, json, os, re, shutil, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kode as KODE
 import teks as TEKS
@@ -531,6 +531,66 @@ def saring_publik(db):
     pub['relasi_peraturan'] = [r for r in db['relasi_peraturan'] if r['dari_id'] not in buang and r['ke_id'] not in buang]
     return pub, buang
 
+TAHUKAH_MAKS = 165   # karakter; widget "Tahukah kamu" (4×2) harus selalu memuat seluruh kutipan tanpa terpotong
+
+def tahukah(pub, singkat, n=180):
+    """Kutipan untuk widget "Tahukah kamu": satu ayat utuh, apa adanya, dari peraturan yang berstatus Berlaku (bukan
+    yang sudah diubah) dan teksnya dari naskah resmi (bukan OCR). Hanya ayat yang berdiri sendiri: pendek, berakhir
+    titik, tanpa rujukan "sebagaimana dimaksud", tanpa daftar huruf/angka, bukan ketentuan penutup."""
+    ft = os.path.join(ROOT, 'data', 'teks_tambahan.json')
+    tamb = json.load(open(ft, encoding='utf8')) if os.path.exists(ft) else {}
+    jk = {j['id']: j['kode'] for j in pub.get('jenis_peraturan', [])}
+    buang = re.compile(r'dimaksud|tersebut|berikut|sebagai berikut|mulai berlaku|diundangkan|Agar setiap orang|dicabut|'
+                       r'tidak berlaku|Lampiran|huruf [a-z]\b|angka \d|ayat \(\d|Pasal \d|[:;]|\.\.|  |\b\w \w\w\w', re.I)
+    perlu = re.compile(r'pajak|\bPPh\b|\bPPN|PPnBM|bea masuk|bea keluar|cukai|penghasilan|faktur|restitusi|\bSPT\b|NPWP|'
+                       r'kompensasi|pembebasan|penyusutan|pemotongan|pemungutan|keberatan|banding|imbalan bunga|kepabeanan', re.I)
+    lain = re.compile(r'PNBP|Bukan Pajak|sesuai dengan ketentuan peraturan perundang-undangan|surat tugas|pengadaan|anggaran|\bDIPA\b|\bPTN\b|Peraturan Menteri ini|Peraturan Direktur Jenderal ini|'
+                      r'Peraturan Pemerintah ini|Undang-Undang ini|Keputusan Menteri ini|Pasal ini', re.I)
+    # kosakata dari naskah ketikan (html/htm): kata yang tidak pernah muncul di sana dianggap salah baca (OCR/PDF rusak)
+    kata = collections.Counter()
+    for p in pub['peraturan']:
+        t = tamb.get(str(p['id'])) or {}
+        if t.get('sumber') not in ('html', 'htm'): continue
+        f = os.path.join(PASAL, f"{p['id']}.json")
+        try:
+            for x in json.load(open(f, encoding='utf8')): kata.update(w.lower() for w in re.findall(r'[A-Za-z]+', x.get('isi') or ''))
+        except Exception: pass
+    def bersih(k):
+        if re.search(r'[A-Za-z][0-9\[\]][A-Za-z]|[A-Za-z]\]|\[[A-Za-z]|\b\w \w \w\b|\. \.|[\'`"]', k): return False
+        return all(kata[w.lower()] >= 3 or w.isupper() for w in re.findall(r'[A-Za-z]+', k))
+    calon = []
+    for p in pub['peraturan']:
+        if p.get('status') != 'Berlaku' or jk.get(p.get('jenis_id')) not in ('UU', 'PP', 'PMK', 'PER', 'KMK'): continue
+        t = tamb.get(str(p['id'])) or {}
+        if t.get('ocr') or t.get('salinan') or t.get('sumber') not in ('html', 'htm', 'pdf'): continue
+        f = os.path.join(PASAL, f"{p['id']}.json")
+        if not os.path.exists(f): continue
+        try: ps = json.load(open(f, encoding='utf8'))
+        except Exception: continue
+        dari = 0
+        for x in ps:
+            if not re.fullmatch(r'\d+[A-Z]?', str(x.get('nomor_pasal') or '')): continue
+            for m in re.finditer(r'(?:^|\n)\((\d+[a-z]?)\)\s*([A-Z][^\n]+)', x.get('isi') or ''):
+                ay, k = m.group(1), ' '.join(m.group(2).split())
+                if not (70 <= len(k) <= TAHUKAH_MAKS) or not k.endswith('.') or buang.search(k) or lain.search(k) \
+                        or not perlu.search(k) or not bersih(k): continue
+                calon.append((p['id'], f"{singkat(p)}, Pasal {x['nomor_pasal']} ayat ({ay})", k, p.get('tahun') or 0))
+                dari += 1
+                if dari >= 3: break
+            if dari >= 3: break
+    # data/tahukah.json (opsional): daftar kurasi sendiri [{"id":…, "ref":"PMK 81/2024, Pasal 25 ayat (1)", "teks":"…"}],
+    # dipakai sebagai pengganti daftar otomatis bila ada; teks yang lebih panjang dari batas widget dilewati
+    fk = os.path.join(ROOT, 'data', 'tahukah.json')
+    if os.path.exists(fk):
+        try:
+            kur = [x for x in json.load(open(fk, encoding='utf8')) if x.get('teks') and len(x['teks']) <= TAHUKAH_MAKS]
+            if kur: return kur
+        except Exception: pass
+    # urutan tetap tapi teracak (bergantung isi, bukan waktu), agar hari berturut-turut tidak dari peraturan yang sama
+    import hashlib
+    calon.sort(key=lambda c: hashlib.md5(c[2].encode()).hexdigest())
+    return [{'id': i, 'ref': r, 'teks': k} for i, r, k, _ in calon[:n]]
+
 def buat_widget(pub, n=8):
     """dist/widget.json: peraturan terbaru (urutan sama dengan kartu "Peraturan terbaru" di aplikasi) beserta ringkasan
     pendeknya, untuk widget layar utama Android. Kecil (±5 KB) agar widget cepat diperbarui walau sinyal lemah."""
@@ -553,7 +613,7 @@ def buat_widget(pub, n=8):
         judul = re.sub(r'\s+', ' ', p.get('judul') or '').strip()
         out.append({'id': p['id'], 'kode': singkat(p), 'nomor': p.get('nomor_lengkap'), 'tgl': tgl(p), 'status': p.get('status'),
                     'judul': judul, 'ringkas': pendek(r.get('isi')) or pendek(judul, 140)})
-    json.dump({'diperbarui': pub['info_db'].get('diperbarui'), 'peraturan': out},
+    json.dump({'diperbarui': pub['info_db'].get('diperbarui'), 'peraturan': out, 'tahukah': tahukah(pub, singkat)},
               open(os.path.join(DIST, 'widget.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
 
 def main():

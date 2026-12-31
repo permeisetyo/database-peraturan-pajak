@@ -35,321 +35,6 @@
   "galat": "bukan PDF"
  },
  {
-  "id": 3835,
-  "peraturan": "78/PMK.010/2021",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/6586b34e-4ba5-4786-946a-25f5ed1ebf6b/78~PMK.010~2021Per.pdf",
-  "lampiran": "hlm. 13–15, 3 gambar",
-  "ok": false,
-  "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
- },
- {
-  "id": 3846,
-  "peraturan": "152/PMK.010/2021",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/8f4dc689-d016-49bb-8faa-263592b1b518/152~PMK.010~2021Per.pdf",
-  "lampiran": "hlm. 9–661, 653 gambar",
-  "ok": true,
-  "kolom": [
-   "2021",
-   "2022",
-   "2023",
-   "2024",
-   "2025",
-   "2026",
-   "2027",
-   "2028",
-   "2029",
-   "2030",
-   "2031",
-   "2032",
-   "2033",
-   "2034 dst"
-  ],
-  "baris": 1382,
-  "judul_kelompok": 1386,
-  "gagal": 1477,
-  "halaman": [
-   9,
-   661
-  ],
-  "contoh": [
-   {
-    "g": "01.01 Kuda, keledai, bagal dan hinnie, hidup. Live horses,",
-    "h": 9
-   },
-   {
-    "g": "- Kuda: - Horses:",
-    "h": 9
-   },
-   {
-    "g": "01.02 Bina.tang hidup jenis lembu. Live bovine",
-    "h": 9
-   },
-   {
-    "g": "-Sapi: - Cattle:",
-    "h": 9
-   },
-   {
-    "g": "0102.29 - - Lain-lain : - -Other:",
-    "h": 9
-   },
-   {
-    "g": "- Sapi jantan : - - - Male",
-    "h": 9
-   },
-   {
-    "g": "- Kerbau: •Buffalo:",
-    "h": 9
-   },
-   {
-    "g": "0102.90 - Lain-lain : - Other:",
-    "h": 9
-   },
-   {
-    "g": "01.03 Babi hidup. Live swine.",
-    "h": 9
-   },
-   {
-    "g": "- Lain-lain : - Other:",
-    "h": 9,
-    "t": [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "www.jdih.kemenkeu.go.id",
-     ""
-    ]
-   },
-   {
-    "g": "- Daging lainnya dati biri-biti, lwku : - Other meat",
-    "h": 12,
-    "t": [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "o.o•;;,",
-     "",
-     "",
-     "",
-     "",
-     "0,0",
-     "0,0",
-     "0,0\"n",
-     "0,0"
-    ]
-   },
-   {
-    "g": "- Dari binatangjc-nis lc-mbu, bc-ku : - Of bovine",
-    "h": 12,
-    "t": [
-     "",
-     "",
-     "",
-     "o,o•;,,",
-     "",
-     "o,o•,,,",
-     "",
-     "",
-     "",
-     "0,0\",,",
-     "0,0°.,",
-     "",
-     "0,0\".,",
-     "0,0\"i,"
-    ]
-   },
-   {
-    "g": "- Dari babi, beku : - Of swine',",
-    "h": 12,
-    "t": [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "o,o•,,,",
-     "o,o•,.,",
-     "",
-     "",
-     "",
-     "",
-     "o.o•,.,",
-     ""
-    ]
-   },
-   {
-    "g": "02.07 Daging dan sisanya yang dapat dimakan, Meat and dari unggas dari pos 01.05, segar, dingin heading 01.05, atau beku.",
-    "h": 12
-   },
-   {
-    "g": "- Dari. ayam spesies Gallus - Of fowls",
-    "h": 12
-   },
-   {
-    "g": ",Jomesticus :",
-    "h": 12
-   },
-   {
-    "hs": "0207.14.20",
-    "u": "- - - Paha - - · Thighs",
-    "t": [
-     "Applied",
-     "Applic-d",
-     "Applied",
-     "Applied",
-     "Applied",
-     "Applied",
-     "Applic-d",
-     "Applied",
-     "Applied",
-     "Applied",
-     "Applied",
-     "Applied",
-     "Applied",
-     "Applied"
-    ],
-    "h": 12
-   },
-   {
-    "g": "0207. I 4.30 - · - Hati - • • Livers",
-    "h": 12
-   },
-   {
-    "g": "- - - Lain-lain : · - ·Other:",
-    "h": 12
-   },
-   {
-    "g": "02.10 Daging dan sisanya yang do.pat dimakan, Meat and diasinkan, dalam air garam, dikeringkan brine, dried atau diasapi; tepung dan tepung kasar meals of dari daging dan sisanya yang dapat dimakan.",
-    "h": 14
-   },
-   {
-    "g": "- Daging babi : - Mt.~.:lt of swine-",
-    "h": 14,
-    "t": [
-     "o,o\".,",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "o,o•,.,",
-     "",
-     "",
-     ""
-    ]
-   },
-   {
-    "g": "0210. l l.00 Paha, balm clan potongannya, lwrtulang - - I lams,",
-    "h": 14
-   },
-   {
-    "g": "bone in",
-    "h": 14,
-    "t": [
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "",
-     "o.o•,.,",
-     "0,0°;,",
-     "",
-     ""
-    ]
-   },
-   {
-    "g": "- Lain-lain, termasuk tepung dan H•pung - Otha, including",
-    "h": 14
-   },
-   {
-    "g": "kasar dari daging atau sisanya >·ang dapat of m<.•at or",
-    "h": 14
-   }
-  ],
-  "contoh_gagal": [
-   {
-    "hs": "0101.21.00",
-    "h": 9
-   },
-   {
-    "hs": "0101.29.00",
-    "h": 9
-   },
-   {
-    "hs": "0101.30",
-    "h": 9
-   },
-   {
-    "hs": "0101.30.90",
-    "h": 9
-   },
-   {
-    "hs": "0101.90.00",
-    "h": 9
-   },
-   {
-    "hs": "0102.21.00",
-    "h": 9
-   },
-   {
-    "hs": "0102.29.11",
-    "h": 9
-   },
-   {
-    "hs": "0102.29.19",
-    "h": 9
-   },
-   {
-    "hs": "0102.29.90",
-    "h": 9
-   },
-   {
-    "hs": "0102.31.00",
-    "h": 9
-   },
-   {
-    "hs": "0102.39.00",
-    "h": 9
-   },
-   {
-    "hs": "0102.90.10",
-    "h": 9
-   },
-   {
-    "hs": "0102.90.90",
-    "h": 9
-   },
-   {
-    "hs": "0103.10.00",
-    "h": 9
-   },
-   {
-    "hs": "0204.21.00",
-    "h": 12
-   }
-  ]
- },
- {
   "id": 3887,
   "peraturan": "PMK 61 Tahun 2007",
   "pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2007/61~PMK.011~2007Per.htm",
@@ -368,7 +53,7 @@
   "peraturan": "PMK 72 Tahun 2008",
   "pdf": "https://www.pajak.go.id/berkas/peraturan/vN1OXQXdJn/naskah",
   "ok": false,
-  "galat": "HTTPSConnectionPool(host='www.pajak.go.id', port=443): Max retries exceeded with url: /berkas/peraturan/vN1OXQXdJn/naskah (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pajak.go.id', port=443) at 0x7f87b4b01340>, 'Connection to www.pajak.go.id timed out. (connect timeout=60)'))"
+  "galat": "HTTPSConnectionPool(host='www.pajak.go.id', port=443): Max retries exceeded with url: /berkas/peraturan/vN1OXQXdJn/naskah (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pajak.go.id', port=443) at 0x7f8def1ca0c0>, 'Connection to www.pajak.go.id timed out. (connect timeout=60)'))"
  },
  {
   "id": 4489,
@@ -378,205 +63,781 @@
   "galat": "URL PDF tidak ditemukan"
  },
  {
-  "id": 5091,
-  "peraturan": "13/PMK.010/2017",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2017/13~PMK.010~2017Per.pdf",
-  "lampiran": "hlm. 15–30, 16 gambar",
+  "id": 5195,
+  "peraturan": "33/PMK.010/2022",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/bfe0a24d-8e9e-4196-ae92-14c260a07909/33_PMK.010_2022Per.pdf",
+  "lampiran": "hlm. 1–6, 6 gambar",
+  "ok": false,
+  "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
+ },
+ {
+  "id": 5199,
+  "peraturan": "38/PMK.010/2022",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/2af938bd-5956-41ee-bb4e-a53097de9f04/38_PMK.010_2022Per.pdf",
+  "lampiran": "hlm. 1–13, 13 gambar",
+  "ok": false,
+  "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
+ },
+ {
+  "id": 5201,
+  "peraturan": "PMK 60 Tahun 2026",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/7908de01-c644-403d-8cc1-362998327b55/2026pmkeuangan060.pdf",
+  "lampiran": "hlm. 7–983, 977 gambar",
   "ok": true,
   "kolom": [
-   "2017",
-   "2022",
-   "2022"
+   "2026",
+   "2027",
+   "2028",
+   "2029",
+   "2030",
+   "2031 dst"
   ],
-  "baris": 0,
-  "judul_kelompok": 4,
-  "gagal": 126,
+  "baris": 11166,
+  "judul_kelompok": 7216,
+  "gagal": 7,
   "halaman": [
-   15,
-   30
+   7,
+   979
   ],
   "contoh": [
    {
-    "g": "MENTERI KEUANGAN",
-    "h": 22
+    "g": "01.01 Kuda, keledai, bagal dan Live hinnie, hidup. and",
+    "h": 7
    },
    {
-    "g": "REPUBLIK INDONESIA,",
-    "h": 22
+    "g": "- Kuda : - Horses",
+    "h": 7
    },
    {
-    "g": "ttd.",
-    "h": 22
+    "hs": "0101.21.00",
+    "u": "- - Bibit - -",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
    },
    {
-    "g": "SRI MULYANI INDRAWATI",
-    "h": 22
+    "hs": "0101.29.00",
+    "u": "- - Lain-lain - -",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "0101.30 - Keledai : - Asses",
+    "h": 7
+   },
+   {
+    "hs": "0101.30.10",
+    "u": "- - Bibit - -",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0101.30.90",
+    "u": "- - Lain-lain - -",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0101.90.00",
+    "u": "- Lain-lain - Other",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "01.02 Binatang hidup jenis lembu. Live",
+    "h": 7
+   },
+   {
+    "g": "- Sapi : - Cattle",
+    "h": 7
+   },
+   {
+    "hs": "0102.21.00",
+    "u": "- - Bibit - -",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "0102.29 - - Lain-lain : - -",
+    "h": 7
+   },
+   {
+    "g": "- - - Sapi jantan : - -",
+    "h": 7
+   },
+   {
+    "hs": "0102.29.11",
+    "u": "- - - - Oxen - -",
+    "t": [
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0102.29.19",
+    "u": "- - - - Lain-lain - -",
+    "t": [
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0102.29.90",
+    "u": "- - - Lain-lain - -",
+    "t": [
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN"
+    ],
+    "h": 7
+   },
+   {
+    "g": "- Kerbau : - Buffalo",
+    "h": 7
+   },
+   {
+    "hs": "0102.31.00",
+    "u": "- - Bibit - -",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0102.39.00",
+    "u": "- - Lain-lain - -",
+    "t": [
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN"
+    ],
+    "h": 7
+   },
+   {
+    "g": "0102.90 - Lain-lain : - Other",
+    "h": 7
+   },
+   {
+    "hs": "0102.90.10",
+    "u": "- - Bibit - -",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 8
+   },
+   {
+    "hs": "0102.90.90",
+    "u": "- - Lain-lain - -",
+    "t": [
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN",
+     "MFN"
+    ],
+    "h": 8
+   },
+   {
+    "g": "01.03 Babi hidup. Live",
+    "h": 8
+   },
+   {
+    "hs": "0103.10.00",
+    "u": "- Bibit - Pure-bred",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 8
+   },
+   {
+    "g": "- Lain-lain : - Other",
+    "h": 8
    }
   ],
   "contoh_gagal": [
    {
-    "hs": "4101.20.10.00",
-    "h": 15
+    "hs": "1102.90.10",
+    "h": 81
    },
    {
-    "hs": "4101.20.90.00",
-    "h": 15
+    "hs": "7318.21.00",
+    "h": 979
    },
    {
-    "hs": "4101.50.10.00",
-    "h": 15
+    "hs": "7318.22.00",
+    "h": 979
    },
    {
-    "hs": "4101.50.90.00",
-    "h": 15
+    "hs": "7318.23.10",
+    "h": 979
    },
    {
-    "hs": "4101.90.10",
-    "h": 15
+    "hs": "7318.23.90",
+    "h": 979
    },
    {
-    "hs": "4101.90.90.00",
-    "h": 15
+    "hs": "7318.29.10",
+    "h": 979
    },
    {
-    "hs": "4102.10.00.00",
-    "h": 15
-   },
-   {
-    "hs": "4102.21.00.00",
-    "h": 15
-   },
-   {
-    "hs": "4102.29.10.00",
-    "h": 15
-   },
-   {
-    "hs": "4102.29.90.00",
-    "h": 15
-   },
-   {
-    "hs": "4103.90.00.00",
-    "h": 15
-   },
-   {
-    "hs": "4104.11.00.90",
-    "h": 15
-   },
-   {
-    "hs": "4105.10.00.00",
-    "h": 15
-   },
-   {
-    "hs": "4106.21.00.00",
-    "h": 15
-   },
-   {
-    "hs": "4408.10.10.00",
-    "h": 15
+    "hs": "7318.29.90",
+    "h": 979
    }
   ]
  },
  {
-  "id": 5092,
-  "peraturan": "140/PMK.010/2016",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2016/140~PMK.010~2016Per.pdf",
-  "lampiran": "hlm. 14–22, 9 gambar",
+  "id": 5204,
+  "peraturan": "PMK 87 Tahun 2023",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/4c80abfe-9780-4cc5-a8ad-631b880a7187/2023pmkeuangan087.pdf",
+  "lampiran": "hlm. 7–498, 492 gambar",
+  "ok": true,
+  "kolom": [
+   "2023",
+   "2024",
+   "2025",
+   "2026",
+   "2027",
+   "2028",
+   "2029",
+   "2030",
+   "2031",
+   "2032",
+   "2033"
+  ],
+  "baris": 6805,
+  "judul_kelompok": 3640,
+  "gagal": 335,
+  "halaman": [
+   7,
+   497
+  ],
+  "contoh": [
+   {
+    "g": "01.01 Kuda, keledai, bagal dan hinnie, hidup. Live horses, asses,",
+    "h": 7
+   },
+   {
+    "g": "-Kuda: - Horses:",
+    "h": 7
+   },
+   {
+    "hs": "0101.21.00",
+    "u": "- - Bihlt - - Pure-bred breeding",
+    "t": [
+     "0,0",
+     "0,0°/1}",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0101.29.00",
+    "u": "- - Lain-lain - - Other",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0°/o",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0.0",
+     "0.0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "0101.30 - Kel<!'dai: - Asses:",
+    "h": 7
+   },
+   {
+    "hs": "0101.30.10",
+    "u": "- -Bibit - - Pure-bred breeding Ol01.3O.9O - - Lain-lain - -Other OIOl.9O.OO - Lain-lain -Other",
+    "t": [
+     "0,0",
+     "o,o<vo",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0°/f)",
+     "0,0°/4,",
+     "0,0°/4,",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "01.02 Binatang hidup jenis lembu. Live bovine animals.",
+    "h": 7
+   },
+   {
+    "g": "-Sapi: -Cattle:",
+    "h": 7
+   },
+   {
+    "hs": "0102.21.00",
+    "u": "- - Bibit - - Pure-bred breeding",
+    "t": [
+     "0,0'",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0°/4,",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "0102.29 - - Lain-lain : - -Other:",
+    "h": 7
+   },
+   {
+    "g": "- - - Sapi jantan : - - - Male cattle :",
+    "h": 7
+   },
+   {
+    "hs": "0102.29.11",
+    "u": "- - - -Oxen - - - -Oxen",
+    "t": [
+     "0,0,",
+     "0.0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0102.29.19",
+    "u": "- - - - Lain-lain - - - -Other",
+    "t": [
+     "4,3",
+     "3,6",
+     "2,9",
+     "2,l'Vo",
+     "1,4",
+     "0,7",
+     "0,0",
+     "0,0",
+     "0,0<½,",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0102.29.90",
+    "u": "- - - Lain-Iain - - -Other",
+    "t": [
+     "4,3",
+     "3,6",
+     "2,9",
+     "2,1",
+     "1,4",
+     "0,7",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "- Kerbau: - Buffalo:",
+    "h": 7
+   },
+   {
+    "hs": "0102.31.00",
+    "u": "- -Bibit - - Pure-bred breeding",
+    "t": [
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "O,O\"/o",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0102.39.00",
+    "u": "- - Lain-lain - - Other",
+    "t": [
+     "4,0",
+     "3,0",
+     "2,O1!-'0",
+     "1,0",
+     "O,O°/4.",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0102.90",
+    "u": "- Lain-lain : - Other: O1O2.9O.IO - -Bibit - - Pure-bred breeding",
+    "t": [
+     "0,0",
+     "0,011/0",
+     "0,01~0",
+     "O,Q<!J0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0102.90.90",
+    "u": "- - Lain-lain - - Other",
+    "t": [
+     "4,0",
+     "3.0",
+     "2,0",
+     "1,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "01.03 Babihidup. Live swine.",
+    "h": 7
+   },
+   {
+    "hs": "0103.10.00",
+    "u": "-Bibit - Pure-bred breeding",
+    "t": [
+     "0,0~{.",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "- Lain-lain : -Other:",
+    "h": 7
+   },
+   {
+    "hs": "0103.91.00",
+    "u": "- - Berat kurang dari 50 kg - - \\V eighing less",
+    "t": [
+     "4,0°/4,",
+     "3,0'¼,",
+     "2,0",
+     "1,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0°/4,",
+     "0,0 ...",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "hs": "0103.92.00",
+    "u": "- - Berat 50 kg atau lebih - - Weighing 50 kg",
+    "t": [
+     "0,0°/4,",
+     "0,0",
+     "0.0",
+     "0.0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0",
+     "0,0"
+    ],
+    "h": 7
+   },
+   {
+    "g": "01.04 Biri-biri dan kambing, hidup. Live sheep and goats.",
+    "h": 8
+   }
+  ],
+  "contoh_gagal": [
+   {
+    "hs": "0206.80.00",
+    "h": 10
+   },
+   {
+    "hs": "0302.72",
+    "h": 14
+   },
+   {
+    "hs": "0305.79.10",
+    "h": 23
+   },
+   {
+    "hs": "0307.60.50",
+    "h": 27
+   },
+   {
+    "hs": "0307.71.10",
+    "h": 27
+   },
+   {
+    "hs": "0307.87",
+    "h": 27
+   },
+   {
+    "hs": "0307.87.10",
+    "h": 27
+   },
+   {
+    "hs": "0307.91",
+    "h": 27
+   },
+   {
+    "hs": "03.09",
+    "h": 28
+   },
+   {
+    "hs": "0309.10.00",
+    "h": 28
+   },
+   {
+    "hs": "0402.29",
+    "h": 29
+   },
+   {
+    "hs": "0407.19.91",
+    "h": 31
+   },
+   {
+    "hs": "0407.19.99",
+    "h": 31
+   },
+   {
+    "hs": "0511.99.90",
+    "h": 33
+   },
+   {
+    "hs": "0601.20",
+    "h": 33
+   }
+  ]
+ },
+ {
+  "id": 5304,
+  "peraturan": "PER-10/BC/2026",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/0a61682e-2f66-4833-8938-0c9d93934207/Per%2010%20BC%202026.pdf",
+  "lampiran": "hlm. 1–178, 178 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5093,
-  "peraturan": "39/PMK.010/2022",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/2a5abae3-30f5-41ed-ba8c-54d716916368/39~PMK.010~2022Per.pdf",
-  "lampiran": "hlm. 14–23, 10 gambar",
+  "id": 5324,
+  "peraturan": "PER-3/BC/2016",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/76eabd97-3e98-421a-bb7f-8f033333b795/PER-03-BC-2016.pdf",
+  "lampiran": "hlm. 1–137, 137 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5094,
-  "peraturan": "1/PMK.010/2022",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/e2cc2b80-559c-4108-bea8-cfc70a772aa6/1_PMK.010_2022Per.pdf",
-  "lampiran": "hlm. 5–12, 8 gambar",
+  "id": 5354,
+  "peraturan": "PER-34/BC/2013",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/962641a8-2af8-425b-b6bc-96446b6ffc36/PER-34-BC-2013.pdf",
+  "lampiran": "hlm. 10–98, 89 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5095,
-  "peraturan": "166/PMK.010/2020",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/0ed1ce76-d13c-4144-a88c-ca6ffc7895b1/166~PMK.010~2020Per.pdf",
-  "lampiran": "hlm. 5–12, 8 gambar",
+  "id": 5357,
+  "peraturan": "PER-21/BC/2025",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/d4367559-4878-4304-b451-7fb205e4c1ad/PER_21_BC_2025.pdf",
+  "lampiran": "hlm. 16–94, 79 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5151,
-  "peraturan": "31/PMK.010/2017",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2017/31~PMK.010~2017Per.pdf",
-  "lampiran": "hlm. 18–19, 2 gambar",
+  "id": 5358,
+  "peraturan": "PER-7/BC/2021",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/8fab68d5-0f47-4a5f-99c4-7a83bcee70d4/PER-07_BC_2021.pdf",
+  "lampiran": "hlm. 1–219, 219 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5152,
-  "peraturan": "PMK 38 Tahun 2024",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/014e3646-7fd0-45d5-ad9a-8bf067e6f1ea/2024pmkeuangan038.pdf",
-  "lampiran": "hlm. 11–20, 10 gambar",
+  "id": 5361,
+  "peraturan": "PER-20/BC/2016",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/ffc514dc-f36e-4874-ad5f-c9c119b5dc86/per-20-2016-perub-iii-p-22-2009-pemberitahuan-pabean-impor-dan-lampiran.pdf",
+  "lampiran": "hlm. 3–114, 112 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5153,
-  "peraturan": "98/PMK.010/2022",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/24f3ee03-5ade-40c6-a97c-9fe65fb57a5b/98~PMK.010~2022Per.pdf",
-  "lampiran": "hlm. 9–18, 10 gambar",
+  "id": 5367,
+  "peraturan": "PER-28/BC/2019",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/44ad4a39-3079-4d0c-8fc1-fd1faecccb69/PER-28_BC_2019.pdf",
+  "lampiran": "hlm. 5–150, 146 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5154,
-  "peraturan": "123/PMK.010/2022",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/65c2b2c0-c50e-432c-b71b-9c624af4fcd0/123~PMK.010~2022.pdf",
-  "lampiran": "hlm. 8–17, 10 gambar",
+  "id": 5372,
+  "peraturan": "PER-24/BC/2018",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/ec498050-ec79-4ebc-a19c-628fb894a5a4/0a.%20PER_24_BC_2018_tata%20cara%20pelunasan.pdf",
+  "lampiran": "hlm. 27–171, 145 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5155,
-  "peraturan": "PMK 68 Tahun 2025",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/dfc692b6-6a37-4d83-aae1-49555a59c372/2025pmkeuangan068.pdf",
-  "lampiran": "hlm. 5–14, 10 gambar",
+  "id": 5374,
+  "peraturan": "PER-30/BC/2024",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/95a60035-afeb-43b9-b004-1c4dc858cf96/PER-30_BC_2024.pdf",
+  "lampiran": "hlm. 1–100, 100 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5181,
-  "peraturan": "PERPRES 74 Tahun 2020",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/e9326bc2-47cb-49d7-97ed-e99546f4d911/74TAHUN2020PERPRES.pdf",
-  "lampiran": "hlm. 1–147, 147 gambar",
+  "id": 5378,
+  "peraturan": "PER-22/BC/2021",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/9c69169d-bb5a-401b-aab1-a389a148c539/PER-22_BC_2021.pdf",
+  "lampiran": "hlm. 1–301, 301 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5185,
-  "peraturan": "156/PMK.010/2021",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/cdf60f1a-23a1-442a-9f77-d50f06e94bf1/156~PMK.010~2021Per.pdf",
-  "lampiran": "hlm. 8–10, 3 gambar",
+  "id": 5406,
+  "peraturan": "12/PMK.010/2020",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2020/12~PMK.010~2020Per.pdf",
+  "lampiran": "hlm. 1–51, 51 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  },
  {
-  "id": 5186,
-  "peraturan": "162/PMK.010/2019",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/fulltext/2019/162~PMK.010~2019Per.pdf",
-  "lampiran": "hlm. 1–12, 12 gambar",
-  "ok": false,
-  "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
- },
- {
-  "id": 5192,
-  "peraturan": "31/PMK.010/2022",
-  "pdf": "https://jdih.kemenkeu.go.id/api/download/7cea7050-582d-4734-b7eb-5b7e84c6bacd/31_PMK.010_2022Per.pdf",
-  "lampiran": "hlm. 1–5, 5 gambar",
+  "id": 5427,
+  "peraturan": "PMK 82 Tahun 2024",
+  "pdf": "https://jdih.kemenkeu.go.id/api/download/06e861a0-f529-4a0b-802f-9a3ff1ad7353/2024pmkeuangan082.pdf",
+  "lampiran": "hlm. 1–191, 191 gambar",
   "ok": false,
   "galat": "tabel tarif tidak dikenali (PDF hasil pindaian tanpa lapisan teks?) — halaman asli lampiran tetap disimpan"
  }

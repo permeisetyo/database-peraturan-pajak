@@ -606,13 +606,54 @@ def buat_widget(pub, n=8):
         k = jk.get(p.get('jenis_id'), '')
         if p.get('singkatan') and k == 'UU': return f"UU {p['singkatan']}"
         return f"{k} {p.get('nomor') or ''}/{p.get('tahun') or ''}".strip().rstrip('/')
+    semua = {p['id']: p for p in pub['peraturan']}
     ps = sorted(pub['peraturan'], key=lambda p: (tgl(p), p['id']), reverse=True)[:n]
+    # riwayat (mengubah/mencabut, diubah/dicabut oleh) dan peraturan terkait (topik sama) untuk widget yang lapang
+    KE = {'MENGUBAH': 'Mengubah', 'MENCABUT': 'Mencabut', 'MENCABUT_SEBAGIAN': 'Mencabut sebagian', 'MELAKSANAKAN': 'Melaksanakan'}
+    OLEH = {'MENGUBAH': 'Diubah oleh', 'MENCABUT': 'Dicabut oleh', 'MENCABUT_SEBAGIAN': 'Dicabut sebagian oleh'}
+    topik = collections.defaultdict(set); per_topik = collections.defaultdict(set)
+    for r in pub.get('peraturan_topik') or []:
+        topik[r['peraturan_id']].add(r['topik_id']); per_topik[r['topik_id']].add(r['peraturan_id'])
+    def riwayat(p):
+        hasil, lihat = [], {p['id']}
+        for r in pub.get('relasi_peraturan') or []:
+            if r['dari_id'] == p['id'] and r['jenis_relasi'] in KE and r['ke_id'] in semua:
+                hasil.append({'jenis': KE[r['jenis_relasi']], 'kode': singkat(semua[r['ke_id']]), 'id': r['ke_id']}); lihat.add(r['ke_id'])
+            elif r['ke_id'] == p['id'] and r['jenis_relasi'] in OLEH and r['dari_id'] in semua:
+                hasil.append({'jenis': OLEH[r['jenis_relasi']], 'kode': singkat(semua[r['dari_id']]), 'id': r['dari_id']}); lihat.add(r['dari_id'])
+        # peraturan yang dirujuk dalam judul dan batang tubuh (mis. "Peraturan Menteri Keuangan Nomor 165 Tahun 2023")
+        teks = p.get('judul') or ''
+        try:
+            teks += ' ' + ' '.join(x.get('isi') or '' for x in json.load(open(os.path.join(DIST, 'pasal', f"{p['id']}.json"), encoding='utf8')))
+        except Exception:
+            pass
+        hit = collections.Counter()
+        ubah_id = None
+        mj = RUJUK.search(p.get('judul') or '')
+        if mj: ubah_id = idx.get((JENIS_RUJUK.get(' '.join(mj.group(1).split())), mj.group(2).split('/')[0].lstrip('0'), mj.group(3)))
+        for m in RUJUK.finditer(teks):
+            k = JENIS_RUJUK.get(' '.join(m.group(1).split()))
+            q = idx.get((k, m.group(2).split('/')[0].lstrip('0'), m.group(3)))
+            if q and q not in lihat: hit[q] += 1
+        for q, _ in hit.most_common():
+            if len(hasil) >= 4: break
+            ubah = (p.get('judul') or '').lower().startswith('perubahan') and singkat(semua[q]) and q == ubah_id
+            hasil.append({'jenis': 'Mengubah' if ubah else 'Merujuk', 'kode': singkat(semua[q]), 'id': q}); lihat.add(q)
+        return hasil
+    JENIS_RUJUK = {'Undang-Undang': 'UU', 'Peraturan Pemerintah': 'PP', 'Peraturan Menteri Keuangan': 'PMK',
+                   'Keputusan Menteri Keuangan': 'KMK', 'Peraturan Direktur Jenderal Pajak': 'PER', 'Keputusan Direktur Jenderal Pajak': 'KEP',
+                   'Peraturan Presiden': 'PERPRES', 'Peraturan Pemerintah Pengganti Undang-Undang': 'PERPPU'}
+    RUJUK = re.compile(r'(Undang-Undang|Peraturan Pemerintah Pengganti Undang-Undang|Peraturan Pemerintah|Peraturan Presiden|Peraturan Menteri Keuangan|Keputusan Menteri Keuangan|Peraturan Direktur Jenderal Pajak|Keputusan Direktur Jenderal Pajak)\s+Nomor\s+([0-9A-Z./-]+?)\s+Tahun\s+(\d{4})')
+    idx = {}
+    for q in pub['peraturan']:
+        num = re.match(r'0*(\d+)', str(q.get('nomor') or ''))
+        if num and q.get('tahun'): idx.setdefault((jk.get(q.get('jenis_id')), num.group(1), str(q['tahun'])), q['id'])
     out = []
     for p in ps:
         r = rk.get(p['id']) or {}
         judul = re.sub(r'\s+', ' ', p.get('judul') or '').strip()
         out.append({'id': p['id'], 'kode': singkat(p), 'nomor': p.get('nomor_lengkap'), 'tgl': tgl(p), 'status': p.get('status'),
-                    'judul': judul, 'ringkas': pendek(r.get('isi'), 360) or pendek(judul, 320)})   # widget memotong sendiri sesuai tinggi
+                    'judul': judul, 'ringkas': pendek(r.get('isi'), 360) or pendek(judul, 320), 'riwayat': riwayat(p)})   # widget memotong sendiri sesuai tinggi
     json.dump({'diperbarui': pub['info_db'].get('diperbarui'), 'peraturan': out, 'tahukah': tahukah(pub, singkat)},
               open(os.path.join(DIST, 'widget.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
 

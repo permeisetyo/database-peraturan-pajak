@@ -612,7 +612,7 @@ def buat_widget(pub, n=8):
         r = rk.get(p['id']) or {}
         judul = re.sub(r'\s+', ' ', p.get('judul') or '').strip()
         out.append({'id': p['id'], 'kode': singkat(p), 'nomor': p.get('nomor_lengkap'), 'tgl': tgl(p), 'status': p.get('status'),
-                    'judul': judul, 'ringkas': pendek(r.get('isi')) or pendek(judul, 140)})
+                    'judul': judul, 'ringkas': pendek(r.get('isi'), 360) or pendek(judul, 320)})   # widget memotong sendiri sesuai tinggi
     json.dump({'diperbarui': pub['info_db'].get('diperbarui'), 'peraturan': out, 'tahukah': tahukah(pub, singkat)},
               open(os.path.join(DIST, 'widget.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
 

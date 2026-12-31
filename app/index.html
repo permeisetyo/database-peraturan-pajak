@@ -3633,9 +3633,14 @@ function cfGo(t,dur){cancelAnimationFrame(cfRaf);t=Math.max(0,Math.min(CF.a.leng
 /* dari widget layar utama Android: peraturanpajak://peraturan/<id> membuka peraturan itu (aplikasi baru dibuka
    maupun yang sudah berjalan); menunggu database siap bila aplikasi baru saja dibuka */
 (()=>{const C=window.Capacitor,A=C&&C.Plugins&&C.Plugins.App;if(!A)return;
- const buka=u=>{const m=/^peraturanpajak:\/\/peraturan\/(\d+)/.exec(u||'');if(!m)return;const id=+m[1];let n=0;
-  const coba=()=>{if(typeof DB!=='undefined'&&DB&&DB.peraturan&&DB.peraturan.length){if(per(id))openPasal(id,null);else toast('Peraturan belum ada di database perangkat. Perbarui database lalu coba lagi.')}
-   else if(n++<60)setTimeout(coba,250)};coba()};
+ const siap=(f,n=0)=>{if(typeof DB!=='undefined'&&DB&&DB.peraturan&&DB.peraturan.length)f();else if(n<60)setTimeout(()=>siap(f,n+1),250)};
+ const buka=u=>{u=u||'';let m=/^peraturanpajak:\/\/peraturan\/(\d+)/.exec(u);
+  if(m){const id=+m[1];siap(()=>{if(per(id))openPasal(id,null);else toast('Peraturan belum ada di database perangkat. Perbarui database lalu coba lagi.')});return}
+  /* widget Pengingat: kartu Pengingat pajak, langsung ke kewajiban yang diketuk (cocokkan tanggal, lalu judul) */
+  if(/^peraturanpajak:\/\/pengingat/.test(u)){let q={};try{q=Object.fromEntries(new URL(u.replace(/^peraturanpajak:/,'https:')).searchParams)}catch(_){}
+   siap(()=>{const r=remAll();let i=q.d?r.findIndex(x=>ymd(x.d)===q.d&&x.t===q.t):-1;if(i<0&&q.t)i=r.findIndex(x=>x.t===q.t);openDeck('ingat',i>=0?i+1:0)});return}
+  /* widget Tahukah kamu: kartu Tahukah kamu? */
+  if(/^peraturanpajak:\/\/tahukah/.test(u))siap(()=>openDeck('tahu',0))};
  try{A.addListener('appUrlOpen',e=>buka(e&&e.url))}catch(_){}
  try{A.getLaunchUrl&&A.getLaunchUrl().then(r=>r&&buka(r.url)).catch(()=>{})}catch(_){}})();
 /* iklan layar penuh saat membuka peraturan: layar baca dibuka langsung di belakang iklan, jadi begitu iklan ditutup
